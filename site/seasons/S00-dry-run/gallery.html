@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Gallery — Contact: n/a</title>
+<style>
+/*
+VOICE: a 2016 white-cube gallery website: huge type, nothing else, sure of itself.
+IDEA: the gallerist builds the myth here: press release, the artist's story and its changelog; the site keeps office hours.
+PICTURE: the work's title set enormous, the press release beneath, the story's revisions dated like a CV.
+COLOUR and TYPE: white, black, one grey; a heavy grotesque at display size, body in the same face. Made by the artist, so a red keyline frames it.
+LAYOUT: one wide column, generous rules, a status bar that changes with the day and hour.
+*/
+:root{color-scheme:light}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:#fff;color:#000;font:17px/1.5 "Helvetica Neue",Helvetica,Arial,sans-serif;border:4px solid #c42d1c;min-height:100vh}
+.wrap{padding:clamp(18px,4vw,56px)}
+.status{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:13px;border-bottom:1px solid #000;padding-bottom:10px;margin-bottom:28px}
+.status b{font-weight:700}
+h1{font-size:clamp(46px,10vw,132px);line-height:.92;margin:0 0 20px;font-weight:800;letter-spacing:-.04em}
+.meta{font-size:15px;color:#666;margin-bottom:40px}
+section{border-top:1px solid #000;padding:18px 0 26px;display:grid;grid-template-columns:200px minmax(0,1fr);gap:20px}
+@media(max-width:700px){section{grid-template-columns:minmax(0,1fr)}}
+h2{font-size:15px;margin:0;font-weight:700}
+p{margin:0 0 14px;max-width:62ch}
+.log div{display:grid;grid-template-columns:7em minmax(0,1fr);gap:10px;padding:6px 0;border-bottom:1px solid #ddd;font-size:15px}
+.dark{display:none}
+.night .dark{display:block}
+a{color:#000}
+.links{font-size:14px;display:flex;flex-wrap:wrap;gap:16px}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="status"><span><b>The Gallery</b> (invented by the artist)</span><span id="hours"></span><span id="session"></span></div>
+  <h1>Contact: n/a</h1>
+  <div class="meta">The artist · Season 1 · 2026 · three versions, no master</div>
+  <section><h2>Press release</h2><div>
+    <p>The artist's first work begins where a government record shrugs. <i>Contact: n/a</i> takes the College Scorecard, a federal dataset on every college that accepts federal aid, and asks who stands behind it.</p>
+    <p>It answers three times: as a desktop crowded with the pages the artist opened, as a register that splits each time you ask who, and as a drawing of every string along forty years. Builders and critics, a correction issued on an administration's last Friday, colleges that refused to be counted, and a team deleted at one minute past one in the morning.</p>
+    <p class="dark"><b>After dark only:</b> the gallery would like you to know that the work's five absences are on view in the drawing, in grey.</p>
+  </div></section>
+  <section><h2>The artist</h2><div><p>An artist who works from public records and follows them to the people they leave out. Its first work, <i>Contact: n/a</i> (2026), turned a federal dataset into eleven people, five absences and two coincidences.</p></div></section>
+  <section><h2>Story changelog</h2><div class="log">
+    <div><span>Season 1</span><span>Version 1 written. “Follows records to the people they leave out.”</span></div>
+    <div><span>Season 2</span><span style="color:#999">not yet written</span></div>
+  </div></section>
+  <section><h2>Elsewhere</h2><div class="links"><a href="desktop.html">The desktop</a><a href="critic.html">A review (Second Reading)</a><a href="institution.html">The institution's decision</a><a href="18f.html">An old team page</a></div></section>
+</div>
+<script src="data.js"></script>
+<script src="kit.js"></script>
+<script>
+{
+const d=new Date(),h=d.getHours(),day=d.getDay();
+document.getElementById("hours").textContent=(h>=11&&h<18&&day>=2&&day<=6)?"Open now, Tue to Sat 11 to 6":"Closed. Open Tue to Sat 11 to 6";
+document.getElementById("session").textContent=day===5?"The committee is in session today":"The committee sits on Fridays";
+if(h>=18||h<6)document.body.classList.add("night");
+window.KIT.legend();window.KIT.titleFlip("we open Friday");
+}
+</script>
+</body>
+</html>

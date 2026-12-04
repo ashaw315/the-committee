@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contact: n/a, the register</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;600;800&display=swap">
+<style>
+/*
+VOICE: Lialina's frames meeting a federal form: every answer splits the screen and asks again.
+IDEA: the record is the interface; clicking "who?" divides the page until it is all people, then all black.
+PICTURE: the full window, recursively split into frames, each holding one person, absence or coincidence.
+COLOUR and TYPE: white frames, black rules and ink; absences grey; the last frames go black. Public Sans throughout.
+LAYOUT: full screen, no chrome except a thin counter; frames shrink as they multiply.
+*/
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0e0f11);--ink:light-dark(#111,#ededeb);--mute:light-dark(#6b6b6b,#999);--zone:light-dark(#efefed,#1b1c1f);--red:light-dark(#c42d1c,#ff6a52)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0;min-height:0}
+html,body{height:100%}
+body{margin:0;background:var(--ink);color:var(--ink);font-family:"Public Sans",system-ui,sans-serif;overflow:hidden}
+#root{position:fixed;inset:0 0 36px 0;display:flex}
+.split{display:flex;flex:1;gap:2px}
+.split.v{flex-direction:column}
+.leaf{flex:1;background:var(--bg);padding:clamp(4px,1.2vw,20px);overflow:auto;display:flex;flex-direction:column;gap:.4em;font-size:var(--fs,18px);line-height:1.35;animation:in .4s ease-out}
+.leaf.a{background:var(--zone)}
+.leaf.c{outline:2px dotted var(--ink);outline-offset:-6px}
+.leaf.black{background:#000;color:#555;justify-content:center;align-items:center}
+.leaf .id{font-size:.68em;color:var(--mute)}
+.leaf h2{font-size:1.35em;line-height:1.1;margin:0;font-weight:800}
+.leaf .r{font-size:.78em;color:var(--mute)}
+.leaf p{margin:0;font-size:.88em}
+.leaf .src{font-size:.66em;color:var(--mute);margin-top:auto}
+.leaf .src a{color:inherit;margin-right:.6em}
+.leaf button{font:inherit;font-size:.82em;font-weight:600;align-self:flex-start;border:0;border-bottom:2px solid var(--ink);background:none;color:var(--ink);padding:2px 0;cursor:pointer;min-height:28px}
+.leaf button:hover,.leaf button:focus-visible{color:var(--red);border-color:var(--red);outline:none}
+.leaf.first dl{margin:0;border-top:2px solid var(--ink)}
+.leaf.first dl div{display:grid;grid-template-columns:6.5em minmax(0,1fr);gap:.6em;padding:.45em 0;border-bottom:1px solid var(--zone)}
+.leaf.first dt{color:var(--mute)}.leaf.first dd{margin:0}
+footer{position:fixed;left:0;right:0;bottom:0;height:36px;display:flex;align-items:center;gap:16px;padding:0 12px;background:#000;color:#bbb;font:13px "Public Sans",sans-serif}
+footer a{color:#bbb}footer span{flex:1}
+@keyframes in{from{opacity:0}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+</head>
+<body>
+<div id="root"></div>
+<footer><b id="count">1 frame</b><span>Click “who?” in any frame. Each answer splits the page.</span><a href="index.html">Seed</a><a href="desktop.html">Desktop</a><a href="drawing.html">Drawing</a><a href="roll.html">Plain list</a></footer>
+<script src="data.js"></script><script src="kit.js"></script>
+<script>
+{
+const {S,F,E}=window.S1;
+const order=["P1","P2","P3","A3","P11","P4","A2","P5","P6","P7","P8","P9","A4","P10","C1","C2","A5"];
+const queue=order.map(id=>F.find(f=>f.id===id));
+let frames=1;const root=document.getElementById("root"),count=document.getElementById("count");
+const verb=id=>{const e=E.find(x=>x[0]===id);return e?e[2]:"is connected to"};
+function fill(leaf,f,depth){if(f)window.KIT.mark(f.id);leaf.style.setProperty("--fs",Math.max(9,22-depth*2.2)+"px");
+ if(!f){leaf.className="leaf black";leaf.textContent="n/a";return}
+ if(f.id==="A5"){leaf.className="leaf black";leaf.innerHTML="";const h=document.createElement("div");h.textContent="The students: counted, not named.";leaf.append(h);return}
+ leaf.className="leaf "+(f.t==="a"?"a":f.t==="c"?"c":"");
+ leaf.innerHTML=`<span class="id"></span><button type="button">who else?</button><h2></h2><span class="r"></span><p></p><span class="src"></span>`;
+ leaf.querySelector(".id").textContent=f.id+" · "+verb(f.id);
+ leaf.querySelector("h2").textContent=f.n;leaf.querySelector(".r").textContent=f.r;leaf.querySelector("p").textContent=f.f[0];
+ const src=leaf.querySelector(".src");f.s.forEach(k=>{const a=document.createElement("a");a.href=S[k][1];a.textContent=S[k][0];src.append(a)});
+ leaf.querySelector("button").addEventListener("click",()=>split(leaf,depth))}
+function split(leaf,depth){
+ const next=queue.shift();
+ const box=document.createElement("div");box.className="split"+(depth%2?" v":"");
+ leaf.replaceWith(box);
+ const a=leaf,b=document.createElement("div");b.className="leaf";
+ a.style.setProperty("--fs",Math.max(9,22-(depth+1)*2.2)+"px");
+ box.append(a,b);
+ const btn=a.querySelector("button");if(btn){const c=btn.cloneNode(true);btn.replaceWith(c);c.addEventListener("click",()=>split(a,depth+1))}
+ fill(b,next,depth+1);frames++;count.textContent=frames+" frames"+(queue.length?"":" · nothing left to answer");}
+const first=document.createElement("div");first.className="leaf first";first.style.setProperty("--fs","20px");
+first.innerHTML=`<span class="id">catalog.data.gov</span><h2>College Scorecard</h2><dl><div><dt>Publisher</dt><dd>Office of Planning, Evaluation and Policy Development</dd></div><div><dt>Contact</dt><dd><button type="button">n/a · who?</button></dd></div><div><dt>Modified</dt><dd>12 September 2025</dd></div></dl>`;
+first.querySelector("button").addEventListener("click",()=>split(first,0));
+root.append(first);window.KIT.legend();window.KIT.titleFlip("who?");
+}
+</script>
+</body>
+</html>

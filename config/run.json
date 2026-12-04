@@ -1,0 +1,24 @@
+{
+  "_note": "Run settings. Model IDs and tool versions: check https://docs.claude.com before the first run; tool type strings change over time.",
+  "start_date": "2027-01-04",
+  "seasons": 12,
+  "days_per_season": 7,
+  "models": {
+    "default": "claude-haiku-5-5",
+    "critic": "claude-haiku-5-5",
+    "statement": "claude-haiku-5-5"
+  },
+  "tools": {
+    "web_search": { "type": "web_search_20250305", "name": "web_search" },
+    "web_fetch": { "type": "web_fetch_20250910", "name": "web_fetch", "beta": "web-fetch-2025-09-10" }
+  },
+  "budget": {
+    "searches_per_day": 60,
+    "fetches_per_day": 100,
+    "turns_per_session": 60,
+    "max_tokens": 4096
+  },
+  "chaos_dial": [3, 3, 4, 4, 5, 5, 6, 7, 8, 8, 9, 10],
+  "susceptibility_start": 0.3,
+  "user_agent": "TheCommittee/0.1 (art project; https://github.com/ashaw315/the-committee)"
+}

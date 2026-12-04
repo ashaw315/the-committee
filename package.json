@@ -1,0 +1,20 @@
+{
+  "name": "the-committee",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "An AI artist researches a random starting point each week for 12 weeks; a critic, a gallerist and an institution respond.",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "season": "node src/run.js",
+    "auto": "node src/run.js --auto",
+    "mock": "node src/run.js --season 1 --all --mock --out .mock",
+    "test": "node test/mock-week.test.js",
+    "critic:index": "node critic/build-index.js",
+    "formation": "node src/formation.js"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.68.0",
+    "minisearch": "^7.1.0"
+  }
+}

@@ -1,0 +1,18 @@
+[
+  {"n":1,"name":"The artist's desktop","how":"The season opens as the artist's own fake operating system: sources are files, the dig is the browser history, the committee arrive as mail and chat.","build":"medium"},
+  {"n":2,"name":"Windows that won't stay put","how":"Cards open their source as draggable windows; some open on their own, some drift, closing one can open its neighbour.","build":"easy"},
+  {"n":3,"name":"Every agent gets its own website","how":"Critic, gallerist and institution each get an invented site in a different era of web design, cross-linked.","build":"medium"},
+  {"n":4,"name":"A narrator that watches you","how":"A docent comments on how the visitor reads; it never states facts.","build":"medium"},
+  {"n":5,"name":"Rules that stack","how":"Gates: content unlocks only after the visitor has done something else; each rule stays in force.","build":"medium"},
+  {"n":6,"name":"No menu, only objects","how":"Home is a field of unlabelled objects; each leads to a sub-page with its own look.","build":"easy"},
+  {"n":7,"name":"Spread over many addresses","how":"Each frame gets its own route; the season hops between them; a dead route stays dead and is logged as an absence.","build":"easy"},
+  {"n":8,"name":"Riot collage","how":"Source pages captured during the dig, torn into strips and merged, each fragment linked to its source.","build":"medium","needs":"captures"},
+  {"n":9,"name":"The pixel field","how":"Every card as a tiny tile in one dense field; hover names it, click opens it.","build":"easy"},
+  {"n":10,"name":"Drift scroll","how":"One hand-ordered scroll where each card leads to the next by resemblance; gaps stay as gaps.","build":"easy"},
+  {"n":11,"name":"The visitor's trail becomes a book","how":"Every frame a visitor opens joins a trail they can print as their own reader of the season.","build":"medium"},
+  {"n":12,"name":"The page keeps a schedule","how":"It changes with the hour, weekday or visit count.","build":"easy"},
+  {"n":13,"name":"Raw labels as captions","how":"Field names, filenames, accession numbers and IDs from the sources become the captions, in capitals.","build":"easy"},
+  {"n":14,"name":"Decay over the season","how":"Links rot on a timetable, images degrade a step a week; a frozen copy is kept.","build":"easy"},
+  {"n":15,"name":"Edit the source's interface","how":"A layer over a captured source page strips, swaps or highlights its numbers and names.","build":"medium","needs":"captures"},
+  {"n":16,"name":"The panorama","how":"One huge pannable collage of the season with sound tied to position.","build":"hard"}
+]

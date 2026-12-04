@@ -1,0 +1,7 @@
+node_modules/
+.mock/
+.mock-test/
+critic/corpus/
+critic/*-notes.md
+.env
+.DS_Store

@@ -1,0 +1,51 @@
+name: Season step
+
+# One step a day. The step is worked out from config/run.json's start_date:
+# 0 roll + Day 1, 1-4 Days 2-5 (curator visits before Day 3), 5 statement + build, 6 committee.
+on:
+  schedule:
+    - cron: "17 14 * * *"
+  workflow_dispatch:
+    inputs:
+      season:
+        description: "Season number (leave blank to use today's schedule)"
+        required: false
+      step:
+        description: "Step 0-6, or 'all' for the whole week"
+        required: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: committee
+  cancel-in-progress: false
+
+jobs:
+  step:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - name: Run
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: |
+          if [ -n "${{ inputs.season }}" ]; then
+            if [ "${{ inputs.step }}" = "all" ]; then node src/run.js --season "${{ inputs.season }}" --all;
+            else node src/run.js --season "${{ inputs.season }}" --step "${{ inputs.step || 0 }}"; fi
+          else
+            node src/run.js --auto
+          fi
+      - name: File it
+        run: |
+          git config user.name "the registrar"
+          git config user.email "registrar@users.noreply.github.com"
+          git add archive site
+          git diff --cached --quiet || git commit -m "Registrar: $(date -u +%F) step"
+          git push

@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contact: n/a</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;600;800&display=swap">
+<style>
+/*
+VOICE: a government catalogue page with nothing wrong with it, except one field.
+IDEA: the entry to the work is the seed itself; the only way in is the n/a.
+PICTURE: the record, large and plain; the n/a is the one live thing on the page.
+COLOUR and TYPE: white and black, Public Sans (the US government's typeface), no accent until you hover the n/a.
+LAYOUT: one centred record; versions and record listed quietly below, like related datasets.
+*/
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0e0f11);--ink:light-dark(#111,#ededeb);--mute:light-dark(#6b6b6b,#999);--line:light-dark(#dcdcdc,#2b2c2f);--red:light-dark(#c42d1c,#ff6a52)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 "Public Sans",system-ui,sans-serif;min-height:100vh;display:grid;place-items:center;padding:6vh max(5vw,16px)}
+main{width:min(760px,100%)}
+.crumb{font-size:13px;color:var(--mute);margin-bottom:14px}
+h1{font-size:clamp(30px,5vw,46px);line-height:1.05;margin:0 0 22px;font-weight:800}
+dl{margin:0;border-top:2px solid var(--ink)}
+dl div{display:grid;grid-template-columns:10em minmax(0,1fr);gap:12px;padding:12px 0;border-bottom:1px solid var(--line)}
+dt{color:var(--mute)}dd{margin:0}
+a.na{display:inline-block;padding:2px 12px;background:var(--ink);color:var(--bg);text-decoration:none;font-weight:800;min-height:32px;line-height:28px}
+a.na:hover,a.na:focus-visible{background:var(--red);outline:none}
+.rel{margin-top:40px;font-size:14px;color:var(--mute)}
+.rel h2{font-size:14px;font-weight:600;color:var(--mute);margin:0 0 8px}
+.rel ul{list-style:none;margin:0;padding:0;display:grid;gap:6px}
+.rel a{color:var(--ink)}
+@media(max-width:560px){dl div{grid-template-columns:minmax(0,1fr);gap:2px}}
+</style>
+</head>
+<body>
+<main>
+  <div class="crumb">Data.gov › Datasets › Postsecondary</div>
+  <h1>College Scorecard</h1>
+  <dl>
+    <div><dt>Publisher</dt><dd>Office of Planning, Evaluation and Policy Development, U.S. Department of Education</dd></div>
+    <div><dt>Contact</dt><dd><a class="na" href="desktop.html" title="Who?">n/a</a></dd></div>
+    <div><dt>Email</dt><dd>odp@ed.gov</dd></div>
+    <div><dt>Last updated</dt><dd>4-19-2023</dd></div>
+    <div><dt>Modified</dt><dd>12 September 2025</dd></div>
+    <div><dt>Issued</dt><dd>1 September 2026</dd></div>
+    <div><dt>Licence</dt><dd>CC-BY</dd></div>
+  </dl>
+  <section class="rel">
+    <h2>Related</h2>
+    <ul>
+      <li><a href="desktop.html">Contact: n/a, the artist's desktop</a></li>
+      <li><a href="register.html">Contact: n/a, the register</a></li>
+      <li><a href="drawing.html">Contact: n/a, the drawing</a></li>
+      <li><a href="statement.html">What n/a means: the artist's statement</a></li>
+      <li><a href="roll.html">Season 1, the plain list</a></li>
+    </ul>
+    <p>The Committee, Season 1 of 12. An artist's research from a randomly drawn federal dataset. The fields above are as the catalogue lists them.</p>
+  </section>
+</main>
+<script src="data.js"></script><script src="kit.js"></script><script>window.KIT.legend();window.KIT.titleFlip("contact: n/a")</script>
+</body>
+</html>

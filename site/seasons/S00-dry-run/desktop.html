@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<!--
+  Note left in the source by the artist, Season 1:
+  I read about this dataset for five days and never opened it.
+  The zip files on the desktop are real filenames from the catalogue.
+  None of them were downloaded. That is the sixth absence, and it is mine.
+-->
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contact: n/a — the artist's desktop</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23111'/%3E%3Ctext x='16' y='21' font-size='13' font-family='sans-serif' font-weight='700' fill='white' text-anchor='middle'%3En/a%3C/text%3E%3C/svg%3E">
+<style>
+/*
+VOICE: the artist's own working computer after five days on one dataset: crowded, half-closed, still running.
+IDEA: the season is an operating system; sources are files, the dig is the browser history, the committee arrive as mail and chat, and some doors are locked by rules.
+PICTURE: a desktop dense with icons, windows that open by themselves and won't stay where you left them.
+COLOUR and TYPE: a flat teal-grey desk, bevelled grey chrome, white documents, black ink; red only for the artist's own marks. System sans for the OS, monospace for raw labels taken from the sources.
+LAYOUT: full screen, icon grid filling the desk, a taskbar with a clock; windows float above.
+*/
+:root{--desk:#3d6b6a;--chrome:#c9c9c4;--hi:#f4f4f0;--lo:#77776f;--ink:#111;--paper:#fff;--red:#c42d1c;--mute:#5d5d57}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%}
+body{margin:0;background:var(--desk);color:var(--ink);font:13px/1.35 system-ui,-apple-system,"Segoe UI",sans-serif;overflow:hidden}
+.mono{font-family:ui-monospace,"SF Mono",Menlo,Consolas,monospace}
+#desk{position:fixed;inset:0 0 40px 0;padding:10px;display:grid;grid-template-columns:repeat(auto-fill,88px);grid-auto-rows:86px;gap:4px;align-content:start;overflow:auto}
+.ic{display:flex;flex-direction:column;align-items:center;gap:4px;padding:4px;border:1px solid transparent;background:none;color:#fff;font:inherit;font-size:11.5px;cursor:pointer;text-align:center;text-shadow:0 1px 1px rgba(0,0,0,.7)}
+.ic:hover,.ic:focus-visible{border:1px dotted #fff;outline:none;background:rgba(255,255,255,.08)}
+.ic svg{width:34px;height:34px;flex:none;filter:drop-shadow(1px 1px 0 rgba(0,0,0,.4))}
+.ic span{overflow:hidden;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;word-break:break-word}
+.ic.seen span{opacity:.75}
+.win{position:absolute;width:min(440px,92vw);max-height:min(70vh,560px);display:flex;flex-direction:column;background:var(--chrome);border:2px solid;border-color:var(--hi) var(--lo) var(--lo) var(--hi);box-shadow:2px 2px 0 #000;z-index:10}
+.win.a{outline:2px dashed #888;outline-offset:2px}.win.c{outline:3px dotted #111;outline-offset:2px}.win.made{outline:2px solid var(--red);outline-offset:2px}
+.win.drift{transition:transform 6s linear}
+.tb{display:flex;align-items:center;gap:6px;padding:3px 4px 3px 8px;background:linear-gradient(90deg,#1d1d6e,#5a5ab0);color:#fff;font-weight:700;cursor:move;user-select:none;touch-action:none}
+.win:not(.top) .tb{background:linear-gradient(90deg,#77776f,#aaa)}
+.tb span{flex:1;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
+.tb button{width:22px;height:20px;padding:0;background:var(--chrome);border:2px solid;border-color:var(--hi) var(--lo) var(--lo) var(--hi);font:700 12px system-ui;cursor:pointer;color:#111}
+.tb button:focus-visible{outline:2px solid #ff0}
+.body{background:var(--paper);margin:4px;padding:12px;overflow:auto;border:2px solid;border-color:var(--lo) var(--hi) var(--hi) var(--lo)}
+.raw{font-size:11px;letter-spacing:.04em;text-transform:uppercase;color:var(--mute);margin:0 0 8px;word-break:break-all}
+.body h2{font-size:18px;margin:0 0 2px}.body .r{color:var(--mute);margin-bottom:8px}
+.body ul{padding-left:18px;margin:6px 0}.body li{margin:3px 0}
+.body .st div{margin:2px 0;font-size:12.5px}.body .m{color:var(--red)}.body .ab{color:#777}
+.body a{color:#1d1d9e}
+.body .locked{border:2px solid var(--ink);padding:10px;background:#f2f2ee}
+.body .chat p{margin:6px 0;padding:6px 8px;max-width:85%}.chat .cu{background:#ffe7e3}.chat .ar{background:#e6eef6;margin-left:auto}
+.hist div{padding:3px 0 3px 8px;border-left:2px solid #ccc}.hist .move{border-color:#111;font-weight:600}.hist .visit{border-color:var(--red);color:var(--red)}.hist .unused{color:#888}.hist .day{border:0;font-weight:800;padding-top:8px}
+.rules div{padding:6px 8px;margin:4px 0;border:2px solid #111}.rules .ok{background:#e7f4e4}.rules .no{background:#fbebeb}
+.err{display:flex;gap:10px;align-items:flex-start}.err svg{width:32px;flex:none}
+.btn{font:600 13px system-ui;min-height:30px;padding:0 12px;background:var(--chrome);border:2px solid;border-color:var(--hi) var(--lo) var(--lo) var(--hi);cursor:pointer;color:#111}
+#bar{position:fixed;left:0;right:0;bottom:0;height:40px;display:flex;align-items:center;gap:4px;padding:3px;background:var(--chrome);border-top:2px solid var(--hi);z-index:100000}
+#bar .na{font-weight:800;min-width:56px}
+#tasks{flex:1;display:flex;gap:3px;overflow:hidden}
+#tasks button{max-width:150px;overflow:hidden;white-space:nowrap;text-overflow:ellipsis;font:12px system-ui;height:30px;padding:0 8px;background:var(--chrome);border:2px solid;border-color:var(--hi) var(--lo) var(--lo) var(--hi);cursor:pointer;color:#111}
+#tray{display:flex;gap:10px;align-items:center;padding:0 10px;height:30px;border:2px solid;border-color:var(--lo) var(--hi) var(--hi) var(--lo);font-size:12px;white-space:nowrap}
+@media(max-width:600px){#tray .s1{display:none}#desk{grid-template-columns:repeat(auto-fill,76px)}}
+@media(prefers-reduced-motion:reduce){.win.drift{transition:none}}
+</style>
+</head>
+<body>
+<div id="desk" role="list" aria-label="Desktop"></div>
+<div id="bar"><button class="btn na" id="na" title="Contact.txt">n/a</button><div id="tasks"></div><div id="tray"><span class="s1">Season 1 · chaos dial 3</span><span id="clock" class="mono"></span></div></div>
+<script src="data.js"></script>
+<script src="kit.js"></script>
+<script>
+{
+const {S,F,E,DIG,NAMES}=window.S1,K=window.KIT;
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const desk=document.getElementById("desk"),tasks=document.getElementById("tasks");
+const reduce=matchMedia("(prefers-reduced-motion:reduce)").matches;
+let seed=340641973;const rnd=()=>{seed=(seed*1664525+1013904223)>>>0;return seed/4294967296};
+// icons
+const G={
+ p:'<svg viewBox="0 0 34 34"><rect x="5" y="2" width="24" height="30" fill="#fff" stroke="#111"/><circle cx="17" cy="13" r="5" fill="#111"/><path d="M9 28c1-6 15-6 16 0" fill="#111"/></svg>',
+ a:'<svg viewBox="0 0 34 34"><rect x="5" y="2" width="24" height="30" fill="#ddd" stroke="#666" stroke-dasharray="3 2"/></svg>',
+ c:'<svg viewBox="0 0 34 34"><rect x="5" y="2" width="24" height="30" fill="#fff" stroke="#111"/><circle cx="13" cy="17" r="5" fill="none" stroke="#111" stroke-dasharray="1 2"/><circle cx="21" cy="17" r="5" fill="none" stroke="#111" stroke-dasharray="1 2"/></svg>',
+ url:'<svg viewBox="0 0 34 34"><rect x="5" y="2" width="24" height="30" fill="#fff" stroke="#111"/><circle cx="17" cy="16" r="7" fill="none" stroke="#1d1d9e"/><path d="M10 16h14M17 9c-4 4-4 10 0 14M17 9c4 4 4 10 0 14" fill="none" stroke="#1d1d9e"/></svg>',
+ zip:'<svg viewBox="0 0 34 34"><rect x="5" y="2" width="24" height="30" fill="#f3e9a6" stroke="#111"/><path d="M17 2v18" stroke="#111" stroke-dasharray="2 2"/><rect x="14" y="20" width="6" height="6" fill="#111"/></svg>',
+ app:'<svg viewBox="0 0 34 34"><rect x="2" y="5" width="30" height="24" fill="#c9c9c4" stroke="#111"/><rect x="2" y="5" width="30" height="5" fill="#1d1d6e"/></svg>',
+ lock:'<svg viewBox="0 0 34 34"><rect x="2" y="5" width="30" height="24" fill="#c9c9c4" stroke="#111"/><rect x="2" y="5" width="30" height="5" fill="#1d1d6e"/><rect x="12" y="16" width="10" height="9" fill="#111"/><path d="M14 16v-3a3 3 0 0 1 6 0v3" fill="none" stroke="#111" stroke-width="2"/></svg>',
+ txt:'<svg viewBox="0 0 34 34"><rect x="5" y="2" width="24" height="30" fill="#fff" stroke="#111"/><path d="M9 9h16M9 14h16M9 19h12M9 24h14" stroke="#111"/></svg>',
+ dead:'<svg viewBox="0 0 34 34"><rect x="3" y="5" width="28" height="22" fill="#e8c56c" stroke="#111"/><path d="M8 11l18 12M26 11L8 23" stroke="#c42d1c" stroke-width="3"/></svg>'
+};
+const ZIPS=["Most-Recent-Cohorts-Institution_05192025.zip","College_Scorecard_Raw_Data_05192025.zip","most-recent-cohorts-field-of-study_04172025.zip","collegescorecarddatadictionary.xlsx"];
+const firstDay=k=>{const d=DIG.find(x=>x.src===k);return d?d.day:null};
+const items=[
+ {k:"app",label:"Contact.txt",g:"txt",open:()=>contact()},
+ {k:"go",label:"Statement.html (what I think it means)",g:"txt",href:"statement.html"},
+ {k:"app",label:"Rules",g:"app",open:()=>rules()},
+ {k:"app",label:"History (the dig)",g:"app",open:()=>history()},
+ {k:"app",label:"Mail: the gallerist",g:"app",open:()=>mail()},
+ {k:"app",label:"Chat: the curator",g:"lock",open:()=>chat()},
+ {k:"app",label:"Reader: the critic",g:"lock",open:()=>reader()},
+ {k:"app",label:"Collection: the institution",g:"lock",open:()=>collection()},
+ {k:"go",label:"Wall.drawing",g:"app",href:"drawing.html"},
+ {k:"go",label:"Register.frames",g:"app",href:"register.html"},
+ {k:"go",label:"18F",g:"dead",href:"18f.html"},
+ ...F.map(f=>({k:"frame",f,label:f.id+"_"+f.n.replace(/[^A-Za-z0-9]+/g,"_").toUpperCase().slice(0,22)+".TXT",g:f.t})),
+ ...Object.keys(S).map(k=>({k:"src",src:k,label:S[k][0]+(firstDay(k)?" (day "+firstDay(k)+")":"")+".url",g:"url"})),
+ ...ZIPS.map(z=>({k:"zip",label:z,g:"zip"})),
+ {k:"go",label:"Roll.txt (the plain list)",g:"txt",href:"roll.html"},
+ {k:"go",label:"The seed",g:"txt",href:"index.html"}
+];
+desk.innerHTML=items.map((it,i)=>`<button class="ic" role="listitem" data-i="${i}" title="${esc(it.label)}">${G[it.g]}<span>${esc(it.label)}</span></button>`).join("");
+desk.addEventListener("click",e=>{const b=e.target.closest(".ic");if(!b)return;openItem(items[+b.dataset.i],b)});
+function openItem(it,btn){if(btn)btn.classList.add("seen");
+ if(it.k==="go"){location.href=it.href;return}
+ if(it.k==="frame")return frame(it.f);if(it.k==="src")return source(it.src);if(it.k==="zip")return zip(it.label);it.open()}
+// window manager
+let z=10,wins=[];
+function win(title,html,cls="",opts={}){
+ const w=document.createElement("section");w.className="win "+cls;w.setAttribute("role","dialog");w.setAttribute("aria-label",title);w.tabIndex=-1;
+ w.innerHTML=`<div class="tb"><span></span><button aria-label="Close">×</button></div><div class="body"></div>`;
+ w.querySelector(".tb span").textContent=title;w.querySelector(".body").innerHTML=html;
+ document.body.append(w);const W=innerWidth,H=innerHeight-40,ww=w.offsetWidth,wh=w.offsetHeight;
+ w.style.left=(opts.x??Math.max(4,rnd()*(W-ww-8)))+"px";w.style.top=(opts.y??Math.max(4,rnd()*(H-wh-8)))+"px";
+ focus(w);const t=document.createElement("button");t.textContent=title;t.onclick=()=>focus(w);tasks.append(t);
+ const close=()=>{w.remove();t.remove();wins=wins.filter(x=>x!==w);opts.onclose&&opts.onclose()};
+ w.querySelector(".tb button").onclick=close;w.addEventListener("keydown",e=>{if(e.key==="Escape")close()});
+ drag(w);w.addEventListener("pointerdown",()=>focus(w));wins.push(w);w.focus();return w}
+function focus(w){w.style.zIndex=++z;document.querySelectorAll(".win").forEach(x=>x.classList.toggle("top",x===w))}
+function drag(w){const tb=w.querySelector(".tb");let sx,sy,ox,oy,on=false;
+ tb.addEventListener("pointerdown",e=>{if(e.target.tagName==="BUTTON")return;on=true;tb.setPointerCapture(e.pointerId);sx=e.clientX;sy=e.clientY;ox=w.offsetLeft;oy=w.offsetTop;w.style.transform=""});
+ tb.addEventListener("pointermove",e=>{if(!on)return;w.style.left=Math.min(innerWidth-60,Math.max(-w.offsetWidth+80,ox+e.clientX-sx))+"px";w.style.top=Math.min(innerHeight-80,Math.max(0,oy+e.clientY-sy))+"px"});
+ tb.addEventListener("pointerup",()=>on=false)}
+// contents
+const nm=id=>id==="SC"?"the Scorecard":(F.find(f=>f.id===id)||{}).n;
+function frame(f,auto){K.mark(f.id);
+ const st=E.filter(e=>e[0]===f.id||e[1]===f.id).map(e=>`<div class="${e[3]==="m"?"m":e[3]==="a"?"ab":""}">${esc(nm(e[0]))} ${esc(e[2])} ${esc(nm(e[1]))} <span class="mono">[${({d:"DOCUMENTED",c:"COINCIDENCE",m:"MADE",a:"ABSENCE"})[e[3]]}]</span></div>`).join("");
+ const raw=`FILE ${f.id}.TXT · ${({p:"PERSON",a:"ABSENCE",c:"COINCIDENCE"})[f.t]} · ${f.d.length?"DATED "+f.d.join(" / "):"UNDATED"} · SOURCES ${f.s.length||"NONE"}`;
+ win(f.id+" · "+f.n,`<p class="raw mono">${esc(raw)}</p><h2>${esc(f.n)}</h2><div class="r">${esc(f.r)}</div><ul>${f.f.map(x=>`<li>${esc(x)}</li>`).join("")}</ul><div class="st">${st}</div><p>${f.s.map(k=>`<a href="${S[k][1]}">${esc(S[k][0])}</a>`).join(" · ")||'<span class="ab">No source: empty on purpose.</span>'}</p>`,f.t==="a"?"a":f.t==="c"?"c":"",{onclose:()=>{if(!auto&&rnd()<.35){const nb=E.find(e=>e[0]===f.id&&e[1]!=="SC")||E.find(e=>e[1]===f.id&&e[0]!=="SC");if(nb){const o=F.find(x=>x.id===(nb[0]===f.id?nb[1]:nb[0]));if(o)setTimeout(()=>frame(o,true),500)}}}});
+ react(f)}
+function source(k){K.mark("src:"+k);const uses=DIG.filter(d=>d.src===k);
+ win(S[k][0],`<p class="raw mono">${esc(S[k][1])}</p>${uses.map(u=>`<p><b>Day ${u.day}${u.k==="unused"?" · opened, not used":""}:</b> ${esc(u.title||"")}</p><p>${esc(u.body)}</p>`).join("")||"<p>Cited in a frame; not in the replay.</p>"}<p><a href="${S[k][1]}">Open the real page ↗</a></p>`)}
+function zip(name){K.mark("zip");win("Error",`<div class="err">${G.dead}<div><p class="raw mono">${esc(name)} · NOT DOWNLOADED</p><p>This file was never opened. The artist read about the dataset for five days and never downloaded the data itself.</p><p class="ab">Logged as an absence: the numbers.</p><button class="btn">OK</button></div></div>`,"a").querySelector(".err .btn").onclick=e=>e.target.closest(".win").querySelector(".tb button").click()}
+function contact(){const seen=K.seen();const got=F.filter(f=>f.t==="p"&&seen.includes(f.id)).map(f=>f.n);
+ win("Contact.txt",`<p class="raw mono">CONTACT: ${got.length?esc(got.join("; ").toUpperCase()):"N/A"}</p><p>The field fills with every person you open. ${got.length}/${NAMES.length} so far.</p>${got.length===NAMES.length?'<p>And one blank it can’t fill: <b style="color:var(--red)">the students</b>.</p>':""}`,"",{x:12,y:12})}
+function rules(){win("Rules",`<p class="raw mono">RULES STACK · EACH STAYS IN FORCE</p><div class="rules">${K.RULES.map(r=>`<div class="${r.ok()?"ok":"no"}">${r.ok()?"✓":"✗"} Rule ${r.n}. ${esc(r.text)}</div>`).join("")}</div><p>Absences opened: ${K.absencesSeen()} of 5.</p>`)}
+function history(){let i=0;const w=win("History · 5 days",`<p class="raw mono">BROWSER HISTORY · ${DIG.length} ENTRIES · SEED 340641973</p><button class="btn" id="rp">Replay</button><div class="hist"></div>`);
+ const box=w.querySelector(".hist");const add=e=>{if(e.day!==(box.dataset.d|0)){box.dataset.d=e.day;const d=document.createElement("div");d.className="day";d.textContent="Day "+e.day;box.append(d)}const r=document.createElement("div");r.className=e.k==="move"?"move":e.k==="visit"?"visit":e.k==="unused"?"unused":"";r.textContent=(e.k==="opened"||e.k==="unused"?(e.src?S[e.src][0]+" · ":"")+e.title:e.body)+(e.struck?" (broken)":"");if(e.struck)r.style.textDecoration="line-through";box.append(r);box.parentElement.scrollTop=1e6};
+ DIG.forEach(add);w.querySelector("#rp").onclick=()=>{box.innerHTML="";box.dataset.d=0;i=0;const t=setInterval(()=>{if(i>=DIG.length){clearInterval(t);return}add(DIG[i++])},reduce?40:600)}}
+function mail(){win("Mail · from the gallerist","",`made`).querySelector(".body").innerHTML=`<p class="raw mono">FROM: THE GALLERIST · SUBJECT: CONTACT: N/A (PRESS)</p><p>Draft release and your story, version 1, are up on our site. We open Friday.</p><p><a href="gallery.html">gallery site ↗</a></p>`}
+function locked(r){return `<div class="locked"><p class="raw mono">LOCKED · RULE ${r.n}</p><p>${esc(r.text)}</p></div>`}
+function chat(){const r=K.RULES[2];if(!r.ok())return win("Chat: the curator",locked(r));
+ win("Chat: the curator · Day 3",`<p class="raw mono">STUDIO VISIT · DAY 3 · SUSCEPTIBILITY 0.30</p><div class="chat"><p class="cu">You've pinned officials and builders. The dataset describes millions of students. Where are they?</p><p class="ar">Counted, not named. The rules keep private people out, so they stay a number. I'll give them a frame that says so.</p><p class="cu">Then the work has a hole in the middle.</p><p class="ar">Yes. I'd rather show the hole than fill it.</p></div>`)}
+function reader(){const r=K.RULES[0];if(!r.ok())return win("Reader: the critic",locked(r));win("Reader: the critic",`<p class="raw mono">REVIEW READY · 1 FREE TEXT IN THE CRITIC'S READING</p><p><a href="critic.html">Open the review in its magazine ↗</a></p>`,"made")}
+function collection(){const r=K.RULES[1];if(!r.ok())return win("Collection: the institution",locked(r));win("Collection: the institution",`<p class="raw mono">ACQUISITION DECISION · DAY 7</p><p><a href="institution.html">Open the collection record ↗</a></p>`)}
+document.getElementById("na").onclick=contact;
+// narrator: comments, never facts
+let opened=0,lastAct=Date.now(),said={};
+function say(k,line){if(said[k])return;said[k]=1;K.narrate(line)}
+function react(f){opened++;lastAct=Date.now();
+ if(f.id==="A5")say("a5","You opened the students. That's the one with nothing in it. People usually close it fast.");
+ else if(f.id==="C1")say("c1","The other Hillsdale. The institution will want to know you've seen that.");
+ else if(opened===3&&K.absencesSeen()===0)say("noabs","Three people and no absences. The grey files are where this artist does its best work.");
+ if(K.absencesSeen()===3)say("r1","The critic will speak now. Check the Reader.")}
+setTimeout(()=>{if(!opened)say("idle","Five days went into this desktop. You've been here twenty seconds. Try a grey file.")},20000);
+setInterval(()=>{if(Date.now()-lastAct>70000)say("long","Still here? The artist left something in this page's source.")},15000);
+// windows that won't stay put: things open by themselves, and drift
+const auto=()=>{const unseen=F.filter(f=>!K.seen().includes(f.id));if(document.querySelectorAll(".win").length>=5||!unseen.length)return;frame(unseen[Math.floor(rnd()*unseen.length)],true)};
+setTimeout(auto,9000);setInterval(auto,reduce?60000:32000);
+if(!reduce)setInterval(()=>{const ws=[...document.querySelectorAll(".win:not(.top)")];if(!ws.length)return;const w=ws[Math.floor(rnd()*ws.length)];w.classList.add("drift");w.style.transform=`translate(${(rnd()-.5)*60}px,${(rnd()-.5)*40}px)`},5000);
+// clock
+const ck=document.getElementById("clock");const tick=()=>{const d=new Date();ck.textContent=d.toLocaleTimeString([], {hour:"2-digit",minute:"2-digit"})};tick();setInterval(tick,20000);
+K.legend();K.titleFlip("n/a");
+}
+</script>
+</body>
+</html>

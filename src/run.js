@@ -1,0 +1,121 @@
+#!/usr/bin/env node
+// Runs one step of a season, a whole week, or whatever today's date calls for.
+//   node src/run.js --season 1 --step 0      one step (0 roll + Day 1, 1..4 Days 2..5, 5 statement + build, 6 committee)
+//   node src/run.js --season 1 --all         the whole week, back to back
+//   node src/run.js --auto                   the step for today, from config start_date (used by the GitHub Action)
+//   --mock                                   scripted agents, no network, for tests
+//   --out DIR                                write archive/ and site/ under DIR instead of the repo
+import fs from "node:fs";
+import path from "node:path";
+import { fileURLToPath } from "node:url";
+import { Archive, freshState } from "./lib/archive.js";
+import { makeClient } from "./lib/claude.js";
+import { roll as doRoll } from "./roll.js";
+import { session } from "./dig.js";
+import { curatorVisit, statement, day7, nextSusceptibility } from "./committee.js";
+import { make } from "./make.js";
+import { measures, writeData, writePlainList, writeIndex } from "./registrar.js";
+
+const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
+const args = process.argv.slice(2);
+const flag = n => args.includes("--" + n);
+const opt = n => { const i = args.indexOf("--" + n); return i >= 0 ? args[i + 1] : undefined; };
+const cfg = JSON.parse(fs.readFileSync(path.join(ROOT, "config/run.json"), "utf8"));
+const OUT = opt("out") ? path.resolve(opt("out")) : ROOT;
+const mock = flag("mock");
+const log = (...a) => console.log(...a);
+
+function today() {
+  const start = new Date(cfg.start_date + "T00:00:00Z");
+  const days = Math.floor((Date.now() - start) / 864e5);
+  if (days < 0) return null;
+  const season = Math.floor(days / cfg.days_per_season) + 1;
+  if (season > cfg.seasons) return null;
+  return { season, step: days % cfg.days_per_season };
+}
+
+function previousSeasons(season) {
+  return Archive.seasons(OUT).filter(n => n < season).map(n => ({
+    season: n,
+    constraint: Archive.load(OUT, n, "roll.json")?.constraint,
+    presentation: Archive.load(OUT, n, "roll.json")?.presentation,
+    work: Archive.load(OUT, n, "work.json"),
+    gallerist: Archive.load(OUT, n, "committee.json")?.gallerist,
+    critic: Archive.load(OUT, n, "committee.json")?.critic,
+    institution: Archive.load(OUT, n, "committee.json")?.institution,
+    next_susceptibility: Archive.load(OUT, n, "measures.json")?.next_susceptibility,
+    statement: Archive.load(OUT, n, "statement.json")
+  }));
+}
+
+function extrasFor(prev) {
+  const last = prev.at(-1);
+  const reception = last ? `Critic: ${last.critic?.title || ""}. ${(last.critic?.review || [])[0] || ""}\nInstitution: ${last.institution?.decision || ""}. ${last.institution?.reasons || ""}` : "";
+  const earlier = prev.map(p => `Season ${p.season}: ${p.work?.title || "?"}: ${p.statement?.title || ""}`).join("\n");
+  return { reception, earlier };
+}
+
+async function step(client, season, n) {
+  const A = new Archive(OUT, season);
+  const prev = previousSeasons(season);
+  let state = A.state() || freshState(season, cfg);
+  if (prev.at(-1)?.next_susceptibility != null && !A.state()) state.susceptibility = prev.at(-1).next_susceptibility;
+  const siteDir = path.join(OUT, "site", "seasons", `S${String(season).padStart(2, "0")}`);
+  const extras = extrasFor(prev);
+  log(`Season ${season}, step ${n}`);
+
+  if (n === 0) {
+    let roll = A.read("roll.json") || await doRoll({ root: ROOT, season, cfg, archive: A, mock, previous: prev });
+    state.roll = roll; log(`  rolled: ${roll.door} -> ${roll.item.title} | card: ${roll.constraint.name} | presentation: ${roll.presentation.primary.name}`);
+    await session({ client, root: ROOT, cfg, state, roll, day: 1, extras, log });
+    if (state.rejected_roll && !A.has("roll_rejected.json")) {
+      fs.renameSync(A.file("roll.json"), A.file("roll_rejected.json"));
+      roll = await doRoll({ root: ROOT, season, cfg, archive: A, mock, previous: prev });
+      state.roll = roll; state.days_done = []; log(`  roll rejected; re-rolled: ${roll.item.title}`);
+      await session({ client, root: ROOT, cfg, state, roll, day: 1, extras, log });
+    }
+  } else if (n >= 1 && n <= 4) {
+    const day = n + 1;
+    if (day === 3 && !state.visit) { state.visit = await curatorVisit({ client, root: ROOT, cfg, state, roll: state.roll }); log("  curator visited"); }
+    if (!state.stopped) await session({ client, root: ROOT, cfg, state, roll: state.roll, day, extras: { ...extras, visit: day === 3 ? state.visit.exchanges.map(e => `${e.speaker}: ${e.text}`).join("\n") : "" }, log });
+    else log(`  dig already stopped on Day ${state.stopped.day}: ${state.stopped.why}`);
+  } else if (n === 5) {
+    const st = await statement({ client, root: ROOT, cfg, state, roll: state.roll });
+    A.file_once("statement.json", st);
+    const payload = { season, roll: state.roll, first_notice: state.first_notice, question: state.question, cards: state.cards, strings: state.strings, trail: state.trail, hypotheses: state.hypotheses, statement: st, visit: state.visit };
+    writeData(siteDir, payload);
+    const work = await make({ client, root: ROOT, cfg, state, roll: state.roll, statementDoc: st, outDir: siteDir, log });
+    A.file_once("work.json", work);
+    writePlainList(siteDir, payload);
+    log(`  built: ${work.title} (${work.files.length} files)`);
+  } else if (n === 6) {
+    const st = A.read("statement.json"), work = A.read("work.json");
+    const committee = await day7({ client, root: ROOT, cfg, state, roll: state.roll, statementDoc: st, work, previous: prev });
+    A.file_once("committee.json", { visit: state.visit, ...committee });
+    const m = measures(state);
+    m.next_susceptibility = nextSusceptibility(state.susceptibility, committee.institution, committee.critic);
+    A.file_once("measures.json", m);
+    A.file_once("wall.json", { cards: state.cards, strings: state.strings, hypotheses: state.hypotheses, leads: state.leads, trail: state.trail });
+    const payload = { season, roll: state.roll, first_notice: state.first_notice, question: state.question, cards: state.cards, strings: state.strings, trail: state.trail, hypotheses: state.hypotheses, statement: st, visit: state.visit, committee: { visit: state.visit, ...committee }, work };
+    writeData(siteDir, payload);
+    writePlainList(siteDir, payload);
+    writeIndex(OUT, path.join(OUT, "site"));
+    log(`  committee: ${committee.institution.decision}; susceptibility ${state.susceptibility} -> ${m.next_susceptibility}`);
+  }
+  A.saveState(state);
+}
+
+async function main() {
+  const client = await makeClient({ mock, cfg });
+  if (OUT !== ROOT) { fs.mkdirSync(path.join(OUT, "site", "kit"), { recursive: true }); fs.copyFileSync(path.join(ROOT, "site/kit/kit.js"), path.join(OUT, "site/kit/kit.js")); }
+  if (flag("auto")) {
+    const t = today();
+    if (!t) { log("Nothing scheduled today (before start_date or after the last season)."); return; }
+    await step(client, t.season, t.step);
+  } else {
+    const season = Number(opt("season") || 1);
+    const steps = flag("all") ? [0, 1, 2, 3, 4, 5, 6] : [Number(opt("step") || 0)];
+    for (const s of steps) await step(client, season, s);
+  }
+}
+main().catch(e => { console.error(e); process.exit(1); });

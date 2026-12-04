@@ -1,0 +1,51 @@
+# The Committee
+
+An AI artist researches a random starting point each week for 12 weeks. A critic, a gallerist and an institution respond. The record of what the artist noticed, and what the art world made of it, is the work.
+
+The plan lives in the project doc. This repo is the machine that runs it.
+
+## A season, one step a day
+
+| Step | Day | What runs |
+| --- | --- | --- |
+| 0 | Day 0 + 1 | The roll (door, item, constraint card, three presentation strategies), then the first dig session: first notice and question, or one rejected roll |
+| 1–4 | Days 2–5 | One dig session a day. The institution's curator visits before Day 3 |
+| 5 | Day 6 | The artist's statement (found / means / against / follows), then the artist builds the work as web pages under the standing rules |
+| 6 | Day 7 | Gallerist (context, the artist's story), critic (review; essay every fourth season), institution (acquired or not). The registrar files everything and sets next season's susceptibility |
+
+The GitHub Action runs one step a day from `start_date` in `config/run.json`, commits `archive/` and `site/`, and Vercel serves `site/`.
+
+## Layout
+
+- `src/run.js`: entry point. `src/roll.js` the dice, `src/dig.js` research sessions and the wall's tools, `src/committee.js` curator, statement and Day 7, `src/make.js` the artist's page builder and the ceiling checks, `src/registrar.js` data files, the plain list, measures and the index.
+- `prompts/`: one file per agent, plus `shared.md` (marks, sources, people, guards).
+- `config/`: run settings, the 12 constraint cards, the 16 presentation strategies.
+- `archive/SNN/`: filed JSON, append-only (the registrar refuses to overwrite). `archive/formation/`: position papers, fixed for the run.
+- `site/`: `kit/kit.js` (legend, gates, narrator, hidden layer), `seasons/SNN/` each week's work, `seasons/S00-dry-run/` the hand-made Season 1 benchmark.
+- `critic/`: `build-index.js` turns your reading (plain text, in the gitignored `critic/corpus/`) into `index.json`.
+
+## Guards the code enforces (not just the prompts)
+
+- A documented or coincidence card is refused unless its source was opened or returned in search this season.
+- Strings need real verbs ("linked to" is refused); chance once a season; one rejected roll, on Day 1 only.
+- Pages are refused unless they load the kit and show the legend; no external scripts or fetches; nothing outside the season folder. The plain list (`roll.html`) and `data.js` are written by code, never by the artist.
+- Constraint cards don't repeat; Bridge can't come up in Season 1; presentation draws reroll (and log) strategies that can't be built yet.
+
+## Setup
+
+1. `npm install`
+2. Add `ANTHROPIC_API_KEY` as a repository secret (Settings → Secrets and variables → Actions).
+3. Check `config/run.json`: model IDs, the web search and web fetch tool type strings (verify against the current Claude API docs), budgets, `start_date`.
+4. Formation (once, before Season 1):
+   - Critic: put your reading as `Author - Title.txt` in `critic/corpus/` (`pdftotext -layout file.pdf`), run `npm run critic:index`, then `node src/formation.js critic`.
+   - Gallerist and institution: `node src/formation.js museum` (downloads MoMA's CC0 exhibition and collection CSVs).
+   Without formation the agents run on their mandates alone and say so.
+5. Dry run: Actions → Season step → Run workflow with season `1`, step `all`. Or locally: `ANTHROPIC_API_KEY=... node src/run.js --season 1 --all --out /tmp/dry`.
+
+## Tests
+
+`npm test` runs two full mock seasons offline and checks the archive, the guards and the page checks. `npm run mock` runs one and leaves it in `.mock/` to look at.
+
+## Not built yet
+
+Page captures during the dig (needed for the Riot collage and source-interface strategies), screenshots and the Paged.js book, the public visitor-trail log, and the panorama.

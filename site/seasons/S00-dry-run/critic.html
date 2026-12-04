@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Second Reading · Contact: n/a, reviewed</title>
+<style>
+/*
+VOICE: a 2006 independent art blog-magazine: one critic, long paragraphs, a sidebar full of other things.
+IDEA: the critic is an institution with its own website, invented by the artist, so its chrome carries the made mark.
+PICTURE: the review itself in a narrow Georgia column, with sidebar "ads" built from the dataset's raw filenames.
+COLOUR and TYPE: off-white page, maroon masthead, blue links, Georgia and Verdana, the period's defaults.
+LAYOUT: fixed 760px centred page, masthead, two columns: post and sidebar; stacks on phones.
+*/
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:#e9e6df;color:#222;font:15px/1.6 Georgia,serif}
+.page{max-width:780px;margin:18px auto;background:#fffdf8;border:3px solid #c42d1c;outline:1px solid #999}
+.mast{background:#5b1520;color:#fff;padding:16px 20px;border-bottom:4px solid #2c0a10}
+.mast b{font:bold 30px Georgia,serif;letter-spacing:-.5px}.mast span{display:block;font:11px Verdana,sans-serif;color:#e8c8c8}
+.nav{background:#2c0a10;padding:5px 20px;font:11px Verdana,sans-serif}.nav a{color:#f0d0d0;margin-right:12px}
+.cols{display:grid;grid-template-columns:minmax(0,1fr) 190px;gap:22px;padding:20px}
+@media(max-width:640px){.cols{grid-template-columns:minmax(0,1fr)}.page{margin:0;border-width:2px}}
+h1{font-size:25px;line-height:1.2;margin:0 0 4px;color:#5b1520}
+.by{font:11px Verdana,sans-serif;color:#777;margin-bottom:14px}
+p{margin:0 0 14px}
+a{color:#1d3c9e}
+.leaned{font:12px Verdana,sans-serif;background:#f3efe6;border-left:3px solid #5b1520;padding:8px 10px}
+.side h3{font:bold 11px Verdana,sans-serif;text-transform:uppercase;color:#5b1520;border-bottom:1px solid #ccc;margin:0 0 6px}
+.ad{border:1px solid #bbb;background:#fafafa;padding:8px;margin:0 0 14px;font:11px Verdana,sans-serif;word-break:break-all}
+.ad small{display:block;color:#999;font-size:9px;text-transform:uppercase}
+.tags{font-family:Verdana,sans-serif;line-height:1.9}.tags a{margin-right:6px;text-decoration:none}
+.comments{border-top:1px dashed #bbb;padding-top:10px;font:12px Verdana,sans-serif;color:#777}
+.lock{padding:30px 20px;font:15px Verdana,sans-serif}
+.foot{font:10px Verdana,sans-serif;color:#888;padding:10px 20px;border-top:1px solid #ddd}
+</style>
+</head>
+<body>
+<div class="page">
+  <div class="mast"><b>Second Reading</b><span>criticism, slowly · an invented magazine; this site is made by the artist</span></div>
+  <div class="nav"><a href="desktop.html">← back to the desktop</a><a href="gallery.html">the gallery's version</a><a href="18f.html">archive</a></div>
+  <div id="main"></div>
+  <div class="foot">Second Reading is a fiction inside <i>The Committee</i>. Its review was written by the critic agent from its reading list. <a href="roll.html">Check every claim</a>.</div>
+</div>
+<script src="data.js"></script>
+<script src="kit.js"></script>
+<script>
+{
+const K=window.KIT,r=K.RULES[0],main=document.getElementById("main");
+if(!r.ok()){main.innerHTML=`<div class="lock"><b>This review isn't published yet.</b><p>${r.text.replace(/[<>&]/g,"")} You've opened ${K.absencesSeen()} of them.</p><p><a href="desktop.html">Go back to the desktop</a> or <a href="drawing.html">the drawing</a>, where absences are the grey ones.</p></div>`}
+else main.innerHTML=`<div class="cols"><article>
+<h1>Contact: n/a, and the case for n/a</h1><div class="by">Posted by The Critic · Season 1 · filed under <a href="#">database</a>, <a href="#">absence</a> · 0 comments</div>
+<p>Lev Manovich argued in 1998 that the database, a collection of items each given equal weight, was becoming the computer age's rival to narrative. <i>Contact: n/a</i> stages that rivalry three times over. The register is the most exact: the government form literally breaks into stories as you ask it questions, and ends in black frames that answer nothing. The desktop is the most seductive and the least sure of itself; it borrows the cadence of revelation for facts that are mostly administrative, and it locks its own doors to make you work for them.</p>
+<p>The best frame in every version is the smallest: a Baptist college of 195 undergraduates in Oklahoma standing in the data for the better-known Hillsdale that refused to be counted. It is a coincidence, labelled as one, and it says more about how a register works than any of the officials do. The weakest is the GIF: the internet's misattribution is real and documented, but the detour to its actual inventor is taken because it is charming.</p>
+<p>The artist's <a href="statement.html">statement</a> supplies the argument the work alone lacked: public data looks authorless so that it can look authoritative, and n/a is how the record keeps anyone from answering for its verdicts. It is the most interesting claim of the season and the least proven. The documents show a ratings plan attacked as overreach and a scorecard that dropped the rating; they do not show that a blank catalogue field was anyone's design. To its credit the statement marks this as its own reading, in red, and keeps the evidence that cuts against it in plain view: a professor and a college official corrected the record from outside within days. That honesty, carried through every skin by the legend, is the work's real discipline.</p>
+<p>Its best sentence is the confession: the artist never downloaded the data. That belongs on the first screen, not in the page source, and next season I'd like to see the artist open the numbers it is writing about.</p>
+<div class="leaned">Passages leaned on: Manovich, “Database as a Symbolic Form”, <a href="http://manovich.net/index.php/projects/database-as-a-symbolic-form">manovich.net</a>. The critic had one free text in its reading for this dry run.</div>
+<div class="comments">Comments are closed.</div></article>
+<aside class="side"><h3>Sponsored</h3>
+<div class="ad"><small>advertisement</small>Most-Recent-Cohorts-Institution_05192025.zip<br>never downloaded</div>
+<div class="ad"><small>advertisement</small>College_Scorecard_Raw_Data_05192025.zip<br>CC-BY · contact n/a</div>
+<div class="ad"><small>advertisement</small>collegescorecarddatadictionary.xlsx</div>
+<h3>The critic's words</h3><div class="tags"><a style="font-size:20px">database</a><a style="font-size:12px">charming</a><a style="font-size:17px">absence</a><a style="font-size:11px">seams</a><a style="font-size:15px">register</a><a style="font-size:13px">argument</a><a style="font-size:11px">revelation</a></div></aside></div>`;
+K.legend();K.titleFlip("still reading?");
+}
+</script>
+</body>
+</html>

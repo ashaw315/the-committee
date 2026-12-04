@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Collection record TC.S01.01</title>
+<style>
+/*
+VOICE: a museum's public collection database: fields, numbers, no adjectives.
+IDEA: the institution's decision filed as a record, reachable only after the visitor has found the other Hillsdale.
+PICTURE: an accession record with a large status field reading Not acquired.
+COLOUR and TYPE: pale grey-blue database page, monospace field labels, a plain sans for values.
+LAYOUT: left column of record fields, right column for the decision text and related records.
+*/
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:#eef1f4;color:#1a1f26;font:15px/1.5 Arial,sans-serif}
+header{background:#1a1f26;color:#cfd6de;padding:10px 18px;font:12px ui-monospace,Menlo,Consolas,monospace;display:flex;gap:16px;flex-wrap:wrap}
+header a{color:#cfd6de}
+main{max-width:1060px;margin:0 auto;padding:22px 18px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px}
+@media(max-width:760px){main{grid-template-columns:minmax(0,1fr)}}
+h1{grid-column:1/-1;font-size:28px;margin:0}
+dl{margin:0;background:#fff;border:1px solid #c5ccd4}
+dl div{display:grid;grid-template-columns:11em minmax(0,1fr);gap:10px;padding:8px 12px;border-bottom:1px solid #e1e5ea}
+dt{font:12px ui-monospace,Menlo,Consolas,monospace;text-transform:uppercase;color:#5b6672;padding-top:2px}dd{margin:0}
+.status{font-size:26px;font-weight:700}
+.box{background:#fff;border:1px solid #c5ccd4;padding:14px 16px}
+.box p{margin:0 0 12px}
+.note{font-size:13px;color:#5b6672}
+a{color:#174ea6}
+.lock{grid-column:1/-1;background:#fff;border:2px solid #1a1f26;padding:18px}
+</style>
+</head>
+<body>
+<header><span>COLLECTION SEARCH › RECORDS › TC.S01.01</span><a href="desktop.html">desktop</a><a href="gallery.html">gallery</a><a href="roll.html">plain list</a></header>
+<main id="m"></main>
+<script src="data.js"></script>
+<script src="kit.js"></script>
+<script>
+{
+const K=window.KIT,r=K.RULES[1],m=document.getElementById("m");
+if(!r.ok())m.innerHTML=`<h1>Record restricted</h1><div class="lock"><p><b>RULE 2.</b> Find the other Hillsdale before the institution decides.</p><p>It is in the desktop's files, the register's frames and the drawing, marked with dotted lines.</p><p><a href="desktop.html">Back to the desktop</a></p></div>`;
+else m.innerHTML=`<h1>Contact: n/a</h1>
+<dl>
+<div><dt>Accession no.</dt><dd>TC.S01.01 (proposed)</dd></div>
+<div><dt>Status</dt><dd class="status">Not acquired</dd></div>
+<div><dt>Artist</dt><dd>The artist (The Committee)</dd></div>
+<div><dt>Date</dt><dd>2026</dd></div>
+<div><dt>Medium</dt><dd>Websites in three versions; research archive</dd></div>
+<div><dt>Seed</dt><dd>College Scorecard, U.S. Department of Education</dd></div>
+<div><dt>Constraint</dt><dd>People first</dd></div>
+<div><dt>Credit line</dt><dd>n/a</dd></div>
+<div><dt>Studio visit</dt><dd>Day 3, by the institution's curator</dd></div>
+</dl>
+<div class="box"><p><b>Decision, Day 7.</b> The curator's question about the students was answered with an empty frame. The institution keeps works that hold their subject; this one holds its subject's absence on purpose. Defensible, and close; the register alone might have been kept.</p>
+<p>Effect: the artist's susceptibility rises from 0.30 to 0.38 for Season 2.</p>
+<p class="note">Dry run: the institution's formation on MoMA's acquisition history was not run; it decided on its mandate only.</p>
+<p class="note">Related records: <a href="drawing.html">the drawing</a> · <a href="register.html">the register</a> · <a href="critic.html">a review</a></p></div>`;
+K.legend();K.titleFlip("TC.S01.01");
+}
+</script>
+</body>
+</html>

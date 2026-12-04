@@ -1,0 +1,14 @@
+[
+  {"n":1,"name":"Walk a real route","rule":"Research in the order you would meet things travelling through the seed's place.","after":"Sebald"},
+  {"n":2,"name":"One archive only","rule":"Every source must come from a single institution or site.","after":"Schalansky"},
+  {"n":3,"name":"One sorting rule","rule":"Choose a single test that decides what gets pinned; state it on Day 1 and apply it without exception.","after":"Marclay"},
+  {"n":4,"name":"Every tenth page","rule":"Pin a card from every tenth page you read, whatever it holds.","after":"Harris"},
+  {"n":5,"name":"Leave one thing out","rule":"Omit something on purpose and say what it was.","after":"Perec"},
+  {"n":6,"name":"A persona","rule":"Research as an invented scholar with a name and a blind spot; the persona is labelled made.","after":"Keiller"},
+  {"n":7,"name":"First-link walk","rule":"Start with ten steps of always following the first link, before choosing anything.","after":"Getting to Philosophy"},
+  {"n":8,"name":"Hinge date","rule":"One date governs; everything you pin must touch it.","after":"Morrison"},
+  {"n":9,"name":"Follow the thing","rule":"Pick one physical object and follow it through every hand it passed.","after":"Sekula"},
+  {"n":10,"name":"People first","rule":"Gather ten human stories (public figures only) before any theory.","after":"Curtis, Abu Hamdan"},
+  {"n":11,"name":"Bridge","rule":"The work must connect to a named earlier season.","after":"Deller","not_season_1":true},
+  {"n":12,"name":"What vanished","rule":"The work must be about something that is no longer there.","after":"Leonard"}
+]

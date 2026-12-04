@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contact: n/a, the drawing</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;600;800&display=swap">
+<style>
+/*
+VOICE: Lombardi's pencil networks: calm, exact, enormous; the tangle is the content.
+IDEA: the whole season as one sheet along time, 1987 to 2026, every string drawn with its type; the density line beneath is the record's heartbeat.
+PICTURE: a wide drawing you pan and zoom, from the whole sheet down to single dated facts.
+COLOUR and TYPE: paper white, graphite ink, red only for the artist's own strings, grey for absences. Public Sans small caps-free, like a draughtsman's hand-lettering set in type.
+LAYOUT: the sheet fills the window; legend and controls sit in its corners; the selected frame opens in a side note.
+*/
+:root{color-scheme:light dark;--bg:light-dark(#fbfbf9,#0f1012);--ink:light-dark(#222,#e6e6e2);--mute:light-dark(#8a8a86,#85857f);--line:light-dark(#d6d6d2,#2c2d30);--red:light-dark(#c42d1c,#ff6a52);--panel:light-dark(#fff,#18191c)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:14px/1.45 "Public Sans",system-ui,sans-serif;overflow:hidden}
+#sheet{position:fixed;inset:0;width:100%;height:100%;cursor:grab;touch-action:none}
+#sheet.drag{cursor:grabbing}
+svg text{font-family:"Public Sans",sans-serif}
+.legend{position:fixed;left:12px;bottom:12px;background:var(--panel);border:1px solid var(--line);padding:10px 12px;font-size:13px;color:var(--mute);display:grid;gap:4px;max-width:calc(100vw - 24px)}
+.legend b{color:var(--ink)}
+.legend i{display:inline-block;width:26px;vertical-align:middle;margin-right:6px;border-top:2px solid var(--ink)}
+.legend i.co{border-top:3px dotted var(--ink)}.legend i.ma{border-color:var(--red)}.legend i.ab{border-top:2px dashed var(--mute)}
+.ctl{position:fixed;right:12px;bottom:12px;display:flex;gap:6px}
+.ctl button,.ctl a{font:600 15px "Public Sans",sans-serif;min-width:44px;min-height:44px;display:grid;place-items:center;border:1px solid var(--ink);background:var(--panel);color:var(--ink);cursor:pointer;text-decoration:none;padding:0 10px}
+.ctl :focus-visible{outline:2px solid var(--red);outline-offset:2px}
+.title{position:fixed;left:12px;top:12px;background:var(--panel);border:1px solid var(--line);padding:8px 12px;max-width:min(520px,calc(100vw - 24px))}
+.title b{font-size:17px}.title span{display:block;color:var(--mute);font-size:13px}
+#note{position:fixed;right:12px;top:12px;width:min(340px,calc(100vw - 24px));background:var(--panel);border:1px solid var(--ink);padding:14px;display:none;max-height:calc(100vh - 90px);overflow:auto}
+#note.on{display:block}
+#note h2{font-size:18px;margin:0 0 4px}#note .r{color:var(--mute);font-size:13px}
+#note ul{padding-left:18px;margin:8px 0}#note .s a{color:var(--mute);margin-right:8px;font-size:13px}
+#note .st{font-size:13px;margin-top:6px}#note .st div{margin:2px 0}
+#note button{float:right;border:0;background:none;color:var(--ink);font-size:20px;cursor:pointer;min-width:32px;min-height:32px}
+.m{color:var(--red)}.a{color:var(--mute)}
+@media(max-width:600px){.legend{font-size:12px;bottom:64px}.title span{display:none}}
+</style>
+</head>
+<body>
+<svg id="sheet" role="img" aria-label="Drawing of Season 1 along a timeline from 1987 to 2026"></svg>
+<div class="title"><b>Contact: n/a</b><span>College Scorecard and the people it no longer names, 1987–2026. Drag to move, scroll or pinch to zoom, select a dot.</span></div>
+<div class="legend"><b>Legend</b><span><i></i>documented</span><span><i class="co"></i>coincidence</span><span><i class="ma"></i>made by the artist</span><span><i class="ab"></i>absence</span><span>Lower line: how many dated events, by year</span></div>
+<div class="ctl"><button id="zi" aria-label="Zoom in">+</button><button id="zo" aria-label="Zoom out">−</button><button id="zr">Whole</button><a href="index.html">Seed</a><a href="desktop.html">Desktop</a></div>
+<aside id="note" aria-live="polite"></aside>
+<script src="data.js"></script><script src="kit.js"></script>
+<script>
+{
+const {S,F,E}=window.S1;
+const svg=document.getElementById("sheet"),W=3000,H=1400,AX=720;
+const t=s=>{const p=s.split("-").map(Number);return p[0]+((p[1]||7)-1)/12+((p[2]||15)-1)/365};
+const X=y=>y<2013?80+(y-1985)/(2013-1985)*420:y<2018?500+(y-2013)/5*1500:2000+(y-2018)/(2027.2-2018)*(W-2080);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const pos={SC:[X(t("2015-09-12")),AX]};
+const lanes={p:[-1,1],a:[1],c:[-1]};let up=0,dn=0;
+F.forEach((f,i)=>{const d=f.d.length?t(f.d[0]):2026.9;let side=f.t==="a"?1:f.t==="c"?-1:(i%2?1:-1);
+ const k=side<0?++up:++dn;pos[f.id]=[X(d),AX+side*(90+((k*137)%460))]});
+let s="";
+s+=`<line x1="60" x2="${W-60}" y1="${AX}" y2="${AX}" stroke="var(--line)" stroke-width="2"/>`;
+s+=`<line x1="500" x2="500" y1="${AX-20}" y2="${AX+20}" stroke="var(--mute)"/><text x="504" y="${AX+40}" font-size="13" fill="var(--mute)">scale changes</text>`;
+[1987,1996,2000,2005,2010,2013,2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025,2026].forEach(y=>{s+=`<line x1="${X(y)}" x2="${X(y)}" y1="${AX-6}" y2="${AX+6}" stroke="var(--mute)"/><text x="${X(y)}" y="${AX+24}" font-size="14" text-anchor="middle" fill="var(--mute)">${y}</text>`});
+E.forEach(e=>{const [x1,y1]=pos[e[0]],[x2,y2]=pos[e[1]];const mx=(x1+x2)/2,my=Math.min(y1,y2)-Math.abs(x2-x1)*.25-60;
+ const st=e[3]==="m"?'stroke="var(--red)" stroke-width="2"':e[3]==="a"?'stroke="var(--mute)" stroke-dasharray="8 6" stroke-width="1.5"':e[3]==="c"?'stroke="var(--ink)" stroke-dasharray="1 7" stroke-linecap="round" stroke-width="3.5"':'stroke="var(--ink)" stroke-width="1.4"';
+ s+=`<path class="edge" data-a="${e[0]}" data-b="${e[1]}" d="M${x1} ${y1} Q${mx} ${my} ${x2} ${y2}" fill="none" ${st}/>`;
+});
+F.forEach(f=>{if(f.d.length>1){const pts=f.d.map(d=>[X(t(d)),pos[f.id][1]]);s+=`<line x1="${pts[0][0]}" x2="${pts[pts.length-1][0]}" y1="${pts[0][1]}" y2="${pts[0][1]}" stroke="var(--mute)" stroke-width="1" stroke-dasharray="2 4"/>`;pts.slice(1).forEach(p=>s+=`<circle cx="${p[0]}" cy="${p[1]}" r="5" fill="var(--bg)" stroke="var(--mute)"/>`)}});
+s+=`<g data-id="SC" style="cursor:pointer"><rect x="${pos.SC[0]-90}" y="${AX-22}" width="180" height="44" fill="var(--ink)"/><text x="${pos.SC[0]}" y="${AX+6}" text-anchor="middle" font-size="17" font-weight="800" fill="var(--bg)">College Scorecard</text></g>`;
+F.forEach(f=>{const [x,y]=pos[f.id];const col=f.t==="a"?"var(--mute)":"var(--ink)";
+ s+=`<g data-id="${f.id}" tabindex="0" role="button" aria-label="${esc(f.n)}" style="cursor:pointer"><line x1="${x}" x2="${x}" y1="${AX}" y2="${y}" stroke="var(--line)"/><circle cx="${x}" cy="${y}" r="10" fill="${f.t==="a"?"var(--bg)":col}" stroke="${col}" stroke-width="2.5"${f.t==="a"?' stroke-dasharray="4 3"':""}/><text x="${x+16}" y="${y+5}" font-size="17" font-weight="600" fill="${col}">${esc(f.n)}</text><text x="${x+16}" y="${y+24}" font-size="13" fill="var(--mute)">${esc(f.d[0]||"undated")}</text></g>`});
+// heartbeat: dated events per year
+const yrs={};F.forEach(f=>f.d.forEach(d=>{const y=Math.floor(t(d));yrs[y]=(yrs[y]||0)+1}));yrs[2026]=(yrs[2026]||0)+6;
+const HB=H-90;let pl=[];for(let y=1985;y<=2026;y+=.25){const v=yrs[Math.floor(y)]||0;pl.push([X(y),HB-v*14*(Math.abs(y-Math.floor(y)-.5)<.15?1:.35)])}
+s+=`<polyline points="${pl.map(p=>p.join(",")).join(" ")}" fill="none" stroke="var(--ink)" stroke-width="1.6"/><text x="${W-80}" y="${HB+26}" font-size="13" text-anchor="end" fill="var(--mute)">dated events per year · the spike at the right is the dig itself, December 2026 · the scale stretches 2013 to 2018</text>`;
+svg.innerHTML=s;
+let vb={x:0,y:0,w:W,h:H};const set=()=>svg.setAttribute("viewBox",`${vb.x} ${vb.y} ${vb.w} ${vb.h}`);
+function fit(){const r=svg.clientWidth/svg.clientHeight;vb=r>W/H?{w:H*r,h:H,x:-(H*r-W)/2,y:0}:{w:W,h:W/r,x:0,y:-(W/r-H)/2};set()}
+function zoom(k,cx,cy){const r=svg.getBoundingClientRect();cx=cx??r.width/2;cy=cy??r.height/2;const px=vb.x+cx/r.width*vb.w,py=vb.y+cy/r.height*vb.h;vb.w*=k;vb.h*=k;vb.x=px-cx/r.width*vb.w;vb.y=py-cy/r.height*vb.h;set()}
+svg.addEventListener("wheel",e=>{e.preventDefault();zoom(e.deltaY>0?1.12:.89,e.offsetX,e.offsetY)},{passive:false});
+const ptrs=new Map();let last=null,pinch=null;
+svg.addEventListener("pointerdown",e=>{ptrs.set(e.pointerId,e);svg.setPointerCapture(e.pointerId);svg.classList.add("drag");last={x:e.clientX,y:e.clientY}});
+svg.addEventListener("pointermove",e=>{if(!ptrs.has(e.pointerId))return;ptrs.set(e.pointerId,e);const r=svg.getBoundingClientRect();
+ if(ptrs.size===2){const [a,b]=[...ptrs.values()];const d=Math.hypot(a.clientX-b.clientX,a.clientY-b.clientY);if(pinch)zoom(pinch/d,(a.clientX+b.clientX)/2-r.left,(a.clientY+b.clientY)/2-r.top);pinch=d;return}
+ if(last){vb.x-=(e.clientX-last.x)/r.width*vb.w;vb.y-=(e.clientY-last.y)/r.height*vb.h;last={x:e.clientX,y:e.clientY};set()}});
+const up_=e=>{ptrs.delete(e.pointerId);if(ptrs.size<2)pinch=null;if(!ptrs.size){last=null;svg.classList.remove("drag")}};
+svg.addEventListener("pointerup",up_);svg.addEventListener("pointercancel",up_);
+document.getElementById("zi").onclick=()=>zoom(.7);document.getElementById("zo").onclick=()=>zoom(1.4);document.getElementById("zr").onclick=fit;
+const note=document.getElementById("note"),nm=id=>id==="SC"?"the Scorecard":(F.find(f=>f.id===id)||{}).n;
+function open(id){const f=F.find(x=>x.id===id);if(f)window.KIT.mark(id);svg.querySelectorAll(".edge").forEach(p=>p.style.opacity=(p.dataset.a===id||p.dataset.b===id)?1:.12);
+ if(!f){note.classList.remove("on");svg.querySelectorAll(".edge").forEach(p=>p.style.opacity=1);return}
+ const st=E.filter(e=>e[0]===id||e[1]===id).map(e=>`<div class="${e[3]==="m"?"m":e[3]==="a"?"a":""}">${esc(nm(e[0]))} ${esc(e[2])} ${esc(nm(e[1]))}</div>`).join("");
+ note.innerHTML=`<button aria-label="Close">×</button><h2>${esc(f.n)}</h2><div class="r">${esc(f.id)} · ${esc(f.r)}</div><ul>${f.f.map(x=>`<li>${esc(x)}</li>`).join("")}</ul><div class="st">${st}</div><div class="s">${f.s.map(k=>`<a href="${S[k][1]}">${esc(S[k][0])}</a>`).join("")}</div>`;
+ note.classList.add("on");note.querySelector("button").onclick=()=>open(null)}
+let downAt=null;svg.addEventListener("pointerdown",e=>downAt=[e.clientX,e.clientY]);
+svg.addEventListener("click",e=>{if(downAt&&Math.hypot(e.clientX-downAt[0],e.clientY-downAt[1])>5)return;const g=e.target.closest("g[data-id]");open(g?g.dataset.id:null)});
+svg.addEventListener("keydown",e=>{const g=e.target.closest&&e.target.closest("g[data-id]");if(g&&(e.key==="Enter"||e.key===" ")){e.preventDefault();open(g.dataset.id)}});
+const ro=new ResizeObserver(fit);ro.observe(svg);
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Season 1 · the plain list</title>
+<style>
+/*
+VOICE: the plain door: every claim, its mark and its source, with nothing in the way.
+IDEA: the main body can stay strange because this page lets anyone check it.
+PICTURE: a flat numbered list and two small tables.
+COLOUR and TYPE: black on white, browser serif, no styling beyond what makes it readable.
+LAYOUT: one column, 70 characters wide.
+*/
+:root{color-scheme:light dark}
+body{margin:0 auto;max-width:72ch;padding:32px 18px;font:17px/1.55 Georgia,serif}
+h1{font-size:28px;line-height:1.1}h2{font-size:20px;margin-top:34px;border-top:1px solid;padding-top:10px}
+li{margin:0 0 10px}.mk{font:12px ui-monospace,Menlo,monospace;text-transform:uppercase;letter-spacing:.04em}
+table{border-collapse:collapse;width:100%;font-size:15px}td,th{text-align:left;padding:6px 8px;border-top:1px solid #8888;vertical-align:top}
+a{overflow-wrap:anywhere}
+</style>
+</head>
+<body>
+<h1>Season 1, <i>Contact: n/a</i>: the plain list</h1>
+<p>Every frame of the work, each fact with its mark and its sources, in one list. The rest of the season is meant to be strange; this page is meant to be checked. Ways in: <a href="index.html">the seed</a> · <a href="statement.html">the statement</a> · <a href="desktop.html">the desktop</a> · <a href="register.html">the register</a> · <a href="drawing.html">the drawing</a> · <a href="gallery.html">the gallery</a> · <a href="critic.html">the review</a> · <a href="institution.html">the decision</a> · <a href="18f.html">a dead page</a>.</p>
+<h2>Frames and facts</h2>
+<ol id="list"></ol>
+<h2>Strings</h2>
+<ol id="strings"></ol>
+<h2>The artist's reading</h2>
+<ul><li>Public data looks authorless so that it can look authoritative; n/a keeps anyone from answering for the record's verdicts. <span class="mk">made</span></li>
+<li>Support: the ratings plan was opposed as federal overreach (<a href="https://www.buzzfeednews.com/article/mollyhensleyclancy/the-white-house-has-a-new-system-for-scoring-colleges">BuzzFeed News</a>); a congressman argued ratings were not the government's place (<a href="https://govexec.com/technology/2015/11/how-digital-swat-team-drove-home-obamas-college-scorecard/124002">Government Executive</a>). <span class="mk">documented</span></li>
+<li>Breaker: outsiders corrected the repayment rates within days (<a href="https://robertkelchen.com/2017/01/13/how-much-did-a-coding-error-affect-student-loan-repayment-rates/">Kelchen</a>, <a href="https://www.insidehighered.com/news/2017/02/15/profits-say-obama-administration-data-error-undermines-borrower-defense-and-gainful">Monroe College</a>). <span class="mk">documented</span></li>
+<li>What follows: the people who can answer for the record are the ones outside it, including the artist, who never downloaded the data. <span class="mk">made</span></li></ul>
+<p><a href="statement.html">The full statement</a>.</p>
+<h2>The roll</h2>
+<table>
+<tr><th>Door</th><td>Government dataset</td></tr>
+<tr><th>Item</th><td>College Scorecard, U.S. Department of Education</td></tr>
+<tr><th>Constraint card</th><td>People first</td></tr>
+<tr><th>Random seed</th><td>340641973</td></tr>
+<tr><th>Presentation draw</th><td>Primary: the artist's desktop. Interruptions: windows that won't stay put; rules that stack. No rerolls. Chaos dial 3.</td></tr>
+<tr><th>Artist's wild card</th><td>The dead page: 18F as a 404, and a confession left in the desktop's source.</td></tr>
+<tr><th>Why it stopped</th><td>Loop closed: began at a missing name, ended at a deleted team.</td></tr>
+</table>
+<h2>Standing rules, checked</h2>
+<table>
+<tr><th>Four skins</th><td>Government form, artist's OS, 2006 magazine, 2016 gallery, museum database, 1990s frames, a draughtsman's sheet</td></tr>
+<tr><th>Five addresses</th><td>Nine routes, each linking to at least two others</td></tr>
+<tr><th>No global menu</th><td>Navigation by icons, links and objects</td></tr>
+<tr><th>Moves on its own</th><td>Windows open and drift; the gallery keeps hours and sits on Fridays; tab titles change when you look away</td></tr>
+<tr><th>Interrupts</th><td>The gallerist's assistant comments on how you're reading; never adds facts</td></tr>
+<tr><th>Source on screen</th><td>Raw URLs, filenames, field names and counts as captions</td></tr>
+<tr><th>Dense</th><td>About 50 objects on the desktop's first screen</td></tr>
+<tr><th>Gates</th><td>Three stacked rules: three absences for the critic, the other Hillsdale for the institution, the dead page for the curator</td></tr>
+<tr><th>Hidden layer</th><td>The desktop's page source, the console, tab titles, the favicon</td></tr>
+<tr><th>Break on purpose</th><td>18F as a 404; the dataset's files, which won't open because they were never downloaded</td></tr>
+</table>
+<h2>Absences added by the presentation</h2>
+<ul><li><b>The numbers.</b> The artist read about the dataset for five days and never downloaded it. <span class="mk">absence</span></li></ul>
+<h2>Dry-run notes</h2>
+<ul><li>Agents played by hand; no automated runner yet.</li><li>data.gov ignored the random page offset; the item was drawn from its 20 most popular datasets.</li><li>Scale: 18 frames from about 40 cards and about 15 searches, against 150 to 300 cards and 200 to 400 searches.</li><li>The critic had one free text; no agent's formation was run.</li></ul>
+<script src="data.js"></script>
+<script>
+{
+const {S,F,E}=window.S1;const mk={p:"person",a:"absence",c:"coincidence"};
+const nm=id=>id==="SC"?"the Scorecard":F.find(f=>f.id===id).n;
+const L=document.getElementById("list");
+F.forEach(f=>{const li=document.createElement("li");const h=document.createElement("b");h.textContent=f.id+" "+f.n;li.append(h," (",f.r,") ");const m=document.createElement("span");m.className="mk";m.textContent=mk[f.t];li.append(m);
+ const ul=document.createElement("ul");f.f.forEach(x=>{const l=document.createElement("li");l.textContent=x;ul.append(l)});li.append(ul);
+ const p=document.createElement("div");p.append("Sources: ");if(!f.s.length)p.append("none, empty on purpose");f.s.forEach((k,i)=>{const a=document.createElement("a");a.href=S[k][1];a.textContent=S[k][1];p.append(i?" · ":"",a)});li.append(p);L.append(li)});
+const SL=document.getElementById("strings");const t={d:"documented",c:"coincidence",m:"made",a:"absence"};
+E.forEach(e=>{const li=document.createElement("li");li.textContent=`${nm(e[0])} ${e[2]} ${nm(e[1])} `;const m=document.createElement("span");m.className="mk";m.textContent=t[e[3]];li.append(m);SL.append(li)});
+}
+</script>
+</body>
+</html>
