@@ -1,6 +1,7 @@
 // Days 1 to 5: the artist's research sessions. Server tools search and fetch; client tools pin the wall.
 import { prompt, track, textOf } from "./lib/claude.js";
 import { webShape, webAdvice } from "./web.js";
+import { MEDIA_TOOLS, mediaTool } from "./media.js";
 
 const MARKS = ["documented", "coincidence", "made", "absence"];
 
@@ -124,6 +125,7 @@ export function briefing(state, roll, extras) {
     roll.richness ? `HOW RICH THE STARTING POINT LOOKED ON DAY 0: ${roll.richness.kind} (${roll.richness.score} of 10; ${roll.richness.counts.names} names, ${roll.richness.counts.years} years, ${roll.richness.counts.words} words${roll.richness.stub ? "; a stub" : ""}). Suggested first move: ${roll.richness.first_move}. A thin start can still be rich in absences; if you keep a thin roll, say why.` : "",
     (() => { const w = webShape(state), adv = webAdvice(w, state.floor?.web); return state.cards.length ? `THE SHAPE OF YOUR WEB: ${w.connected} of ${w.cards} cards connected to the starting point; furthest ${w.reach} hops (${w.far.join("; ")}); ${w.cross_strings} strings between threads, ${w.threads_touching} of ${w.threads} threads touching another; ${w.isolated.length} cards with no string; ${w.loose_leads} open leads.${adv.length ? "\nTHE REGISTRAR'S NOTE ON THE SHAPE:\n- " + adv.join("\n- ") : ""}` : ""; })(),
     threads ? `THREADS: ${threads}` : "",
+    `MEDIA KEPT: ${(state.media || []).filter(m => m.kind !== "data").length} pictures or videos, ${(state.media || []).filter(m => m.kind === "data").length} data files.${(state.media || []).length ? " " + state.media.map(m => `${m.id} ${m.title}`).join("; ") : " None yet: look for the picture, map, document scan or footage the work could show."}`,
     (state.jumps || []).length ? `JUMPS SO FAR: ${state.jumps.map(j => `${j.from} -> ${j.to}`).join("; ")}` : "",
     `CONSTRAINT CARD: ${roll.constraint.name}. ${roll.constraint.rule}`,
     `SUSCEPTIBILITY: ${state.susceptibility.toFixed(2)}`,
@@ -138,13 +140,14 @@ export function briefing(state, roll, extras) {
   ].filter(Boolean).join("\n\n");
 }
 
-export async function session({ client, root, cfg, state, roll, day, extras, log = () => {} }) {
+export async function session({ client, root, cfg, state, roll, day, extras, mediaDir, log = () => {} }) {
   const B = cfg.budget;
   const system = prompt(root, "shared", "artist");
   const tools = [
     { type: cfg.tools.web_search.type, name: cfg.tools.web_search.name, max_uses: B.searches_per_day },
     { type: cfg.tools.web_fetch.type, name: cfg.tools.web_fetch.name, max_uses: B.fetches_per_day },
-    ...WALL_TOOLS
+    ...WALL_TOOLS,
+    ...(mediaDir ? MEDIA_TOOLS : [])
   ];
   state.floor = cfg.dig || state.floor;
   state.pull_every = (cfg.dig?.pull_every || [])[state.season - 1] || 3;
@@ -169,7 +172,12 @@ export async function session({ client, root, cfg, state, roll, day, extras, log
       continue;
     }
     let ended = false;
-    const results = uses.map(u => { const r = applyWallTool(state, day, u.name, u.input || {}); if (r === "__END__") ended = true; return { type: "tool_result", tool_use_id: u.id, content: r === "__END__" ? "Session ended." : r }; });
+    const results = [];
+    for (const u of uses) {
+      const r = MEDIA_TOOLS.some(t => t.name === u.name) ? await mediaTool(state, day, u.name, u.input || {}, { mediaDir, ua: cfg.user_agent }) : applyWallTool(state, day, u.name, u.input || {});
+      if (r === "__END__") ended = true;
+      results.push({ type: "tool_result", tool_use_id: u.id, content: r === "__END__" ? "Session ended." : r });
+    }
     messages.push({ role: "user", content: results });
     log(`  turn ${turn + 1}: ${uses.map(u => u.name).join(", ")} | cards ${state.cards.length}`);
     if (ended || state.rejected_roll?.day === day) break;

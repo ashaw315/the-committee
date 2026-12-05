@@ -2,6 +2,8 @@
 import fs from "node:fs";
 import path from "node:path";
 import { prompt, track, textOf } from "./lib/claude.js";
+import { mediaList } from "./media.js";
+import { lookAt } from "./views.js";
 
 const TOOLS = [
   { name: "write_page", description: "Write one file of the work, relative to the season folder (e.g. index.html, desktop.html, style.css). Overwrites your own earlier draft of that file.", input_schema: { type: "object", properties: { path: { type: "string" }, content: { type: "string" } }, required: ["path", "content"] } },
@@ -28,12 +30,14 @@ export function checkPage(rel, content) {
     const scriptExt = [...content.matchAll(/<script[^>]+src\s*=\s*["']https?:\/\/([^/"']+)/gi)].map(m => m[1]).filter(h => !/^fonts\./.test(h));
     if (scriptExt.length) problems.push("no external scripts: " + scriptExt.join(", "));
     if (/\bfetch\s*\(\s*["']https?:/i.test(content)) problems.push("no fetch() to other sites");
+    const hot = [...content.matchAll(/<(?:img|video|audio|source|image)[^>]+(?:src|href)\s*=\s*["'](https?:)?\/\/([^/"']+)/gi)].map(m => m[2]);
+    if (hot.length) problems.push("show only media kept in media/ (with its credit), never hotlinked: " + [...new Set(hot)].join(", "));
     void ext; // links out to sources are allowed and expected; only scripts and fetches are refused
   }
   return problems;
 }
 
-export async function make({ client, root, cfg, state, roll, statementDoc, outDir, previous = [], log = () => {} }) {
+export async function make({ client, root, cfg, state, roll, statementDoc, outDir, previous = [], mock = false, log = () => {} }) {
   fs.mkdirSync(outDir, { recursive: true });
   const system = prompt(root, "shared", "maker");
   const strategies = JSON.parse(fs.readFileSync(path.join(root, "config/strategies.json"), "utf8"));
@@ -47,10 +51,12 @@ export async function make({ client, root, cfg, state, roll, statementDoc, outDi
     `FIRST NOTICE: ${state.first_notice}\nQUESTION: ${state.question}\nCONSTRAINT: ${roll.constraint.name}`,
     `STATEMENT: ${statementDoc.title}\n${statementDoc.paragraphs.map(x => `[${x.mark}] ${x.text}`).join("\n")}`,
     `DATA AVAILABLE AS window.SEASON in data.js (load it with <script src="data.js"></script>): {season, roll (with roll.primary, the first part of the primary material), dates:{research_from, research_to, opened}, first_notice, question, cards:[{id,title,fact,source,mark,thread,inside,day}], strings:[{from,to,verb,type,reason}], trail:[{day,kind,text,url}], hypotheses, jumps, statement}. ${state.cards.length} cards, ${state.strings.length} strings, ${state.trail.length} trail entries. Read the data at runtime rather than copying it into pages.`,
+    `MEDIA KEPT DURING THE DIG (paths relative to the work folder; each needs its credit and licence beside it wherever it is shown):\n${mediaList(state) || "(none: draw your pictures from the material in SVG or canvas)"}`,
     `Card sample:\n${state.cards.slice(0, 40).map(c => `${c.id} [${c.mark}] ${c.title}: ${c.fact}`).join("\n")}`
   ].join("\n\n");
   const messages = [{ role: "user", content: brief + "\n\nBuild the work now with write_page, then call done_building." }];
   const written = new Set();
+  let looked = 0;
   let done = null;
   for (let turn = 0; turn < 30 && !done; turn++) {
     const msg = await client.create({ model: cfg.models.maker || cfg.models.default, max_tokens: 16000, system, tools: TOOLS, messages });
@@ -74,8 +80,18 @@ export async function make({ client, root, cfg, state, roll, statementDoc, outDi
         const sp = left.find(s => s.n === u.input.spine);
         if (!sp) missing.push("a spine from the ten strategies");
         else if (sp.left <= 0) missing.push(`a different spine: "${sp.name}" has been the spine twice already`);
-        if (missing.length) results.push({ type: "tool_result", tool_use_id: u.id, is_error: true, content: "Not done: missing " + missing.join("; ") });
-        else { done = u.input; results.push({ type: "tool_result", tool_use_id: u.id, content: "Done." }); }
+        if (missing.length) { results.push({ type: "tool_result", tool_use_id: u.id, is_error: true, content: "Not done: missing " + missing.join("; ") }); continue; }
+        const rounds = cfg.studio_rounds ?? 2;
+        const shots = !mock && looked < rounds ? await lookAt(outDir).catch(() => null) : null;
+        if (shots?.length) {
+          looked++;
+          const errs = [...new Set(shots.flatMap(s => s.errors))];
+          results.push({ type: "tool_result", tool_use_id: u.id, content: [
+            { type: "text", text: `Studio visit ${looked} of ${rounds}: before you call it done, look at the work as a visitor sees it.${errs.length ? " Problems the browser found: " + errs.join("; ") + "." : ""} Judge it against the finish standard: is there a plate that is a picture? does the first screen hold one clear thing? is the type set with real hierarchy? does every claim keep its mark? does anything break, overlap or crowd? Say what you see in one short paragraph, then fix what falls short with write_page and call done_building again. If it already meets the standard, call done_building again unchanged.` },
+            ...shots.flatMap(s => [{ type: "text", text: s.label + ":" }, { type: "image", source: { type: "base64", media_type: "image/jpeg", data: s.b64 } }])
+          ] });
+          log(`  studio visit ${looked}`);
+        } else { done = u.input; results.push({ type: "tool_result", tool_use_id: u.id, content: "Done." }); }
       }
     }
     messages.push({ role: "user", content: results });

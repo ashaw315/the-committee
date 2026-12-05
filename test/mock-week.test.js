@@ -82,3 +82,15 @@ console.log("floor, jumps and pull: all checks passed");
   assert.ok(r.score > 0 && ["thin", "moderate", "rich"].includes(r.kind), "richness scores a roll");
 }
 console.log("web shape and richness: all checks passed");
+
+// Media: only open licences, no hotlinking
+{
+  const { mediaTool } = await import("../src/media.js");
+  const s4 = freshState(1, { susceptibility_start: 0.3 });
+  s4.media_candidates = { M1: { open: false, licence: "CC BY-NC 2.0", title: "x", file: "https://x/y.jpg" } };
+  assert.match(await mediaTool(s4, 1, "keep_media", { id: "M1", why: "w" }, { mediaDir: "/tmp/none", ua: "t" }), /not an open licence/, "non-open media refused");
+  assert.match(await mediaTool(s4, 1, "keep_data", { url: "https://nowhere.example/a.csv", why: "w" }, { mediaDir: "/tmp/none", ua: "t" }), /opened/, "data must have been opened");
+  assert.ok(checkPage("a.html", '<script src="../../kit/kit.js"></script><script>KIT.legend()</script><img src="https://upload.example/p.jpg">').some(p => /hotlinked/.test(p)), "no hotlinked images");
+  assert.deepEqual(checkPage("a.html", '<script src="../../kit/kit.js"></script><script>KIT.legend()</script><img src="media/MD01.jpg" alt="x">'), [], "kept media is fine");
+}
+console.log("media: all checks passed");

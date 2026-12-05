@@ -72,24 +72,24 @@ async function step(client, season, n) {
   if (n === 0) {
     let roll = A.read("roll.json") || await doRoll({ root: ROOT, season, cfg, archive: A, mock, previous: prev });
     state.roll = roll; log(`  rolled: ${roll.door} -> ${roll.item.title} | card: ${roll.constraint.name} | chaos dial ${roll.presentation.chaos_dial}`);
-    await session({ client, root: ROOT, cfg, state, roll, day: 1, extras, log });
+    await session({ client, root: ROOT, cfg, state, roll, day: 1, extras, mediaDir: siteDir, log });
     if (state.rejected_roll && !A.has("roll_rejected.json")) {
       fs.renameSync(A.file("roll.json"), A.file("roll_rejected.json"));
       roll = await doRoll({ root: ROOT, season, cfg, archive: A, mock, previous: prev });
       state.roll = roll; state.days_done = []; log(`  roll rejected; re-rolled: ${roll.item.title}`);
-      await session({ client, root: ROOT, cfg, state, roll, day: 1, extras, log });
+      await session({ client, root: ROOT, cfg, state, roll, day: 1, extras, mediaDir: siteDir, log });
     }
   } else if (n >= 1 && n <= 4) {
     const day = n + 1;
     if (day === 3 && !state.visit) { state.visit = await curatorVisit({ client, root: ROOT, cfg, state, roll: state.roll }); log("  curator visited"); }
-    if (!state.stopped) await session({ client, root: ROOT, cfg, state, roll: state.roll, day, extras: { ...extras, visit: day === 3 ? state.visit.exchanges.map(e => `${e.speaker}: ${e.text}`).join("\n") : "" }, log });
+    if (!state.stopped) await session({ client, root: ROOT, cfg, state, roll: state.roll, day, extras: { ...extras, visit: day === 3 ? state.visit.exchanges.map(e => `${e.speaker}: ${e.text}`).join("\n") : "" }, mediaDir: siteDir, log });
     else log(`  dig already stopped on Day ${state.stopped.day}: ${state.stopped.why}`);
   } else if (n === 5) {
     const st = await statement({ client, root: ROOT, cfg, state, roll: state.roll });
     A.file_once("statement.json", st);
-    const payload = { season, dates, roll: state.roll, first_notice: state.first_notice, question: state.question, cards: state.cards, strings: state.strings, trail: state.trail, hypotheses: state.hypotheses, jumps: state.jumps || [], statement: st, visit: state.visit };
+    const payload = { season, dates, roll: state.roll, first_notice: state.first_notice, question: state.question, cards: state.cards, strings: state.strings, trail: state.trail, hypotheses: state.hypotheses, jumps: state.jumps || [], media: state.media || [], statement: st, visit: state.visit };
     writeData(siteDir, payload);
-    const work = await make({ client, root: ROOT, cfg, state, roll: state.roll, statementDoc: st, outDir: siteDir, previous: prev, log });
+    const work = await make({ client, root: ROOT, cfg, state, roll: state.roll, statementDoc: st, outDir: siteDir, previous: prev, mock, log });
     A.file_once("work.json", { ...work, variants: [{ v: 1, at: new Date().toISOString(), note: "First version." }] });
     writePlainList(siteDir, payload);
     A.saveState(state);
@@ -104,7 +104,7 @@ async function step(client, season, n) {
     m.next_susceptibility = nextSusceptibility(state.susceptibility, committee.institution, committee.critic);
     A.file_once("measures.json", m);
     A.file_once("wall.json", { cards: state.cards, strings: state.strings, hypotheses: state.hypotheses, leads: state.leads, trail: state.trail });
-    const payload = { season, dates, roll: state.roll, first_notice: state.first_notice, question: state.question, cards: state.cards, strings: state.strings, trail: state.trail, hypotheses: state.hypotheses, jumps: state.jumps || [], statement: st, visit: state.visit, committee: { visit: state.visit, ...committee }, work };
+    const payload = { season, dates, roll: state.roll, first_notice: state.first_notice, question: state.question, cards: state.cards, strings: state.strings, trail: state.trail, hypotheses: state.hypotheses, jumps: state.jumps || [], media: state.media || [], statement: st, visit: state.visit, committee: { visit: state.visit, ...committee }, work };
     writeData(siteDir, payload);
     writePlainList(siteDir, payload);
     A.saveState(state);

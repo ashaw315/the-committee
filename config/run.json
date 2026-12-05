@@ -90,5 +90,6 @@
       "output": 20,
       "cache_read": 0.2
     }
-  }
+  },
+  "studio_rounds": 2
 }
