@@ -65,7 +65,7 @@ async function step(client, season, n) {
   if (prev.at(-1)?.next_susceptibility != null && !A.state()) state.susceptibility = prev.at(-1).next_susceptibility;
   const siteDir = path.join(OUT, "site", "work", `S${String(season).padStart(2, "0")}`);
   (state.dates ||= {})[n] = new Date().toISOString();
-  const d = state.dates, dates = { research_from: d[0], research_to: d[4] || d[n], opened: d[6] || null };
+  const d = state.dates, fmt = x => x ? new Date(x).toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric", timeZone: "America/New_York" }) : null, dates = { research_from: fmt(d[0]), research_to: fmt(d[4] || d[n]), opened: fmt(d[6] || d[5]) };
   const extras = extrasFor(prev);
   log(`Season ${season}, step ${n}`);
 
