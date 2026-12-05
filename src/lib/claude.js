@@ -14,6 +14,7 @@ export async function makeClient({ mock, cfg }) {
     async create(params) {
       const betas = params.betas;
       delete params.betas;
+      cache(params);
       if (betas?.length) return anthropic.beta.messages.create({ ...params, betas });
       return anthropic.messages.create(params);
     }
@@ -43,4 +44,18 @@ export function track(state, msg) {
   const st = u.server_tool_use || {};
   state.usage.searches += st.web_search_requests || 0;
   state.usage.fetches += st.web_fetch_requests || 0;
+}
+
+// Prompt caching: system, tools and the conversation so far are re-read every turn, so mark three breakpoints.
+const C = { type: "ephemeral" };
+function cache(p) {
+  if (typeof p.system === "string") p.system = [{ type: "text", text: p.system, cache_control: C }];
+  if (p.tools?.length) p.tools = p.tools.map((t, i) => i === p.tools.length - 1 ? { ...t, cache_control: C } : t);
+  const last = p.messages?.length - 1;
+  if (last >= 0) p.messages = p.messages.map((m, i) => {
+    if (i !== last) return m;
+    const content = typeof m.content === "string" ? [{ type: "text", text: m.content }] : [...m.content];
+    content[content.length - 1] = { ...content[content.length - 1], cache_control: C };
+    return { ...m, content };
+  });
 }

@@ -10,15 +10,15 @@ export class MockClient {
   constructor() { this.calls = 0; }
   async create(p) {
     this.calls++;
-    const sys = String(p.system || "");
+    const sys = Array.isArray(p.system) ? p.system.map(b => b.text).join("\n") : String(p.system || "");
     const msgs = p.messages || [];
     const turn = msgs.filter(m => m.role === "assistant").length;
     if (sys.includes("Your mandate, as you believe it: follow a question")) {
       const day = Number((String(msgs[0].content).match(/Day (\d)\./) || [])[1] || 1);
       const url = `https://example.org/day${day}/source${turn}`;
       const search = [{ type: "server_tool_use", id: id(), name: "web_search", input: { query: `mock query day ${day} turn ${turn}` } }, { type: "web_search_tool_result", tool_use_id: "x", content: [{ type: "web_search_result", url, title: "Mock source" }] }];
-      if (turn === 0) return reply([...search, ...(day === 1 ? [use("set_question", { first_notice: "The contact field reads n/a.", question: "Who is the n/a?" })] : []), use("log_move", { move: day === 2 ? "name everyone" : day === 4 ? "what vanished" : "go deeper", reason: "mock" }), use("pin_card", { title: `Card d${day}a`, fact: `A fact found on day ${day}.`, source: url, mark: "documented" })], "tool_use");
-      if (turn === 1) return reply([...search, use("pin_card", { title: `Absence d${day}`, fact: "Something missing.", mark: "absence" }), use("pin_card", { title: `Coincidence d${day}`, fact: "Two things share a date.", source: url, mark: "coincidence" }), use("add_string", { from: "K001", to: "K002", verb: "names", type: "documented", reason: "mock" }), ...(day === 2 ? [use("note_hypothesis", { text: "The record has no author." })] : []), ...(day === 4 ? [use("break_hypothesis", { id: "H1", by: "eleven authors found" }), use("note_hypothesis", { text: "The record keeps numbers and drops people." }), use("pin_breaker", { id: "H2", breaker: "outsiders corrected it" })] : [])], "tool_use");
+      if (turn === 0) return reply([...search, ...(day === 1 ? [use("set_question", { first_notice: "The contact field reads n/a.", question: "Who is the n/a?" })] : []), use("log_move", { move: day === 2 ? "name everyone" : day === 4 ? "what vanished" : "go deeper", reason: "mock" }), use("pin_card", { title: `Card d${day}a`, fact: `A fact found on day ${day}.`, source: url, mark: "documented", thread: "the record", inside: day === 1 })], "tool_use");
+      if (turn === 1) return reply([...search, use("log_move", { move: "jump", reason: "mock", from_field: "policy", to_field: `field ${day}` }), use("pin_card", { title: `Absence d${day}`, fact: "Something missing.", mark: "absence", thread: `thread ${day}` }), use("pin_card", { title: `Coincidence d${day}`, fact: "Two things share a date.", source: url, mark: "coincidence", thread: `thread ${day}` }), use("add_string", { from: "K001", to: "K002", verb: "names", type: "documented", reason: "mock" }), ...(day === 2 ? [use("note_hypothesis", { text: "The record has no author." })] : []), ...(day === 4 ? [use("break_hypothesis", { id: "H1", by: "eleven authors found" }), use("note_hypothesis", { text: "The record keeps numbers and drops people." }), use("pin_breaker", { id: "H2", breaker: "outsiders corrected it" })] : [])], "tool_use");
       return reply([use(day === 5 ? "stop_dig" : "end_session", day === 5 ? { why: "loop closed" } : { note: "enough for today" })], "tool_use");
     }
     if (sys.includes("You are the institution's curator")) return reply([text(JSON.stringify({ exchanges: [{ speaker: "curator", text: "Where are the students?" }, { speaker: "artist", text: "Counted, not named." }], taken_on_board: "An empty frame for the students." }))]);

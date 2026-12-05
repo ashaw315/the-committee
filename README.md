@@ -15,6 +15,29 @@ The plan lives in the project doc. This repo is the machine that runs it.
 
 The GitHub Action runs one step a day from `start_date` in `config/run.json`, commits `archive/` and `site/`, and Vercel serves `site/`.
 
+## See a whole run now, without waiting
+
+The schedule runs one step a day. To see the result straight away, run every step back to back:
+
+```
+export ANTHROPIC_API_KEY=...        # never commit it
+npm ci
+node src/run.js --season 1 --all    # one season: roll, five dig sessions, statement, build, committee
+node src/run.js --seasons 1-12      # the whole piece, every season in a row
+npx serve site                      # then open seasons/S01/
+```
+
+Or in GitHub: Actions → Season step → Run workflow, and type `1-1` or `1-12` in "Fast run". Each dig day is still its own session that starts from the wall the day before left, so the dig behaves as it would over a week. Set a spend limit on the API key first.
+
+## How big the hole must be
+
+- The roll reads the first part of the primary material itself (the data file, the full museum record, the full article), and Day 1 starts there.
+- Every card names its thread; a season needs four threads.
+- At least three jumps into another field a season.
+- The registrar's pull: when the artist lists its next options, every few moves (more often as the chaos dial rises) it must take the strangest.
+- The floor: no stopping before 150 cards, four threads and three jumps; Day 5 gets extra turns to reach it.
+- Prompt caching on the system prompt, tools and conversation, so long sessions cost less.
+
 ## Layout
 
 - `src/run.js`: entry point. `src/roll.js` the dice, `src/dig.js` research sessions and the wall's tools, `src/committee.js` curator, statement and Day 7, `src/make.js` the artist's page builder and the ceiling checks, `src/registrar.js` data files, the plain list, measures and the index.

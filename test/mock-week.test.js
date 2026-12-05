@@ -41,3 +41,17 @@ assert.deepEqual(checkPage("a.html", '<script src="../../kit/kit.js"></script><s
 
 fs.rmSync(out, { recursive: true, force: true });
 console.log("mock week: all checks passed");
+
+// The size floor, jumps and the pull
+{
+  const s2 = freshState(1, { susceptibility_start: 0.3 });
+  s2.floor = { min_cards: 3, min_threads: 2, min_jumps: 1 }; s2.pull_every = 2;
+  assert.match(applyWallTool(s2, 2, "stop_dig", { why: "done" }), /too small/, "no stopping below the floor");
+  assert.match(applyWallTool(s2, 5, "end_session", { note: "n" }), /Not yet/, "Day 5 can't end below the floor");
+  assert.match(applyWallTool(s2, 2, "log_move", { move: "jump", reason: "r", from_field: "policy", to_field: "policy" }), /different/, "a jump changes field");
+  applyWallTool(s2, 2, "log_move", { move: "jump", reason: "r", from_field: "policy", to_field: "metallurgy" });
+  assert.match(applyWallTool(s2, 2, "log_move", { move: "go deeper", reason: "r", options: [{ link: "the obvious", strangeness: 1 }, { link: "the odd one", strangeness: 5 }] }), /the odd one/, "the registrar pulls toward the strangest");
+  for (const t of ["a", "b", "c"]) applyWallTool(s2, 2, "pin_card", { title: t, fact: t, mark: "made", thread: t === "a" ? "one" : "two" });
+  assert.equal(applyWallTool(s2, 3, "stop_dig", { why: "loop closed" }), "__END__", "stops once the floor is met");
+}
+console.log("floor, jumps and pull: all checks passed");

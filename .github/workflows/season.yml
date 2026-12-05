@@ -13,6 +13,9 @@ on:
       step:
         description: "Step 0-6, or 'all' for the whole week"
         required: false
+      seasons:
+        description: "Fast run: a range such as 1-1 (one season) or 1-12 (the whole piece), every step back to back"
+        required: false
 
 permissions:
   contents: write
@@ -24,7 +27,7 @@ concurrency:
 jobs:
   step:
     runs-on: ubuntu-latest
-    timeout-minutes: 60
+    timeout-minutes: 360
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -35,14 +38,20 @@ jobs:
       - name: Run
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          IN_SEASON: ${{ inputs.season }}
+          IN_STEP: ${{ inputs.step }}
+          IN_SEASONS: ${{ inputs.seasons }}
         run: |
-          if [ -n "${{ inputs.season }}" ]; then
-            if [ "${{ inputs.step }}" = "all" ]; then node src/run.js --season "${{ inputs.season }}" --all;
-            else node src/run.js --season "${{ inputs.season }}" --step "${{ inputs.step || 0 }}"; fi
+          if [ -n "$IN_SEASONS" ]; then
+            node src/run.js --seasons "$IN_SEASONS"
+          elif [ -n "$IN_SEASON" ]; then
+            if [ "$IN_STEP" = "all" ]; then node src/run.js --season "$IN_SEASON" --all;
+            else node src/run.js --season "$IN_SEASON" --step "${IN_STEP:-0}"; fi
           else
             node src/run.js --auto
           fi
       - name: File it
+        if: always()
         run: |
           git config user.name "the registrar"
           git config user.email "registrar@users.noreply.github.com"

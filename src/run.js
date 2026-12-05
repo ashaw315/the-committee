@@ -1,7 +1,8 @@
 #!/usr/bin/env node
 // Runs one step of a season, a whole week, or whatever today's date calls for.
 //   node src/run.js --season 1 --step 0      one step (0 roll + Day 1, 1..4 Days 2..5, 5 statement + build, 6 committee)
-//   node src/run.js --season 1 --all         the whole week, back to back
+//   node src/run.js --season 1 --all         the whole week, back to back (each dig day its own session)
+//   node src/run.js --seasons 1-12           the whole piece, every season back to back
 //   node src/run.js --auto                   the step for today, from config start_date (used by the GitHub Action)
 //   --mock                                   scripted agents, no network, for tests
 //   --out DIR                                write archive/ and site/ under DIR instead of the repo
@@ -113,9 +114,11 @@ async function main() {
     if (!t) { log("Nothing scheduled today (before start_date or after the last season)."); return; }
     await step(client, t.season, t.step);
   } else {
-    const season = Number(opt("season") || 1);
-    const steps = flag("all") ? [0, 1, 2, 3, 4, 5, 6] : [Number(opt("step") || 0)];
-    for (const s of steps) await step(client, season, s);
+    // --seasons 1-12 runs several whole seasons back to back: the full piece, compressed into hours.
+    const range = opt("seasons");
+    const seasons = range ? (([a, b]) => Array.from({ length: (b ?? a) - a + 1 }, (_, i) => a + i))(range.split("-").map(Number)) : [Number(opt("season") || 1)];
+    const steps = flag("all") || range ? [0, 1, 2, 3, 4, 5, 6] : [Number(opt("step") || 0)];
+    for (const season of seasons) for (const s of steps) await step(client, season, s);
   }
 }
 main().catch(e => { console.error(e); process.exit(1); });

@@ -6,8 +6,8 @@ const MARKS = ["documented", "coincidence", "made", "absence"];
 export const WALL_TOOLS = [
   { name: "set_question", description: "Day 1 only: record your first notice (what you fixed on in the starting point) and your question.", input_schema: { type: "object", properties: { first_notice: { type: "string" }, question: { type: "string" } }, required: ["first_notice", "question"] } },
   { name: "reject_roll", description: "Day 1 only, once a season: reject the starting point, with a reason. The registrar re-rolls tomorrow.", input_schema: { type: "object", properties: { reason: { type: "string" } }, required: ["reason"] } },
-  { name: "log_move", description: "Name the move you are about to make, with a reason. Call before each research step.", input_schema: { type: "object", properties: { move: { type: "string" }, reason: { type: "string" } }, required: ["move", "reason"] } },
-  { name: "pin_card", description: "Pin one fact to the wall. Documented and coincidence cards need a source URL you opened or saw in search results this season.", input_schema: { type: "object", properties: { fact: { type: "string" }, source: { type: "string" }, mark: { type: "string", enum: MARKS }, title: { type: "string", description: "Short name for the card, e.g. a person, place, document or date." } }, required: ["fact", "mark", "title"] } },
+  { name: "log_move", description: "Name the move you are about to make, with a reason. Call before each research step. List the 2 to 4 links you could follow next, each scored for strangeness from 1 (the obvious next step) to 5 (a different field entirely); the registrar sometimes makes you take the strangest. A jump (move \"jump\") leaves the current field for another: give from_field and to_field.", input_schema: { type: "object", properties: { move: { type: "string" }, reason: { type: "string" }, options: { type: "array", items: { type: "object", properties: { link: { type: "string" }, strangeness: { type: "integer", minimum: 1, maximum: 5 } }, required: ["link", "strangeness"] } }, from_field: { type: "string" }, to_field: { type: "string" } }, required: ["move", "reason"] } },
+  { name: "pin_card", description: "Pin one fact to the wall. Documented and coincidence cards need a source URL you opened or saw in search results this season.", input_schema: { type: "object", properties: { fact: { type: "string" }, source: { type: "string" }, mark: { type: "string", enum: MARKS }, title: { type: "string", description: "Short name for the card, e.g. a person, place, document or date." }, thread: { type: "string", description: "The thread this card belongs to, in two to five words. Keep names stable; a new name starts a new thread." }, inside: { type: "boolean", description: "True if the fact comes from inside the primary material itself (the data, the object, the full text), not from writing about it." } }, required: ["fact", "mark", "title", "thread"] } },
   { name: "add_string", description: "Connect two cards by id with a verb, a type and a one-line reason.", input_schema: { type: "object", properties: { from: { type: "string" }, to: { type: "string" }, verb: { type: "string" }, type: { type: "string", enum: MARKS }, reason: { type: "string" } }, required: ["from", "to", "verb", "type", "reason"] } },
   { name: "add_lead", description: "File a loose end to follow later.", input_schema: { type: "object", properties: { text: { type: "string" } }, required: ["text"] } },
   { name: "note_hypothesis", description: "Write down what you think the connections mean, so far.", input_schema: { type: "object", properties: { text: { type: "string" } }, required: ["text"] } },
@@ -17,6 +17,17 @@ export const WALL_TOOLS = [
   { name: "end_session", description: "End today's session.", input_schema: { type: "object", properties: { note: { type: "string" } }, required: ["note"] } },
   { name: "stop_dig", description: "Stop the whole dig: a loop has closed or you have enough. Say which.", input_schema: { type: "object", properties: { why: { type: "string" } }, required: ["why"] } }
 ];
+
+export const floorOf = state => {
+  const f = state.floor || { min_cards: 150, min_threads: 4, min_jumps: 3 };
+  const threads = new Set(state.cards.map(c => c.thread).filter(Boolean)).size;
+  const jumps = (state.jumps || []).length;
+  const short = [];
+  if (state.cards.length < f.min_cards) short.push(`${f.min_cards - state.cards.length} more cards`);
+  if (threads < f.min_threads) short.push(`${f.min_threads - threads} more threads`);
+  if (jumps < f.min_jumps) short.push(`${f.min_jumps - jumps} more jumps into another field`);
+  return { cards: state.cards.length, threads, jumps, short };
+};
 
 const host = u => { try { return new URL(u).hostname.replace(/^www\./, ""); } catch { return ""; } };
 
@@ -33,7 +44,19 @@ export function applyWallTool(state, day, name, input) {
       return "Rejection filed. End the session; the registrar re-rolls.";
     case "log_move":
       if (/chance/i.test(input.move)) { if (state.chance_used) return "Chance already used this season."; state.chance_used = true; }
-      T.push({ day, kind: "move", text: `${input.move}: ${input.reason}` }); return "Logged.";
+      if (/jump/i.test(input.move)) {
+        if (!input.from_field || !input.to_field || input.from_field.trim().toLowerCase() === input.to_field.trim().toLowerCase()) return "Refused: a jump needs a from_field and a different to_field.";
+        (state.jumps ||= []).push({ day, from: input.from_field, to: input.to_field, reason: input.reason });
+      }
+      T.push({ day, kind: "move", text: `${input.move}: ${input.reason}`, options: input.options });
+      state.moves_n = (state.moves_n || 0) + 1;
+      const every = state.pull_every || 3, opts = (input.options || []).filter(o => o && o.link);
+      if (opts.length > 1 && state.moves_n % every === 0) {
+        const odd = [...opts].sort((a, b) => b.strangeness - a.strangeness)[0];
+        T.push({ day, kind: "pull", text: odd.link });
+        return `Logged. The registrar pulls: take the strangest option, "${odd.link}", before anything else. Pin what you find and string it back if you can, honestly typed.`;
+      }
+      return "Logged.";
     case "pin_card": {
       if (!MARKS.includes(input.mark)) return "Mark must be one of " + MARKS.join(", ");
       if ((input.mark === "documented" || input.mark === "coincidence")) {
@@ -42,7 +65,7 @@ export function applyWallTool(state, day, name, input) {
         if (!state.opened.some(u => u === input.source || host(u) === h)) return `Refused: ${input.source} isn't among the pages you opened or saw in results this season. Fetch it first.`;
       }
       const id = "K" + String(state.cards.length + 1).padStart(3, "0");
-      state.cards.push({ id, title: input.title, fact: input.fact, source: input.source || null, mark: input.mark, day });
+      state.cards.push({ id, title: input.title, fact: input.fact, source: input.source || null, mark: input.mark, thread: input.thread || "unthreaded", inside: !!input.inside, day });
       return `Pinned ${id}.`;
     }
     case "add_string": {
@@ -56,8 +79,16 @@ export function applyWallTool(state, day, name, input) {
     case "break_hypothesis": { const h = state.hypotheses.find(x => x.id === input.id); if (!h) return "No such hypothesis."; h.status = "broken"; h.by = input.by; T.push({ day, kind: "hyp_broken", text: `${h.id} broken: ${input.by}` }); return "Struck, and kept."; }
     case "pin_breaker": { const h = state.hypotheses.find(x => x.id === input.id); if (!h) return "No such hypothesis."; h.breaker = input.breaker; T.push({ day, kind: "breaker", text: `${h.id}: ${input.breaker}` }); return "Pinned."; }
     case "log_unused": T.push({ day, kind: "unused", text: input.why, url: input.url }); return "Logged.";
-    case "end_session": T.push({ day, kind: "end", text: input.note }); return "__END__";
-    case "stop_dig": state.stopped = { day, why: input.why }; T.push({ day, kind: "stop", text: input.why }); return "__END__";
+    case "end_session": {
+      const f = floorOf(state);
+      if (day === 5 && f.short.length) return `Not yet: today is the last day and the wall needs ${f.short.join(", ")} (now ${f.cards} cards, ${f.threads} threads, ${f.jumps} jumps). Keep digging.`;
+      T.push({ day, kind: "end", text: input.note }); return "__END__";
+    }
+    case "stop_dig": {
+      const f = floorOf(state);
+      if (f.short.length) return `Refused: the wall is too small to stop. It needs ${f.short.join(", ")} (now ${f.cards} cards, ${f.threads} threads, ${f.jumps} jumps). Follow an open lead, or jump.`;
+      state.stopped = { day, why: input.why }; T.push({ day, kind: "stop", text: input.why }); return "__END__";
+    }
   }
   return "Unknown tool.";
 }
@@ -77,8 +108,15 @@ export function briefing(state, roll, extras) {
   const hyps = state.hypotheses.map(h => `${h.id} (${h.status}) ${h.text}${h.breaker ? " | breaker: " + h.breaker : ""}`).join("\n");
   const leads = state.leads.filter(l => l.status === "open").slice(-20).map(l => "- " + l.text).join("\n");
   const moves = state.trail.filter(t => t.kind === "move").slice(-15).map(t => `Day ${t.day}: ${t.text}`).join("\n");
+  const f = floorOf(state);
+  const threads = Object.entries(state.cards.reduce((a, c) => (a[c.thread] = (a[c.thread] || 0) + 1, a), {})).map(([t, n]) => `${t} (${n})`).join(", ");
+  const inside = state.cards.filter(c => c.inside).length;
   return [
     `SEASON ${state.season}. Starting point (door: ${roll.door}): ${roll.item.title}\n${roll.item.url}\n${roll.item.summary}\nRaw fields: ${JSON.stringify(roll.item.raw).slice(0, 1500)}`,
+    roll.primary ? `THE PRIMARY MATERIAL ITSELF (${roll.primary.what}, first part, from ${roll.primary.url}):\n${roll.primary.text}` : "",
+    `FLOOR: ${f.cards} cards, ${f.threads} threads, ${f.jumps} jumps, ${inside} cards from inside the material.${f.short.length ? " Still needed before you may stop: " + f.short.join(", ") + "." : " Floor met."}`,
+    threads ? `THREADS: ${threads}` : "",
+    (state.jumps || []).length ? `JUMPS SO FAR: ${state.jumps.map(j => `${j.from} -> ${j.to}`).join("; ")}` : "",
     `CONSTRAINT CARD: ${roll.constraint.name}. ${roll.constraint.rule}`,
     `SUSCEPTIBILITY: ${state.susceptibility.toFixed(2)}`,
     extras.reception ? `LAST SEASON'S RECEPTION:\n${extras.reception}` : "",
@@ -100,11 +138,14 @@ export async function session({ client, root, cfg, state, roll, day, extras, log
     { type: cfg.tools.web_fetch.type, name: cfg.tools.web_fetch.name, max_uses: B.fetches_per_day },
     ...WALL_TOOLS
   ];
+  state.floor = cfg.dig || state.floor;
+  state.pull_every = (cfg.dig?.pull_every || [])[state.season - 1] || 3;
   const opener = day === 1
-    ? "Day 1. Read the starting point. Call set_question with your first notice and question (or reject_roll, once). Then begin digging: name each move, search and fetch, pin cards, string them, file leads."
+    ? "Day 1. Start inside the material, not with writing about it: read the primary material above, fetch more of it if you can (the full data file, the full record, the full text), and pin at least ten cards from inside it (inside: true) before you search for anything about it. Then call set_question with your first notice and question (or reject_roll, once), and begin digging: name each move with its options, search and fetch, pin cards with their thread, string them, file leads."
     : `Day ${day}. Continue the dig. Name each move, search and fetch, pin cards, string them, note or break hypotheses. End the session with end_session, or stop_dig if a loop has closed.`;
   const messages = [{ role: "user", content: briefing(state, roll, extras) + "\n\n" + opener }];
-  for (let turn = 0; turn < B.turns_per_session; turn++) {
+  const maxTurns = B.turns_per_session + (day === 5 ? (cfg.dig?.day5_extra_turns || 0) : 0);
+  for (let turn = 0; turn < maxTurns; turn++) {
     const msg = await client.create({ model: cfg.models.default, max_tokens: B.max_tokens, system, tools, messages, betas: cfg.tools.web_fetch.beta ? [cfg.tools.web_fetch.beta] : undefined });
     track(state, msg);
     recordServerBlocks(state, day, msg.content);

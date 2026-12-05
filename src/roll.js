@@ -47,6 +47,34 @@ export const doors = {
   }
 };
 
+// The first part of the primary material itself, so the dig starts inside it rather than with writing about it.
+const strip = h => h.replace(/<(script|style)[\s\S]*?<\/\1>/gi, " ").replace(/<[^>]+>/g, " ").replace(/&nbsp;/g, " ").replace(/&amp;/g, "&").replace(/\s+/g, " ").trim();
+async function readSome(url, ua, chars) {
+  const r = await fetch(url, { headers: { "User-Agent": ua, "Range": `bytes=0-${chars * 2}` }, redirect: "follow", signal: AbortSignal.timeout(25000) });
+  if (!r.ok && r.status !== 206) throw new Error(`${r.status} from ${url}`);
+  const reader = r.body.getReader(), dec = new TextDecoder(); let out = "";
+  while (out.length < chars * 2) { const { done, value } = await reader.read(); if (done) break; out += dec.decode(value, { stream: true }); }
+  reader.cancel().catch(() => {});
+  return { text: out, type: r.headers.get("content-type") || "" };
+}
+export async function primarySample(door, item, ua, chars = 12000) {
+  if (door === "gov_dataset") {
+    const res = (item.raw?.resources || []).find(x => /csv|json|xml|txt|tsv/i.test(x.format || x.url || "")) || (item.raw?.resources || [])[0];
+    if (!res?.url) return null;
+    const { text, type } = await readSome(res.url, ua, chars);
+    return { what: `data file "${res.name || res.url}" (${res.format || type})`, url: res.url, text: (/html/.test(type) ? strip(text) : text).slice(0, chars) };
+  }
+  if (door === "museum_object") {
+    const id = item.raw?.id; if (!id) return null;
+    const j = await getJSON(`https://api.artic.edu/api/v1/artworks/${id}?fields=title,artist_display,date_display,medium_display,dimensions,inscriptions,provenance_text,exhibition_history,publication_history,credit_line,description,subject_titles,material_titles,technique_titles,place_of_origin`, ua);
+    return { what: "full museum record", url: item.url, text: strip(JSON.stringify(j.data, null, 1)).slice(0, chars) };
+  }
+  const title = door === "todays_news" ? item.raw?.linked_articles?.[0] : item.title;
+  if (!title) return null;
+  const { text } = await readSome(`https://en.wikipedia.org/api/rest_v1/page/html/${encodeURIComponent(title.replace(/ /g, "_"))}`, ua, chars * 3);
+  return { what: "full article text", url: `https://en.wikipedia.org/wiki/${encodeURIComponent(title.replace(/ /g, "_"))}`, text: strip(text).slice(0, chars) };
+}
+
 export async function roll({ root, season, cfg, archive, mock, previous }) {
   const seed = newSeed();
   const R = rng(seed);
@@ -74,8 +102,11 @@ export async function roll({ root, season, cfg, archive, mock, previous }) {
     try { item = await doors[door](R, cfg.user_agent); }
     catch (e) { fault = `${door} failed (${e.message}); fell back to wikipedia_random`; item = await doors.wikipedia_random(R, cfg.user_agent); }
   }
+  const finalDoor = fault ? "wikipedia_random" : door;
+  let primary = null;
+  if (!mock) { try { primary = await primarySample(finalDoor, item, cfg.user_agent, cfg.dig?.primary_sample_chars || 12000); } catch (e) { primary = { what: "unavailable", url: item.url, text: `Could not read the primary material automatically (${e.message}). Fetch it yourself first.` }; } }
   const out = {
-    season, seed, door: fault ? "wikipedia_random" : door, item, fault,
+    season, seed, door: finalDoor, item, fault, primary,
     constraint: card,
     presentation: { primary: picks[0], interrupts: picks.slice(1), rerolls, chaos_dial: cfg.chaos_dial[season - 1] ?? 3 },
     rolled_at: new Date().toISOString()
