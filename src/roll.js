@@ -83,18 +83,8 @@ export async function roll({ root, season, cfg, archive, mock, previous }) {
   const usedCards = previous.map(p => p.constraint?.n).filter(Boolean);
   const cardPool = constraints.filter(c => !usedCards.includes(c.n) && !(season === 1 && c.not_season_1));
   const card = R.pick(cardPool.length ? cardPool : constraints);
-  // Presentation: draw three; the primary can't repeat last season's; rerolls logged when a strategy can't be built.
-  const lastPrimary = previous.at(-1)?.presentation?.primary?.n;
-  const rerolls = [];
-  let picks = R.sample(strategies, 3);
-  for (let i = 0; i < 3; i++) {
-    while (picks[i].needs === "captures" || picks[i].build === "hard" || (i === 0 && picks[i].n === lastPrimary)) {
-      const why = picks[i].needs ? "needs page captures, not yet built" : picks[i].build === "hard" ? "hard build" : "repeats last season's primary";
-      const nu = R.pick(strategies.filter(s => !picks.includes(s)));
-      rerolls.push(`${picks[i].name}: ${why} -> ${nu.name}`);
-      picks[i] = nu;
-    }
-  }
+  // Presentation is no longer dealt: on Day 6 the artist picks its spine from the ten strategies, each usable twice a run.
+  void strategies;
   const door = R.pick(DOORS);
   let item, fault = null;
   if (mock) item = { title: "College Scorecard", url: "https://catalog.data.gov/dataset/college-scorecard", summary: "Mock item for offline tests.", raw: { maintainer: "n/a" } };
@@ -108,7 +98,7 @@ export async function roll({ root, season, cfg, archive, mock, previous }) {
   const out = {
     season, seed, door: finalDoor, item, fault, primary,
     constraint: card,
-    presentation: { primary: picks[0], interrupts: picks.slice(1), rerolls, chaos_dial: cfg.chaos_dial[season - 1] ?? 3 },
+    presentation: { chaos_dial: cfg.chaos_dial[season - 1] ?? 3 },
     rolled_at: new Date().toISOString()
   };
   archive.file_once("roll.json", out);

@@ -24,7 +24,7 @@ export ANTHROPIC_API_KEY=...        # never commit it
 npm ci
 node src/run.js --season 1 --all    # one season: roll, five dig sessions, statement, build, committee
 node src/run.js --seasons 1-12      # the whole piece, every season in a row
-npx serve site                      # then open seasons/S01/
+npx serve site                      # space, the gallery: open / ; the work is at /work/S01/
 ```
 
 Or in GitHub: Actions → Season step → Run workflow, and type `1-1` or `1-12` in "Fast run". Each dig day is still its own session that starts from the wall the day before left, so the dig behaves as it would over a week. Set a spend limit on the API key first.
@@ -37,6 +37,13 @@ Or in GitHub: Actions → Season step → Run workflow, and type `1-1` or `1-12`
 - The registrar's pull: when the artist lists its next options, every few moves (more often as the chaos dial rises) it must take the strangest.
 - The floor: no stopping before 150 cards, four threads and three jumps; Day 5 gets extra turns to reach it.
 - Prompt caching on the system prompt, tools and conversation, so long sessions cost less.
+
+## What a season publishes
+
+- **The work**, at `site/work/SXX/`: one piece of net art. The artist picks its spine from ten strategies (`config/strategies.json`), each usable as a spine twice a run, and argues from one of four positions (`prompts/artist.md`).
+- **space**, a fictional gallery, at `site/`: home, exhibitions, and per season under `site/shows/SXX/` the exhibition page with a live window and "Enter the work", the press release, checklist, installation views (screenshots by the registrar), press, variant history, and credits and method. The fiction is disclosed in every footer and in the page metadata. No prices, no counts.
+- **Second Reading**, the critic's fictional magazine, at `site/second-reading/`: one review a season, testing space's press release against the work's marks.
+- **The plain list**, at `site/work/SXX/roll.html`: every claim with its mark and source.
 
 ## Layout
 

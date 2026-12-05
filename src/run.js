@@ -15,7 +15,9 @@ import { roll as doRoll } from "./roll.js";
 import { session } from "./dig.js";
 import { curatorVisit, statement, day7, nextSusceptibility } from "./committee.js";
 import { make } from "./make.js";
-import { measures, writeData, writePlainList, writeIndex } from "./registrar.js";
+import { measures, writeData, writePlainList } from "./registrar.js";
+import { buildSites } from "./sites.js";
+import { captureViews } from "./views.js";
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const args = process.argv.slice(2);
@@ -61,13 +63,15 @@ async function step(client, season, n) {
   const prev = previousSeasons(season);
   let state = A.state() || freshState(season, cfg);
   if (prev.at(-1)?.next_susceptibility != null && !A.state()) state.susceptibility = prev.at(-1).next_susceptibility;
-  const siteDir = path.join(OUT, "site", "seasons", `S${String(season).padStart(2, "0")}`);
+  const siteDir = path.join(OUT, "site", "work", `S${String(season).padStart(2, "0")}`);
+  (state.dates ||= {})[n] = new Date().toISOString();
+  const d = state.dates, dates = { research_from: d[0], research_to: d[4] || d[n], opened: d[6] || null };
   const extras = extrasFor(prev);
   log(`Season ${season}, step ${n}`);
 
   if (n === 0) {
     let roll = A.read("roll.json") || await doRoll({ root: ROOT, season, cfg, archive: A, mock, previous: prev });
-    state.roll = roll; log(`  rolled: ${roll.door} -> ${roll.item.title} | card: ${roll.constraint.name} | presentation: ${roll.presentation.primary.name}`);
+    state.roll = roll; log(`  rolled: ${roll.door} -> ${roll.item.title} | card: ${roll.constraint.name} | chaos dial ${roll.presentation.chaos_dial}`);
     await session({ client, root: ROOT, cfg, state, roll, day: 1, extras, log });
     if (state.rejected_roll && !A.has("roll_rejected.json")) {
       fs.renameSync(A.file("roll.json"), A.file("roll_rejected.json"));
@@ -83,11 +87,14 @@ async function step(client, season, n) {
   } else if (n === 5) {
     const st = await statement({ client, root: ROOT, cfg, state, roll: state.roll });
     A.file_once("statement.json", st);
-    const payload = { season, roll: state.roll, first_notice: state.first_notice, question: state.question, cards: state.cards, strings: state.strings, trail: state.trail, hypotheses: state.hypotheses, statement: st, visit: state.visit };
+    const payload = { season, dates, roll: state.roll, first_notice: state.first_notice, question: state.question, cards: state.cards, strings: state.strings, trail: state.trail, hypotheses: state.hypotheses, jumps: state.jumps || [], statement: st, visit: state.visit };
     writeData(siteDir, payload);
-    const work = await make({ client, root: ROOT, cfg, state, roll: state.roll, statementDoc: st, outDir: siteDir, log });
-    A.file_once("work.json", work);
+    const work = await make({ client, root: ROOT, cfg, state, roll: state.roll, statementDoc: st, outDir: siteDir, previous: prev, log });
+    A.file_once("work.json", { ...work, variants: [{ v: 1, at: new Date().toISOString(), note: "First version." }] });
     writePlainList(siteDir, payload);
+    A.saveState(state);
+    if (!mock) await captureViews(siteDir, work.live_window || "index.html", log);
+    buildSites(OUT, path.join(OUT, "site"), cfg);
     log(`  built: ${work.title} (${work.files.length} files)`);
   } else if (n === 6) {
     const st = A.read("statement.json"), work = A.read("work.json");
@@ -97,10 +104,11 @@ async function step(client, season, n) {
     m.next_susceptibility = nextSusceptibility(state.susceptibility, committee.institution, committee.critic);
     A.file_once("measures.json", m);
     A.file_once("wall.json", { cards: state.cards, strings: state.strings, hypotheses: state.hypotheses, leads: state.leads, trail: state.trail });
-    const payload = { season, roll: state.roll, first_notice: state.first_notice, question: state.question, cards: state.cards, strings: state.strings, trail: state.trail, hypotheses: state.hypotheses, statement: st, visit: state.visit, committee: { visit: state.visit, ...committee }, work };
+    const payload = { season, dates, roll: state.roll, first_notice: state.first_notice, question: state.question, cards: state.cards, strings: state.strings, trail: state.trail, hypotheses: state.hypotheses, jumps: state.jumps || [], statement: st, visit: state.visit, committee: { visit: state.visit, ...committee }, work };
     writeData(siteDir, payload);
     writePlainList(siteDir, payload);
-    writeIndex(OUT, path.join(OUT, "site"));
+    A.saveState(state);
+    buildSites(OUT, path.join(OUT, "site"), cfg);
     log(`  committee: ${committee.institution.decision}; susceptibility ${state.susceptibility} -> ${m.next_susceptibility}`);
   }
   A.saveState(state);

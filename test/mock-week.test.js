@@ -13,8 +13,10 @@ for (const s of [1, 2]) execFileSync("node", ["src/run.js", "--season", String(s
 
 for (const s of ["S01", "S02"]) {
   for (const f of ["roll.json", "statement.json", "work.json", "committee.json", "measures.json", "wall.json"]) assert.ok(fs.existsSync(path.join(out, "archive", s, f)), `${s}/${f} filed`);
-  for (const f of ["index.html", "roll.html", "data.js"]) assert.ok(fs.existsSync(path.join(out, "site/seasons", s, f)), `${s} site has ${f}`);
-  assert.ok(!fs.existsSync(path.join(out, "site/seasons", s, "bad.html")), "a page without the kit is refused");
+  for (const f of ["index.html", "roll.html", "data.js"]) assert.ok(fs.existsSync(path.join(out, "site/work", s, f)), `${s} work has ${f}`);
+  assert.ok(!fs.existsSync(path.join(out, "site/work", s, "bad.html")), "a page without the kit is refused");
+  for (const f of ["index.html", "press-release.html", "checklist.html", "views.html", "press.html", "variants.html", "credits.html"]) assert.ok(fs.existsSync(path.join(out, "site/shows", s, f)), `space has ${s}/${f}`);
+  assert.ok(fs.existsSync(path.join(out, "site/second-reading", s.toLowerCase() + ".html")), `Second Reading reviews ${s}`);
 }
 const m1 = JSON.parse(fs.readFileSync(path.join(out, "archive/S01/measures.json")));
 const m2 = JSON.parse(fs.readFileSync(path.join(out, "archive/S02/measures.json")));
@@ -22,6 +24,13 @@ assert.equal(m2.susceptibility, m1.next_susceptibility, "susceptibility carries 
 const r1 = JSON.parse(fs.readFileSync(path.join(out, "archive/S01/roll.json"))), r2 = JSON.parse(fs.readFileSync(path.join(out, "archive/S02/roll.json")));
 assert.notEqual(r1.constraint.n, r2.constraint.n, "constraint cards don't repeat");
 assert.notEqual(r1.constraint.name, "Bridge", "no Bridge card in Season 1");
+
+for (const f of ["index.html", "exhibitions.html", "artist.html", "about.html", "second-reading/index.html"]) assert.ok(fs.existsSync(path.join(out, "site", f)), `site has ${f}`);
+const home = fs.readFileSync(path.join(out, "site/index.html"), "utf8");
+assert.match(home, /fictional gallery/, "the fiction is disclosed on space");
+assert.ok(!/\$\s?\d/.test(home), "no prices");
+const rel = fs.readFileSync(path.join(out, "site/shows/S01/press-release.html"), "utf8");
+assert.match(rel, /Press enquiries: n\/a/);
 
 // Guards on the wall
 const st = freshState(1, { susceptibility_start: 0.3 });

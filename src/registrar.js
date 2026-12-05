@@ -38,29 +38,23 @@ export function writePlainList(outDir, payload) {
   const { season, roll, cards, strings, statement, committee, hypotheses } = payload;
   const items = cards.map(c => `<li><b>${esc(c.id)} ${esc(c.title)}</b> <span class="mk">${esc(c.mark)}</span><br>${esc(c.fact)}${c.source ? `<br><a href="${esc(c.source)}">${esc(c.source)}</a>` : ""}</li>`).join("");
   const str = strings.map(s => `<li>${esc(s.from)} ${esc(s.verb)} ${esc(s.to)} <span class="mk">${esc(s.type)}</span> — ${esc(s.reason)}</li>`).join("");
-  const st = statement ? statement.paragraphs.map(p => `<p><span class="mk">${esc(p.mark)}</span> ${esc(p.text)}${(p.sources || []).map(u => ` <a href="${esc(u)}">[source]</a>`).join("")}</p>`).join("") : "";
+  const st = statement ? statement.paragraphs.map(p => `<p><span class="mk">${esc(p.part)} · ${esc(p.mark)}</span> ${esc(p.text)}${(p.sources || []).map(u => ` <a href="${esc(u)}">[source]</a>`).join("")}</p>`).join("") : "";
   const hy = (hypotheses || []).map(h => `<li>${h.status === "broken" ? "<s>" : ""}${esc(h.id)} ${esc(h.text)}${h.status === "broken" ? "</s> — broken: " + esc(h.by) : ""}${h.breaker ? " — breaker: " + esc(h.breaker) : ""}</li>`).join("");
   const c = committee || {};
   const html = `<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Season ${season} · the plain list</title>
 <style>:root{color-scheme:light dark}body{margin:0 auto;max-width:72ch;padding:32px 18px;font:17px/1.55 Georgia,serif}h2{border-top:1px solid;padding-top:10px;margin-top:34px}li{margin:0 0 10px}a{overflow-wrap:anywhere}.mk{font:12px ui-monospace,Menlo,monospace;text-transform:uppercase}</style></head><body>
 <h1>Season ${season}: the plain list</h1>
-<p>Every claim of the season with its mark and source. The work is meant to be strange; this page is meant to be checked. <a href="index.html">Back to the work</a>.</p>
-<h2>The roll</h2><ul><li>Door: ${esc(roll.door)}${roll.fault ? " (" + esc(roll.fault) + ")" : ""}</li><li>Starting point: <a href="${esc(roll.item.url)}">${esc(roll.item.title)}</a></li><li>Constraint: ${esc(roll.constraint.name)}: ${esc(roll.constraint.rule)}</li><li>Presentation: ${esc(roll.presentation.primary.name)}; ${roll.presentation.interrupts.map(x => esc(x.name)).join("; ")}; chaos dial ${roll.presentation.chaos_dial}</li><li>Seed: ${roll.seed}</li></ul>
+<p>Every claim of the season with its mark and source. The work is meant to be strange; this page is meant to be checked. <a href="index.html">Back to the work</a> · <a href="../../shows/S${String(season).padStart(2, "0")}/index.html">the exhibition at space</a>.</p>
+<h2>The roll</h2><ul><li>Door: ${esc(roll.door)}${roll.fault ? " (" + esc(roll.fault) + ")" : ""}</li><li>Starting point: <a href="${esc(roll.item.url)}">${esc(roll.item.title)}</a></li><li>Constraint: ${esc(roll.constraint.name)}: ${esc(roll.constraint.rule)}</li><li>Chaos dial: ${roll.presentation.chaos_dial}</li><li>Research: ${esc(payload.dates?.research_from || "")} to ${esc(payload.dates?.research_to || "")}</li><li>Seed: ${roll.seed}</li></ul>
 <h2>The artist's statement</h2>${st}
 <h2>Hypotheses</h2><ul>${hy}</ul>
 <h2>Cards</h2><ol>${items}</ol>
 <h2>Strings</h2><ol>${str}</ol>
 <h2>The committee</h2>
 ${c.visit ? `<h3>Studio visit</h3>${c.visit.exchanges.map(e => `<p><b>${esc(e.speaker)}:</b> ${esc(e.text)}</p>`).join("")}` : ""}
-${c.gallerist ? `<h3>Gallerist</h3><p><span class="mk">context: ${esc(c.gallerist.context?.kind)}</span> ${esc(c.gallerist.context?.text)}</p><p>${esc(c.gallerist.story?.text)}</p>` : ""}
-${c.critic ? `<h3>Critic: ${esc(c.critic.title)}</h3>${(c.critic.review || []).map(p => `<p>${esc(p)}</p>`).join("")}${(c.critic.essay || []).map(p => `<p>${esc(p)}</p>`).join("")}` : ""}
+${c.gallerist ? `<h3>Gallerist (space)</h3>${(c.gallerist.exhibition_text || []).map(p => `<p>${esc(p)}</p>`).join("")}<p>${esc(c.gallerist.story?.text)}</p>` : ""}
+${c.critic ? `<h3>Critic (Second Reading): ${esc(c.critic.headline || c.critic.title)}</h3>${(c.critic.review || []).map(p => `<p>${esc(p)}</p>`).join("")}${(c.critic.essay || []).map(p => `<p>${esc(p)}</p>`).join("")}` : ""}
 ${c.institution ? `<h3>Institution</h3><p><b>${esc(c.institution.decision)}</b>. ${esc(c.institution.reasons)}</p>` : ""}
 <script src="../../kit/kit.js"></script><script>KIT.legend()</script></body></html>`;
   fs.writeFileSync(path.join(outDir, "roll.html"), html);
-}
-
-export function writeIndex(root, siteDir) {
-  const seasons = Archive.seasons(root).map(n => ({ n, roll: Archive.load(root, n, "roll.json"), work: Archive.load(root, n, "work.json") }));
-  const rows = seasons.map(s => `<li><a href="seasons/S${String(s.n).padStart(2, "0")}/index.html">Season ${s.n}${s.work ? ": " + esc(s.work.title) : " (in progress)"}</a> <span>${esc(s.roll?.item?.title || "")}</span></li>`).join("");
-  fs.writeFileSync(path.join(siteDir, "index.html"), `<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>The Committee</title><style>body{margin:0 auto;max-width:60ch;padding:40px 18px;font:17px/1.6 system-ui,sans-serif}span{color:#777}li{margin:6px 0}</style></head><body><h1>The Committee</h1><ul>${rows || "<li>No seasons yet.</li>"}</ul><p><a href="seasons/S00-dry-run/index.html">Season 1 dry run (made by hand)</a></p><script src="kit/kit.js"></script><script>KIT.legend()</script></body></html>`);
 }

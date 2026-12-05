@@ -5,7 +5,14 @@ import { prompt, track, textOf } from "./lib/claude.js";
 
 const TOOLS = [
   { name: "write_page", description: "Write one file of the work, relative to the season folder (e.g. index.html, desktop.html, style.css). Overwrites your own earlier draft of that file.", input_schema: { type: "object", properties: { path: { type: "string" }, content: { type: "string" } }, required: ["path", "content"] } },
-  { name: "done_building", description: "Finish. Describe the form you chose and why, in one paragraph, and give the work a title.", input_schema: { type: "object", properties: { title: { type: "string" }, description: { type: "string" } }, required: ["title", "description"] } }
+  { name: "done_building", description: "Finish: the title, the form and why, the spine and second strategy, the live window, the access note and alt text.", input_schema: { type: "object", properties: {
+    title: { type: "string" }, description: { type: "string", description: "One paragraph: the form you chose and why." },
+    spine: { type: "integer", minimum: 1, maximum: 10 }, spine_finding: { type: "string", description: "The finding the spine has the shape of." },
+    second: { type: "integer", minimum: 1, maximum: 10 }, second_finding: { type: "string" },
+    live_window: { type: "string", description: "Page and optional #anchor for the gallery's live window, e.g. index.html#plate-2." },
+    access_note: { type: "string", description: "Motion, sound, flashing, and how long it takes, in one line." },
+    alt: { type: "string", description: "Alt text for the work as a whole." }
+  }, required: ["title", "description", "spine", "spine_finding", "live_window", "access_note", "alt"] } }
 ];
 
 // The ceiling, checked by code: whatever the artist writes, these hold or the page is refused.
@@ -26,17 +33,20 @@ export function checkPage(rel, content) {
   return problems;
 }
 
-export async function make({ client, root, cfg, state, roll, statementDoc, outDir, log = () => {} }) {
+export async function make({ client, root, cfg, state, roll, statementDoc, outDir, previous = [], log = () => {} }) {
   fs.mkdirSync(outDir, { recursive: true });
   const system = prompt(root, "shared", "maker");
-  const p = roll.presentation;
+  const strategies = JSON.parse(fs.readFileSync(path.join(root, "config/strategies.json"), "utf8"));
+  const used = previous.reduce((o, p) => (p.work?.spine && (o[p.work.spine] = (o[p.work.spine] || 0) + 1), o), {});
+  const left = strategies.map(s => ({ ...s, left: 2 - (used[s.n] || 0) }));
   const brief = [
-    `SEASON ${state.season}. Chaos dial ${p.chaos_dial} (rules 3, 6 and 8 multiply with it).`,
-    `PRESENTATION DRAW: primary "${p.primary.name}" (${p.primary.how}); interruptions "${p.interrupts[0].name}" (${p.interrupts[0].how}) and "${p.interrupts[1].name}" (${p.interrupts[1].how}).${p.rerolls.length ? " Rerolls: " + p.rerolls.join("; ") : ""}`,
+    `SEASON ${state.season} of ${cfg.seasons}. Chaos dial ${roll.presentation.chaos_dial} of 10: how far the form may depart from a calm reading page, inside the work only.`,
+    `STRATEGIES (spine uses left this run):\n${left.map(s => `${s.n}. ${s.name} [${s.left} left]: ${s.what} Honesty: ${s.honesty}`).join("\n")}`,
+    `POSITION ARGUED: ${statementDoc.position ?? "?"}; AGAINST: ${statementDoc.against_position ?? "?"}. CLAIM: ${statementDoc.claim || ""}`,
     `STARTING POINT: ${roll.item.title} (${roll.item.url}); raw fields: ${JSON.stringify(roll.item.raw).slice(0, 800)}`,
     `FIRST NOTICE: ${state.first_notice}\nQUESTION: ${state.question}\nCONSTRAINT: ${roll.constraint.name}`,
     `STATEMENT: ${statementDoc.title}\n${statementDoc.paragraphs.map(x => `[${x.mark}] ${x.text}`).join("\n")}`,
-    `DATA AVAILABLE AS window.SEASON in data.js (load it with <script src="data.js"></script>): {season, roll, first_notice, question, cards:[{id,title,fact,source,mark,day}], strings:[{from,to,verb,type,reason}], trail:[{day,kind,text,url}], hypotheses, statement}. ${state.cards.length} cards, ${state.strings.length} strings, ${state.trail.length} trail entries. Read the data at runtime rather than copying it into pages.`,
+    `DATA AVAILABLE AS window.SEASON in data.js (load it with <script src="data.js"></script>): {season, roll (with roll.primary, the first part of the primary material), dates:{research_from, research_to, opened}, first_notice, question, cards:[{id,title,fact,source,mark,thread,inside,day}], strings:[{from,to,verb,type,reason}], trail:[{day,kind,text,url}], hypotheses, jumps, statement}. ${state.cards.length} cards, ${state.strings.length} strings, ${state.trail.length} trail entries. Read the data at runtime rather than copying it into pages.`,
     `Card sample:\n${state.cards.slice(0, 40).map(c => `${c.id} [${c.mark}] ${c.title}: ${c.fact}`).join("\n")}`
   ].join("\n\n");
   const messages = [{ role: "user", content: brief + "\n\nBuild the work now with write_page, then call done_building." }];
@@ -59,10 +69,11 @@ export async function make({ client, root, cfg, state, roll, statementDoc, outDi
         written.add(u.input.path);
         results.push({ type: "tool_result", tool_use_id: u.id, content: `Wrote ${u.input.path}.` });
       } else if (u.name === "done_building") {
-        const htmls = [...written].filter(x => x.endsWith(".html"));
         const missing = [];
-        if (!written.has("index.html")) missing.push("index.html (the seed's record, the door into the work)");
-        if (htmls.length < 5) missing.push(`at least 5 pages (you have ${htmls.length})`);
+        if (!written.has("index.html")) missing.push("index.html, the work's door");
+        const sp = left.find(s => s.n === u.input.spine);
+        if (!sp) missing.push("a spine from the ten strategies");
+        else if (sp.left <= 0) missing.push(`a different spine: "${sp.name}" has been the spine twice already`);
         if (missing.length) results.push({ type: "tool_result", tool_use_id: u.id, is_error: true, content: "Not done: missing " + missing.join("; ") });
         else { done = u.input; results.push({ type: "tool_result", tool_use_id: u.id, content: "Done." }); }
       }

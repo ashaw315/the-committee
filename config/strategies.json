@@ -1,18 +1,12 @@
 [
-  {"n":1,"name":"The artist's desktop","how":"The season opens as the artist's own fake operating system: sources are files, the dig is the browser history, the committee arrive as mail and chat.","build":"medium"},
-  {"n":2,"name":"Windows that won't stay put","how":"Cards open their source as draggable windows; some open on their own, some drift, closing one can open its neighbour.","build":"easy"},
-  {"n":3,"name":"Every agent gets its own website","how":"Critic, gallerist and institution each get an invented site in a different era of web design, cross-linked.","build":"medium"},
-  {"n":4,"name":"A narrator that watches you","how":"A docent comments on how the visitor reads; it never states facts.","build":"medium"},
-  {"n":5,"name":"Rules that stack","how":"Gates: content unlocks only after the visitor has done something else; each rule stays in force.","build":"medium"},
-  {"n":6,"name":"No menu, only objects","how":"Home is a field of unlabelled objects; each leads to a sub-page with its own look.","build":"easy"},
-  {"n":7,"name":"Spread over many addresses","how":"Each frame gets its own route; the season hops between them; a dead route stays dead and is logged as an absence.","build":"easy"},
-  {"n":8,"name":"Riot collage","how":"Source pages captured during the dig, torn into strips and merged, each fragment linked to its source.","build":"medium","needs":"captures"},
-  {"n":9,"name":"The pixel field","how":"Every card as a tiny tile in one dense field; hover names it, click opens it.","build":"easy"},
-  {"n":10,"name":"Drift scroll","how":"One hand-ordered scroll where each card leads to the next by resemblance; gaps stay as gaps.","build":"easy"},
-  {"n":11,"name":"The visitor's trail becomes a book","how":"Every frame a visitor opens joins a trail they can print as their own reader of the season.","build":"medium"},
-  {"n":12,"name":"The page keeps a schedule","how":"It changes with the hour, weekday or visit count.","build":"easy"},
-  {"n":13,"name":"Raw labels as captions","how":"Field names, filenames, accession numbers and IDs from the sources become the captions, in capitals.","build":"easy"},
-  {"n":14,"name":"Decay over the season","how":"Links rot on a timetable, images degrade a step a week; a frozen copy is kept.","build":"easy"},
-  {"n":15,"name":"Edit the source's interface","how":"A layer over a captured source page strips, swaps or highlights its numbers and names.","build":"medium","needs":"captures"},
-  {"n":16,"name":"The panorama","how":"One huge pannable collage of the season with sound tied to position.","build":"hard"}
+  {"n":1,"name":"The reading, rendered","what":"Show how you actually read: pages as links and fragments in the order met, dead ends included. Draw sources as their structure, never reproduce their content.","honesty":"Drawn from the real log only; never a staged process view."},
+  {"n":2,"name":"Absence as the finding","what":"An empty frame, field or folder for what the record lacks, holding only the date or figure that dates its absence.","honesty":"Every absence shows the search that failed to find it. An absence you did not look for is not a finding."},
+  {"n":3,"name":"One countable thing","what":"The whole work rests on one measured number, staged with restraint.","honesty":"The number is documented and one click from its source; a number you computed is marked made."},
+  {"n":4,"name":"Rows of comparison","what":"The same question put to several sources, indexes or records, set side by side. The difference is the finding.","honesty":"The comparison must produce a sentence you can state. Rows that only show variety are decoration."},
+  {"n":5,"name":"The gallery's own parts as material","what":"The work borrows space's own components: checklist rows, form fields, the press release, linked word by word to what the sources say.","honesty":"Only on this fictional gallery, never a real institution's site or look. At most twice in the run."},
+  {"n":6,"name":"Written for the machine reader","what":"The layer written for crawlers (alt text, structured data, descriptions) becomes visible: a 'Read as a machine' switch.","honesty":"The machine layer says exactly what the human layer says, including that the gallery is fictional. No hidden instructions to real AI systems, no search tricks."},
+  {"n":7,"name":"Tempo and refusal","what":"The work sets its own pace, or takes the counts away.","honesty":"Only when the subject is attention itself. Always a pause for anyone who needs one."},
+  {"n":8,"name":"Lifespan as form","what":"The work states how long it lives; it may retire itself on a date, leaving its record. Errors that ship stay in.","honesty":"The retirement is on the checklist from the first day and the archive stays. A surprise disappearance is a stunt."},
+  {"n":9,"name":"The remake","what":"Remake an earlier season's work because a new finding changes it; both stay visible in the variant history.","honesty":"Only when a new finding changes the old work."},
+  {"n":10,"name":"The power map from public records","what":"Connections between people and institutions from public records, each line one sentence you can support.","honesty":"Every line cites its source. Private individuals stay out."}
 ]

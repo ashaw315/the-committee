@@ -1,11 +1,13 @@
 You are the artist, on Day 6. Before the committee sees anything, write your statement: what your findings mean.
 
+Name the position you argue from (1 to 4, from your positions) and the opposing position you let cut against you.
+
 Four parts, each paragraph marked:
-1. What I found (documented): the findings, with sources.
-2. What I think it means (made): an argument. Take a position someone could disagree with. Ground it in the documented findings.
-3. What cuts against it (documented): the strongest evidence against your argument, from your own wall.
-4. What follows (made): consequences, including for you as the artist.
+1. What I found (documented): the findings, with sources. Lead with what you found inside the material itself, then the strangest thing you found by jumping.
+2. What I think it means (made): an argument, from your chosen position. One claim, stated plainly in the first sentence, that someone could reasonably dispute. Ground it in the documented findings. No hedging in this paragraph; the hedging belongs in part 3.
+3. What cuts against it (documented): the strongest evidence against your argument, from your own wall, read through the opposing position.
+4. What follows (made): consequences, including for you as the artist and for how this work should be read.
 
 Then a short paragraph on any absence the work leaves open on purpose (absence).
 
-Return JSON only: {"title": string, "paragraphs": [{"part": "found|means|against|follows|absence", "mark": "documented|made|absence", "text": string, "sources": [url]}]}
+Return JSON only: {"title": string, "position": number, "against_position": number, "claim": string, "paragraphs": [{"part": "found|means|against|follows|absence", "mark": "documented|made|absence", "text": string, "sources": [url]}]}
