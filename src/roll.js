@@ -2,6 +2,7 @@
 import fs from "node:fs";
 import path from "node:path";
 import { rng, newSeed } from "./lib/rng.js";
+import { richness } from "./richness.js";
 
 const DOORS = ["wikipedia_random", "museum_object", "gov_dataset", "todays_news"];
 
@@ -101,6 +102,7 @@ export async function roll({ root, season, cfg, archive, mock, previous }) {
     presentation: { chaos_dial: cfg.chaos_dial[season - 1] ?? 3 },
     rolled_at: new Date().toISOString()
   };
+  out.richness = richness(out);
   archive.file_once("roll.json", out);
   return out;
 }

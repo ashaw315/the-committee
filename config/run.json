@@ -60,6 +60,12 @@
       2
     ],
     "day5_extra_turns": 40,
-    "primary_sample_chars": 12000
+    "primary_sample_chars": 12000,
+    "web": {
+      "min_reach": 4,
+      "min_connected_share": 0.7,
+      "max_isolated": 8,
+      "min_cross_strings": 8
+    }
   }
 }

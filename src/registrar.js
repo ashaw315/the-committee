@@ -2,6 +2,7 @@
 import fs from "node:fs";
 import path from "node:path";
 import { Archive } from "./lib/archive.js";
+import { webShape } from "./web.js";
 
 const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
 
@@ -12,6 +13,8 @@ export function measures(state) {
   const opened = new Set(state.opened);
   return {
     first_notice: state.first_notice,
+    richness: state.roll?.richness || null,
+    web: (({ isolated, far, ...w }) => ({ ...w, isolated: isolated.length, far }))(webShape(state)),
     cards: state.cards.length,
     strings: state.strings.length,
     by_mark: ["documented", "coincidence", "made", "absence"].reduce((o, m) => (o[m] = state.cards.filter(c => c.mark === m).length, o), {}),

@@ -54,7 +54,7 @@ console.log("mock week: all checks passed");
 // The size floor, jumps and the pull
 {
   const s2 = freshState(1, { susceptibility_start: 0.3 });
-  s2.floor = { min_cards: 3, min_threads: 2, min_jumps: 1 }; s2.pull_every = 2;
+  s2.floor = { min_cards: 3, min_threads: 2, min_jumps: 1, web: { min_reach: 0, min_connected_share: 0, min_cross_strings: 0 } }; s2.pull_every = 2;
   assert.match(applyWallTool(s2, 2, "stop_dig", { why: "done" }), /too small/, "no stopping below the floor");
   assert.match(applyWallTool(s2, 5, "end_session", { note: "n" }), /Not yet/, "Day 5 can't end below the floor");
   assert.match(applyWallTool(s2, 2, "log_move", { move: "jump", reason: "r", from_field: "policy", to_field: "policy" }), /different/, "a jump changes field");
@@ -64,3 +64,21 @@ console.log("mock week: all checks passed");
   assert.equal(applyWallTool(s2, 3, "stop_dig", { why: "loop closed" }), "__END__", "stops once the floor is met");
 }
 console.log("floor, jumps and pull: all checks passed");
+
+// The web's shape and the starting point's richness
+{
+  const { webShape, webAdvice } = await import("../src/web.js");
+  const { richness } = await import("../src/richness.js");
+  const s3 = freshState(1, { susceptibility_start: 0.3 });
+  s3.cards = [["K001", "a", true], ["K002", "a"], ["K003", "b"], ["K004", "b"], ["K005", "c"]].map(([id, thread, inside]) => ({ id, thread, inside: !!inside, title: id, fact: "", mark: "documented" }));
+  s3.strings = [["K001", "K002"], ["K002", "K003"], ["K003", "K004"]].map(([from, to]) => ({ from, to, verb: "v", type: "documented" }));
+  const w = webShape(s3);
+  assert.equal(w.reach, 3, "reach counts hops from the starting point");
+  assert.equal(w.connected, 4, "an unstrung card is not connected");
+  assert.equal(w.cross_strings, 1, "one string crosses threads");
+  assert.deepEqual(w.isolated, ["K005"]);
+  assert.ok(Array.isArray(webAdvice(w)));
+  const r = richness({ item: { summary: "Francis Cotes painted Lewis Cage at Milgate House in 1768; shown at the Royal Academy in 1769.", raw: { id: 1 } }, primary: null });
+  assert.ok(r.score > 0 && ["thin", "moderate", "rich"].includes(r.kind), "richness scores a roll");
+}
+console.log("web shape and richness: all checks passed");

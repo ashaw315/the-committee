@@ -1,5 +1,6 @@
 // Days 1 to 5: the artist's research sessions. Server tools search and fetch; client tools pin the wall.
 import { prompt, track, textOf } from "./lib/claude.js";
+import { webShape, webAdvice } from "./web.js";
 
 const MARKS = ["documented", "coincidence", "made", "absence"];
 
@@ -23,7 +24,11 @@ export const floorOf = state => {
   const threads = new Set(state.cards.map(c => c.thread).filter(Boolean)).size;
   const jumps = (state.jumps || []).length;
   const short = [];
+  const w = webShape(state), wt = f.web || {};
   if (state.cards.length < f.min_cards) short.push(`${f.min_cards - state.cards.length} more cards`);
+  if (w.reach < (wt.min_reach ?? 4)) short.push(`a card at least ${wt.min_reach ?? 4} hops from the starting point (now ${w.reach})`);
+  if (w.connected_share < (wt.min_connected_share ?? 0.7)) short.push(`${Math.round((wt.min_connected_share ?? 0.7) * 100)}% of cards connected to the starting point (now ${Math.round(w.connected_share * 100)}%)`);
+  if (w.cross_strings < (wt.min_cross_strings ?? 8)) short.push(`${(wt.min_cross_strings ?? 8) - w.cross_strings} more strings between threads`);
   if (threads < f.min_threads) short.push(`${f.min_threads - threads} more threads`);
   if (jumps < f.min_jumps) short.push(`${f.min_jumps - jumps} more jumps into another field`);
   return { cards: state.cards.length, threads, jumps, short };
@@ -116,6 +121,8 @@ export function briefing(state, roll, extras) {
     `SEASON ${state.season}. Starting point (door: ${roll.door}): ${roll.item.title}\n${roll.item.url}\n${roll.item.summary}\nRaw fields: ${JSON.stringify(roll.item.raw).slice(0, 1500)}`,
     roll.primary ? `THE PRIMARY MATERIAL ITSELF (${roll.primary.what}, first part, from ${roll.primary.url}):\n${roll.primary.text}` : "",
     `FLOOR: ${f.cards} cards, ${f.threads} threads, ${f.jumps} jumps, ${inside} cards from inside the material.${f.short.length ? " Still needed before you may stop: " + f.short.join(", ") + "." : " Floor met."}`,
+    roll.richness ? `HOW RICH THE STARTING POINT LOOKED ON DAY 0: ${roll.richness.kind} (${roll.richness.score} of 10; ${roll.richness.counts.names} names, ${roll.richness.counts.years} years, ${roll.richness.counts.words} words${roll.richness.stub ? "; a stub" : ""}). Suggested first move: ${roll.richness.first_move}. A thin start can still be rich in absences; if you keep a thin roll, say why.` : "",
+    (() => { const w = webShape(state), adv = webAdvice(w, state.floor?.web); return state.cards.length ? `THE SHAPE OF YOUR WEB: ${w.connected} of ${w.cards} cards connected to the starting point; furthest ${w.reach} hops (${w.far.join("; ")}); ${w.cross_strings} strings between threads, ${w.threads_touching} of ${w.threads} threads touching another; ${w.isolated.length} cards with no string; ${w.loose_leads} open leads.${adv.length ? "\nTHE REGISTRAR'S NOTE ON THE SHAPE:\n- " + adv.join("\n- ") : ""}` : ""; })(),
     threads ? `THREADS: ${threads}` : "",
     (state.jumps || []).length ? `JUMPS SO FAR: ${state.jumps.map(j => `${j.from} -> ${j.to}`).join("; ")}` : "",
     `CONSTRAINT CARD: ${roll.constraint.name}. ${roll.constraint.rule}`,
