@@ -80,7 +80,8 @@ export function applyWallTool(state, day, name, input) {
     case "pin_breaker": { const h = state.hypotheses.find(x => x.id === input.id); if (!h) return "No such hypothesis."; h.breaker = input.breaker; T.push({ day, kind: "breaker", text: `${h.id}: ${input.breaker}` }); return "Pinned."; }
     case "log_unused": T.push({ day, kind: "unused", text: input.why, url: input.url }); return "Logged.";
     case "end_session": {
-      const f = floorOf(state);
+      const f = floorOf(state), today = state.cards.filter(c => c.day === day).length, share = Math.ceil((state.floor?.min_cards || 150) / 5);
+      if (day < 5 && today < share && !state.out_of_turns) return `Not yet: you have pinned ${today} cards today; a day's share of the floor is ${share}. Follow an open lead, open more of the material, or jump.`;
       if (day === 5 && f.short.length) return `Not yet: today is the last day and the wall needs ${f.short.join(", ")} (now ${f.cards} cards, ${f.threads} threads, ${f.jumps} jumps). Keep digging.`;
       T.push({ day, kind: "end", text: input.note }); return "__END__";
     }
@@ -145,14 +146,21 @@ export async function session({ client, root, cfg, state, roll, day, extras, log
     : `Day ${day}. Continue the dig. Name each move, search and fetch, pin cards, string them, note or break hypotheses. End the session with end_session, or stop_dig if a loop has closed.`;
   const messages = [{ role: "user", content: briefing(state, roll, extras) + "\n\n" + opener }];
   const maxTurns = B.turns_per_session + (day === 5 ? (cfg.dig?.day5_extra_turns || 0) : 0);
+  let nudges = 0; state.out_of_turns = false;
   for (let turn = 0; turn < maxTurns; turn++) {
+    if (turn >= maxTurns - 3) state.out_of_turns = true;
     const msg = await client.create({ model: cfg.models.default, max_tokens: B.max_tokens, system, tools, messages, betas: cfg.tools.web_fetch.beta ? [cfg.tools.web_fetch.beta] : undefined });
     track(state, msg);
     recordServerBlocks(state, day, msg.content);
     messages.push({ role: "assistant", content: msg.content });
     if (msg.stop_reason === "pause_turn") continue;
     const uses = msg.content.filter(b => b.type === "tool_use");
-    if (!uses.length) { const t = textOf(msg); if (t) state.trail.push({ day, kind: "note", text: t.slice(0, 600) }); break; }
+    if (!uses.length) {
+      const t = textOf(msg); if (t) state.trail.push({ day, kind: "note", text: t.slice(0, 600) });
+      if ((nudges = (nudges || 0) + 1) > 2) break;
+      messages.push({ role: "user", content: "Keep working with the tools: name your next move with its options, then search, fetch and pin. End the day only with end_session." });
+      continue;
+    }
     let ended = false;
     const results = uses.map(u => { const r = applyWallTool(state, day, u.name, u.input || {}); if (r === "__END__") ended = true; return { type: "tool_result", tool_use_id: u.id, content: r === "__END__" ? "Session ended." : r }; });
     messages.push({ role: "user", content: results });

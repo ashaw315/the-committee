@@ -125,7 +125,8 @@ async function main() {
     // --seasons 1-12 runs several whole seasons back to back: the full piece, compressed into hours.
     const range = opt("seasons");
     const seasons = range ? (([a, b]) => Array.from({ length: (b ?? a) - a + 1 }, (_, i) => a + i))(range.split("-").map(Number)) : [Number(opt("season") || 1)];
-    const steps = flag("all") || range ? [0, 1, 2, 3, 4, 5, 6] : [Number(opt("step") || 0)];
+    const st = String(opt("step") || 0), [s0, s1] = st.split("-").map(Number);
+    const steps = flag("all") || range ? [0, 1, 2, 3, 4, 5, 6] : Array.from({ length: (s1 ?? s0) - s0 + 1 }, (_, i) => s0 + i);
     for (const season of seasons) for (const s of steps) await step(client, season, s);
   }
 }

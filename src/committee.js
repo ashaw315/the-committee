@@ -12,9 +12,16 @@ const wallText = (state, n = 80) => state.cards.slice(0, n).map(c => `${c.id} [$
 const trailText = state => state.trail.filter(t => ["move", "hyp", "hyp_broken", "breaker", "notice", "question"].includes(t.kind)).map(t => `Day ${t.day} ${t.kind}: ${t.text}`).join("\n");
 
 async function ask(client, cfg, state, system, user, model) {
-  const msg = await client.create({ model: model || cfg.models.default, max_tokens: cfg.budget.max_tokens, system, messages: [{ role: "user", content: user }] });
-  track(state, msg);
-  return jsonOf(msg);
+  const messages = [{ role: "user", content: user }];
+  for (let attempt = 0; attempt < 2; attempt++) {
+    const msg = await client.create({ model: model || cfg.models.default, max_tokens: cfg.budget.max_tokens_writing || 16000, system, messages });
+    track(state, msg);
+    try { return jsonOf(msg); }
+    catch (e) {
+      if (attempt) throw e;
+      messages.push({ role: "assistant", content: msg.content }, { role: "user", content: `That reply ${msg.stop_reason === "max_tokens" ? "ran out of room" : "was not valid JSON"}. Send the JSON again, complete, with no code fence and nothing before or after it. Keep it shorter if you need to.` });
+    }
+  }
 }
 
 export async function curatorVisit({ client, root, cfg, state, roll }) {

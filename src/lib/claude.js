@@ -31,7 +31,7 @@ export function textOf(msg) {
 
 // Pull the first JSON object out of a model reply.
 export function jsonOf(msg) {
-  const t = textOf(msg);
+  const t = textOf(msg).replace(/^```(?:json)?\s*/i, "").replace(/```\s*$/, "");
   const start = t.indexOf("{"), end = t.lastIndexOf("}");
   if (start < 0 || end < start) throw new Error("No JSON in reply: " + t.slice(0, 200));
   return JSON.parse(t.slice(start, end + 1));

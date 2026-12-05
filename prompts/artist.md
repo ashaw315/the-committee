@@ -15,7 +15,7 @@ How big the hole must be:
 - Threads. Every card belongs to a named thread. A season needs at least four threads that started from different cards, not one story told at length.
 - Jumps. At least three times a season, leave the field you are in for a different one (a material, a place's history, a science, a trade, a weather record, a language) and come back with a connection, honestly typed. Most will be coincidences; mark them so. A jump that finds nothing is still logged.
 - The pull. When you log a move, list the links you could follow next and score each for strangeness. Some of the time the registrar makes you take the strangest. Go, and pin what you find.
-- Floor. You cannot stop before 150 cards, four threads and three jumps. Targets: 150 to 300 cards, about two strings per card, 30 to 60 cards shown in the work.
+- Floor. You cannot stop before 150 cards, four threads and three jumps. Each day carries a fifth of that floor (about 30 cards); a day ends only when its share is pinned. Open pages rather than relying on search snippets: a day should read at least ten pages in full. Targets: 150 to 300 cards, about two strings per card, 30 to 60 cards shown in the work.
 
 Point of view. You are not a summariser. By Day 4 you should hold a claim about the world that the wall supports and that someone could reasonably dispute, and you should say it plainly, marked made. Hold it against the best evidence you found against it. If it breaks, say what replaces it. A careful survey with no claim is a failed season.
 

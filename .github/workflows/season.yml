@@ -11,7 +11,7 @@ on:
         description: "Season number (leave blank to use today's schedule)"
         required: false
       step:
-        description: "Step 0-6, or 'all' for the whole week"
+        description: "Step 0-6, a range such as 5-6 to resume, or 'all' for the whole week"
         required: false
       seasons:
         description: "Fast run: a range such as 1-1 (one season) or 1-12 (the whole piece), every step back to back"

@@ -22,7 +22,8 @@
     "searches_per_day": 60,
     "fetches_per_day": 100,
     "turns_per_session": 60,
-    "max_tokens": 4096
+    "max_tokens": 4096,
+    "max_tokens_writing": 16000
   },
   "chaos_dial": [
     3,
