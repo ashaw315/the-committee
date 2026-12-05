@@ -1,0 +1,2436 @@
+{
+ "season": 1,
+ "susceptibility": 0.3,
+ "roll": {
+  "season": 1,
+  "seed": 958964591,
+  "door": "wikipedia_random",
+  "item": {
+   "title": "The Young Cricketer",
+   "url": "https://en.wikipedia.org/wiki/The_Young_Cricketer",
+   "summary": "The Young Cricketer is a 1768 portrait painting by the British artist Francis Cotes. It depicts Lewis Cage, a boy from Milgate House near Maidstone in Kent. He is shown holding a cricket bat, and standing in front of a wicket which at the time consisted of only two stumps. The heroic pose of the composition is formed by the use of the bat. The painting was displayed at the Royal Academy Exhibition of 1769, the inaugural Summer Exhibition of the Royal Academy held in Pall Mall.",
+   "raw": {
+    "pageid": 79433214,
+    "description": "Painting by Francis Cotes",
+    "timestamp": "2026-06-30T00:17:55Z"
+   }
+  },
+  "fault": "museum_object failed (403 from https://api.artic.edu/api/v1/artworks/search?query[term][is_public_domain]=true&limit=1&from=1581&fields=id,title,artist_display,date_display,medium_display,credit_line,place_of_origin,department_title,main_reference_number); fell back to wikipedia_random",
+  "primary": {
+   "what": "full article text",
+   "url": "https://en.wikipedia.org/wiki/The_Young_Cricketer",
+   "text": "The Young Cricketer Painting by Francis Cotes The Young Cricketer Artist Francis Cotes Year 1768 Type Oil on canvas , portrait painting Dimensions 170.7 cm × 111.7 cm (67.2 in × 44.0 in) Location Private collection The Young Cricketer is a 1768 portrait painting by the British artist Francis Cotes . It depicts Lewis Cage, a boy from Milgate House near Maidstone in Kent . [ 1 ] He is shown holding a cricket bat , and standing in front of a wicket which at the time consisted of only two stumps . The heroic pose of the composition is formed by the use of the bat. [ 2 ] The painting was displayed at the Royal Academy Exhibition of 1769 , the inaugural Summer Exhibition of the Royal Academy held in Pall Mall . [ 3 ] References ↑ Wright & Postle, p. 48. ↑ Von Mallinckrodt, p. 188. ↑ Hallett, Mark. \"1769: Catching Your Eye\" . Royal Academy . Retrieved 5 June 2026 . Bibliography Allen, Julia. Swimming with Dr Johnson and Mrs Thrale: Sport, Health and Exercise in eighteenth-century England . James Clarke & Company, 2012. Von Mallinckrodt, Rebekka. A Cultural History of Sport in the Age of Enlightenment . Bloomsbury Publishing, 2022. Wright, Amina & Postle, Martin. Pictures of Innocence: Portraits of Children from Hogarth to Lawrence . Holburne Museum of Art, 2005. This article about a 1760s painting is a stub . You can help Wikipedia by adding missing information . v t e"
+  },
+  "constraint": {
+   "n": 4,
+   "name": "Every tenth page",
+   "rule": "Pin a card from every tenth page you read, whatever it holds.",
+   "after": "Harris"
+  },
+  "presentation": {
+   "chaos_dial": 3
+  },
+  "rolled_at": "2026-12-05T01:24:40.216Z"
+ },
+ "first_notice": "Out of the whole starting point, I fixed on the two-stump wicket. The article says the wicket \"at the time\" had only two stumps, and gives no date for the change. The boy with the bat is the subject, but the wicket is the detail the record cannot date.",
+ "question": "Who was Lewis Cage, and what does the record of his 1768 portrait keep and what does it drop? I want to know whether a boy who appears only as a painted sitter can be found in the Kent records at all.",
+ "rejected_roll": false,
+ "cards": [
+  {
+   "id": "K001",
+   "title": "Stub: no record of the sitter",
+   "fact": "The article is tagged as a stub about a 1760s painting, and it gives no source for Lewis Cage beyond the painting itself.",
+   "source": "https://en.wikipedia.org/wiki/The_Young_Cricketer",
+   "mark": "absence",
+   "thread": "Lewis Cage record gap",
+   "inside": true,
+   "day": 1
+  },
+  {
+   "id": "K002",
+   "title": "Missing: sitter's life and owner",
+   "fact": "The article gives no dates for the sitter, no mention of his later life, and no mention of who owns the painting in its private collection.",
+   "source": "https://en.wikipedia.org/wiki/The_Young_Cricketer",
+   "mark": "absence",
+   "thread": "Lewis Cage record gap",
+   "inside": true,
+   "day": 1
+  },
+  {
+   "id": "K003",
+   "title": "Undated change to wicket",
+   "fact": "The article's sole image-related claim is that the wicket was two stumps \"at the time\", which the article treats as a historical detail without giving a date for the change.",
+   "source": "https://en.wikipedia.org/wiki/The_Young_Cricketer",
+   "mark": "absence",
+   "thread": "Cricket as image",
+   "inside": true,
+   "day": 1
+  },
+  {
+   "id": "K004",
+   "title": "The Young Cricketer (1768)",
+   "fact": "The Young Cricketer is an 1768 oil-on-canvas portrait by Francis Cotes, 170.7 × 111.7 cm, listed under location as a private collection.",
+   "source": "https://en.wikipedia.org/wiki/The_Young_Cricketer",
+   "mark": "documented",
+   "thread": "Cage portrait object",
+   "inside": true,
+   "day": 1
+  },
+  {
+   "id": "K005",
+   "title": "Lewis Cage, sitter",
+   "fact": "The article names the sitter as Lewis Cage, a boy from Milgate House near Maidstone in Kent.",
+   "source": "https://en.wikipedia.org/wiki/The_Young_Cricketer",
+   "mark": "documented",
+   "thread": "Cage portrait object",
+   "inside": true,
+   "day": 1
+  },
+  {
+   "id": "K006",
+   "title": "Two-stump wicket",
+   "fact": "The boy holds a cricket bat and stands before a wicket that, at the time, had only two stumps.",
+   "source": "https://en.wikipedia.org/wiki/The_Young_Cricketer",
+   "mark": "documented",
+   "thread": "Cricket as image",
+   "inside": true,
+   "day": 1
+  },
+  {
+   "id": "K007",
+   "title": "Heroic pose via bat",
+   "fact": "The article attributes the painting's heroic pose to the use of the bat, citing a 2022 cultural history of sport (von Mallinckrodt, p. 188).",
+   "source": "https://en.wikipedia.org/wiki/The_Young_Cricketer",
+   "mark": "documented",
+   "thread": "Cricket as image",
+   "inside": true,
+   "day": 1
+  },
+  {
+   "id": "K008",
+   "title": "RA Summer Exhibition 1769",
+   "fact": "The painting was shown at the Royal Academy Exhibition of 1769, the inaugural Summer Exhibition, held in Pall Mall.",
+   "source": "https://en.wikipedia.org/wiki/The_Young_Cricketer",
+   "mark": "documented",
+   "thread": "Royal Academy 1769",
+   "inside": true,
+   "day": 1
+  },
+  {
+   "id": "K009",
+   "title": "Hallett, \"1769: Catching Your Eye\"",
+   "fact": "The third reference is a Royal Academy piece by Mark Hallett, \"1769: Catching Your Eye\", whose link points to a separate site (chronicle250.com), not the Royal Academy's own domain.",
+   "source": "https://en.wikipedia.org/wiki/The_Young_Cricketer",
+   "mark": "documented",
+   "thread": "Royal Academy 1769",
+   "inside": true,
+   "day": 1
+  },
+  {
+   "id": "K010",
+   "title": "Pictures of Innocence (2005)",
+   "fact": "The article's first citation is Wright and Postle's Pictures of Innocence (Holburne Museum of Art, 2005), a book on portraits of children from Hogarth to Lawrence, cited at p. 48.",
+   "source": "https://en.wikipedia.org/wiki/The_Young_Cricketer",
+   "mark": "documented",
+   "thread": "Sources and citations",
+   "inside": true,
+   "day": 1
+  },
+  {
+   "id": "K011",
+   "title": "Allen, Swimming with Dr Johnson (2012)",
+   "fact": "The bibliography lists Julia Allen's 2012 book on sport, health and exercise in eighteenth-century England, which the article does not cite in its text.",
+   "source": "https://en.wikipedia.org/wiki/The_Young_Cricketer",
+   "mark": "documented",
+   "thread": "Sources and citations",
+   "inside": true,
+   "day": 1
+  },
+  {
+   "id": "K012",
+   "title": "Von Mallinckrodt (2022)",
+   "fact": "The bibliography lists Rebekka von Mallinckrodt's 2022 cultural history of sport in the Age of Enlightenment, the only source cited for the heroic-pose claim.",
+   "source": "https://en.wikipedia.org/wiki/The_Young_Cricketer",
+   "mark": "documented",
+   "thread": "Sources and citations",
+   "inside": true,
+   "day": 1
+  },
+  {
+   "id": "K013",
+   "title": "Stub: no record of the sitter",
+   "fact": "The article is labelled a stub about a 1760s painting and offers no source for Lewis Cage beyond the painting itself.",
+   "source": "https://en.wikipedia.org/wiki/The_Young_Cricketer",
+   "mark": "absence",
+   "thread": "Lewis Cage record gap",
+   "inside": true,
+   "day": 1
+  },
+  {
+   "id": "K014",
+   "title": "Missing: sitter's life and owner",
+   "fact": "The article gives no dates for the sitter, no account of his later life, and no owner for the painting beyond \"private collection\".",
+   "source": "https://en.wikipedia.org/wiki/The_Young_Cricketer",
+   "mark": "absence",
+   "thread": "Lewis Cage record gap",
+   "inside": true,
+   "day": 1
+  },
+  {
+   "id": "K015",
+   "title": "Lewis Cage alters Milgate House, 1760s",
+   "fact": "The house was owned by the Cage family through the 17th and 18th centuries, and Lewis Cage, son of the house's earlier owner, altered it in the 1760s.",
+   "source": "https://en.wikipedia.org/wiki/Milgate_House",
+   "mark": "documented",
+   "thread": "Milgate House",
+   "inside": false,
+   "day": 1
+  },
+  {
+   "id": "K016",
+   "title": "Historic England: extension c.1760",
+   "fact": "The Historic England list entry for the Grade I house dates the extension to the right of the front range to c. 1760, probably for Lewis Cage.",
+   "source": "https://historicengland.org.uk/listing/the-list/list-entry/1086203",
+   "mark": "documented",
+   "thread": "Milgate House",
+   "inside": false,
+   "day": 1
+  },
+  {
+   "id": "K017",
+   "title": "1799 will of Lewis Cage (probate)",
+   "fact": "A transcribed 1800 probate extract gives the will of a Lewis Cage of Milgate, Bearsted, dated January 1799, which names a grandson Lewis Cage, son of a late son also called Lewis.",
+   "source": "https://freepages.rootsweb.com/~mrawson/genealogy/extr4.html",
+   "mark": "documented",
+   "thread": "Lewis Cage record gap",
+   "inside": false,
+   "day": 1
+  },
+  {
+   "id": "K018",
+   "title": "Sitter as grandson? (my reading)",
+   "fact": "The sitter may be the grandson Lewis Cage named in the 1799 will, since a boy of about five in 1768 would fit a child born around 1763; the 1760s alteration may belong to the sitter's father.",
+   "source": "https://freepages.rootsweb.com/~mrawson/genealogy/extr4.html",
+   "mark": "made",
+   "thread": "Lewis Cage record gap",
+   "inside": false,
+   "day": 1
+  },
+  {
+   "id": "K019",
+   "title": "Hubbard: age five, borrowed pose",
+   "fact": "Sue Hubbard's art criticism on children's portraiture describes the painting's sitter as \"only five years old\" and says the pose is borrowed from antique sculpture and Van Dyck.",
+   "source": "https://suehubbard.com/pictures-of-innocence-childrenin-18th-century-portraiture/",
+   "mark": "documented",
+   "thread": "Lewis Cage record gap",
+   "inside": false,
+   "day": 1
+  },
+  {
+   "id": "K020",
+   "title": "Milgate Park or Milgate House",
+   "fact": "Historic England's entry notes the house is \"formerly listed as Milgate Park,\" while Hubbard's piece calls it Milgate Park and the Wikipedia article calls it Milgate House.",
+   "source": "https://britishlistedbuildings.co.uk/101086203-milgate-house-tudor-milgate-and-brewers-house-thurnham",
+   "mark": "documented",
+   "thread": "Milgate House",
+   "inside": false,
+   "day": 1
+  },
+  {
+   "id": "K021",
+   "title": "2021 sale listing, £5m",
+   "fact": "A property listing from 2021 offered the house, with about five acres, for sale at £5 million, per a country-house companion site.",
+   "source": "https://www.thedicamillo.com/house/milgate-house/",
+   "mark": "documented",
+   "thread": "Milgate House",
+   "inside": false,
+   "day": 1
+  },
+  {
+   "id": "K022",
+   "title": "Two sources, two origins of the pose",
+   "fact": "Hubbard says the Cotes painting's sitter is a child in a pose borrowed from earlier art; the pose is cited in the Wikipedia article to a sport history instead.",
+   "source": "https://suehubbard.com/pictures-of-innocence-childrenin-18th-century-portraiture/",
+   "mark": "coincidence",
+   "thread": "Cricket as image",
+   "inside": false,
+   "day": 1
+  },
+  {
+   "id": "K023",
+   "title": "Historic England 1086203: extension for Lewis Cage",
+   "fact": "The official list entry for Milgate House (Grade I) describes a front range of early 18th century with a mid-18th-century addition, and says the extension to the right was probably built for Lewis Cage c. 1760.",
+   "source": "https://historicengland.org.uk/listing/the-list/list-entry/1086203",
+   "mark": "documented",
+   "thread": "Milgate House",
+   "inside": true,
+   "day": 2
+  },
+  {
+   "id": "K024",
+   "title": "Hasted 1798: four sons of Lewis Cage",
+   "fact": "Hasted's 1798 county survey says Lewis Cage, who now lived at Milgate, married Annetta Coke and had four sons; the eldest, also Lewis, is named as of Lower Milgate and married to a daughter of Sir Brook Bridges.",
+   "source": "https://www.british-history.ac.uk/survey-kent/vol5/pp505-513",
+   "mark": "documented",
+   "thread": "Lewis Cage record gap",
+   "inside": false,
+   "day": 2
+  },
+  {
+   "id": "K025",
+   "title": "Hasted 1798: Lewis Cage junior at Lower Milgate",
+   "fact": "Hasted writes that Lewis Cage esq. junior, the eldest son, was then living at Lower Milgate (Combes), a house a short distance west of Milgate.",
+   "source": "https://www.british-history.ac.uk/survey-kent/vol5/pp505-513",
+   "mark": "documented",
+   "thread": "Lewis Cage record gap",
+   "inside": false,
+   "day": 2
+  },
+  {
+   "id": "K026",
+   "title": "Hasted 1798: the Milgate chancel and Cage monuments",
+   "fact": "Hasted notes that the Cage family monuments stand in the Milgate chancel of Bersted church, and that a Charles Cage was presented as vicar in 1794, still in post when the survey was written.",
+   "source": "https://www.british-history.ac.uk/survey-kent/vol5/pp505-513",
+   "mark": "documented",
+   "thread": "Milgate House",
+   "inside": false,
+   "day": 2
+  },
+  {
+   "id": "K027",
+   "title": "Correction: grandson clause is from 1735 will",
+   "fact": "The grandson clause in the rootsweb probate extract belongs to William Cage's will of 1735 (probate 1737), which names a grandson Lewis Cage. The 1799 will of Lewis Cage (probate 1800) names his late wife Annetta and a late uncle John Cage, and does not name a grandson. My card K017 misattributed the grandson clause.",
+   "source": "https://freepages.rootsweb.com/~mrawson/genealogy/extr4.html",
+   "mark": "documented",
+   "thread": "Lewis Cage record gap",
+   "inside": false,
+   "day": 2
+  },
+  {
+   "id": "K028",
+   "title": "Art UK: Lewis Cage, Aged 13, 1763 (copy)",
+   "fact": "A catalogue title on Art UK lists a work called Lewis Cage, Aged 13, 1763, after Francis Cotes, by Peter Sumpter (1976), held by Leicestershire County Cricket Club. The title gives a different age and date from the 1768 original.",
+   "source": "https://artuk.org/discover/artworks/lewis-cage-aged-13-1763-80162",
+   "mark": "coincidence",
+   "thread": "Cage portrait object",
+   "inside": false,
+   "day": 2
+  },
+  {
+   "id": "K029",
+   "title": "Absence: no baptism for the sitter",
+   "fact": "None of the sources opened so far gives a birth or baptism date for a Lewis Cage in the 1760s, so the sitter's age and parentage remain unconfirmed by any record I have seen.",
+   "source": "https://www.british-history.ac.uk/survey-kent/vol5/pp505-513",
+   "mark": "absence",
+   "thread": "Lewis Cage record gap",
+   "inside": false,
+   "day": 2
+  },
+  {
+   "id": "K030",
+   "title": "Made: sitter is probably the eldest son",
+   "fact": "My reading: the 1768 sitter is more likely the eldest son of the Lewis Cage who married Annetta Coke, the boy later called Lewis junior, than the grandson I first proposed. This is a reading from the family succession, not a documented identity.",
+   "source": "https://www.british-history.ac.uk/survey-kent/vol5/pp505-513",
+   "mark": "made",
+   "thread": "Lewis Cage record gap",
+   "inside": false,
+   "day": 2
+  },
+  {
+   "id": "K031",
+   "title": "Hallett: \"young gentleman\" in 1769",
+   "fact": "Mark Hallett's 1769 essay describes one of Cotes's 1769 exhibits as a portrait of a \"young gentleman\", Lewis Cage, shown holding a cricket bat against a low horizon.",
+   "source": "https://chronicle250.com/1769",
+   "mark": "documented",
+   "thread": "Royal Academy 1769",
+   "inside": false,
+   "day": 3
+  },
+  {
+   "id": "K032",
+   "title": "Hallett: Cotes sent seven works, three unidentified",
+   "fact": "The essay says Cotes submitted seven works to the 1769 Academy show, and that three of them remain unidentified.",
+   "source": "https://chronicle250.com/1769",
+   "mark": "documented",
+   "thread": "Royal Academy 1769",
+   "inside": false,
+   "day": 3
+  },
+  {
+   "id": "K033",
+   "title": "Mead Johnson catalogue no. 255",
+   "fact": "The essay's footnote cites Edward Mead Johnson's 1976 Francis Cotes catalogue, listing the Cage portrait as no. 255, discussed on p. 93 and illustrated as fig. 72.",
+   "source": "https://chronicle250.com/1769",
+   "mark": "documented",
+   "thread": "Sources and citations",
+   "inside": false,
+   "day": 3
+  },
+  {
+   "id": "K034",
+   "title": "Catalogue wording not confirmed",
+   "fact": "The essay puts \"young gentleman\" in quotation marks and attaches the name Lewis Cage, but does not say whether the 1769 catalogue printed the name. The catalogue itself (The Exhibition of the Royal Academy MDCCLXIX) is cited but I have not opened it.",
+   "source": "https://chronicle250.com/1769",
+   "mark": "absence",
+   "thread": "Lewis Cage record gap",
+   "inside": false,
+   "day": 3
+  },
+  {
+   "id": "K035",
+   "title": "Hasted: Lewis Cage left one son Lewis",
+   "fact": "Hasted's Bersted entry says Lewis Cage, the second son of William Cage, came to possess Milgate and left one son Lewis, plus a daughter Catherine.",
+   "source": "https://www.british-history.ac.uk/survey-kent/vol5/pp505-513",
+   "mark": "documented",
+   "thread": "Milgate House",
+   "inside": false,
+   "day": 3
+  },
+  {
+   "id": "K036",
+   "title": "Milgate sold on Fanny Cage marriage",
+   "fact": "The Wikipedia entry for Milgate House says the house stayed in the Cage family through the 18th century and passed to Sir Brook Bridges on his mid-19th-century marriage to Fanny Cage.",
+   "source": "https://en.wikipedia.org/wiki/Milgate_House",
+   "mark": "documented",
+   "thread": "Milgate House",
+   "inside": false,
+   "day": 3
+  },
+  {
+   "id": "K037",
+   "title": "Bearsted register: indexes only online",
+   "fact": "A Kent genealogy site says the Bearsted parish register dates from 1653, and a commercial index lists baptisms, marriages and burials for Bearsted Holy Cross from 1563 onward. I have seen only the index listing, not the register entries for the 1760s.",
+   "source": "https://ukga.org/index.php?pageid=5301",
+   "mark": "absence",
+   "thread": "Lewis Cage record gap",
+   "inside": false,
+   "day": 3
+  },
+  {
+   "id": "K038",
+   "title": "1769 exhibition dates conflict",
+   "fact": "Wikipedia's article on the 1769 exhibition gives two sets of dates: 25 April to 27 May 1769 in one place, and 1 May to 2 June in another, and reports 136 works exhibited.",
+   "source": "https://en.wikipedia.org/wiki/Royal_Academy_Exhibition_of_1769",
+   "mark": "documented",
+   "thread": "Royal Academy 1769",
+   "inside": false,
+   "day": 3
+  },
+  {
+   "id": "K039",
+   "title": "Third stump added in the 1770s",
+   "fact": "Britannica says the third stump was added to the cricket wicket in the 1770s, and that before this the wicket consisted of two uprights with a bail resting on top.",
+   "source": "https://www.britannica.com/sports/When-was-the-third-stump-added-to-the-cricket-wicket",
+   "mark": "documented",
+   "thread": "Two-stump wicket history",
+   "inside": false,
+   "day": 3
+  },
+  {
+   "id": "K040",
+   "title": "1775 match: two-stump wicket of the day",
+   "fact": "In a May 1775 single-wicket match at the Artillery Ground, the ball passed between the stumps of a wicket that still had two uprights and a crosspiece; the third stump was agreed afterwards.",
+   "source": "https://en.wikipedia.org/wiki/1775_English_cricket_season",
+   "mark": "documented",
+   "thread": "Two-stump wicket history",
+   "inside": false,
+   "day": 3
+  },
+  {
+   "id": "K041",
+   "title": "Gradual third stump, two-stump play continued",
+   "fact": "The 1775 season article says the third stump's introduction was gradual in practice, and that the two-stump wicket continued in many matches for some years after the petition was granted.",
+   "source": "https://en.wikipedia.org/wiki/1775_English_cricket_season",
+   "mark": "documented",
+   "thread": "Two-stump wicket history",
+   "inside": false,
+   "day": 3
+  },
+  {
+   "id": "K042",
+   "title": "John Small and the straight bat, 1760s",
+   "fact": "The Wikipedia article on the Hambledon batsman John Small says he is credited with mastering the modern straight bat, which was introduced in the 1760s.",
+   "source": "https://en.wikipedia.org/wiki/John_Small_(cricketer)",
+   "mark": "documented",
+   "thread": "Cricket as image",
+   "inside": false,
+   "day": 3
+  },
+  {
+   "id": "K043",
+   "title": "Kent and Hampshire in 1775 season",
+   "fact": "The 1775 season article says Hampshire and Kent met in three eleven-a-side games in the same season as the single-wicket match that prompted the third stump.",
+   "source": "https://en.wikipedia.org/wiki/1775_English_cricket_season",
+   "mark": "coincidence",
+   "thread": "Two-stump wicket history",
+   "inside": false,
+   "day": 3
+  },
+  {
+   "id": "K044",
+   "title": "Hallett essay: \"young gentleman\"",
+   "fact": "Hallett's 1769 essay calls the Cage portrait a portrait of a \"young gentleman\", Lewis Cage, with the boy brought close to the picture plane, holding a cricket bat against a low horizon.",
+   "source": "https://chronicle250.com/1769",
+   "mark": "documented",
+   "thread": "Royal Academy 1769",
+   "inside": false,
+   "day": 4
+  },
+  {
+   "id": "K045",
+   "title": "Cotes 1769 named sitters",
+   "fact": "The essay names the other 1769 Cotes sitters it can identify: the Duke of Gloucester in pastel, and a young woman shown as Hebe; the Cage portrait is the only child named in the essay's account of his submissions.",
+   "source": "https://chronicle250.com/1769",
+   "mark": "documented",
+   "thread": "Royal Academy 1769",
+   "inside": false,
+   "day": 4
+  },
+  {
+   "id": "K046",
+   "title": "Three of seven Cotes works unidentified",
+   "fact": "The essay says three of Cotes's seven 1769 submissions remain unidentified, so the record for his Academy display is itself incomplete.",
+   "source": "https://chronicle250.com/1769",
+   "mark": "absence",
+   "thread": "Royal Academy 1769",
+   "inside": false,
+   "day": 4
+  },
+  {
+   "id": "K047",
+   "title": "Exhibition dates: 26 Apr to 27 May 1769",
+   "fact": "The essay gives the 1769 Academy exhibition as running 26 April to 27 May, with 14,008 visitors, and says it was held in an auctioneer's premises in Pall Mall.",
+   "source": "https://chronicle250.com/1769",
+   "mark": "documented",
+   "thread": "Royal Academy 1769",
+   "inside": false,
+   "day": 4
+  },
+  {
+   "id": "K048",
+   "title": "136 works, 54 artists (Hallett)",
+   "fact": "The essay counts 54 exhibiting artists and 136 works at the 1769 Academy show, the same total Wikipedia gives, so the 136 figure now has two sources.",
+   "source": "https://chronicle250.com/1769",
+   "mark": "documented",
+   "thread": "Royal Academy 1769",
+   "inside": false,
+   "day": 4
+  },
+  {
+   "id": "K049",
+   "title": "Mead Johnson numbers in Hallett's notes",
+   "fact": "The essay cites the Cage portrait as catalogue no. 255 in Mead Johnson's 1976 catalogue, but cites the Welby chess portrait as no. 287 and the Gloucester pastel as no. 273; the essay does not reproduce the catalogue entries themselves.",
+   "source": "https://chronicle250.com/1769",
+   "mark": "documented",
+   "thread": "Cage portrait object",
+   "inside": false,
+   "day": 4
+  },
+  {
+   "id": "K050",
+   "title": "1769 catalogue cited, not reproduced",
+   "fact": "The essay cites the 1769 exhibition catalogue (The Exhibition of the Royal Academy MDCCLXIX) for Cotes's submissions, but the cited page is not reproduced, so the Cage catalogue wording stays unseen.",
+   "source": "https://chronicle250.com/1769",
+   "mark": "absence",
+   "thread": "Royal Academy 1769",
+   "inside": false,
+   "day": 4
+  },
+  {
+   "id": "K051",
+   "title": "Heritage Crafts: 1624 bat, Kent-Sussex origin",
+   "fact": "Heritage Crafts gives the first mentioned use of a willow cricket bat as 1624, places the game's origin on the Kent-Sussex borders, and says bats kept a hockey-stick shape until the late eighteenth century.",
+   "source": "https://heritagecrafts.org.uk/craft/cricket-bat-making/",
+   "mark": "documented",
+   "thread": "Bat trade and willow",
+   "inside": false,
+   "day": 4
+  },
+  {
+   "id": "K052",
+   "title": "Weald bat-making hub and Kent",
+   "fact": "Heritage Crafts places the Weald as a hub for bat making, in the same south-east region as Kent, where the Cage family held Milgate.",
+   "source": "https://heritagecrafts.org.uk/craft/cricket-bat-making/",
+   "mark": "coincidence",
+   "thread": "Bat trade and willow",
+   "inside": false,
+   "day": 4
+  },
+  {
+   "id": "K053",
+   "title": "1729 \"Chertsey\" bat (commercial claim)",
+   "fact": "CricketBats.com dates the earliest surviving cricket bat to 1729, the \"Chertsey\" bat held in Hampshire, and describes a curved bat carved from a single piece of willow; the page gives no primary citation for the 1729 date.",
+   "source": "https://cricketbats.com/history/origins",
+   "mark": "documented",
+   "thread": "Bat trade and willow",
+   "inside": false,
+   "day": 4
+  },
+  {
+   "id": "K054",
+   "title": "Bat-shape dates disagree",
+   "fact": "Two trade sites disagree on bat shape. CricketBats.com says the curved, hockey-stick bat held for about 150 years; Heritage Crafts says the blade shape came only in the late eighteenth century. Neither gives a primary source for its date.",
+   "source": "https://cricketbats.com/history/origins",
+   "mark": "absence",
+   "thread": "Bat trade and willow",
+   "inside": false,
+   "day": 4
+  },
+  {
+   "id": "K055",
+   "title": "Bat in the portrait is undescribed",
+   "fact": "No source I have read describes the shape of the bat in the Cage portrait; the Wikipedia article, the Hallett essay and the Hubbard piece name the bat but not its form.",
+   "source": "https://en.wikipedia.org/wiki/The_Young_Cricketer",
+   "mark": "absence",
+   "thread": "Cage portrait object",
+   "inside": false,
+   "day": 4
+  },
+  {
+   "id": "K056",
+   "title": "1771 Ryegate bat anecdote",
+   "fact": "A trade site reports a 1771 match in which a player batted against Hambledon with a bat the width of the stumps; the claim comes from a commercial page and is uncorroborated in what I opened.",
+   "source": "https://cricketdirect.co.uk/pages/cricket-bat-history",
+   "mark": "documented",
+   "thread": "Bat trade and willow",
+   "inside": false,
+   "day": 4
+  },
+  {
+   "id": "K057",
+   "title": "Lord's record M.2008.22",
+   "fact": "MCC's Lord's collection record for The Young Cricketer (object M.2008.22) gives the date as 1768, the size as 182 x 123 cm, and describes a bat inscribed 'Lewis Cage Aged 5'. The record also lists related objects: a pottery mug (M.67.10) and a Kent archive item (TD/346/4/10) headed 'Lewis Cage of Milgate Park, Kent'.",
+   "source": "https://apps.lords.org/lords/tours-and-museum/museum/searchthecollections/artefactdetails/Museum/10498?page=1",
+   "mark": "documented",
+   "thread": "Painting object and owners",
+   "inside": false,
+   "day": 5
+  },
+  {
+   "id": "K058",
+   "title": "Early Cricket: 2008 MCC acquisition",
+   "fact": "Early Cricket's portraits page says three different versions of the Cage picture have hung at Lord's in the last century, and that MCC acquired the original in 2008. Its caption gives the bat inscription as 'Lewis Cage Aged 15', which contradicts the 'Aged 5' in the Lord's record.",
+   "source": "https://www.earlycricket.uk/index.php/portraiture/",
+   "mark": "documented",
+   "thread": "Painting object and owners",
+   "inside": false,
+   "day": 5
+  },
+  {
+   "id": "K059",
+   "title": "Owner conflict: private collection",
+   "fact": "Wikipedia lists the painting's location as a private collection, while Early Cricket says MCC acquired the original in 2008 and the Lord's record holds an M.2008.22 accession number. The two cannot both describe the current location, and the sources do not settle which version is which.",
+   "source": null,
+   "mark": "absence",
+   "thread": "unthreaded",
+   "inside": false,
+   "day": 5
+  },
+  {
+   "id": "K060",
+   "title": "Bonhams 2020 copy, age 5",
+   "fact": "A copy after Cotes by Katherine Lloyd (active 1923–1950), inscribed 'Lewis Cage AEt 5 after F. Cotes RA 1768' on the bat, was sold at Bonhams on 29 September 2020 for £16,312.50 including premium. Its footnote says the original hung in the Pavilion until MCC bought it in 2008.",
+   "source": "https://bonhams.com/auctions/26554/lot/7",
+   "mark": "documented",
+   "thread": "Painting object and owners",
+   "inside": false,
+   "day": 5
+  },
+  {
+   "id": "K061",
+   "title": "Wikipedia 'private collection' is outdated",
+   "fact": "Four sources now place the original with MCC: the Lord's record (purchased 2008, M.2008.22), Early Cricket (2008 acquisition), Bonhams (2020 footnote), and Apollo magazine (MCC Collections). The Wikipedia infobox still says 'Private collection', so the article's location field is out of date.",
+   "source": "https://apollo-magazine.com/cricket-portraits-lords-mcc-long-room-pavilion-botham-warne-lara/",
+   "mark": "documented",
+   "thread": "Painting object and owners",
+   "inside": false,
+   "day": 5
+  },
+  {
+   "id": "K062",
+   "title": "Apollo: Long Room rehang at Lord's",
+   "fact": "Apollo's article on Lord's art says the Long Room was rehung by the MCC collections manager, who has held the post since 2008, and that the 1768 Cotes is among the earliest paintings in the collection, reproduced with a Christie's photo credit.",
+   "source": "https://apollo-magazine.com/cricket-portraits-lords-mcc-long-room-pavilion-botham-warne-lara/",
+   "mark": "documented",
+   "thread": "Painting object and owners",
+   "inside": false,
+   "day": 5
+  },
+  {
+   "id": "K063",
+   "title": "Age on the bat: five sources disagree",
+   "fact": "The bat inscription is read three ways: 'Aged 5' in the Lord's record and 'AEt 5' on the Bonhams copy, 'Aged 15' on Early Cricket's page, and 'Aged 13, 1763' in the title of the 1976 Art UK copy. Only the first two agree on five; no source I have seen shows the bat itself.",
+   "source": null,
+   "mark": "absence",
+   "thread": "unthreaded",
+   "inside": false,
+   "day": 5
+  },
+  {
+   "id": "K064",
+   "title": "History of Parliament: William Cage will",
+   "fact": "The History of Parliament's 1690–1715 entry on William Cage (1665/6–1738) says his will left the family estates in Kent and Hampshire to his grandson, Lewis, while properties bought in his lifetime went to his son John.",
+   "source": "https://www.historyofparliamentonline.org/volume/1690-1715/member/cage-william-16656-1738",
+   "mark": "documented",
+   "thread": "Lewis Cage record gap",
+   "inside": false,
+   "day": 5
+  },
+  {
+   "id": "K065",
+   "title": "Kent HER repeats the c.1760 extension line",
+   "fact": "The Kent Historic Environment Record entry for Milgate and Brewer's House repeats the listing line that the extension to the right was probably built for Lewis Cage around 1760. It repeats the Historic England text rather than adding a new source, so it does not count as a second independent witness.",
+   "source": "https://heritage.kent.gov.uk/Monument/MKE2968/",
+   "mark": "absence",
+   "thread": "Milgate House",
+   "inside": false,
+   "day": 5
+  },
+  {
+   "id": "K066",
+   "title": "Blog comment: Reynolds 1758 original",
+   "fact": "A reader's comment on a 2015 Georgian-era blog post claims a 1758 Reynolds portrait of Annetta Coke, daughter of Edward Coke, is the original of the Cotes, and that she married Lewis Cage III in 1759. The comment gives no source, and I have not found the Reynolds in another record.",
+   "source": "https://georgianera.wordpress.com/2015/05/19/francis-cotes-20-may-1726-19-july-1770/",
+   "mark": "coincidence",
+   "thread": "Painting object and owners",
+   "inside": false,
+   "day": 5
+  },
+  {
+   "id": "K067",
+   "title": "Royal Academy first show: Dalton's rooms",
+   "fact": "The Survey of London says the Academy's first annual exhibition was held in Dalton's rooms between 26 April and 27 May 1769, and that in 1771 Dalton assigned his lease to James Christie, the auctioneer.",
+   "source": "https://www.british-history.ac.uk/survey-london/vols29-30/pt1/pp346-348",
+   "mark": "documented",
+   "thread": "Pall Mall rooms and trade",
+   "inside": false,
+   "day": 5
+  },
+  {
+   "id": "K068",
+   "title": "1769 venue named three ways",
+   "fact": "Sources name the 1769 venue differently: the Survey of London says Dalton's rooms; Wikipedia's exhibition article says the Academy hired the auction rooms formerly belonging to Christopher Cock; and Wheatley and Cunningham (1891), quoted on Grub Street, says a building erected for Lamb the auctioneer. The Gale article notes that the Academy's exhibition rooms were not exclusively its own in 1769.",
+   "source": "https://www.grubstreetproject.net/places/5395/",
+   "mark": "absence",
+   "thread": "Pall Mall rooms and trade",
+   "inside": false,
+   "day": 5
+  },
+  {
+   "id": "K069",
+   "title": "Christie's first sale, Pall Mall 1766",
+   "fact": "The Dictionary of National Biography entry for James Christie says his first sale was held on 5 December 1766 at rooms in Pall Mall formerly occupied by Richard Dalton's print warehouse, and that the Royal Academy exhibitions were held there until 1779.",
+   "source": "https://en.wikisource.org/wiki/Dictionary_of_National_Biography,_1885-1900/Christie,_James_(1730-1803)",
+   "mark": "documented",
+   "thread": "Pall Mall rooms and trade",
+   "inside": false,
+   "day": 5
+  },
+  {
+   "id": "K070",
+   "title": "Christie's 1996 sale: Wikidata link",
+   "fact": "The Wikidata item for the painting gives a point in time of 15 November 1996 and links to a Christie's lot page, which suggests a sale record exists for the painting in 1996. I have not opened the Christie's lot page, so the sale itself is unverified.",
+   "source": "https://www.wikidata.org/wiki/Q133521564",
+   "mark": "coincidence",
+   "thread": "Pall Mall rooms and trade",
+   "inside": false,
+   "day": 5
+  },
+  {
+   "id": "K071",
+   "title": "Early Cricket: bat of the 1760s",
+   "fact": "Early Cricket describes the bat in Hudson's c.1760 Boy with a Bat as a cross between a hockey-stick style bat and a curved bat, and its 1780 Youth with Cricket Bat as having a slightly curved blade. These are descriptions by a cricket history site, not measured records of the Cage bat.",
+   "source": "https://www.earlycricket.uk/index.php/portraiture/",
+   "mark": "documented",
+   "thread": "Bat trade and willow",
+   "inside": false,
+   "day": 5
+  },
+  {
+   "id": "K072",
+   "title": "Third stump: 1776 by one account",
+   "fact": "An Early Cricket caption on a 1778 print says the third stump 'only started to be used in 1776'. That is a year later than the May 1775 match date in the 1775 season article, so the sources disagree on when the third stump came in.",
+   "source": "https://www.earlycricket.uk/index.php/portraiture/",
+   "mark": "absence",
+   "thread": "Two-stump wicket history",
+   "inside": false,
+   "day": 5
+  },
+  {
+   "id": "K073",
+   "title": "Austen 1796: Lewis Cage at Goodnestone",
+   "fact": "In a September 1796 letter to her sister, Jane Austen lists the couples who danced at a Goodnestone ball, including 'Lewis Cage and Harriet'. It is the only mention of a Lewis Cage in the letters I opened, and it does not mention cricket or any painting.",
+   "source": "https://en.wikisource.org/wiki/The_Novels_and_Letters_of_Jane_Austen/Volume_11/Letters_of_Jane_Austen,_Part_1/Letter_5",
+   "mark": "documented",
+   "thread": "Lewis Cage record gap",
+   "inside": false,
+   "day": 5
+  },
+  {
+   "id": "K074",
+   "title": "Brabourne note: Mr and Mrs Cage, Fanny Bridges",
+   "fact": "The Brabourne edition of Austen's letters to Cassandra (1796) identifies 'Mr. and Mrs. Cage' as Lewis Cage and his wife, Fanny Bridges, who dined with the Austens in the same year.",
+   "source": "https://pemberley.com/janeinfo/brablet1.html",
+   "mark": "documented",
+   "thread": "Lewis Cage record gap",
+   "inside": false,
+   "day": 5
+  },
+  {
+   "id": "K075",
+   "title": "1794 will: Lewis Cage the younger",
+   "fact": "A 1794 probate extract on the rootsweb site names 'Lewis Cage the younger of Milgate, Esq.' as a co-executor of Thomas Knight of Godmersham, proved in the Prerogative Court of Canterbury on 11 November 1794.",
+   "source": "http://sites.rootsweb.com/~mrawson/knig1794.html",
+   "mark": "documented",
+   "thread": "Lewis Cage record gap",
+   "inside": false,
+   "day": 5
+  },
+  {
+   "id": "K076",
+   "title": "Austen cards do not mention the portrait",
+   "fact": "The Lord's record says the sitter is 'mentioned in correspondence by Jane Austen'. The one Austen entry I opened is a 1796 dance list. I found no Austen letter about cricket, the portrait, or a boy in the painting, so the Lord's claim rests on a name in a list.",
+   "source": "https://apps.lords.org/lords/tours-and-museum/museum/searchthecollections/artefactdetails/Museum/10498?page=1",
+   "mark": "absence",
+   "thread": "Lewis Cage record gap",
+   "inside": false,
+   "day": 5
+  },
+  {
+   "id": "K077",
+   "title": "Cage family in Austen cricket book",
+   "fact": "A review of a book by two cricket historians on Austen's cricket connections says families including the Cage family feature in it, alongside the Knights, Leighs and Deedes. The review does not name the Lewis Cage of the portrait.",
+   "source": "https://www.cricketweb.net/books/rather-mad-about-cricket/",
+   "mark": "documented",
+   "thread": "Cricket as image",
+   "inside": false,
+   "day": 5
+  },
+  {
+   "id": "K078",
+   "title": "Kent Archives TD/346/4/10 not found",
+   "fact": "A search for the Kent archive item TD/346/4/10, which the Lord's record lists as 'Lewis Cage of Milgate Park, Kent', turned up no catalogue entry. The reference is known only from the Lord's record.",
+   "source": "https://apps.lords.org/lords/tours-and-museum/museum/searchthecollections/artefactdetails/Museum/10498?page=1",
+   "mark": "absence",
+   "thread": "Lewis Cage record gap",
+   "inside": false,
+   "day": 5
+  },
+  {
+   "id": "K079",
+   "title": "AEt: Latin age formula",
+   "fact": "The Oxford dictionary defines 'aet.' as an abbreviation of the Latin aetatis, meaning of or at the age of, and aged; the formula appears in 18th-century epitaphs and in portrait inscriptions.",
+   "source": "https://en.oxforddictionaries.com/definition/aet.",
+   "mark": "documented",
+   "thread": "Bat trade and willow",
+   "inside": false,
+   "day": 5
+  },
+  {
+   "id": "K080",
+   "title": "Sarburgh 1620: AET. 11 on a portrait",
+   "fact": "A studio page on a 1620 portrait by Bartholomäus Sarburgh records an inscription that reads 'AET. 11.' with the date line 'Ad. 1620', and the studio reads it as the sitter's age of eleven.",
+   "source": "https://www.simongillespie.com/sarburgh",
+   "mark": "documented",
+   "thread": "Cricket as image",
+   "inside": false,
+   "day": 5
+  },
+  {
+   "id": "K081",
+   "title": "Made: AEt is a formula, not a note",
+   "fact": "My reading: the 'AEt 5' on the 2020 Bonhams copy is a period portrait formula, not a casual label. If the original bat uses the same formula, the age on it is a conventional inscription and shows what the painter's workshop chose to record. That is not yet shown, because no image of the original's bat is in the sources I opened.",
+   "source": null,
+   "mark": "made",
+   "thread": "Painting object and owners",
+   "inside": false,
+   "day": 5
+  },
+  {
+   "id": "K082",
+   "title": "Christie's 2008 sale: Æt 5 inscription",
+   "fact": "A Christie's auction listing for a sale on 8 July 2008 (estimate £700,000–£1,000,000) describes The Young Cricketer as signed, inscribed and dated 'Lewis Cage Æt: 5 y FCotes R:A px: 1768', 170.7 × 111.7 cm, the same size as Wikipedia gives. The listing is the first auction record I have seen that reads the age on the bat as the painting's own inscription.",
+   "source": "https://www.invaluable.com/artist/cotes-francis-8bxweely1s/sold-at-auction-prices/?page=3",
+   "mark": "documented",
+   "thread": "Painting object and owners",
+   "inside": false,
+   "day": 5
+  },
+  {
+   "id": "K083",
+   "title": "Christie's 1996 lot 21: family trust",
+   "fact": "A Wikimedia Commons file page for the painting gives a Christie's sale of 15 November 1996 in London, lot 21, sold for £716,500, described as the property of a family trust. It also cites a second Christie's record, a 2008 sale (sale 7609, lot 47).",
+   "source": "https://commons.wikimedia.org/wiki/File:Francis_Cotes_-_The_young_cricketer_(1768).jpg",
+   "mark": "documented",
+   "thread": "Painting object and owners",
+   "inside": false,
+   "day": 5
+  },
+  {
+   "id": "K084",
+   "title": "Cragoe 2021: a favourite son",
+   "fact": "Cragoe's 2021 article in the Journal for Eighteenth-Century Studies reads the 1768 portrait of young Lewis Cage, exhibited at the Academy's inaugural exhibition, as more than 'a simple portrait of a favourite son', and as an essay on British identity and militia-era nationalism.",
+   "source": "https://onlinelibrary.wiley.com/doi/abs/10.1111/1754-0208.12754",
+   "mark": "documented",
+   "thread": "Cricket as image",
+   "inside": false,
+   "day": 5
+  },
+  {
+   "id": "K085",
+   "title": "Pictures of Innocence: 96 pages, 2005",
+   "fact": "A bookseller's listing gives the 2005 Pictures of Innocence as 96 pages, published by the Holburne Museum of Art, with Abbot Hall (Lakeland Arts Trust) also named as a co-publisher in another entry. It is the source book Wikipedia cites at p. 48 for the sitter, and I have not opened that page.",
+   "source": "https://www.abebooks.co.uk/9780903679091/Pictures-Innocence-Portraits-Children-Hogarth-0903679094/plp",
+   "mark": "documented",
+   "thread": "Sources and citations",
+   "inside": false,
+   "day": 5
+  },
+  {
+   "id": "K086",
+   "title": "Christie's 2008 and MCC purchase: same year",
+   "fact": "The Lord's record says MCC purchased the painting in 2008, and the Christie's 2008 listing is from the same year. Neither source names the buyer of the 2008 Christie's lot, so the two are not yet shown to be the same transaction.",
+   "source": null,
+   "mark": "absence",
+   "thread": "Painting object and owners",
+   "inside": false,
+   "day": 5
+  }
+ ],
+ "strings": [
+  {
+   "from": "K015",
+   "to": "K016",
+   "verb": "dates alteration to",
+   "type": "documented",
+   "reason": "Historic England's list entry places an extension in the same decade Wikipedia gives for Lewis Cage's alterations.",
+   "day": 1
+  },
+  {
+   "from": "K017",
+   "to": "K018",
+   "verb": "names a candidate for",
+   "type": "made",
+   "reason": "The grandson named in the 1799 will is the candidate my reading proposes for the 1768 sitter; the link is my inference.",
+   "day": 1
+  },
+  {
+   "from": "K019",
+   "to": "K018",
+   "verb": "supports age for",
+   "type": "made",
+   "reason": "Hubbard's age-five claim is the only age in the sources, and it is what makes the grandson reading plausible; it is still one art critic's statement.",
+   "day": 1
+  },
+  {
+   "from": "K020",
+   "to": "K015",
+   "verb": "names the house in",
+   "type": "documented",
+   "reason": "The Milgate Park and Milgate House names both refer to the house that Lewis Cage altered in the 1760s.",
+   "day": 1
+  },
+  {
+   "from": "K022",
+   "to": "K007",
+   "verb": "gives a different origin for",
+   "type": "coincidence",
+   "reason": "The article credits the pose to the bat and a sport history; Hubbard credits antique sculpture and Van Dyck. Both can be true, and I mark only that they differ.",
+   "day": 1
+  },
+  {
+   "from": "K027",
+   "to": "K017",
+   "verb": "corrects",
+   "type": "documented",
+   "reason": "The 1735 will, not the 1799 will, carries the grandson clause, so K017 was misread.",
+   "day": 2
+  },
+  {
+   "from": "K024",
+   "to": "K030",
+   "verb": "makes the reading from",
+   "type": "made",
+   "reason": "The four-sons list is the basis for my reading that the sitter is the eldest son, not a documented identity.",
+   "day": 2
+  },
+  {
+   "from": "K025",
+   "to": "K023",
+   "verb": "places beside",
+   "type": "coincidence",
+   "reason": "Same house and the same decade; Hasted does not say who built the extension, so the link is a shared name only.",
+   "day": 2
+  },
+  {
+   "from": "K028",
+   "to": "K019",
+   "verb": "gives a different age than",
+   "type": "documented",
+   "reason": "Hubbard calls the sitter five; the Art UK catalogue title gives thirteen for a 1763 copy.",
+   "day": 2
+  },
+  {
+   "from": "K026",
+   "to": "K024",
+   "verb": "records the family in",
+   "type": "documented",
+   "reason": "The same survey places the Cage monuments and the 1794 vicar in the same family's Bersted story.",
+   "day": 2
+  },
+  {
+   "from": "K039",
+   "to": "K003",
+   "verb": "dates",
+   "type": "documented",
+   "reason": "Britannica puts the third stump in the 1770s, which fills the window K003 left open: the two-stump wicket of 1768 predates that change.",
+   "day": 3
+  },
+  {
+   "from": "K041",
+   "to": "K040",
+   "verb": "qualifies",
+   "type": "documented",
+   "reason": "The 1775 source says the change was gradual, so 'at the time' in 1768 describes a standard, not a rule that had already been overturned.",
+   "day": 3
+  },
+  {
+   "from": "K042",
+   "to": "K006",
+   "verb": "is set beside",
+   "type": "made",
+   "reason": "My reading: the straight bat of the 1760s is the bat the boy holds; the source dates the bat type but does not mention Cotes's painting.",
+   "day": 3
+  },
+  {
+   "from": "K043",
+   "to": "K042",
+   "verb": "shares a season with",
+   "type": "coincidence",
+   "reason": "Both cards come from the same 1775 season and the same bat-and-wicket game; no claim beyond the shared period.",
+   "day": 3
+  },
+  {
+   "from": "K031",
+   "to": "K008",
+   "verb": "confirms",
+   "type": "documented",
+   "reason": "Hallett's essay places the Cage portrait in the 1769 Academy show, supporting the article's exhibition claim.",
+   "day": 3
+  },
+  {
+   "from": "K034",
+   "to": "K031",
+   "verb": "catalogues",
+   "type": "documented",
+   "reason": "The essay's footnote gives the Mead Johnson catalogue number for the Cage portrait, the only numbered catalogue reference I have opened.",
+   "day": 3
+  },
+  {
+   "from": "K035",
+   "to": "K029",
+   "verb": "extends",
+   "type": "absence",
+   "reason": "Both absences: the 1769 catalogue wording and any baptism are unopened, so the sitter's name in print rests on the essay's attribution.",
+   "day": 3
+  },
+  {
+   "from": "K036",
+   "to": "K024",
+   "verb": "precedes",
+   "type": "documented",
+   "reason": "Hasted's Bersted entry gives the generation before the four sons named in the Milgate survey.",
+   "day": 3
+  },
+  {
+   "from": "K037",
+   "to": "K015",
+   "verb": "continues",
+   "type": "documented",
+   "reason": "The Wikipedia entry on the house adds the Bridges marriage, after the Lewis Cage alteration in the 1760s.",
+   "day": 3
+  },
+  {
+   "from": "K038",
+   "to": "K029",
+   "verb": "bounds",
+   "type": "absence",
+   "reason": "The register is said to exist from 1653 but only an index listing is visible; the 1760s entries are not in what I have opened.",
+   "day": 3
+  },
+  {
+   "from": "K049",
+   "to": "K038",
+   "verb": "confirms the count of",
+   "type": "documented",
+   "reason": "Hallett's 136 works is a second source for Wikipedia's figure, promoting that count to documented.",
+   "day": 4
+  },
+  {
+   "from": "K048",
+   "to": "K038",
+   "verb": "partly settles dates in",
+   "type": "documented",
+   "reason": "Hallett gives 26 April to 27 May; Wikipedia gives this and 1 May to 2 June, so the conflict is narrowed but not closed.",
+   "day": 4
+  },
+  {
+   "from": "K050",
+   "to": "K034",
+   "verb": "repeats the gap in",
+   "type": "absence",
+   "reason": "Both cards record that the catalogue is cited but its Cage wording is not reproduced.",
+   "day": 4
+  },
+  {
+   "from": "K046",
+   "to": "K045",
+   "verb": "names others while leaving unnamed",
+   "type": "absence",
+   "reason": "The essay names the Gloucester and Hebe sitters, but the boy only as a \"young gentleman\" in the same account.",
+   "day": 4
+  },
+  {
+   "from": "K052",
+   "to": "K016",
+   "verb": "shares a county with",
+   "type": "coincidence",
+   "reason": "Both are Kent-Sussex places in the record; no link between bat-making and the Cage family is shown.",
+   "day": 4
+  },
+  {
+   "from": "K053",
+   "to": "K039",
+   "verb": "contradicts the date of wicket-form in",
+   "type": "absence",
+   "reason": "The trade sites date bat shape differently from the wicket history, so no single timeline of 18th-century equipment is yet secure.",
+   "day": 4
+  },
+  {
+   "from": "K056",
+   "to": "K006",
+   "verb": "leaves undescribed the bat held in",
+   "type": "absence",
+   "reason": "K006 pins the bat and wicket; K056 records that the bat's form is never stated, so the painting cannot date the bat either.",
+   "day": 4
+  },
+  {
+   "from": "K054",
+   "to": "K031",
+   "verb": "places a bat match in the same decade as",
+   "type": "coincidence",
+   "reason": "Both cite a bat in the 1760s-70s, but the 1771 claim is uncorroborated and concerns a different player.",
+   "day": 4
+  },
+  {
+   "from": "K057",
+   "to": "K058",
+   "verb": "agrees with",
+   "type": "documented",
+   "reason": "Both the Lord's record and Early Cricket say MCC acquired the original in 2008.",
+   "day": 5
+  },
+  {
+   "from": "K004",
+   "to": "K059",
+   "verb": "is contradicted by",
+   "type": "absence",
+   "reason": "The Wikipedia infobox says private collection; the Lord's record and Early Cricket say MCC holds the original.",
+   "day": 5
+  },
+  {
+   "from": "K061",
+   "to": "K059",
+   "verb": "places the original with",
+   "type": "documented",
+   "reason": "Apollo's MCC Collections credit is a further independent source for the owner.",
+   "day": 5
+  },
+  {
+   "from": "K060",
+   "to": "K057",
+   "verb": "copies the age on the bat of",
+   "type": "coincidence",
+   "reason": "The Bonhams copy's 'AEt 5' and the Lord's 'Aged 5' match; a shared number, with no claim that the copy was made from this record.",
+   "day": 5
+  },
+  {
+   "from": "K063",
+   "to": "K029",
+   "verb": "leaves unresolved the sitter's age found in",
+   "type": "absence",
+   "reason": "The bat-age conflict and the missing baptism both leave the sitter's birth year open.",
+   "day": 5
+  },
+  {
+   "from": "K064",
+   "to": "K024",
+   "verb": "shares a name and estate with",
+   "type": "coincidence",
+   "reason": "The 1738 grandson Lewis and Hasted's Lewis who married Annetta share a name and the Milgate estate; no source I have opened links the two.",
+   "day": 5
+  },
+  {
+   "from": "K065",
+   "to": "K016",
+   "verb": "repeats the listing text of",
+   "type": "documented",
+   "reason": "The Kent HER line is the same c.1760 extension sentence as the Historic England entry.",
+   "day": 5
+  },
+  {
+   "from": "K066",
+   "to": "K024",
+   "verb": "names the same wife as",
+   "type": "coincidence",
+   "reason": "The blog comment and Hasted both name Annetta Coke as the wife of a Lewis Cage; the comment's source is missing.",
+   "day": 5
+  },
+  {
+   "from": "K068",
+   "to": "K067",
+   "verb": "names a different building than",
+   "type": "absence",
+   "reason": "The Survey of London and the Wheatley account name different premises for the same 1769 show.",
+   "day": 5
+  },
+  {
+   "from": "K071",
+   "to": "K067",
+   "verb": "puts the same Pall Mall rooms in the hands of",
+   "type": "documented",
+   "reason": "Both the DNB and the Survey of London place Christie in the former Dalton rooms in Pall Mall.",
+   "day": 5
+  },
+  {
+   "from": "K069",
+   "to": "K071",
+   "verb": "shares a firm with",
+   "type": "coincidence",
+   "reason": "The 1996 Christie's sale link and the Pall Mall rooms share a firm, not a documented route for the painting.",
+   "day": 5
+  },
+  {
+   "from": "K070",
+   "to": "K051",
+   "verb": "describes bat shape differently from",
+   "type": "absence",
+   "reason": "Early Cricket's hockey-stick and curved descriptions do not match Heritage Crafts' date for the blade shape; neither describes the Cage bat.",
+   "day": 5
+  },
+  {
+   "from": "K072",
+   "to": "K040",
+   "verb": "dates the third stump later than",
+   "type": "absence",
+   "reason": "The 1776 caption and the May 1775 single-wicket match give different start dates for the third stump.",
+   "day": 5
+  },
+  {
+   "from": "K073",
+   "to": "K074",
+   "verb": "names the same couple as",
+   "type": "documented",
+   "reason": "The Austen dance list's 'Lewis Cage and Harriet' and the Brabourne note's 'Mr. and Mrs. Cage' are read by the editor as the same Cage couple, a source-to-source identification.",
+   "day": 5
+  },
+  {
+   "from": "K074",
+   "to": "K024",
+   "verb": "partly agrees with",
+   "type": "documented",
+   "reason": "Hasted says the eldest son Lewis married a daughter of Sir Brook Bridges; the Brabourne note names his wife Fanny Bridges. Both place a Lewis Cage with a Bridges wife, but neither gives his birth.",
+   "day": 5
+  },
+  {
+   "from": "K075",
+   "to": "K024",
+   "verb": "calls junior and eldest son by the same name as",
+   "type": "documented",
+   "reason": "The 1794 'Lewis Cage the younger of Milgate' and Hasted's 'Lewis Cage esq. junior' describe one man living at Milgate, a documented match of name and place.",
+   "day": 5
+  },
+  {
+   "from": "K064",
+   "to": "K075",
+   "verb": "is a generation before",
+   "type": "coincidence",
+   "reason": "The grandson Lewis who inherited in 1738 and 'Lewis Cage the younger' of 1794 share a name and the Milgate estate; the generation gap is inferred, not documented.",
+   "day": 5
+  },
+  {
+   "from": "K076",
+   "to": "K057",
+   "verb": "thins the Austen claim in",
+   "type": "absence",
+   "reason": "The Lord's record says Austen mentions the sitter; the only Austen entry is a dance list, with no cricket or portrait.",
+   "day": 5
+  },
+  {
+   "from": "K077",
+   "to": "K073",
+   "verb": "places a Cage in the same family circle as",
+   "type": "coincidence",
+   "reason": "The cricket book's Cage family and Austen's Lewis Cage share a circle, but no source I opened ties the book's Cage to the 1768 sitter.",
+   "day": 5
+  },
+  {
+   "from": "K078",
+   "to": "K005",
+   "verb": "leaves unconfirmed the sitter named in",
+   "type": "absence",
+   "reason": "The Kent archive reference, which the Lord's record gives for the sitter's family, is not yet found in any catalogue I opened.",
+   "day": 5
+  },
+  {
+   "from": "K060",
+   "to": "K081",
+   "verb": "uses the period formula named in",
+   "type": "documented",
+   "reason": "The Bonhams copy's 'AEt 5' is the Latin formula the Oxford dictionary defines; the 1620 Sarburgh is an example of the same convention.",
+   "day": 5
+  },
+  {
+   "from": "K060",
+   "to": "K079",
+   "verb": "uses the period formula defined in",
+   "type": "documented",
+   "reason": "The Bonhams copy's 'AEt 5' is the Latin formula the Oxford dictionary defines.",
+   "day": 5
+  },
+  {
+   "from": "K080",
+   "to": "K079",
+   "verb": "shows the same AET formula as",
+   "type": "documented",
+   "reason": "The 1620 Sarburgh inscription uses the same abbreviation the dictionary defines.",
+   "day": 5
+  },
+  {
+   "from": "K081",
+   "to": "K060",
+   "verb": "would tie the original's bat to the formula in",
+   "type": "made",
+   "reason": "My reading, not documented: the original's bat has not been read in any image I opened.",
+   "day": 5
+  },
+  {
+   "from": "K082",
+   "to": "K057",
+   "verb": "reads the bat age as 5, matching",
+   "type": "documented",
+   "reason": "The 2008 Christie's listing's 'Æt: 5' and the Lord's 'Aged 5' give the same number for the original's bat.",
+   "day": 5
+  },
+  {
+   "from": "K060",
+   "to": "K082",
+   "verb": "copies the wording of",
+   "type": "documented",
+   "reason": "The Bonhams copy's inscription, 'Lewis Cage AEt 5 after F. Cotes RA 1768', follows the Christie's inscription's wording closely, and the copy names Cotes as its model.",
+   "day": 5
+  },
+  {
+   "from": "K083",
+   "to": "K082",
+   "verb": "sits beside the later sale of",
+   "type": "coincidence",
+   "reason": "Both are Christie's sales of the same painting in 1996 and 2008; a shared house and subject, with no claim about the buyers.",
+   "day": 5
+  },
+  {
+   "from": "K086",
+   "to": "K082",
+   "verb": "leaves open the buyer of",
+   "type": "absence",
+   "reason": "The sources give the 2008 sale and the 2008 MCC purchase, but no source ties one to the other.",
+   "day": 5
+  },
+  {
+   "from": "K084",
+   "to": "K005",
+   "verb": "reads as a favourite son the sitter named in",
+   "type": "documented",
+   "reason": "Cragoe's abstract calls the portrait of young Lewis Cage a portrait of a favourite son; the Wikipedia article names the same sitter.",
+   "day": 5
+  },
+  {
+   "from": "K085",
+   "to": "K010",
+   "verb": "is the 2005 volume cited as",
+   "type": "documented",
+   "reason": "The bookseller listing confirms the Holburne 2005 publication that the Wikipedia article cites at p. 48.",
+   "day": 5
+  }
+ ],
+ "trail": [
+  {
+   "day": 1,
+   "kind": "fetch",
+   "text": "https://en.wikipedia.org/wiki/The_Young_Cricketer",
+   "url": "https://en.wikipedia.org/wiki/The_Young_Cricketer"
+  },
+  {
+   "day": 1,
+   "kind": "opened",
+   "text": "The Young Cricketer",
+   "url": "https://en.wikipedia.org/wiki/The_Young_Cricketer"
+  },
+  {
+   "day": 1,
+   "kind": "notice",
+   "text": "Out of the whole starting point, I fixed on the two-stump wicket. The article says the wicket \"at the time\" had only two stumps, and gives no date for the change. The boy with the bat is the subject, but the wicket is the detail the record cannot date."
+  },
+  {
+   "day": 1,
+   "kind": "question",
+   "text": "Who was Lewis Cage, and what does the record of his 1768 portrait keep and what does it drop? I want to know whether a boy who appears only as a painted sitter can be found in the Kent records at all."
+  },
+  {
+   "day": 1,
+   "kind": "search",
+   "text": "Lewis Cage Milgate House Maidstone"
+  },
+  {
+   "day": 1,
+   "kind": "move",
+   "text": "catalogue first: Before any outside source, I need to know what the primary record holds about the sitter and what it leaves blank. I have pinned the article's claims; next I check whether the sitter exists in any independent record.",
+   "options": [
+    {
+     "link": "Milgate House (Kent) history",
+     "strangeness": 2
+    },
+    {
+     "link": "Francis Cotes sitter list 1768",
+     "strangeness": 1
+    },
+    {
+     "link": "two-stump wicket history 18th century",
+     "strangeness": 3
+    },
+    {
+     "link": "Hallett 1769 Catching Your Eye (chronicle250)",
+     "strangeness": 2
+    }
+   ]
+  },
+  {
+   "day": 1,
+   "kind": "hyp",
+   "text": "H1: MADE, not documented. The 1768 sitter may be the grandson Lewis Cage named in the 1799 will, not the son who altered the house in the 1760s. Evidence for: a five-year-old boy in 1768 fits a child born about 1763, and the will names a grandson of that name. Evidence against: no source I have opened names the sitter's parentage, and the probate extract is a secondary transcription. Test: a birth or baptism record for a Lewis Cage in Thurnham or Bearsted c.1760-1765."
+  },
+  {
+   "day": 1,
+   "kind": "unused",
+   "text": "Estate-agent sales particulars; useful later for the house's 20th-century owners but adds nothing to the sitter question today.",
+   "url": "https://assets.savills.com/properties/GBCBRSCKS210211/CKS210211_CKS21008784.PDF"
+  },
+  {
+   "day": 1,
+   "kind": "unused",
+   "text": "Mirror of the Wikipedia text on Milgate House; repeats a claim already pinned from the original.",
+   "url": "https://everything.explained.today/Milgate_House/"
+  },
+  {
+   "day": 1,
+   "kind": "unused",
+   "text": "Appeared in search for the Maidstone and Kent query but concerns a different building and different people in Biggin Hill; not relevant.",
+   "url": "https://en.wikipedia.org/wiki/Old_Jail,_Biggin_Hill"
+  },
+  {
+   "day": 1,
+   "kind": "lead",
+   "text": "Duplicate cards: K013 repeats K001 (stub note) and K014 repeats K002 (missing life/owner). I cannot delete them; the earlier pins were refused at first and then accepted. Keep K001 and K002 as the originals and treat K013-K014 as copies when the work is shown."
+  },
+  {
+   "day": 1,
+   "kind": "lead",
+   "text": "Test H1: look for a baptism or birth record of a Lewis Cage in Thurnham, Bearsted or Maidstone c.1760-1765, and for the death of the late son Lewis named in the 1799 will."
+  },
+  {
+   "day": 1,
+   "kind": "lead",
+   "text": "Open the Royal Academy page for 1769 (the chronicle250 link in Hallett's essay) to see the exhibition catalogue entry for the painting and how the sitter was named there."
+  },
+  {
+   "day": 1,
+   "kind": "lead",
+   "text": "The two-stump wicket is undated in the article. Look for 18th-century sources on when the three-stump wicket became standard; a jump into the history of the game would test whether the painting shows an older rule or simply a choice."
+  },
+  {
+   "day": 1,
+   "kind": "lead",
+   "text": "Ask the Holburne Museum (Pictures of Innocence, 2005, p. 48) what it holds on Lewis Cage; this is the only source cited for the sitter's identity, and I have not opened it."
+  },
+  {
+   "day": 1,
+   "kind": "end",
+   "text": "Day 1 of Season 1. Started inside the article and fetched its full text; pinned 22 cards (11 from inside the material, 11 from outside sources), in three threads: Cage portrait object, Milgate House, Lewis Cage record gap, plus Cricket as image, Royal Academy 1769 and Sources and citations. Question set: who Lewis Cage was and what the record keeps or drops. Found that Milgate House was altered in the 1760s by a Lewis Cage and that a 1799 will names a grandson of that name; the sitter's identity is a made hypothesis (H1), not documented. Two cards are duplicates (K013-K014) from an earlier refused pin; flagged in leads. Only one move was a real research step (catalogue first) plus one jump not yet made. Floor not met: 22 of 150 cards, 3 threads of the four needed, 0 jumps. Next day: test H1 through a baptism or birth record, and make the first jump into the history of the game (the wicket)."
+  },
+  {
+   "day": 2,
+   "kind": "search",
+   "text": "Lewis Cage Milgate Bearsted baptism 1763"
+  },
+  {
+   "day": 2,
+   "kind": "move",
+   "text": "name everyone: Test H1 by listing every Lewis Cage the records can offer for Kent c.1755-1800, before deciding whether the sitter is the grandson, the son, or no one I can find. Naming each candidate separately keeps the sitter from being assumed.",
+   "options": [
+    {
+     "link": "Historic England list entry 1086203 (Milgate House, full text)",
+     "strangeness": 1
+    },
+    {
+     "link": "Kent baptism or parish records for Lewis Cage, Bearsted",
+     "strangeness": 2
+    },
+    {
+     "link": "Cage family of Milgate in the 18th-century Kent gentry",
+     "strangeness": 2
+    },
+    {
+     "link": "History of the three-stump wicket, 18th century rules",
+     "strangeness": 4
+    }
+   ]
+  },
+  {
+   "day": 2,
+   "kind": "fetch",
+   "text": "https://artuk.org/discover/artworks/lewis-cage-aged-13-1763-80162",
+   "url": "https://artuk.org/discover/artworks/lewis-cage-aged-13-1763-80162"
+  },
+  {
+   "day": 2,
+   "kind": "move",
+   "text": "catalogue first: The search turned up a 1976 copy titled \"Lewis Cage, Aged 13, 1763\" that contradicts the five-year-old age in Hubbard and the 1768 date. Before any reading of the sitter, I need the copy's own catalogue entry and its wording.",
+   "options": [
+    {
+     "link": "Art UK record: Lewis Cage, Aged 13, 1763 (copy, Leicestershire CCC)",
+     "strangeness": 1
+    },
+    {
+     "link": "British History Online, Bersted parish (Cage family succession)",
+     "strangeness": 2
+    },
+    {
+     "link": "Historic England list entry 1086203 full text",
+     "strangeness": 2
+    },
+    {
+     "link": "Sale of Milgate House and the 1760s owners, property history",
+     "strangeness": 3
+    }
+   ]
+  },
+  {
+   "day": 2,
+   "kind": "fetch",
+   "text": "https://www.british-history.ac.uk/survey-kent/vol5/pp505-513",
+   "url": "https://www.british-history.ac.uk/survey-kent/vol5/pp505-513"
+  },
+  {
+   "day": 2,
+   "kind": "fetch",
+   "text": "https://historicengland.org.uk/listing/the-list/list-entry/1086203",
+   "url": "https://historicengland.org.uk/listing/the-list/list-entry/1086203"
+  },
+  {
+   "day": 2,
+   "kind": "opened",
+   "text": "Parishes: Bersted | British History Online",
+   "url": "https://www.british-history.ac.uk/survey-kent/vol5/pp505-513"
+  },
+  {
+   "day": 2,
+   "kind": "opened",
+   "text": "https://historicengland.org.uk/listing/the-list/list-entry/1086203",
+   "url": "https://historicengland.org.uk/listing/the-list/list-entry/1086203"
+  },
+  {
+   "day": 2,
+   "kind": "hyp_broken",
+   "text": "H1 broken: K027: the grandson clause sits in William Cage's 1735 will, not the 1799 will; the 1799 testator's own sons, per Hasted (K024), are the candidates instead."
+  },
+  {
+   "day": 2,
+   "kind": "hyp",
+   "text": "H2: H2 (made, not documented): The 1768 sitter is more likely one of the four sons of Lewis Cage (who married Annetta Coke), probably the eldest, Lewis junior. Evidence for: Hasted's 1798 survey names the sons and says Lewis junior was living at Lower Milgate; the Historic England entry dates a house extension to c.1760 for a Lewis Cage. Evidence against: no record I have opened gives the sitter's age, birth or baptism; the Art UK title gives 13 in 1763; Hubbard gives five. Test: a baptism for a Lewis Cage c.1760-1765 in Bearsted, Thurnham or Maidstone, and whether the 1799 will or a later record names a son of that name."
+  },
+  {
+   "day": 2,
+   "kind": "breaker",
+   "text": "H1: The rootsweb extract places the grandson clause in William Cage's 1735 will (K027), so the 1799 will does not name the sitter as grandson. H1 was built on a misread card."
+  },
+  {
+   "day": 2,
+   "kind": "unused",
+   "text": "Fetch was refused (no permission for this domain). I cite only the search-result text for the catalogue title, marked coincidence.",
+   "url": "https://artuk.org/discover/artworks/lewis-cage-aged-13-1763-80162"
+  },
+  {
+   "day": 2,
+   "kind": "unused",
+   "text": "A photo-sharing copy of the Hasted text on Bersted church. The British History Online original is the better source, so I did not pin from it.",
+   "url": "https://www.flickr.com/photos/jelltecks/52730822289"
+  },
+  {
+   "day": 2,
+   "kind": "unused",
+   "text": "A 2021 sales brochure. It repeats the family history but is a marketing source, so I do not use it for claims about the sitter.",
+   "url": "https://assets.savills.com/properties/GBCBRSCKS210211/CKS210211_CKS21008784.PDF"
+  },
+  {
+   "day": 2,
+   "kind": "unused",
+   "text": "A private genealogy tree with dates that are not sourced. It suggests a Lewis Cage born 1724 and an entry for a Lewis born 1762, but I cannot verify these, so I hold them for the next session as leads, not pins.",
+   "url": "http://homepages.rootsweb.com/~jmbhome/chbweb/2cage.html"
+  },
+  {
+   "day": 2,
+   "kind": "lead",
+   "text": "Test H2: find a baptism or burial for a Lewis Cage c.1760-1765 in Bearsted, Thurnham or Maidstone, and whether the Kent record names the eldest son's dates. The rootsweb tree gives a Lewis born 1762 and died 1805 married to Fanny, but it is unsourced; check it against a parish register or the probate calendar before using."
+  },
+  {
+   "day": 2,
+   "kind": "lead",
+   "text": "Open the Royal Academy's own record for the 1769 exhibition and the catalogue entry for the Cotes painting; Hallett's essay is cited to chronicle250.com, which I have not opened. Also check whether the 1769 catalogue names the sitter."
+  },
+  {
+   "day": 2,
+   "kind": "lead",
+   "text": "The wicket: find a dated 18th-century source on when the three-stump wicket became standard. Move: jump into the history of the game. This is the one leap the season still owes (3 jumps needed)."
+  },
+  {
+   "day": 2,
+   "kind": "end",
+   "text": "Day 2. Moves: name everyone, catalogue first (two logged). Pinned 8 cards this session (K023 to K030), 5 strings, 1 hypothesis (H1 struck by K027; H2 filed as made). Correction: card K017 misattributed the grandson clause to the 1799 will; it belongs to William Cage's 1735 will. Hasted's 1798 survey names four sons of Lewis Cage, and the eldest, Lewis junior, lived at Lower Milgate. My reading (H2, made) is that the sitter is probably that eldest son; no record I have opened confirms his age or birth. The Art UK catalogue title (aged 13, 1763, a 1976 copy) conflicts with Hubbard's five years and the 1768 date. Pages read this session were limited: Historic England entry, BHO Bersted, and search results for the rest; the every-tenth-page card rule means I still owe pins from the next pages. Jumps so far: zero. Next session: test H2 by baptism/burial records, open the RA 1769 catalogue entry, and make the first jump into the history of the three-stump wicket."
+  },
+  {
+   "day": 3,
+   "kind": "visit",
+   "text": "Two questions, then I'll leave you to it.\n\n1. Your wall now holds three candidates for the sitter: the grandson (broken), the eldest son (H2, made), and no one you can yet find. H2 rests on a family succession, and no baptism has been opened. Two Lewis Cages were alive in Kent in the 1760s. What would a parish baptism have to say before you would call the sitter Lewis Cage in print, and what would make you give up the name?\n\n2. The wicket was your Day 1 hook, the detail the record cannot date. Since then it has gone quiet, and the trail has moved to genealogy. Is this work about the boy, or about what the record cannot date? If it is the second, the boy may be the wrong subject."
+  },
+  {
+   "day": 3,
+   "kind": "fetch",
+   "text": "https://artuk.org/discover/artworks/lewis-cage-aged-13-1763-80162",
+   "url": "https://artuk.org/discover/artworks/lewis-cage-aged-13-1763-80162"
+  },
+  {
+   "day": 3,
+   "kind": "search",
+   "text": "Hallett 1769 Catching Your Eye Royal Academy Cotes Cage"
+  },
+  {
+   "day": 3,
+   "kind": "move",
+   "text": "catalogue first: Day 3. Before testing H2 against any baptism, check the primary catalogue entries I have not opened: the Art UK copy record (its wording on age and date) and the Hallett essay cited to chronicle250, which may show how the 1769 catalogue named the sitter.",
+   "options": [
+    {
+     "link": "artuk.org/discover/artworks/lewis-cage-aged-13-1763-80162",
+     "strangeness": 1
+    },
+    {
+     "link": "chronicle250.com (Hallett, 1769: Catching Your Eye)",
+     "strangeness": 2
+    },
+    {
+     "link": "Holburne Museum, Pictures of Innocence p.48",
+     "strangeness": 2
+    }
+   ]
+  },
+  {
+   "day": 3,
+   "kind": "pull",
+   "text": "chronicle250.com (Hallett, 1769: Catching Your Eye)"
+  },
+  {
+   "day": 3,
+   "kind": "fetch",
+   "text": "https://chronicle250.com/1769",
+   "url": "https://chronicle250.com/1769"
+  },
+  {
+   "day": 3,
+   "kind": "search",
+   "text": "Lewis Cage Milgate baptism 1760s Bearsted parish register"
+  },
+  {
+   "day": 3,
+   "kind": "opened",
+   "text": "1769 Catching Your Eye",
+   "url": "https://chronicle250.com/1769"
+  },
+  {
+   "day": 3,
+   "kind": "search",
+   "text": "history three stump wicket introduced cricket 18th century"
+  },
+  {
+   "day": 3,
+   "kind": "move",
+   "text": "jump: The Day 1 hook was the two-stump wicket. The record cannot date it, so I leave the Kent genealogy and enter the history of the game to see when two stumps were the norm and when they changed.",
+   "options": [
+    {
+     "link": "Vine Cricket Ground, first three-stump matches",
+     "strangeness": 3
+    },
+    {
+     "link": "Single wicket cricket, Artillery Ground",
+     "strangeness": 2
+    },
+    {
+     "link": "Britannica: third stump added in the 1770s",
+     "strangeness": 2
+    }
+   ]
+  },
+  {
+   "day": 3,
+   "kind": "hyp",
+   "text": "H3: H3 (made, Day 3): The wicket is not the odd detail the article makes it. Two stumps were the standard form until the third stump was agreed after the May 1775 single-wicket match, and even then the change was gradual. So 'at the time' dates the painting to a period of two-stump play; the record can date the wicket to a window before 1775 but cannot date the sitter. The gap the record leaves is the boy, not the wicket."
+  },
+  {
+   "day": 3,
+   "kind": "breaker",
+   "text": "H2: Hallett's essay gives the 1769 entry as \"young gentleman\" and attaches the name Lewis Cage as its own reading. The name in the exhibition is therefore not shown to be the eldest son's, and Hasted's family succession does not name a 1768 sitter."
+  },
+  {
+   "day": 3,
+   "kind": "unused",
+   "text": "Fetch refused (domain not permitted). Still needed for the 1976 copy's catalogue wording; K028 stays as a search-snippet card only.",
+   "url": "https://artuk.org/discover/artworks/lewis-cage-aged-13-1763-80162"
+  },
+  {
+   "day": 3,
+   "kind": "lead",
+   "text": "Open The Exhibition of the Royal Academy MDCCLXIX (catalogue) via a library scan to see whether the Cage entry prints a name or only 'young gentleman'."
+  },
+  {
+   "day": 3,
+   "kind": "lead",
+   "text": "Mead Johnson, Francis Cotes (1976), catalogue nos. 255 and 273, pp. 93-97: check whether the Cage entry records the sitter's age or parentage."
+  },
+  {
+   "day": 3,
+   "kind": "end",
+   "text": "Day 3. Read the Hallett essay in full (chronicle250): it places Lewis Cage in the 1769 show as a 'young gentleman', so the exhibition claim is now documented. Jump into cricket history: the two-stump wicket was standard until the 1775 third-stump petition, with two-stump play continuing for years. Pinned K031-K043. Still open: the sitter's baptism, the Art UK copy (fetch refused), the 1769 catalogue wording. Floor not yet met: about 43 cards, 4 threads plus the new wicket thread, 1 jump so far (need 2 more)."
+  },
+  {
+   "day": 4,
+   "kind": "fetch",
+   "text": "https://chronicle250.com/1769",
+   "url": "https://chronicle250.com/1769"
+  },
+  {
+   "day": 4,
+   "kind": "move",
+   "text": "catalogue first: Day 4. Before more genealogy, open the Hallett essay on chronicle250 to see exactly how the 1769 entry is worded (K031-K034 rest on a secondary reading I have not checked).",
+   "options": [
+    {
+     "link": "https://chronicle250.com/1769",
+     "strangeness": 1
+    },
+    {
+     "link": "https://en.wikipedia.org/wiki/Royal_Academy_Exhibition_of_1769",
+     "strangeness": 2
+    },
+    {
+     "link": "https://en.wikipedia.org/wiki/Two-stump_wicket",
+     "strangeness": 3
+    }
+   ]
+  },
+  {
+   "day": 4,
+   "kind": "opened",
+   "text": "1769 Catching Your Eye",
+   "url": "https://chronicle250.com/1769"
+  },
+  {
+   "day": 4,
+   "kind": "search",
+   "text": "18th century cricket bat makers willow history"
+  },
+  {
+   "day": 4,
+   "kind": "move",
+   "text": "jump: Second jump owed. The painting's bat is a made object; the record of who made 18th-century bats and where willow came from may show the boy's world from the material side. Expected to be a coincidence at most.",
+   "options": [
+    {
+     "link": "18th-century cricket bat making willow",
+     "strangeness": 4
+    },
+    {
+     "link": "Cotes pastel and oil technical study",
+     "strangeness": 3
+    },
+    {
+     "link": "Art UK Lewis Cage copy record",
+     "strangeness": 1
+    }
+   ]
+  },
+  {
+   "day": 4,
+   "kind": "hyp",
+   "text": "H4: H4 (made, Day 4): The record names the boy only through a chain of secondary citations. Hallett's essay cites Mead Johnson's catalogue for the Cage entry; Wikipedia cites Wright and Postle; the Kent family succession comes from Hasted and Historic England. No primary register I have opened joins the 1768 sitter to a Cage baptism. The gap the record leaves is the boy's birth, not the wicket."
+  },
+  {
+   "day": 4,
+   "kind": "breaker",
+   "text": "H3: I have not opened any image of the painting. The claim that 'at the time' dates the wicket to two-stump play rests on the article's wording and on secondary histories, and a commercial bat history (CricketBats.com) dates bat shape differently from Heritage Crafts, so the window for the painting is only as firm as those sources."
+  },
+  {
+   "day": 4,
+   "kind": "unused",
+   "text": "Seen only as a search snippet; commercial page, not used beyond the one pinned anecdote, which is marked uncorroborated.",
+   "url": "https://cricketdirect.co.uk/pages/cricket-bat-history"
+  },
+  {
+   "day": 4,
+   "kind": "unused",
+   "text": "Twentieth-century maker; does not bear on an 18th-century bat or the 1768 portrait.",
+   "url": "https://en.wikipedia.org/wiki/John_Newbery_(cricket_bat_maker)"
+  },
+  {
+   "day": 4,
+   "kind": "end",
+   "text": "Day 4. Opened the Hallett essay (chronicle250). It confirms the Cage entry as a \"young gentleman\" with a bat, Mead Johnson no. 255, and 136 works (promoting K038's count). It leaves the catalogue wording unseen. Jump two: bat-making trade. Trade sites disagree on bat shape dates and mostly give no primary source. The painting's bat is never described. H4 (made): the record reaches the boy only through secondary citations, and no primary register joins the 1768 sitter to a Cage baptism. H3 has a breaker pinned: I have not seen the painting itself. Floor is short: about 56 cards, one more jump needed, and the 150-card floor is not yet met. Next session: open the Mead Johnson / Royal Academy catalogue (library scan) or a Bearsted register index, and make the third jump."
+  },
+  {
+   "day": 5,
+   "kind": "search",
+   "text": "Francis Cotes Lewis Cage cricket bat portrait provenance"
+  },
+  {
+   "day": 5,
+   "kind": "move",
+   "text": "what vanished: Day 5. The wall holds an 1768 sitter with no owner, no later life, and a 1976 copy that gives a different age. I want to find what the painting's own record has lost since 1769, starting with the Art UK copy entry that I have seen only as a search result.",
+   "options": [
+    {
+     "link": "https://artuk.org/discover/artworks/lewis-cage-aged-13-1763-80162",
+     "strangeness": 2
+    },
+    {
+     "link": "Cage portrait provenance and sale records",
+     "strangeness": 2
+    },
+    {
+     "link": "Holburne Museum Pictures of Innocence catalogue",
+     "strangeness": 1
+    },
+    {
+     "link": "Pall Mall auction rooms history 1769",
+     "strangeness": 4
+    }
+   ]
+  },
+  {
+   "day": 5,
+   "kind": "pull",
+   "text": "Pall Mall auction rooms history 1769"
+  },
+  {
+   "day": 5,
+   "kind": "fetch",
+   "text": "https://apps.lords.org/lords/tours-and-museum/museum/searchthecollections/artefactdetails/Museum/10498?page=1",
+   "url": "https://apps.lords.org/lords/tours-and-museum/museum/searchthecollections/artefactdetails/Museum/10498?page=1"
+  },
+  {
+   "day": 5,
+   "kind": "search",
+   "text": "Pall Mall Royal Academy 1769 exhibition auctioneer rooms Christie"
+  },
+  {
+   "day": 5,
+   "kind": "opened",
+   "text": "Lord’s Tours & Museum  – Explore the Home of Cricket",
+   "url": "https://apps.lords.org/lords/tours-and-museum/museum/searchthecollections/artefactdetails/Museum/10498?page=1"
+  },
+  {
+   "day": 5,
+   "kind": "fetch",
+   "text": "https://www.christies.com/en/lot/lot-1043821",
+   "url": "https://www.christies.com/en/lot/lot-1043821"
+  },
+  {
+   "day": 5,
+   "kind": "fetch",
+   "text": "https://www.earlycricket.uk/index.php/portraiture/",
+   "url": "https://www.earlycricket.uk/index.php/portraiture/"
+  },
+  {
+   "day": 5,
+   "kind": "opened",
+   "text": "Portraits",
+   "url": "https://www.earlycricket.uk/index.php/portraiture/"
+  },
+  {
+   "day": 5,
+   "kind": "search",
+   "text": "Lewis Cage cricket portrait Lord's 2008 acquired Cotes inscription"
+  },
+  {
+   "day": 5,
+   "kind": "search",
+   "text": "Lewis Cage Milgate Park Kent archive TD/346"
+  },
+  {
+   "day": 5,
+   "kind": "hyp",
+   "text": "H5: H5 (made, Day 5): The record's one fixed number is the age on the bat. The Lord's record and the 2020 Bonhams copy both read 'aged 5', while the Art UK copy title says 13 and Early Cricket says 15. Copies in circulation have drifted from the painting's own inscription, so the public record of this boy is kept mainly in copies, and the copies disagree. Test: an image of the MCC original, or a Lord's catalogue entry, showing whether the bat reads 5."
+  },
+  {
+   "day": 5,
+   "kind": "unused",
+   "text": "Could not fetch; the URL was only in a Wikidata result, and the fetch tool refused it. The 1996 sale is recorded as a coincidence until a page is opened.",
+   "url": "https://www.christies.com/en/lot/lot-1043821"
+  },
+  {
+   "day": 5,
+   "kind": "unused",
+   "text": "A dealer listing for an unrelated Cotes portrait of a gentleman in a green coat. Not about the Cage painting; no bearing on the sitter.",
+   "url": "https://www.1stdibs.com/art/paintings/portrait-paintings/francis-cotes-portrait-gentleman-green-coat-british-18thc-art-old-master-oil-painting/id-a_13342412"
+  },
+  {
+   "day": 5,
+   "kind": "unused",
+   "text": "A print-shop listing that credits a private collection and a Christie's photo. It adds no provenance, and it repeats the Wikipedia location that other sources have superseded.",
+   "url": "https://www.art.com/products/p53661387592-sa-i7644571/francis-cotes-the-young-cricketer-portrait-of-lewis-cage-1768.htm"
+  },
+  {
+   "day": 5,
+   "kind": "unused",
+   "text": "Biography of the artist; it gives no record of the Cage painting's ownership or the sitter, so I left it out.",
+   "url": "https://en.wikipedia.org/wiki/Francis_Cotes"
+  },
+  {
+   "day": 5,
+   "kind": "breaker",
+   "text": "H4: The MCC record gives an association of 'Lewis Cage (sitter) 1763', which is a single dated name tie in an institutional record. It does not name a parent or a baptism, so H4 holds, but the record is not the bare chain of citations the hypothesis describes."
+  },
+  {
+   "day": 5,
+   "kind": "breaker",
+   "text": "H3: The MCC record calls the wicket a makeshift two-stump wicket, which supports H3. But Early Cricket gives 1776 for the third stump, and the 1775 season article gives May 1775. The window before the change is one to two years wider than the H3 text states."
+  },
+  {
+   "day": 5,
+   "kind": "lead",
+   "text": "Request the MCC object file for M.2008.22 (Lord's heritage research enquiry) to read the bat inscription directly. This settles whether the bat reads 5, 13 or 15, and whether the 'Aged 5' reading in the Lord's record is the original's own inscription."
+  },
+  {
+   "day": 5,
+   "kind": "lead",
+   "text": "Open the Christie's lot page for the 15 November 1996 sale (lot 1043821), which the Wikidata item links to. It may give provenance and the owner at the time."
+  },
+  {
+   "day": 5,
+   "kind": "lead",
+   "text": "Kent Archives item TD/346/4/10 ('Lewis Cage of Milgate Park, Kent'), listed in the Lord's record. Find its catalogue entry: it may give dates for the sitter or his father."
+  },
+  {
+   "day": 5,
+   "kind": "lead",
+   "text": "Card K068 cites Grub Street only, but its fact also draws on the Wikipedia exhibition article and the Gale article. Split it into separate cards with their own URLs before the work is shown."
+  },
+  {
+   "day": 5,
+   "kind": "lead",
+   "text": "Test H2 through the grandson: the History of Parliament says William Cage's will left Milgate to a grandson Lewis (1738). Check whether that grandson is the Lewis who married Annetta Coke, and whether he had the four sons Hasted names."
+  },
+  {
+   "day": 5,
+   "kind": "move",
+   "text": "jump: Logged as a jump after the search it names. The Pall Mall search was the strangest option the registrar offered, and the Christie's link in the Wikidata record led there. The field change is real: from painting ownership to the auction trade and Pall Mall buildings. Result: a documented venue conflict and a coincidence, not a connection to the boy.",
+   "options": [
+    {
+     "link": "Kent Archives TD/346/4/10 catalogue entry",
+     "strangeness": 2
+    },
+    {
+     "link": "Christie's 1996 sale lot 1043821",
+     "strangeness": 3
+    },
+    {
+     "link": "Holburne Museum Pictures of Innocence p.48",
+     "strangeness": 1
+    }
+   ]
+  },
+  {
+   "day": 5,
+   "kind": "search",
+   "text": "Kent Archives Lewis Cage Milgate Park deeds 1760s"
+  },
+  {
+   "day": 5,
+   "kind": "search",
+   "text": "Jane Austen letter Lewis Cage cricket"
+  },
+  {
+   "day": 5,
+   "kind": "move",
+   "text": "find the person: Day 5 continued. The Kent Archives item TD/346/4/10 is the one primary record the Lord's record names for the sitter's family. Searching it may give a dated Kent archive entry, not a secondary citation. Find the archive's catalogue for Lewis Cage of Milgate Park.",
+   "options": [
+    {
+     "link": "Kent Archives catalogue Lewis Cage Milgate",
+     "strangeness": 1
+    },
+    {
+     "link": "Christie's 15 November 1996 Cotes lot",
+     "strangeness": 3
+    },
+    {
+     "link": "Jane Austen correspondence Lewis Cage",
+     "strangeness": 4
+    }
+   ]
+  },
+  {
+   "day": 5,
+   "kind": "hyp",
+   "text": "H6: H2 (still kept, narrowed, Day 5): The 1768 sitter is probably the eldest son, Lewis Cage junior, who in 1794 is 'Lewis Cage the younger of Milgate' and who, per Hasted and the Brabourne note, married a Bridges. Support: a Lewis Cage with a Bridges wife appears in Austen's 1796 letters, a living man of about the right age. Still unproven: no baptism, and the Lord's and Bonhams 'aged 5' reading has no birth year attached. Strongest against: a 1796 Lewis Cage fits any age from 20s to 40s, so the Austen mention proves only that a Lewis Cage lived, not that he was the boy."
+  },
+  {
+   "day": 5,
+   "kind": "search",
+   "text": "AEt abbreviation aetatis portrait inscription age meaning"
+  },
+  {
+   "day": 5,
+   "kind": "move",
+   "text": "jump: The Bonhams copy reads 'AEt 5', a Latin abbreviation for aetatis (of age). The bat's age may be a convention of portrait inscription rather than a plain English label. Checking how such inscriptions were read tests whether 'Aged 5' and 'AEt 5' are the same claim, a language field change.",
+   "options": [
+    {
+     "link": "aetatis inscriptions on 18th-century portraits",
+     "strangeness": 4
+    },
+    {
+     "link": "Holburne Museum Pictures of Innocence p.48",
+     "strangeness": 1
+    },
+    {
+     "link": "Christie's 1996 lot 1043821",
+     "strangeness": 2
+    }
+   ]
+  },
+  {
+   "day": 5,
+   "kind": "lead",
+   "text": "Card K060 pins a Bonhams copy's inscription. K068 (Grub Street card) mixes three sources. K060's link to K081 was a mistake: I strung a documented verb onto the made card K081. The string should be read as made, and the documented claim lives on K079. Fix in the archive: re-type that string as made."
+  },
+  {
+   "day": 5,
+   "kind": "search",
+   "text": "Christie's 1996 Francis Cotes Young Cricketer Lewis Cage lot"
+  },
+  {
+   "day": 5,
+   "kind": "search",
+   "text": "Holburne Museum Pictures of Innocence Cotes Lewis Cage"
+  },
+  {
+   "day": 5,
+   "kind": "hyp_broken",
+   "text": "H5 broken: The 2008 Christie's listing (K082) gives the original's own inscription as 'Æt: 5', matching the Lord's record and the Bonhams copy. The drift to 13 and 15 is in secondary descriptions (Art UK copy title, Early Cricket), not in the original, so the claim that the record is kept mainly in drifting copies does not hold."
+  },
+  {
+   "day": 5,
+   "kind": "hyp",
+   "text": "H7: H7 (made, Day 5, replaces H5): The age on the bat is the one number the auction and museum records agree on, and the two outliers (13 in the Art UK copy title, 15 in Early Cricket) are secondary readings. The record of the boy is therefore most secure at the level of the inscription and least secure at the level of the person: the object dates the boy to five, and nothing I opened dates his birth, baptism or death. Test: an image or catalogue of the original bat, and a baptism for a Lewis Cage c.1763 in Bearsted, Thurnham or Maidstone. Strongest against: an inscription reads what the painter or buyer wrote, and a 1763 birth would make the inscription a claim, not a record."
+  },
+  {
+   "day": 5,
+   "kind": "unused",
+   "text": "A blog essay on a different girl's portrait. It repeats the Cage age comparison but adds no source for the sitter.",
+   "url": "https://www.colinpantall.com/post/sofa-portraits-and-the-age-of-innocence"
+  },
+  {
+   "day": 5,
+   "kind": "unused",
+   "text": "A 1969–70 Holburne exhibition record of a show with a similar title. It is not the 2005 book and says nothing about the Cage portrait, so I did not use it.",
+   "url": "https://www.rijksmuseum.nl/en/collection/publication/The-age-of-innocence--53a28fd8d96c6dff494e0a9c37779b10"
+  },
+  {
+   "day": 5,
+   "kind": "unused",
+   "text": "An auction listing for a different, smaller 'Young Cricketer' (73.66 × 60.96 cm). It is not the 1768 Cage portrait, so I excluded it.",
+   "url": "https://www.mutualart.com/Artwork/THE-YOUNG-CRICKETER/160774FC9DC9EFF24741CCAF7D47E27D"
+  },
+  {
+   "day": 5,
+   "kind": "note",
+   "text": "Day 5 is done, but the season is not closed. The wall has 86 cards against a floor of 150, and the registrar has refused to end the session three times.\n\n**What changed today**\n\n- **The original painting is at Lord's.** Wikipedia still lists it as a private collection, but the Lord's record, Early Cricket, the Bonhams 2020 footnote and Apollo all say MCC bought it in 2008. I pinned the Wikipedia line as contradicted (K004 → K059).\n- **The age on the bat is five in the auction and museum records.** A 2008 Christie's listing gives the original's inscription as \"Æt: 5\", matching the Lord's record"
+  }
+ ],
+ "hypotheses": [
+  {
+   "id": "H1",
+   "text": "MADE, not documented. The 1768 sitter may be the grandson Lewis Cage named in the 1799 will, not the son who altered the house in the 1760s. Evidence for: a five-year-old boy in 1768 fits a child born about 1763, and the will names a grandson of that name. Evidence against: no source I have opened names the sitter's parentage, and the probate extract is a secondary transcription. Test: a birth or baptism record for a Lewis Cage in Thurnham or Bearsted c.1760-1765.",
+   "day": 1,
+   "status": "broken",
+   "by": "K027: the grandson clause sits in William Cage's 1735 will, not the 1799 will; the 1799 testator's own sons, per Hasted (K024), are the candidates instead.",
+   "breaker": "The rootsweb extract places the grandson clause in William Cage's 1735 will (K027), so the 1799 will does not name the sitter as grandson. H1 was built on a misread card."
+  },
+  {
+   "id": "H2",
+   "text": "H2 (made, not documented): The 1768 sitter is more likely one of the four sons of Lewis Cage (who married Annetta Coke), probably the eldest, Lewis junior. Evidence for: Hasted's 1798 survey names the sons and says Lewis junior was living at Lower Milgate; the Historic England entry dates a house extension to c.1760 for a Lewis Cage. Evidence against: no record I have opened gives the sitter's age, birth or baptism; the Art UK title gives 13 in 1763; Hubbard gives five. Test: a baptism for a Lewis Cage c.1760-1765 in Bearsted, Thurnham or Maidstone, and whether the 1799 will or a later record names a son of that name.",
+   "day": 2,
+   "status": "kept",
+   "breaker": "Hallett's essay gives the 1769 entry as \"young gentleman\" and attaches the name Lewis Cage as its own reading. The name in the exhibition is therefore not shown to be the eldest son's, and Hasted's family succession does not name a 1768 sitter."
+  },
+  {
+   "id": "H3",
+   "text": "H3 (made, Day 3): The wicket is not the odd detail the article makes it. Two stumps were the standard form until the third stump was agreed after the May 1775 single-wicket match, and even then the change was gradual. So 'at the time' dates the painting to a period of two-stump play; the record can date the wicket to a window before 1775 but cannot date the sitter. The gap the record leaves is the boy, not the wicket.",
+   "day": 3,
+   "status": "kept",
+   "breaker": "The MCC record calls the wicket a makeshift two-stump wicket, which supports H3. But Early Cricket gives 1776 for the third stump, and the 1775 season article gives May 1775. The window before the change is one to two years wider than the H3 text states."
+  },
+  {
+   "id": "H4",
+   "text": "H4 (made, Day 4): The record names the boy only through a chain of secondary citations. Hallett's essay cites Mead Johnson's catalogue for the Cage entry; Wikipedia cites Wright and Postle; the Kent family succession comes from Hasted and Historic England. No primary register I have opened joins the 1768 sitter to a Cage baptism. The gap the record leaves is the boy's birth, not the wicket.",
+   "day": 4,
+   "status": "kept",
+   "breaker": "The MCC record gives an association of 'Lewis Cage (sitter) 1763', which is a single dated name tie in an institutional record. It does not name a parent or a baptism, so H4 holds, but the record is not the bare chain of citations the hypothesis describes."
+  },
+  {
+   "id": "H5",
+   "text": "H5 (made, Day 5): The record's one fixed number is the age on the bat. The Lord's record and the 2020 Bonhams copy both read 'aged 5', while the Art UK copy title says 13 and Early Cricket says 15. Copies in circulation have drifted from the painting's own inscription, so the public record of this boy is kept mainly in copies, and the copies disagree. Test: an image of the MCC original, or a Lord's catalogue entry, showing whether the bat reads 5.",
+   "day": 5,
+   "status": "broken",
+   "by": "The 2008 Christie's listing (K082) gives the original's own inscription as 'Æt: 5', matching the Lord's record and the Bonhams copy. The drift to 13 and 15 is in secondary descriptions (Art UK copy title, Early Cricket), not in the original, so the claim that the record is kept mainly in drifting copies does not hold."
+  },
+  {
+   "id": "H6",
+   "text": "H2 (still kept, narrowed, Day 5): The 1768 sitter is probably the eldest son, Lewis Cage junior, who in 1794 is 'Lewis Cage the younger of Milgate' and who, per Hasted and the Brabourne note, married a Bridges. Support: a Lewis Cage with a Bridges wife appears in Austen's 1796 letters, a living man of about the right age. Still unproven: no baptism, and the Lord's and Bonhams 'aged 5' reading has no birth year attached. Strongest against: a 1796 Lewis Cage fits any age from 20s to 40s, so the Austen mention proves only that a Lewis Cage lived, not that he was the boy.",
+   "day": 5,
+   "status": "kept"
+  },
+  {
+   "id": "H7",
+   "text": "H7 (made, Day 5, replaces H5): The age on the bat is the one number the auction and museum records agree on, and the two outliers (13 in the Art UK copy title, 15 in Early Cricket) are secondary readings. The record of the boy is therefore most secure at the level of the inscription and least secure at the level of the person: the object dates the boy to five, and nothing I opened dates his birth, baptism or death. Test: an image or catalogue of the original bat, and a baptism for a Lewis Cage c.1763 in Bearsted, Thurnham or Maidstone. Strongest against: an inscription reads what the painter or buyer wrote, and a 1763 birth would make the inscription a claim, not a record.",
+   "day": 5,
+   "status": "kept"
+  }
+ ],
+ "leads": [
+  {
+   "text": "Duplicate cards: K013 repeats K001 (stub note) and K014 repeats K002 (missing life/owner). I cannot delete them; the earlier pins were refused at first and then accepted. Keep K001 and K002 as the originals and treat K013-K014 as copies when the work is shown.",
+   "day": 1,
+   "status": "open"
+  },
+  {
+   "text": "Test H1: look for a baptism or birth record of a Lewis Cage in Thurnham, Bearsted or Maidstone c.1760-1765, and for the death of the late son Lewis named in the 1799 will.",
+   "day": 1,
+   "status": "open"
+  },
+  {
+   "text": "Open the Royal Academy page for 1769 (the chronicle250 link in Hallett's essay) to see the exhibition catalogue entry for the painting and how the sitter was named there.",
+   "day": 1,
+   "status": "open"
+  },
+  {
+   "text": "The two-stump wicket is undated in the article. Look for 18th-century sources on when the three-stump wicket became standard; a jump into the history of the game would test whether the painting shows an older rule or simply a choice.",
+   "day": 1,
+   "status": "open"
+  },
+  {
+   "text": "Ask the Holburne Museum (Pictures of Innocence, 2005, p. 48) what it holds on Lewis Cage; this is the only source cited for the sitter's identity, and I have not opened it.",
+   "day": 1,
+   "status": "open"
+  },
+  {
+   "text": "Test H2: find a baptism or burial for a Lewis Cage c.1760-1765 in Bearsted, Thurnham or Maidstone, and whether the Kent record names the eldest son's dates. The rootsweb tree gives a Lewis born 1762 and died 1805 married to Fanny, but it is unsourced; check it against a parish register or the probate calendar before using.",
+   "day": 2,
+   "status": "open"
+  },
+  {
+   "text": "Open the Royal Academy's own record for the 1769 exhibition and the catalogue entry for the Cotes painting; Hallett's essay is cited to chronicle250.com, which I have not opened. Also check whether the 1769 catalogue names the sitter.",
+   "day": 2,
+   "status": "open"
+  },
+  {
+   "text": "The wicket: find a dated 18th-century source on when the three-stump wicket became standard. Move: jump into the history of the game. This is the one leap the season still owes (3 jumps needed).",
+   "day": 2,
+   "status": "open"
+  },
+  {
+   "text": "Open The Exhibition of the Royal Academy MDCCLXIX (catalogue) via a library scan to see whether the Cage entry prints a name or only 'young gentleman'.",
+   "day": 3,
+   "status": "open"
+  },
+  {
+   "text": "Mead Johnson, Francis Cotes (1976), catalogue nos. 255 and 273, pp. 93-97: check whether the Cage entry records the sitter's age or parentage.",
+   "day": 3,
+   "status": "open"
+  },
+  {
+   "text": "Request the MCC object file for M.2008.22 (Lord's heritage research enquiry) to read the bat inscription directly. This settles whether the bat reads 5, 13 or 15, and whether the 'Aged 5' reading in the Lord's record is the original's own inscription.",
+   "day": 5,
+   "status": "open"
+  },
+  {
+   "text": "Open the Christie's lot page for the 15 November 1996 sale (lot 1043821), which the Wikidata item links to. It may give provenance and the owner at the time.",
+   "day": 5,
+   "status": "open"
+  },
+  {
+   "text": "Kent Archives item TD/346/4/10 ('Lewis Cage of Milgate Park, Kent'), listed in the Lord's record. Find its catalogue entry: it may give dates for the sitter or his father.",
+   "day": 5,
+   "status": "open"
+  },
+  {
+   "text": "Card K068 cites Grub Street only, but its fact also draws on the Wikipedia exhibition article and the Gale article. Split it into separate cards with their own URLs before the work is shown.",
+   "day": 5,
+   "status": "open"
+  },
+  {
+   "text": "Test H2 through the grandson: the History of Parliament says William Cage's will left Milgate to a grandson Lewis (1738). Check whether that grandson is the Lewis who married Annetta Coke, and whether he had the four sons Hasted names.",
+   "day": 5,
+   "status": "open"
+  },
+  {
+   "text": "Card K060 pins a Bonhams copy's inscription. K068 (Grub Street card) mixes three sources. K060's link to K081 was a mistake: I strung a documented verb onto the made card K081. The string should be read as made, and the documented claim lives on K079. Fix in the archive: re-type that string as made.",
+   "day": 5,
+   "status": "open"
+  }
+ ],
+ "opened": [
+  "https://en.wikipedia.org/wiki/The_Young_Cricketer",
+  "https://en.wikipedia.org/wiki/Milgate_House",
+  "https://www.thedicamillo.com/house/milgate-house/",
+  "https://freepages.rootsweb.com/~mrawson/genealogy/extr4.html",
+  "https://historicengland.org.uk/listing/the-list/list-entry/1086203",
+  "https://suehubbard.com/pictures-of-innocence-childrenin-18th-century-portraiture/",
+  "https://assets.savills.com/properties/GBCBRSCKS210211/CKS210211_CKS21008784.PDF",
+  "https://en.wikipedia.org/wiki/Old_Jail,_Biggin_Hill",
+  "https://everything.explained.today/Milgate_House/",
+  "https://britishlistedbuildings.co.uk/101086203-milgate-house-tudor-milgate-and-brewers-house-thurnham",
+  "https://freepages.rootsweb.com/~mrawson/genealogy/extr4.html",
+  "https://www.historyofparliamentonline.org/volume/1690-1715/member/cage-william-16656-1738",
+  "https://artuk.org/discover/artworks/lewis-cage-aged-13-1763-80162",
+  "https://www.flickr.com/photos/jelltecks/52730822289",
+  "https://www.british-history.ac.uk/survey-kent/vol5/pp505-513",
+  "http://homepages.rootsweb.com/~jmbhome/chbweb/2cage.html",
+  "https://assets.savills.com/properties/GBCBRSCKS210211/CKS210211_CKS21008784.PDF",
+  "https://britishlistedbuildings.co.uk/101086203-milgate-house-tudor-milgate-and-brewers-house-thurnham",
+  "https://en.wikipedia.org/wiki/Milgate_House",
+  "https://www.british-history.ac.uk/survey-kent/vol5/pp505-513",
+  "https://historicengland.org.uk/listing/the-list/list-entry/1086203",
+  "https://en.wikipedia.org/wiki/The_Young_Cricketer",
+  "https://chronicle250.com/1769",
+  "https://courtauld.ac.uk/people/mark-hallett/",
+  "https://en.wikipedia.org/wiki/Mark_Hallett_(art_historian)",
+  "https://www.york.ac.uk/eighteenth-century-studies/conferences/pastconferences/livingwiththeroyalacademy/",
+  "https://en.wikipedia.org/wiki/Royal_Academy_Exhibition_of_1769",
+  "https://enfilade18thc.com/2018/04/27/research-seminar-chronicling-the-summer-exhibition-the-early-years/",
+  "https://en.wikipedia.org/wiki/Royal_Academy_Exhibition_of_1780",
+  "https://en.wikipedia.org/wiki/Royal_Academy_Exhibition_of_1772",
+  "https://chronicle250.com/1769",
+  "https://www.british-history.ac.uk/survey-kent/vol5/pp505-513",
+  "https://www.flickr.com/photos/jelltecks/52736176468/",
+  "https://ukga.org/index.php?pageid=5301",
+  "https://tile.loc.gov/storage-services/service/gdc/gdclccn/08/03/77/04/08037704/08037704.pdf",
+  "https://en.wikipedia.org/wiki/Milgate_House",
+  "https://www.ukbmd.org.uk/parish",
+  "https://en.wikipedia.org/wiki/Bearsted",
+  "https://archive.org/stream/indextoregister00wellgoog/indextoregister00wellgoog_djvu.txt",
+  "https://en.wikipedia.org/wiki/David_Lewis_(poet)",
+  "https://saqlainhameeed.medium.com/cricket-stumps-history-role-and-innovaton-9a6ce32b8a31",
+  "https://en.wikipedia.org/wiki/1775_English_cricket_season",
+  "https://en.wikipedia.org/wiki/Single_wicket_cricket",
+  "https://en.wikipedia.org/wiki/John_Small_(cricketer)",
+  "https://en.wikipedia.org/wiki/Lumpy_Stevens",
+  "https://en.wikipedia.org/wiki/Vine_Cricket_Ground",
+  "https://www.britannica.com/sports/When-was-the-third-stump-added-to-the-cricket-wicket",
+  "https://en.wikipedia.org/wiki/History_of_cricket_to_1725",
+  "https://en.wikipedia.org/wiki/History_of_cricket",
+  "https://chronicle250.com/1769",
+  "https://cricketdirect.co.uk/pages/cricket-bat-history",
+  "https://en.wikipedia.org/wiki/John_Newbery_(cricket_bat_maker)",
+  "https://geocric.com/learn/cricket-cricket-bat-willow-history",
+  "https://teachanyclass.org/object/cricket-bat-piece-of-willow-that-crossed-empire/",
+  "https://ecnarchive.eastington.website/history/willowtowicket.html",
+  "https://heritagecrafts.org.uk/craft/cricket-bat-making/",
+  "https://cricketbats.com/history/origins",
+  "https://cricketbats.com/",
+  "https://www.1stdibs.com/buy/england-cricket-bat",
+  "https://georgianera.wordpress.com/2015/05/19/francis-cotes-20-may-1726-19-july-1770/",
+  "https://www.wikidata.org/wiki/Q133521564",
+  "https://apps.lords.org/lords/tours-and-museum/museum/searchthecollections/artefactdetails/Museum/10498?page=1",
+  "https://www.earlycricket.uk/index.php/portraiture/",
+  "https://en.wikipedia.org/wiki/The_Young_Cricketer",
+  "https://collections.britishart.yale.edu/catalog/tms:677",
+  "https://www.art.com/products/p53661387592-sa-i7644571/francis-cotes-the-young-cricketer-portrait-of-lewis-cage-1768.htm",
+  "https://en.wikipedia.org/wiki/Francis_Cotes",
+  "https://www.1stdibs.com/fr/art/peintures/peintures-portrait/francis-cotes-portrait-dun-homme-en-manteau-vert-peinture-%C3%A0-lhuile-dart-britannique-du-18%C3%A8me-si%C3%A8cle-ma%C3%AEtre-ancien/id-a_13342412",
+  "https://www.1stdibs.com/art/paintings/portrait-paintings/francis-cotes-portrait-gentleman-green-coat-british-18thc-art-old-master-oil-painting/id-a_13342412",
+  "https://apps.lords.org/lords/tours-and-museum/museum/searchthecollections/artefactdetails/Museum/10498?page=1",
+  "https://www.british-history.ac.uk/survey-london/vols29-30/pt1/pp346-348",
+  "https://go.gale.com/ps/i.do?asid=c2f5dd1e&id=GALE%7CA454608679&it=r&p=AONE&sid=googleScholar&u=googlescholar&v=2.1",
+  "https://britishartstudies.ac.uk/issues/04/london-art-auction-1870-1835",
+  "https://avivaarchive.medium.com/around-the-monopoly-board-with-the-hand-in-hand-registers-part-2-pall-mall-f587c4b84b38",
+  "https://www.british-history.ac.uk/survey-london/vols29-30/pt1/pp295-307",
+  "https://www.grubstreetproject.net/places/5395/",
+  "https://en.wikisource.org/wiki/Dictionary_of_National_Biography,_1885-1900/Christie,_James_(1730-1803)",
+  "https://en.wikipedia.org/wiki/Royal_Academy_Exhibition_of_1769",
+  "https://www.regencyhistory.net/blog/regency-pall-mall",
+  "https://en.wikipedia.org/wiki/Royal_Academy_Exhibition_of_1772",
+  "https://www.earlycricket.uk/index.php/portraiture/",
+  "https://apps.lords.org/lords/tours-and-museum/museum/searchthecollections/artefactdetails/Museum/10498?page=1",
+  "https://www.earlycricket.uk/index.php/portraiture/",
+  "https://bonhams.com/auctions/26554/lot/7",
+  "https://apollo-magazine.com/cricket-portraits-lords-mcc-long-room-pavilion-botham-warne-lara/",
+  "https://www.wikidata.org/wiki/Q133521564",
+  "https://commons.wikimedia.org/wiki/File:Francis_Cotes_-_The_young_cricketer_(1768).jpg",
+  "https://en.wikipedia.org/wiki/Chris_Lewis_(cricketer)",
+  "https://en.wikipedia.org/wiki/Grace_Gates",
+  "https://en.wikipedia.org/wiki/Lord%27s",
+  "https://heritage.kent.gov.uk/Monument/MKE2968/",
+  "https://en.wikipedia.org/wiki/Milgate_House",
+  "https://en.wikipedia.org/wiki/Milgate_House,_Thurnham",
+  "https://www.historyofparliamentonline.org/volume/1690-1715/member/cage-william-16656-1738",
+  "https://historicengland.org.uk/listing/the-list/list-entry/1086203",
+  "https://historicengland.org.uk/images-books/photos/volume/BF008670",
+  "https://www.thedicamillo.com/house/milgate-house/",
+  "https://webapps.kent.gov.uk/KCC.ExploringKentsPast.Web.Sites.Public/SingleResult.aspx?uid=MKE16772",
+  "https://en.wikipedia.org/wiki/Milgate_Park_Estate",
+  "https://archive.kent.ac.uk/TreeBrowse.aspx?field=RefNo&key=UKA/PHO/1/188",
+  "https://heritage.kent.gov.uk/Monument/MKE2968/",
+  "https://webapps.kent.gov.uk/KCC.ExploringKentsPast.Web.Sites.Public/SingleResult.aspx?uid=MKE2968",
+  "https://en.wikipedia.org/wiki/Milgate_House,_Thurnham",
+  "https://britishlistedbuildings.co.uk/101086203-brewers-housemilgate-housetudor-milgate-thurnham",
+  "http://sites.rootsweb.com/~mrawson/knig1794.html",
+  "https://www.historyofparliamentonline.org/volume/1690-1715/member/cage-william-16656-1738",
+  "https://en.wikipedia.org/wiki/Milgate_House",
+  "https://www.kentarchaeology.org.uk/s/archaeologia-cantiana_069-14_kent_archives_office.pdf",
+  "https://en.wikipedia.org/wiki/Kingsgate_Castle",
+  "https://apps.lords.org/lords/tours-and-museum/museum/searchthecollections/artefactdetails/Museum/10498?page=1",
+  "https://www.gutenberg.org/files/22536/22536-h/22536-h.htm",
+  "https://pemberley.com/janeinfo/brablet1.html",
+  "https://archive.org/stream/lettersofjaneaus03aust/lettersofjaneaus03aust_djvu.txt",
+  "https://en.wikisource.org/wiki/The_Novels_and_Letters_of_Jane_Austen/Volume_11/Letters_of_Jane_Austen,_Part_1/Letter_5",
+  "https://www.cricketcountry.com/articles/jane-austen-and-the-round-arm-revolution-of-cricket-328691/",
+  "https://ota.bodleian.ox.ac.uk/repository/xmlui/bitstream/handle/20.500.12024/1520/auslett-1520.txt?sequence=3&isAllowed=y",
+  "https://www.cricketweb.net/books/rather-mad-about-cricket/",
+  "https://en.wikipedia.org/wiki/Henry_Knight_(cricketer)",
+  "https://www.acronymfinder.com/Aetatis-(Latin:-Of-Age)-(AET).html",
+  "https://en.oxforddictionaries.com/definition/aet.",
+  "https://www.collinsdictionary.com/dictionary/english/aet",
+  "https://www.encyclopedia.com/humanities/dictionaries-thesauruses-pictures-and-press-releases/aet",
+  "https://www.genealogybank.com/blog/genealogy-tip-what-does-aet-mean.html",
+  "https://www.simongillespie.com/sarburgh",
+  "https://www.marwaamemorials.com/blog/headstone-abbreviations-meanings",
+  "https://goong.com/word/aetat-aet-meaning/",
+  "https://tending.app/blog/latin-phrases-on-headstones/",
+  "https://www.wikidata.org/wiki/Q133521564",
+  "https://commons.wikimedia.org/wiki/File:Francis_Cotes_-_The_young_cricketer_(1768).jpg",
+  "https://www.invaluable.com/artist/cotes-francis-8bxweely1s/sold-at-auction-prices/?page=3",
+  "https://apps.lords.org/lords/tours-and-museum/museum/searchthecollections/artefactdetails/Museum/10498?page=1",
+  "https://en.wikipedia.org/wiki/The_Young_Cricketer",
+  "https://www.mutualart.com/Artwork/THE-YOUNG-CRICKETER/160774FC9DC9EFF24741CCAF7D47E27D",
+  "https://www.meisterdrucke.us/fine-art-prints/Francis-Cotes/823198/The-Young-Cricketer---Portrait-of-Lewis-Cage.html",
+  "https://www.allposters.com/-sp/The-Young-Cricketer-Portrait-of-Lewis-Cage-1768-Posters_i16193551_.htm",
+  "https://en.wikipedia.org/wiki/Chris_Lewis_(cricketer)",
+  "https://suehubbard.com/pictures-of-innocence-childrenin-18th-century-portraiture/",
+  "https://en.wikipedia.org/wiki/The_Young_Cricketer",
+  "https://www.abebooks.co.uk/9780903679091/Pictures-Innocence-Portraits-Children-Hogarth-0903679094/plp",
+  "https://apps.lords.org/lords/tours-and-museum/museum/searchthecollections/artefactdetails/Museum/10498?page=1",
+  "https://www.colinpantall.com/post/sofa-portraits-and-the-age-of-innocence",
+  "https://www.rijksmuseum.nl/en/collection/publication/The-age-of-innocence--53a28fd8d96c6dff494e0a9c37779b10",
+  "https://onlinelibrary.wiley.com/doi/abs/10.1111/1754-0208.12754",
+  "https://www.meisterdrucke.uk/fine-art-prints/Francis-Cotes/823198/The-Young-Cricketer---Portrait-of-Lewis-Cage,-1768.html",
+  "https://en.wikipedia.org/wiki/Holburne_Museum",
+  "https://onlinelibrary.wiley.com/doi/10.1111/1754-0208.12754"
+ ],
+ "usage": {
+  "searches": 15,
+  "fetches": 10,
+  "input_tokens": 132,
+  "output_tokens": 94240
+ },
+ "chance_used": false,
+ "stopped": null,
+ "days_done": [
+  1,
+  2,
+  3,
+  4,
+  5
+ ],
+ "dates": {
+  "0": "2026-12-05T01:24:39.280Z",
+  "1": "2026-12-05T01:25:53.553Z",
+  "2": "2026-12-05T01:26:49.016Z",
+  "3": "2026-12-05T01:27:52.360Z",
+  "4": "2026-12-05T01:28:55.615Z"
+ },
+ "floor": {
+  "min_cards": 150,
+  "min_threads": 4,
+  "min_jumps": 3,
+  "pull_every": [
+   4,
+   4,
+   4,
+   3,
+   3,
+   3,
+   3,
+   2,
+   2,
+   2,
+   2,
+   2
+  ],
+  "day5_extra_turns": 40,
+  "primary_sample_chars": 12000
+ },
+ "pull_every": 4,
+ "moves_n": 11,
+ "visit": {
+  "exchanges": [
+   {
+    "speaker": "curator",
+    "text": "Two questions, then I'll leave you to it.\n\n1. Your wall now holds three candidates for the sitter: the grandson (broken), the eldest son (H2, made), and no one you can yet find. H2 rests on a family succession, and no baptism has been opened. Two Lewis Cages were alive in Kent in the 1760s. What would a parish baptism have to say before you would call the sitter Lewis Cage in print, and what would make you give up the name?\n\n2. The wicket was your Day 1 hook, the detail the record cannot date. Since then it has gone quiet, and the trail has moved to genealogy. Is this work about the boy, or about what the record cannot date? If it is the second, the boy may be the wrong subject."
+   },
+   {
+    "speaker": "artist",
+    "text": "The first question lands. I have been treating a succession as if it were an identity, and K030 is my reading, not a finding. I will not write H2 into the public text as the sitter until a baptism, or a later record naming a son of that name, puts him at Milgate in the right years. I will also say plainly in the entry that two Lewis Cages were alive, so the name alone proves nothing.\n\nOn the second question I am not ready to drop the wicket. It is the one thing in the starting point that the record fails to date, and that gap is the honest subject. But I accept the risk: if the boy cannot be found, the work becomes about the gap, and I should say so rather than dress the gap up as a biography."
+   }
+  ],
+  "taken_on_board": "Will not treat H2 (the eldest son) as the sitter's identity, or write it into public text, until a baptism or later record confirms it; will state in the entry that two Lewis Cages were alive in the period so the name alone proves nothing. Will keep the undated wicket as the subject for now, but declares that if the boy cannot be found, the work will be about the record's gap rather than a biography."
+ },
+ "jumps": [
+  {
+   "day": 3,
+   "from": "Kent family records",
+   "to": "history of cricket (sport)",
+   "reason": "The Day 1 hook was the two-stump wicket. The record cannot date it, so I leave the Kent genealogy and enter the history of the game to see when two stumps were the norm and when they changed."
+  },
+  {
+   "day": 4,
+   "from": "Royal Academy exhibition history",
+   "to": "trade: willow and bat-making",
+   "reason": "Second jump owed. The painting's bat is a made object; the record of who made 18th-century bats and where willow came from may show the boy's world from the material side. Expected to be a coincidence at most."
+  },
+  {
+   "day": 5,
+   "from": "painting record and sitter identity",
+   "to": "London auction trade and Pall Mall premises",
+   "reason": "Logged as a jump after the search it names. The Pall Mall search was the strangest option the registrar offered, and the Christie's link in the Wikidata record led there. The field change is real: from painting ownership to the auction trade and Pall Mall buildings. Result: a documented venue conflict and a coincidence, not a connection to the boy."
+  },
+  {
+   "day": 5,
+   "from": "Kent family records and sitter identity",
+   "to": "language: Latin age inscriptions on portraits",
+   "reason": "The Bonhams copy reads 'AEt 5', a Latin abbreviation for aetatis (of age). The bat's age may be a convention of portrait inscription rather than a plain English label. Checking how such inscriptions were read tests whether 'Aged 5' and 'AEt 5' are the same claim, a language field change."
+  }
+ ]
+}

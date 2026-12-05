@@ -1,0 +1,31 @@
+{
+ "season": 1,
+ "seed": 958964591,
+ "door": "wikipedia_random",
+ "item": {
+  "title": "The Young Cricketer",
+  "url": "https://en.wikipedia.org/wiki/The_Young_Cricketer",
+  "summary": "The Young Cricketer is a 1768 portrait painting by the British artist Francis Cotes. It depicts Lewis Cage, a boy from Milgate House near Maidstone in Kent. He is shown holding a cricket bat, and standing in front of a wicket which at the time consisted of only two stumps. The heroic pose of the composition is formed by the use of the bat. The painting was displayed at the Royal Academy Exhibition of 1769, the inaugural Summer Exhibition of the Royal Academy held in Pall Mall.",
+  "raw": {
+   "pageid": 79433214,
+   "description": "Painting by Francis Cotes",
+   "timestamp": "2026-06-30T00:17:55Z"
+  }
+ },
+ "fault": "museum_object failed (403 from https://api.artic.edu/api/v1/artworks/search?query[term][is_public_domain]=true&limit=1&from=1581&fields=id,title,artist_display,date_display,medium_display,credit_line,place_of_origin,department_title,main_reference_number); fell back to wikipedia_random",
+ "primary": {
+  "what": "full article text",
+  "url": "https://en.wikipedia.org/wiki/The_Young_Cricketer",
+  "text": "The Young Cricketer Painting by Francis Cotes The Young Cricketer Artist Francis Cotes Year 1768 Type Oil on canvas , portrait painting Dimensions 170.7 cm × 111.7 cm (67.2 in × 44.0 in) Location Private collection The Young Cricketer is a 1768 portrait painting by the British artist Francis Cotes . It depicts Lewis Cage, a boy from Milgate House near Maidstone in Kent . [ 1 ] He is shown holding a cricket bat , and standing in front of a wicket which at the time consisted of only two stumps . The heroic pose of the composition is formed by the use of the bat. [ 2 ] The painting was displayed at the Royal Academy Exhibition of 1769 , the inaugural Summer Exhibition of the Royal Academy held in Pall Mall . [ 3 ] References ↑ Wright & Postle, p. 48. ↑ Von Mallinckrodt, p. 188. ↑ Hallett, Mark. \"1769: Catching Your Eye\" . Royal Academy . Retrieved 5 June 2026 . Bibliography Allen, Julia. Swimming with Dr Johnson and Mrs Thrale: Sport, Health and Exercise in eighteenth-century England . James Clarke & Company, 2012. Von Mallinckrodt, Rebekka. A Cultural History of Sport in the Age of Enlightenment . Bloomsbury Publishing, 2022. Wright, Amina & Postle, Martin. Pictures of Innocence: Portraits of Children from Hogarth to Lawrence . Holburne Museum of Art, 2005. This article about a 1760s painting is a stub . You can help Wikipedia by adding missing information . v t e"
+ },
+ "constraint": {
+  "n": 4,
+  "name": "Every tenth page",
+  "rule": "Pin a card from every tenth page you read, whatever it holds.",
+  "after": "Harris"
+ },
+ "presentation": {
+  "chaos_dial": 3
+ },
+ "rolled_at": "2026-12-05T01:24:40.216Z"
+}
