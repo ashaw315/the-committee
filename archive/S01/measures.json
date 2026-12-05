@@ -1,0 +1,32 @@
+{
+ "first_notice": "Out of the whole starting point, I fixed on the two-stump wicket. The article says the wicket \"at the time\" had only two stumps, and gives no date for the change. The boy with the bat is the subject, but the wicket is the detail the record cannot date.",
+ "cards": 86,
+ "strings": 58,
+ "by_mark": {
+  "documented": 57,
+  "coincidence": 6,
+  "made": 3,
+  "absence": 20
+ },
+ "moves": 11,
+ "move_counts": {
+  "catalogue first": 4,
+  "name everyone": 1,
+  "jump": 4,
+  "what vanished": 1,
+  "find the person": 1
+ },
+ "searches": 15,
+ "fetches": 10,
+ "sources_used": 39,
+ "pages_opened_not_used": 71,
+ "hypotheses": 7,
+ "broken": 2,
+ "stopped": null,
+ "susceptibility": 0.3,
+ "tokens": {
+  "input": 152,
+  "output": 123170
+ },
+ "next_susceptibility": 0.36
+}

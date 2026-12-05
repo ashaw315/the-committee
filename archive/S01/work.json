@@ -1,0 +1,21 @@
+{
+ "title": "Five on the Bat, Thirteen in a Copy",
+ "description": "A single reading page with one pinned plate: a schematic bat whose only age, five, is the one fact the object itself carries. The form is a set of rows of comparison: the same question (how old is the sitter?) put to six sources, copies and secondary captions, side by side, so the disagreement among them becomes the finding. Each row keeps its own mark. The second strategy, absence, appears as two empty frames that each show the search that failed, a baptism not found in the Bearsted index and a Kent reference not in any catalogue opened. The reading column is 680px. A struck hypothesis (the grandson reading) stays visible, with its correction. The form is quiet in the body and dense in the margins, because the apparatus carries the detail, and the strangeness is only the shape of how the record disagrees with itself.",
+ "spine": 4,
+ "spine_finding": "Five sources give the sitter an age: three say five, two say thirteen or fifteen, and both of those come from secondary captions or a copy's title. The comparison produces the sentence that the inscription is the only age the object carries, and that the other numbers drifted from it.",
+ "second": 2,
+ "second_finding": "No baptism for a Lewis Cage in the 1760s appears in the Bearsted index listing I could see, and the Kent reference the Lord's record gives is in no catalogue I opened. The absence is dated by the register's start and the search that failed is shown inside each frame.",
+ "live_window": "index.html#text",
+ "access_note": "No motion beyond a gentle fade-in of each section as it reaches the reader, removed under reduced motion; the plate stays still while the text scrolls past it. No sound, nothing flashes. About 12 minutes to read in full.",
+ "alt": "A plain paper page with a serif reading column. On the left a pinned schematic drawing of a cricket bat, its blade reading Aged and 5. On the right the text moves past: a short account of what the 1768 painting dates, then a ruled table putting the same question, how old is the sitter, to six sources. Three say five, two say thirteen or fifteen, one reports a page not opened. Further down, the wicket's two stumps are dated as a window of years, a struck family hypothesis remains visible with its correction, and two dashed empty frames stand for a baptism not found and a catalogue reference not found, each with the search that failed beside it.",
+ "files": [
+  "index.html"
+ ],
+ "variants": [
+  {
+   "v": 1,
+   "at": "2026-12-05T02:03:24.263Z",
+   "note": "First version."
+  }
+ ]
+}
