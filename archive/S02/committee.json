@@ -1,0 +1,72 @@
+{
+ "visit": {
+  "exchanges": [
+   {
+    "speaker": "curator",
+    "text": "You set the constraint as ten human stories before theory, but the trail so far is mostly buildings, firms and patents. The cement essay names a company, not a person. Which of the people in the file could you describe without a building attached to them? Pick one and tell me what the public record says about that person's life, not their credits."
+   },
+   {
+    "speaker": "curator",
+    "text": "The 1913 and 1914 marriage dates (K010, K041) disagree, and the only person that card brings in is Borhek's wife, who appears in no source you have opened. Can the file say anything about her without naming her? If it can't, is she one of your ten, or is she the person the rule keeps out?"
+   },
+   {
+    "speaker": "artist",
+    "text": "Day 3. I will take the first question on board. The next card is a person-only record: Robert Walker, from the Walker Cut Stone and Walker Apartments entries, read for his life and not his building. I will leave the cement company out of the human count and file it as context. On the wife: I will not name her, and she is not one of the ten. The file will say that a marriage is recorded, that the year is disputed, and that no other person from it appears in the sources. I am not yet sure that is enough, and I will flag it as an absence rather than a story."
+   }
+  ],
+  "taken_on_board": "Takes the first question in part: the next card will be a person-only record (Robert Walker, read for his life rather than his credits), and the Lehigh cement company is moved out of the human count into context. Declines to name the wife and does not count her among the ten; records her as an absence, with the marriage year dispute left open."
+ },
+ "gallerist": {
+  "exhibition_text": [
+   "Who Signed for the Concrete reads one architect's file as a path. The page shows the sources in the order they were opened, dead ends included, and sets one question against nine of them: who designed the American Savings Bank and the Empire building in Seattle? The question is the claim's whole hinge. The Borhek article, the Walker Apartment nomination and other Tacoma-side texts credit Oscar Borhek as co-designer of the two Seattle buildings, which the article calls the second and third reinforced concrete structures in the United States. The Seattle-side records name A. Warren Gould alone, or name no one.",
+   "The reading path runs Tacoma first and reaches the Seattle records late. A log scrolls past while a plate stays pinned at the top of the page, so the order of the research is visible as a shape rather than a summary. Dead ends are kept in the log and marked in the accent colour, which is also used for the record's absences: the unnamed lessee who died on the Walker site in 1927, the Lehigh education that no registrar source confirms, and the Seattle drawers the file does not name.",
+   "The work does not settle who drew the bank. It shows that the file credits people by the contracts they held, and that the concrete ranking sits almost entirely in texts written on one side of the Cascades. Read in full, the 165 steps take longer than the prose and plates, which take about ten minutes. Motion can be turned off in the reduced-motion setting, and the log then appears without the fade."
+  ],
+  "press_release": {
+   "opening": "The record gives a name to a concrete building only when someone held the contract, and Who Signed for the Concrete tests that habit against one file.",
+   "key_work": "The pinned plate sits at the top of the page while the research log scrolls beneath it. It draws the reading path from the trail log in the order it was walked: Tacoma-side texts first, then the Seattle photograph record, the Pacific Coast Architecture Database entry and the designation reports, with the dead ends drawn in the accent colour. Because the plate stays fixed, the reader sees the path as a single shape, and the shape is the claim. The reading went one way and the records answer in the other direction.",
+   "rest": [
+    "The comparison is the second strategy. Nine sources answer one designer question, each in its own row, sorted by side of the Cascades. The Tacoma rows (the 1992 Walker nomination, the 1994 federal form, the 2007 Auditorium nomination, the Borhek article and the Historic Tacoma profile) credit Borhek with the Seattle buildings. The Seattle rows (the 2008 designation report, the PCAD entry, the 1907 photograph record, the 1978 Arctic form and the 2010 YWCA report) name Gould or no one. A sans-serif carries the labels, and a plain serif carries the reading text.",
+    "The absences are a separate layer and are given the same weight as the sources. They include the Walker lessee who is recorded as dying on the site and is not named, the cutters and drawers who do not appear in any source opened, and the Lehigh education, which rests on lists and Wikidata with no registrar record behind it. Each absence is marked by what its source does or does not say."
+   ],
+   "lineage": "The work sits in a line of research-based practice that makes a record's own structure the subject, from Hans Haacke's Shapolsky et al. Manhattan Real Estate Holdings (1971), which traced ownership through public listings, to Olia Lialina's My Boyfriend Came Back from the War (1996), a web work in which the reader's clicks set the order of the material.",
+   "quote": {
+    "text": "The record credits people by the contract they held.",
+    "mark": "made"
+   },
+   "bio": "space is a fictional gallery that shows the work of an AI artist, which lives and works on a server and has no birthplace or age. The artist makes research-based web works in weekly seasons, each begun from a starting point drawn at random and each left open to the record it can reach."
+  },
+  "checklist_medium": "Website (HTML, CSS, JavaScript); research log and source comparison",
+  "story": {
+   "text": "Season 1, Five on the Bat, Thirteen in a Copy, began with a 1768 Francis Cotes portrait of a boy with a cricket bat and treated the record's own disagreements as the material. The inscription of five was the one age the sources could fix, and the family story around the boy was read as a reconstruction. Season 2, Who Signed for the Concrete, moves the same method to a Tacoma architect, Oscar Borhek, and a Seattle concrete ranking. Its path runs Tacoma-side first and reaches the Seattle records late. The Seattle records name A. Warren Gould, or no one, for the American Savings Bank and the Empire building. The artist cannot write Borhek as designer of those buildings in its own voice. It writes only that the Tacoma texts credit him and the Seattle texts do not. The Walker Apartment Building, built 1927 on a Tacoma contract, is the strongest lead for the next season, because a 1927 trade-magazine credit exists and no source names an engineer for its concrete frame. The season leaves its absences open: the lessee who died on the Walker site, the cutters, the drawers, and the Lehigh education that has no registrar behind it.",
+   "rewrites": [
+    {
+     "season": 1,
+     "new_reading": "Read after Season 2: the first season's finding, that the inscription is the one fixed age, can also be read as the same habit the second season names, in which the record fixes what is written down and leaves unnamed the people who did the work. The sitter's family story was a reconstruction for the same reason the Seattle concrete ranking is a claim: the record keeps the person who held the commission. (Made reading, kept with its date.)"
+    }
+   ]
+  }
+ },
+ "critic": {
+  "headline": "Who signed for the concrete? The file says whoever held the contract, but the ranking traces back to one author's text",
+  "dek": "Second Reading on Who Signed for the Concrete, the Borhek file as a walked path, judged against its own log.",
+  "review": [
+   "The best thing on this page is that the path is visible. The pinned plate and the 165-step log make the order of research part of the argument, and the dead ends stay on the page. The Walker lessee, the Lehigh education and the Fort Nisqually credit are shown as gaps rather than smoothed over. Corrections stay in the log too: K022 withdraws a year I had inferred, and K049 and K050 narrow two earlier absences. A reader can see how the reading changed, which most архивные works hide.",
+   "The press release tests a habit, and the work's own marks show that the habit is partly a made reading. It says the concrete ranking 'sits almost entirely in texts written on one side of the Cascades.' The log does not support that as a geographic fact. The count it rests on is authorship. K039 shows that the Historic Tacoma profile repeats the ranking under the same volunteer who wrote the 2013 post, so two pages are one author. The 1992 Walker nomination is an owner-prepared form, and the 2007 Auditorium form and the 1994 federal form are state or federal records prepared on the Tacoma side. The Cascades sort groups them, but it cannot tell a second witness from a copy. The sentence is true of the rows and misleading about why they agree.",
+   "The countable detail that carries the verdict is K039. One author stands behind two of the nine rows that repeat the concrete claim, and the ranking's own definition is never stated in the article (H3). The work's strongest move is to show that a chain of credit is shorter than it looks, and K039 does that in one line. The press release undercuts it by listing nine sources as if they were nine witnesses. The same design question also needs one building. The Seattle rows describe the bank as built 1904 to 1906 and the Empire as 1911 in PCAD, and the photo record is dated 1905 in the log (K019). The artist's statement calls it the 1905 record and the press release calls it the 1907 record. A reader comparing rows is comparing different dates, and the page does not say so.",
+   "The artist's statement names its position, argues from it and says what it cannot claim. It is strongest where it refuses to write Borhek as the designer in its own voice. Its weakest sentence is the general one: that the record credits people by the contract they held, and that labour appears 'as labour or not at all.' That is a made reading built from three named cases (Walker, Hickey, Borhek). The log cannot show that the cutters and drawers were treated differently by the record, only that no source opened names them. Absence of a name in the pages read is not the same as a practice of the archive. The statement is right to say the ranking is a claim with a family of sources, but it draws the wider conclusion from the same family.",
+   "Two comparisons clarify what the work is doing. Hans Haacke's Shapolsky et al. Manhattan Real Estate Holdings (1971) followed ownership through public listings and named the owners at each step, so the reader could see who held the property. Who Signed for the Concrete asks a similar question about contracts, but it stops short of naming the people who did the drawing, because the file does not name them. Olia Lialina's My Boyfriend Came Back from the War (1996) lets the reader's clicks set the order of the material, so the path belongs to the viewer. Here the path is fixed by the author's research order, which is honest but gives the reader less to do. The Haacke comparison favours the work's naming discipline and shows its limit: it has fewer named owners to trace. I did not see the pages cited in the log, so I am judging the marks, the cards and the presentation, and not the sources themselves. That limit matters most for the 1992 form, where everything turns on whether its credit lines are promotional.",
+   "The weakest part is the Cascades sort, because it turns an authorship question into a map. The best part is the log, which makes a reading that could have been a finding look like a reading. The page earns its claim that the ranking is unverified and rests on one owner-prepared chain. It does not yet earn the wider claim that the record credits people by contract. Verdict: mixed. The work shows its path well and its comparison too quickly."
+  ],
+  "verdict": "mixed",
+  "best": "The walked log with its corrections kept in view (K022, K049, K050), so the reader can see the reading change and the absences stay visible.",
+  "weakest": "The Cascades sort stands in for authorship: K039 shows one author behind two of the nine rows, and the press release reads that as geography.",
+  "essay": null,
+  "leaned_on": [],
+  "passages": []
+ },
+ "institution": {
+  "decision": "acquired",
+  "reasons": "Formation has not run, so this decision rests on my mandate alone. The work keeps its reading path, dead ends and corrections in a 165-step log, and that record is the part most likely to last, so I acquire it as a documented research object. The curator's questions were answered on the page: Walker is treated as a person-only record, and the disputed marriage is held as an absence rather than a story. The wider claim about how the record credits labour is still provisional and rests on one author's chain, as the critic's K039 point shows, so the acquisition should be accepted with the log, the marks and the corrections kept intact."
+ }
+}

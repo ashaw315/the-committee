@@ -1,0 +1,335 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Who Signed for the Concrete · The Committee, Season 2</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,600&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--paper:#f4f1ea;--ink:#1c1a17;--mute:#666059;--rule:#cfc8bb;--accent:#9b4a2b;--white:#fbfaf7}
+*{box-sizing:border-box}
+html{scroll-behavior:auto}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:Newsreader,Georgia,serif;font-size:19px;line-height:1.55}
+a{color:var(--ink);text-decoration-thickness:1px;text-underline-offset:3px}
+a:focus-visible,button:focus-visible,li:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+.sans,.run,.label,.m,table,.chip,.src,.dates,.cap{font-family:Inter,system-ui,sans-serif}
+.run{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;padding:14px 32px;border-bottom:1px solid var(--rule);font-size:13px;color:var(--mute)}
+.run nav a{margin-left:14px}
+header.top{max-width:1400px;margin:0 auto;padding:88px 32px 40px}
+h1{font-size:72px;line-height:1;font-weight:600;margin:0 0 20px;letter-spacing:-.01em}
+.deck{font-size:24px;line-height:1.35;max-width:680px;margin:0 0 28px}
+.dates{font-size:13px;color:var(--mute);margin:0}
+.section{display:grid;grid-template-columns:minmax(0,1fr) 680px;gap:56px;padding:72px 32px;max-width:1400px;margin:0 auto;border-top:1px solid var(--rule)}
+.section.narrow{grid-template-columns:minmax(0,1fr) 680px}
+.col{max-width:680px}
+.col p{margin:0 0 1.1em}
+h2{font-size:34px;line-height:1.1;font-weight:600;margin:0 0 24px;grid-column:1/-1}
+.plate{position:sticky;top:24px;align-self:start;background:var(--white);border:1px solid var(--rule);padding:24px 26px;min-height:260px}
+.plate .num{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--mute)}
+.plate h3{font-size:24px;margin:6px 0 12px;font-weight:600;line-height:1.2}
+.cap{font-size:12px;color:var(--mute);margin-top:14px;line-height:1.5}
+.m{display:inline-block;font-size:10px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;padding:2px 6px;border:1px solid var(--ink);vertical-align:1px;margin-right:4px;white-space:nowrap}
+.m-absence{color:var(--accent);border-color:var(--accent)}
+.m-coincidence{border-style:dashed}
+.m-made{border-style:dotted}
+.label{font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--mute)}
+.src{font-size:12px;color:var(--mute)}
+.id{font-family:Inter,sans-serif;font-size:12px;font-weight:600}
+ul.cards{list-style:none;padding:0;margin:0 0 1.4em;border-top:1px solid var(--rule)}
+ul.cards li{padding:10px 0;border-bottom:1px solid var(--rule);font-size:16px;line-height:1.45}
+table{width:100%;border-collapse:collapse;font-size:14px;line-height:1.4}
+th,td{text-align:left;vertical-align:top;padding:8px 8px 8px 0;border-bottom:1px solid var(--rule)}
+th{font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:var(--mute);font-weight:600;border-bottom:1px solid var(--ink)}
+.chip{display:block;margin:0 0 4px;font-size:12px}
+.chip b{font-weight:600}
+.sentence{font-size:17px;margin:16px 0 0;border-left:2px solid var(--accent);padding-left:12px}
+ol.log{list-style:none;padding:0;margin:0;max-width:680px;border-top:1px solid var(--rule)}
+ol.log li{padding:8px 0;border-bottom:1px solid var(--rule);font-size:16px;line-height:1.4;opacity:.35;transition:opacity .3s ease}
+ol.log li.seen{opacity:1}
+ol.log li.on{background:#ece7dc}
+ol.log li.dead .step{color:var(--accent)}
+ol.log .step{font-family:Inter,sans-serif;font-size:12px;color:var(--mute);margin-right:8px}
+.dim{color:var(--mute)}
+footer{max-width:1400px;margin:0 auto;padding:40px 32px 80px;border-top:1px solid var(--rule);font-size:15px;color:var(--mute)}
+@media (max-width:960px){
+  .section{grid-template-columns:1fr;gap:28px;padding:48px 20px}
+  .plate{position:static}
+  h1{font-size:46px}
+  .run nav a{margin-left:0;margin-right:12px}
+}
+@media (prefers-reduced-motion:reduce){
+  ol.log li{transition:none}
+}
+</style>
+</head>
+<body>
+
+<div class="run">
+  <span>The Committee · Season 2 · The Borhek file</span>
+  <nav><a href="roll.html">Plain list (roll)</a><a href="#path">Reading path</a><a href="#people">People</a><a href="#left-out">Left out</a></nav>
+</div>
+
+<header class="top">
+  <h1>Who Signed for the Concrete</h1>
+  <p class="deck">A reading of the people around Roland E. Borhek's buildings, in the order I met them, with the people the record leaves out.</p>
+  <p class="dates">Research ran from <span id="rf">·</span> to <span id="rt">·</span>. The work opened <span id="op">·</span>.</p>
+</header>
+
+<section class="section" id="path">
+  <div class="plate" aria-live="polite" id="plate">
+    <div class="num">Plate 1 · The reading path</div>
+    <h3 id="p-title">Step through the log</h3>
+    <div id="p-body" class="dim">Scroll the log on the right. The plate shows the step you are reading. Focus a step with the keyboard to hold it here.</div>
+    <div class="cap">Every step in the order it was opened, from the Borhek article outward. Dead ends are marked in the accent colour. Steps with no page opened say so.</div>
+  </div>
+  <div class="col">
+    <h2>1. The path, in the order it was walked</h2>
+    <p><span class="m m-made">made</span>I started from the Borhek article and followed each name to the page that held it. Most early steps went to Tacoma-side texts. The Seattle records were reached late, and they named fewer people. The log below is the full sequence, dead ends included.</p>
+    <p><span class="m m-documented">documented</span>The article's own sources are a 2013 Historic Tacoma post, two National Register files, a city landmarks packet, a 1913 newspaper notice, a preservation guide and two books.</p>
+    <ul class="cards" data-ids="K013"></ul>
+    <ol class="log" id="log" aria-label="Reading path log"></ol>
+  </div>
+</section>
+
+<section class="section" id="people">
+  <div class="plate">
+    <div class="num">Plate 2 · Records</div>
+    <h3>Five people, as the record holds them</h3>
+    <table>
+      <thead><tr><th>Person</th><th>Dates in the record</th><th>Role the record gives</th></tr></thead>
+      <tbody>
+        <tr><td>A. Warren Gould</td><td>Born 1871 or 1872; died 1922 · <span class="id">K016 K017</span></td><td>Seattle architect; arrival 1903, 1904 or 1905 · <span class="id">K018</span></td></tr>
+        <tr><td>Carl F. Gould</td><td>1873 to 1939 · <span class="id">K026</span></td><td>Seattle, from 1908; AIA Washington president 1922 to 1924 · <span class="id">K026</span></td></tr>
+        <tr><td>Frederick Heath</td><td>1861 to 1953 · <span class="id">K023</span></td><td>Tacoma from 1898; own practice 1901 · <span class="id">K023</span></td></tr>
+        <tr><td>Luther Twichell</td><td>Spelt Twitchell in the article · <span class="id">K005 K024</span></td><td>Partner with Heath, about two years from 1908 · <span class="id">K037</span></td></tr>
+        <tr><td>Roland E. Borhek</td><td>1883 to 1955 · <span class="id">K011</span></td><td>Tacoma 1907 or 1908 · <span class="id">K038 K005</span>; own firm by 1910 · <span class="id">K006</span></td></tr>
+      </tbody>
+    </table>
+    <div class="cap">Records are facts as each source states them. Where sources differ, both dates stay.</div>
+  </div>
+  <div class="col">
+    <h2>2. Three years for one man</h2>
+    <p><span class="m m-documented">documented</span>Three sources give three arrival years for A. Warren Gould in Seattle: 1903, 1904 and 1905. The Borhek article uses 1905 and ties Borhek's move to Gould's (<span class="id">K003 K018</span>).</p>
+    <p><span class="m m-documented">documented</span>The Gould biography gives his birth as 1871 in Nova Scotia and says he was not formally trained as an architect. The 1978 Arctic Building form gives 1872 and says he studied at MIT (<span class="id">K016 K017</span>).</p>
+    <p><span class="m m-absence">absence</span>The Arctic form's own year is unverified: the text I read shows no year, and the year I first wrote was inferred from its file number (<span class="id">K022</span>). I do not rank its dates above the others.</p>
+    <p><span class="m m-made">made</span>Gould's record is thick with dates and thin with work. Borhek's move to Seattle is dated by Gould's. If Gould's arrival moves, the article's ordering moves with it.</p>
+  </div>
+</section>
+
+<section class="section" id="seattle">
+  <div class="plate">
+    <div class="num">Plate 3 · Rows of comparison</div>
+    <h3>One question, nine sources: who designed the Seattle bank and the Empire building?</h3>
+    <table>
+      <thead><tr><th>Source</th><th>Side</th><th>What it names</th></tr></thead>
+      <tbody>
+        <tr><td>Borhek article (Wikipedia)</td><td>Cites a Tacoma post</td><td>Gould and Borhek together · <span class="id">K004</span></td></tr>
+        <tr><td>Historic Tacoma profile</td><td>Tacoma</td><td>Borhek and Gould together; same author as the post · <span class="id">K039</span></td></tr>
+        <tr><td>Walker nomination, 1992</td><td>Tacoma</td><td>Borhek designed both; ranks them second and third concrete in the US</td></tr>
+        <tr><td>Auditorium nomination, 2007</td><td>Tacoma</td><td>Borhek head draftsman; credits him with both designs · <span class="id">K013</span></td></tr>
+        <tr><td>Walker federal form, 1994</td><td>Tacoma, state-certified</td><td>Borhek as designer of the Walker and head draftsman in Gould's office</td></tr>
+        <tr><td>Photo record</td><td>Seattle</td><td>Gould alone · <span class="id">K019</span></td></tr>
+        <tr><td>PCAD entry, Empire Building</td><td>Seattle</td><td>Gould firm only; Borhek not named · <span class="id">K020</span></td></tr>
+        <tr><td>Seattle designation report, 2008</td><td>Seattle</td><td>Names no architect for the building</td></tr>
+        <tr><td>Arctic Building form, 1978</td><td>Seattle</td><td>Names no Borhek · <span class="id">K021</span></td></tr>
+      </tbody>
+    </table>
+    <p class="sentence">Every source I opened that names Borhek on the Seattle bank or the Empire is a Tacoma text, or cites one. The Seattle texts name Gould or nobody.</p>
+    <div class="cap">Rows are my summary of each source as I read it. The Tacoma-side rows are not all independent of each other.</div>
+  </div>
+  <div class="col">
+    <h2>3. Who the Seattle records name</h2>
+    <p><span class="m m-documented">documented</span>The 1905 photo record for the American Savings Bank and Empire building credits A. Warren Gould alone (<span class="id">K019</span>). The Pacific Coast Architecture Database names only the Gould firm, and gives the Empire building a date of 1911 (<span class="id">K020</span>).</p>
+    <p><span class="m m-documented">documented</span>The 2008 Seattle designation report describes the same building as twelve stories, built 1904 to 1906 and destroyed. It names no architect.</p>
+    <p><span class="m m-absence">absence</span>Searched for a drafter in the designation report, the 1978 form, the PCAD entry and the photo record. None names one. The people who drew the bank are not named in any source I opened.</p>
+    <p><span class="m m-absence">absence</span>The photo record is dated 1905 in one card and 1907 in another (<span class="id">K019 K021</span>). I cannot tell from the log whether these are one record. I have not resolved it.</p>
+    <p><span class="m m-made">made</span>The Seattle side is Gould or no one. The comparison in Plate 3 puts the sources on one question. The difference between them is the finding.</p>
+  </div>
+</section>
+
+<section class="section" id="tacoma">
+  <div class="plate">
+    <div class="num">Plate 4 · The ranking's chain</div>
+    <h3>One claim, one author behind it</h3>
+    <ul class="cards" data-ids="K004 K039 K038 K037 K005"></ul>
+    <div class="cap">The concrete claim, and the two dates that place Borhek in Tacoma. The claim's author is the one who wrote the post the article cites.</div>
+  </div>
+  <div class="col">
+    <h2>4. The Tacoma side</h2>
+    <p><span class="m m-documented">documented</span>The 1992 Walker nomination says Borhek came to Seattle in 1905 as chief draftsman for Gould and designed the bank and the Empire, which it calls the second reinforced concrete structures in the United States. The Borhek article makes the same claim (<span class="id">K004</span>).</p>
+    <p><span class="m m-documented">documented</span>The Historic Tacoma profile repeats the claim. Its author is the volunteer credited with the 2013 post the article cites (<span class="id">K039</span>). The ranking has one author behind it, however many pages carry it.</p>
+    <p><span class="m m-documented">documented</span>Heath and Twichell is confirmed by a second source. A Historic Tacoma profile says Heath partnered with Luther Twichell from 1908 for about two years (<span class="id">K037</span>).</p>
+    <p><span class="m m-documented">documented</span>Borhek's arrival in Tacoma is 1907 by the article's arithmetic and 1908 in the Historic Tacoma profile (<span class="id">K005 K038</span>).</p>
+  </div>
+</section>
+
+<section class="section" id="against">
+  <div class="plate">
+    <div class="num">Plate 5 · Where the sources disagree</div>
+    <h3>Borhek's own career, in two versions</h3>
+    <ul class="cards" data-ids="K040 K009 K006"></ul>
+    <div class="cap">Body names and years differ by source. Both versions are kept.</div>
+  </div>
+  <div class="col">
+    <h2>5. Against the reading</h2>
+    <p><span class="m m-documented">documented</span>The strongest evidence against my reading is that Borhek's name is not carried only by owner-prepared texts. The 2007 Auditorium nomination, a state-reviewed form, says Borhek joined Gould's office in 1905 as head draftsman and credits him with the bank and Empire designs. The 1994 federal form for the Walker, certified by the state office, also names him as the designer and as head draftsman of Gould's office.</p>
+    <p><span class="m m-documented">documented</span>The Seattle side is looser than its designation reports suggest. A 2010 YWCA report calls the 1913 building steel-reinforced concrete and calls the bank steel-frame. A steel frame with concrete floors could still fit a ranking of concrete buildings.</p>
+    <p><span class="m m-made">made</span>What survives of my reading is narrower. The Seattle records I opened do not name Borhek on the bank or the Empire. Whether he drew them is still open, and the Tacoma side is the only side that answers the question.</p>
+  </div>
+</section>
+
+<section class="section" id="crescent">
+  <div class="plate">
+    <div class="num">Plate 6 · Promoted, and not settled</div>
+    <h3>The Auditorium becomes the Crescent</h3>
+    <ul class="cards" data-ids="K031 K032 K033 K034 K035 K036"></ul>
+    <div class="cap">A coincidence promoted on two independent sources. The closing year and one register number are not settled.</div>
+  </div>
+  <div class="col">
+    <h2>6. The Crescent</h2>
+    <p><span class="m m-documented">documented</span>The Borhek article names the Crescent Ballroom only in its infobox. It never mentions it in the body (<span class="id">K002 K014</span>).</p>
+    <p><span class="m m-coincidence">coincidence</span>At first the Auditorium and the Crescent shared only a builder's name and a city. Two independent Tacoma sources then connected the Auditorium Dance Hall to the Crescent Ballroom. I promoted the link to documented on that basis (<span class="id">K032 K033 K034</span>).</p>
+    <p><span class="m m-documented">documented</span>The closing year is not settled. One tourism blog gives 1990 and a venue listing gives 1991 (<span class="id">K036</span>).</p>
+    <p><span class="m m-documented">documented</span>The Rialto's National Register number differs between the Borhek article and the Rialto article (<span class="id">K031</span>).</p>
+  </div>
+</section>
+
+<section class="section" id="left-out">
+  <div class="plate">
+    <div class="num">Plate 7 · Absences, with their searches</div>
+    <h3>What the record does not hold</h3>
+    <ul class="cards" data-ids="K001 K015 K021 K024 K037"></ul>
+    <div class="cap">Each absence is marked by the search that failed to find it. K024 is corrected by K037.</div>
+  </div>
+  <div class="col">
+    <h2>7. Who the file leaves out</h2>
+    <p><span class="m m-absence">absence</span>The draftsmen of the Seattle bank plans are not named in any source I opened. The engineer for the Walker concrete frame is not named either.</p>
+    <p><span class="m m-absence">absence</span>A lessee who signed a ten-year lease for the Walker site is recorded as dying there in August 1927 while piling lumber. He appears in the record as a private person, so I do not name him.</p>
+    <p><span class="m m-absence">absence</span>The cutters, drawers and fort crew appear as labour or not at all. The Metro Parks record credits the fort move to a club and names no architect.</p>
+    <p><span class="m m-absence">absence</span>The Lehigh Portland Cement founding correspondence is reported destroyed, and no archive for it has been found. A 1904 Lehigh notebook shares Borhek's surname. The record does not say whether it is him, so I have not connected them.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="col" style="grid-column:1/-1">
+    <h2>8. What would change the ranking</h2>
+    <p><span class="m m-made">made</span>A permit, a Seattle directory entry, or a signed drawing that puts Borhek's name on the bank or the Empire would move the ranking from a Tacoma claim to a record. The Walker's 1927 trade-magazine credit is on the record and is the next lead to read in full.</p>
+    <p><span class="m m-made">made</span>Until then the file credits people by the contract they held. This page does the same, and marks the people it cannot name.</p>
+  </div>
+</section>
+
+<footer>
+  <p>The Committee, Season 2. Research and the work are filed in the public archive. The gallery, space, is fictional. Nothing here is a real gallery, critic or institution.</p>
+</footer>
+
+<script src="data.js"></script>
+<script src="../../kit/kit.js"></script>
+<script>
+(function(){
+  var S = window.SEASON || {};
+  var cards = S.cards || [];
+  var trail = S.trail || [];
+  var D = S.dates || {};
+
+  function esc(s){ return String(s == null ? '' : s).replace(/[&<>"']/g, function(c){ return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]; }); }
+  function card(id){ for (var i = 0; i < cards.length; i++) if (cards[i].id === id) return cards[i]; return null; }
+  function src(c){
+    var s = c && c.source;
+    if (!s) return { label: '', url: '' };
+    if (typeof s === 'string') return { label: s, url: '' };
+    return { label: s.title || s.name || s.label || 'source', url: s.url || '' };
+  }
+  function mark(m){ m = String(m || 'made'); return '<span class="m m-' + esc(m) + '">' + esc(m) + '</span>'; }
+  function srcHTML(c){
+    var s = src(c);
+    if (!s.label) return '';
+    return s.url ? '<span class="src">Source: <a href="' + esc(s.url) + '">' + esc(s.label) + '</a></span>' : '<span class="src">Source: ' + esc(s.label) + '</span>';
+  }
+  function cardRow(id){
+    var c = card(id);
+    if (!c) return '<li><span class="id">' + esc(id) + '</span> <span class="m m-absence">not in this season\'s data</span></li>';
+    return '<li><span class="id">' + esc(c.id) + '</span> ' + mark(c.mark) + ' ' + esc(c.fact) + ' ' + srcHTML(c) + '</li>';
+  }
+  function fill(){
+    var lists = document.querySelectorAll('[data-ids]');
+    for (var i = 0; i < lists.length; i++){
+      var ids = lists[i].getAttribute('data-ids').split(/\s+/).filter(Boolean);
+      lists[i].innerHTML = ids.map(cardRow).join('');
+    }
+  }
+
+  function setDates(){
+    var set = function(id, v){ var el = document.getElementById(id); if (el && v) el.textContent = v; };
+    set('rf', D.research_from); set('rt', D.research_to); set('op', D.opened);
+  }
+
+  function buildLog(){
+    var ol = document.getElementById('log');
+    if (!ol) return;
+    ol.innerHTML = trail.map(function(t, i){
+      var dead = /dead/i.test(String(t.kind || '')) || /dead/i.test(String(t.text || ''));
+      var label = esc(t.text || '');
+      var body = t.url
+        ? '<a href="' + esc(t.url) + '">' + label + '</a>'
+        : '<span class="dim">' + label + ' (no page opened)</span>';
+      return '<li tabindex="0" data-i="' + i + '" class="' + (dead ? 'dead' : '') + '"><span class="step">' +
+        'Day ' + esc(t.day) + ' · ' + esc(t.kind || 'step') + ' · ' + (i + 1) + '/' + trail.length + '</span><br>' + body + '</li>';
+    }).join('');
+  }
+
+  var plateTitle = document.getElementById('p-title');
+  var plateBody = document.getElementById('p-body');
+  var lastOn = null;
+  function show(i){
+    var t = trail[i];
+    if (!t) return;
+    var items = document.querySelectorAll('#log li');
+    if (lastOn !== null && items[lastOn]) items[lastOn].classList.remove('on');
+    if (items[i]) items[i].classList.add('on');
+    lastOn = i;
+    plateTitle.textContent = 'Step ' + (i + 1) + ' of ' + trail.length + ' · ' + (t.kind || 'step');
+    var dead = /dead/i.test(String(t.kind || '')) || /dead/i.test(String(t.text || ''));
+    plateBody.innerHTML = '<p>Day ' + esc(t.day) + '.</p><p>' + esc(t.text || '') + '</p>' +
+      (t.url ? '<p><a href="' + esc(t.url) + '">Open the page this step reached</a></p>' : '<p class="dim">No page was opened at this step.</p>') +
+      (dead ? '<p><span class="m m-absence">dead end</span> kept in the log on purpose.</p>' : '');
+  }
+
+  function wireLog(){
+    var items = document.querySelectorAll('#log li');
+    if (!items.length) return;
+    for (var i = 0; i < items.length; i++){
+      (function(idx){
+        items[idx].addEventListener('focus', function(){ show(idx); });
+      })(i);
+    }
+    if ('IntersectionObserver' in window){
+      var io = new IntersectionObserver(function(entries){
+        entries.forEach(function(e){
+          var idx = Number(e.target.getAttribute('data-i'));
+          if (e.isIntersecting){
+            e.target.classList.add('seen');
+            show(idx);
+          }
+        });
+      }, { rootMargin: '-40% 0px -50% 0px' });
+      for (var j = 0; j < items.length; j++) io.observe(items[j]);
+    } else {
+      for (var k = 0; k < items.length; k++) items[k].classList.add('seen');
+      show(0);
+    }
+  }
+
+  function init(){
+    setDates();
+    fill();
+    buildLog();
+    wireLog();
+    if (window.KIT && typeof KIT.legend === 'function') { try { KIT.legend(); } catch (e) {} }
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init); else init();
+})();
+</script>
+</body>
+</html>

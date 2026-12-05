@@ -1,0 +1,21 @@
+{
+ "title": "Who Signed for the Concrete",
+ "description": "A single reading page that shows the path through the Borhek file in the order it was walked, dead ends included, and sets the same designer question against nine sources side by side. The reading path is drawn from the real trail log and pinned as a plate while the log scrolls past. The comparison is the second strategy: it sorts the sources by side of the Cascades, which is what the claim turns on. Plain serif for reading, a sans for labels, one accent colour for absence and dead ends.",
+ "spine": 1,
+ "spine_finding": "The path has the shape of the ranking. The reading went Tacoma-side first, reached Seattle records late, and those records name Gould or nobody; the log's order is the claim's shape.",
+ "second": 4,
+ "second_finding": "Nine sources answer one question (who designed the Seattle bank and Empire building). Every source that names Borhek there is a Tacoma text or cites one; the Seattle texts name Gould or no one.",
+ "live_window": "index.html#path",
+ "access_note": "No motion beyond a log that fades in as you scroll, and the reduced-motion setting turns that off. No sound, no flashing. About ten minutes to read the prose and the plates; the 165-step log takes longer if read in full.",
+ "alt": "A calm off-white page with a serif reading column and a pinned panel on the left. The panel shows, one step at a time, a numbered log of the research path through a file on an early twentieth-century architect and the people around his buildings. Dead ends are marked in rust. Tables set nine sources side by side on one question: most name the Seattle architect alone or no one, and the Tacoma texts name the Tacoma architect. Small labels mark each claim as documented, coincidence, made or absence.",
+ "files": [
+  "index.html"
+ ],
+ "variants": [
+  {
+   "v": 1,
+   "at": "2026-12-05T02:24:38.470Z",
+   "note": "First version."
+  }
+ ]
+}

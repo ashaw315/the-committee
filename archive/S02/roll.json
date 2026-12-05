@@ -1,0 +1,31 @@
+{
+ "season": 2,
+ "seed": 1684772254,
+ "door": "wikipedia_random",
+ "item": {
+  "title": "Roland E. Borhek",
+  "url": "https://en.wikipedia.org/wiki/Roland_E._Borhek",
+  "summary": "Roland Edward Borhek was an architect in the state of Washington.",
+  "raw": {
+   "pageid": 55803755,
+   "description": "American architect (1883–1955)",
+   "timestamp": "2026-03-11T05:46:29Z"
+  }
+ },
+ "fault": null,
+ "primary": {
+  "what": "full article text",
+  "url": "https://en.wikipedia.org/wiki/Roland_E._Borhek",
+  "text": "Roland E. Borhek American architect (1883–1955) Roland E. Borhek Born 1883 ( 1883 ) Bethlehem, Pennsylvania Died May 7, 1955 (1955-05-07) (aged 71–72) Gig Harbor, Washington Occupation Architect Notable work Rialto Theater , Crescent Ballroom Roland Edward Borhek (1883 – May 7, 1955) was an architect in the state of Washington . Biography Borhek was born in Bethlehem, Pennsylvania , in 1883. He attended Lehigh University before working as chief draftsman for the firm A. Warren Gould of Boston . In 1905 Gould decided to move to Seattle for more work which prompted Borhek to follow. Together they designed the American Savings Bank building and the Empire building in Seattle which were the second and third concrete reinforced structures in the United States ever built. [ 1 ] Two years after moving to Seattle, Borhek decided to settle in Tacoma, Washington , and joined the architectural firm of Heath and Twitchell where he was credited for helping design the National Realty Building and the First Church of Christ Scientists . [ 2 ] By 1910 Borhek had made his own firm and secured jobs creating the Capitol Theater in Tacoma, and the Rialto Theater . [ 2 ] [ 3 ] His Auditorium Dance Hall, constructed in 1921 received high reviews from the Tacoma Daily Ledger. [ 2 ] Borhek also designed the Jason Lee Middle School in 1924, for which he won an award from the American Institute of Architects . [ 4 ] He became the president for the Tacoma Society of Architects in 1920, and served as vice-president and president of the Washington Chapter of the American Institute of Architects in 1930 and 1931. [ 2 ] Personal life Borhek married his wife, Marie, in 1913. [ 5 ] He retired in 1942 and died on May 7, 1955, in Gig Harbor, Washington . [ 1 ] Completed projects The Rialto Theater in Tacoma Puget Sound Bank Building - 1912 [ 6 ] Colonial Theater Tacoma - 1914 [ 7 ] Rialto Theater - 1918 Tacoma Motors Company - 1919 [ 6 ] Winthrop Hotel - 1923 [ 8 ] Jason Lee Middle School - 1924 References 1 2 Hilsendeger, Sarah (August 2013). \"Roland E. Borhek « Historic Tacoma\" . www.historictacoma.org . Retrieved 15 November 2017 . 1 2 3 4 National Register of Historic Places Registration Form - The Auditorium Dance Hall . United States Department of the Interior National Park Service. December 10, 2007. pp. 1– 21 . Retrieved 15 November 2017 . ↑ Sullivan, Michael, Rialto Theater, 77001352; United States Department off the Interior, National Park Service; National Register of Historic Places Inventory— Nomination Form ; Washington D.C., August 21, 1992 ↑ \"Landmarks Preservation Commission\" (PDF) . City of Tacoma . February 12, 2014 . Retrieved 15 November 2017 . ↑ \"Marriage Licenses\" . The Tacoma Times . Vol. X, no. 122. May 13, 1913 . Retrieved 15 November 2017 . 1 2 Perez, Lauren (July 2011). Historic Preservation Resource Guide (PDF) . Historic Tacoma . Retrieved 15 November 2017 . ↑ Karabaich, Caroline Alise Denyer Gallacci and Ronald E. (2013). Vanishing Tacoma . Arcadia Publishing. p. 96. ISBN 9781467130288 . Retrieved 15 November 2017 . ↑ Gallacci, Caroline Denyer; Karabaich, Ron (2009). Downtown Tacoma . Arcadia Publishing. ISBN 9781439623206 . Retrieved 15 November 2017 ."
+ },
+ "constraint": {
+  "n": 10,
+  "name": "People first",
+  "rule": "Gather ten human stories (public figures only) before any theory.",
+  "after": "Curtis, Abu Hamdan"
+ },
+ "presentation": {
+  "chaos_dial": 3
+ },
+ "rolled_at": "2026-12-05T02:08:30.602Z"
+}

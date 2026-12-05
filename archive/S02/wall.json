@@ -1,0 +1,3989 @@
+{
+ "cards": [
+  {
+   "id": "K001",
+   "title": "Gaps in the article",
+   "fact": "The article gives no date for Borhek's own firm's founding, no list of his buildings outside Washington, and no source for the 1942 retirement beyond the general death citation.",
+   "source": "https://en.wikipedia.org/wiki/Roland_E._Borhek",
+   "mark": "absence",
+   "thread": "The record and its sources",
+   "inside": true,
+   "day": 1
+  },
+  {
+   "id": "K002",
+   "title": "Crescent Ballroom missing from text",
+   "fact": "The article's infobox names the Rialto Theater and the Crescent Ballroom as notable works; the Crescent Ballroom does not appear in the article's biography or project list.",
+   "source": "https://en.wikipedia.org/wiki/Roland_E._Borhek",
+   "mark": "absence",
+   "thread": "The record and its sources",
+   "inside": true,
+   "day": 1
+  },
+  {
+   "id": "K003",
+   "title": "Gould move to Seattle 1905",
+   "fact": "In 1905 Gould decided to move to Seattle for more work, and Borhek followed him there.",
+   "source": "https://en.wikipedia.org/wiki/Roland_E._Borhek",
+   "mark": "documented",
+   "thread": "Gould and the concrete buildings",
+   "inside": true,
+   "day": 1
+  },
+  {
+   "id": "K004",
+   "title": "Seattle concrete buildings claim",
+   "fact": "The article says Gould and Borhek together designed the American Savings Bank building and the Empire building in Seattle, which it calls the second and third reinforced concrete structures built in the United States.",
+   "source": "https://en.wikipedia.org/wiki/Roland_E._Borhek",
+   "mark": "documented",
+   "thread": "Gould and the concrete buildings",
+   "inside": true,
+   "day": 1
+  },
+  {
+   "id": "K005",
+   "title": "Heath and Twitchell firm",
+   "fact": "Two years after the Seattle move, Borhek settled in Tacoma and joined Heath and Twitchell, where he is credited with helping design the National Realty Building and the First Church of Christ, Scientist.",
+   "source": "https://en.wikipedia.org/wiki/Roland_E._Borhek",
+   "mark": "documented",
+   "thread": "Tacoma firms and theatres",
+   "inside": true,
+   "day": 1
+  },
+  {
+   "id": "K006",
+   "title": "Own firm by 1910",
+   "fact": "By 1910 Borhek had his own firm, and it had won commissions for the Capitol Theater in Tacoma and the Rialto Theater.",
+   "source": "https://en.wikipedia.org/wiki/Roland_E._Borhek",
+   "mark": "documented",
+   "thread": "Tacoma firms and theatres",
+   "inside": true,
+   "day": 1
+  },
+  {
+   "id": "K007",
+   "title": "Auditorium Dance Hall 1921",
+   "fact": "The article says Borhek's Auditorium Dance Hall, built in 1921, drew high reviews from the Tacoma Daily Ledger.",
+   "source": "https://en.wikipedia.org/wiki/Roland_E._Borhek",
+   "mark": "documented",
+   "thread": "Tacoma firms and theatres",
+   "inside": true,
+   "day": 1
+  },
+  {
+   "id": "K008",
+   "title": "Jason Lee Middle School 1924",
+   "fact": "Borhek designed Jason Lee Middle School in 1924 and won an American Institute of Architects award for it.",
+   "source": "https://en.wikipedia.org/wiki/Roland_E._Borhek",
+   "mark": "documented",
+   "thread": "Tacoma firms and theatres",
+   "inside": true,
+   "day": 1
+  },
+  {
+   "id": "K009",
+   "title": "Professional offices 1920 to 1931",
+   "fact": "Borhek was president of the Tacoma Society of Architects in 1920, and held the Washington Chapter AIA vice-presidency and then presidency in 1930 and 1931.",
+   "source": "https://en.wikipedia.org/wiki/Roland_E._Borhek",
+   "mark": "documented",
+   "thread": "Borhek and professional bodies",
+   "inside": true,
+   "day": 1
+  },
+  {
+   "id": "K010",
+   "title": "Marriage notice 1913",
+   "fact": "The article says Borhek married in 1913 and cites a Tacoma Times marriage-licence notice from May 1913. It names no other person from that marriage, and this card records only the date.",
+   "source": "https://en.wikipedia.org/wiki/Roland_E._Borhek",
+   "mark": "documented",
+   "thread": "The record and its sources",
+   "inside": true,
+   "day": 1
+  },
+  {
+   "id": "K011",
+   "title": "Retirement 1942 and death 1955",
+   "fact": "The article says Borhek retired in 1942 and died on May 7, 1955, in Gig Harbor, Washington, citing a 2013 Historic Tacoma post for the death.",
+   "source": "https://en.wikipedia.org/wiki/Roland_E._Borhek",
+   "mark": "documented",
+   "thread": "Borhek and professional bodies",
+   "inside": true,
+   "day": 1
+  },
+  {
+   "id": "K012",
+   "title": "Completed projects list",
+   "fact": "The article's completed-projects list gives the Puget Sound Bank Building (1912), Colonial Theater Tacoma (1914), Rialto Theater (1918), Tacoma Motors Company (1919), Winthrop Hotel (1923) and Jason Lee Middle School (1924).",
+   "source": "https://en.wikipedia.org/wiki/Roland_E._Borhek",
+   "mark": "documented",
+   "thread": "Tacoma firms and theatres",
+   "inside": true,
+   "day": 1
+  },
+  {
+   "id": "K013",
+   "title": "Article's source list",
+   "fact": "The article's sources are a 2013 Historic Tacoma post, two National Register nomination files (Auditorium Dance Hall 2007, Rialto Theater 1992), a 2014 City of Tacoma landmarks packet, a 1913 Tacoma Times notice, a 2011 preservation guide, and two Arcadia Publishing books.",
+   "source": "https://en.wikipedia.org/wiki/Roland_E._Borhek",
+   "mark": "documented",
+   "thread": "The record and its sources",
+   "inside": true,
+   "day": 1
+  },
+  {
+   "id": "K014",
+   "title": "Crescent Ballroom absent from body",
+   "fact": "The infobox names the Crescent Ballroom as a notable work of Borhek, but the article body does not mention the Crescent Ballroom at all.",
+   "source": "https://en.wikipedia.org/wiki/Roland_E._Borhek",
+   "mark": "absence",
+   "thread": "The record and its sources",
+   "inside": true,
+   "day": 1
+  },
+  {
+   "id": "K015",
+   "title": "Gaps in the biography",
+   "fact": "The article gives no founding date for Borhek's own firm, no list of his work outside Washington State, and no source for the 1942 retirement.",
+   "source": "https://en.wikipedia.org/wiki/Roland_E._Borhek",
+   "mark": "absence",
+   "thread": "The record and its sources",
+   "inside": true,
+   "day": 1
+  },
+  {
+   "id": "K016",
+   "title": "Gould biography (Wikipedia)",
+   "fact": "A. Warren Gould is given as born 15 January 1871 in Nova Scotia and died 15 October 1922. The page says he was an architect in Boston and Seattle, moved from Boston to Seattle by 1905, and was not formally trained as an architect.",
+   "source": "https://en.wikipedia.org/wiki/A._Warren_Gould",
+   "mark": "documented",
+   "thread": "Gould and the concrete buildings",
+   "inside": false,
+   "day": 1
+  },
+  {
+   "id": "K017",
+   "title": "Gould in the NRHP nomination",
+   "fact": "The 1978 National Register nomination for the Arctic Building gives Gould's birth as 1872 in Nova Scotia and says he came to Seattle in 1904. It credits him with the County-City Building and the American Savings Bank among downtown Seattle commercial buildings.",
+   "source": "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/78002749_text",
+   "mark": "documented",
+   "thread": "Gould and the concrete buildings",
+   "inside": false,
+   "day": 1
+  },
+  {
+   "id": "K018",
+   "title": "Gould move year disagreement",
+   "fact": "The record disagrees on the year Gould came to Seattle: the Borhek article says 1905, the Gould Wikipedia page says by 1905, and the 1978 National Register form says 1904. The disagreement matters because the article ties Borhek's move to Gould's.",
+   "source": "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/78002749_text",
+   "mark": "documented",
+   "thread": "Gould and the concrete buildings",
+   "inside": false,
+   "day": 1
+  },
+  {
+   "id": "K019",
+   "title": "Photo record credits Gould alone",
+   "fact": "The Seattle historical photograph record for the American Savings Bank and Empire building gives the building as built in 1905 and credits A. Warren Gould as architect. It names no second designer.",
+   "source": "https://cdm16118.contentdm.oclc.org/digital/collection/p15015coll4/id/1769",
+   "mark": "documented",
+   "thread": "Gould and the concrete buildings",
+   "inside": false,
+   "day": 1
+  },
+  {
+   "id": "K020",
+   "title": "PCAD entry for Empire Building",
+   "fact": "The Pacific Coast Architecture Database entry for the American Bank Building, also called the Empire Building, gives construction as 1911 and says the building was demolished. Its designer list names only the Gould firm and Augustus Warren Gould; Borhek is not named.",
+   "source": "https://pcad.lib.washington.edu/building/6037/",
+   "mark": "documented",
+   "thread": "Gould and the concrete buildings",
+   "inside": false,
+   "day": 1
+  },
+  {
+   "id": "K021",
+   "fact": "Absence: none of the sources opened so far (PCAD entry, the 1907 photo record, the 1978 nomination) names Borhek as a designer of the American Savings Bank or Empire building. The only source for Borhek's co-design is the Borhek article, which cites the Historic Tacoma post for it.",
+   "source": null,
+   "mark": "absence",
+   "thread": "unthreaded",
+   "inside": false,
+   "day": 1
+  },
+  {
+   "id": "K022",
+   "title": "Correction: NRHP form year unverified",
+   "fact": "Correction to K017: the nomination text I read does not show a year, and the '1978' I wrote there was inferred from the file number. The form names the Arctic Building, and the Gould passage in it gives his birth as 1872 and his coming to Seattle as 1904. The year of the form is unverified.",
+   "source": "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/78002749_text",
+   "mark": "absence",
+   "thread": "Gould and the concrete buildings",
+   "inside": false,
+   "day": 1
+  },
+  {
+   "id": "K023",
+   "title": "Frederick Heath biography",
+   "fact": "Frederick Heath (1861 to 1953), born in La Crosse, Wisconsin, worked in Tacoma from 1898 and set up his own practice in 1901. The page credits him with the 18-story National Realty Building and the First Church of Christ, Scientist (1908 to 1911), and makes him the Tacoma school architect.",
+   "source": "https://en.wikipedia.org/wiki/Frederick_Heath_(architect)",
+   "mark": "documented",
+   "thread": "Tacoma firms and theatres",
+   "inside": false,
+   "day": 1
+  },
+  {
+   "id": "K024",
+   "title": "No Twitchell in Heath's firms",
+   "fact": "Absence: the Heath page lists the firms Heath was in as Spaulding, Russell & Heath, Heath & Gove (later Heath, Gove & Bell), and Heath, Gove & Bell. It does not name a firm called Heath and Twitchell, which the Borhek article gives as the firm Borhek joined.",
+   "source": "https://en.wikipedia.org/wiki/Frederick_Heath_(architect)",
+   "mark": "absence",
+   "thread": "Tacoma firms and theatres",
+   "inside": false,
+   "day": 1
+  },
+  {
+   "id": "K025",
+   "title": "National Realty Building height conflict",
+   "fact": "The Heath page gives the National Realty Building as 16 floors (1911) in one list and as 18 stories in another passage, so its own description of the building disagrees with itself.",
+   "source": "https://en.wikipedia.org/wiki/Frederick_Heath_(architect)",
+   "mark": "documented",
+   "thread": "Tacoma firms and theatres",
+   "inside": false,
+   "day": 1
+  },
+  {
+   "id": "K026",
+   "title": "Carl Frelinghuysen Gould",
+   "fact": "Carl Frelinghuysen Gould (1873 to 1939), an architect, moved to Seattle in 1908, and served as president of the AIA Washington State Chapter from 1922 to 1924.",
+   "source": "https://en.wikipedia.org/wiki/Carl_Frelinghuysen_Gould",
+   "mark": "documented",
+   "thread": "Gould and the concrete buildings",
+   "inside": false,
+   "day": 1
+  },
+  {
+   "id": "K027",
+   "title": "Two Goulds in Seattle",
+   "fact": "Coincidence: Carl Frelinghuysen Gould and A. Warren Gould share a surname, the same profession, and the same Seattle practice in the years around 1905 to 1910. The sources give no link between them beyond that, and the record names both.",
+   "source": "https://en.wikipedia.org/wiki/Carl_Frelinghuysen_Gould",
+   "mark": "coincidence",
+   "thread": "Gould and the concrete buildings",
+   "inside": false,
+   "day": 1
+  },
+  {
+   "id": "K028",
+   "title": "Chapter presidents overlap",
+   "fact": "Coincidence: Carl Gould served as president of the AIA Washington chapter from 1922 to 1924, and Borhek served as its president in 1931 after being its vice-president in 1930. Both held the office in the same chapter, in different years.",
+   "source": "https://en.wikipedia.org/wiki/Carl_Frelinghuysen_Gould",
+   "mark": "coincidence",
+   "thread": "Borhek and professional bodies",
+   "inside": false,
+   "day": 1
+  },
+  {
+   "id": "K029",
+   "title": "Arctic Club building, Gould and Lawton",
+   "fact": "The Arctic Building is recorded as designed by A. Warren Gould for the Arctic Club in 1916, and a Seattle guide credits Gould with the design in 1913, with George Lawton, and completion in 1917.",
+   "source": "https://www.seattletimes.com/pacific-nw-magazine/your-insiders-guide-to-finding-stunning-architectural-details-in-seattle/",
+   "mark": "documented",
+   "thread": "Gould and the concrete buildings",
+   "inside": false,
+   "day": 1
+  },
+  {
+   "id": "K030",
+   "title": "Rialto Theater, built 1918",
+   "fact": "The Rialto Theater article gives Borhek as architect and says the theatre was built in 1918. It says the design came from entrepreneur Henry T. Moore and Borhek. It lists the theatre on the National Register on August 21, 1992, under reference 92001041.",
+   "source": "https://en.wikipedia.org/wiki/Rialto_Theater_(Tacoma,_Washington)",
+   "mark": "documented",
+   "thread": "Tacoma firms and theatres",
+   "inside": false,
+   "day": 1
+  },
+  {
+   "id": "K031",
+   "title": "Rialto NRHP number conflict",
+   "fact": "The Borhek article cites the Rialto nomination as NRHP reference 77001352, while the Rialto article gives the same listing (August 21, 1992) as reference 92001041. The article's citation number and the listing's own number disagree.",
+   "source": "https://en.wikipedia.org/wiki/Rialto_Theater_(Tacoma,_Washington)",
+   "mark": "documented",
+   "thread": "The record and its sources",
+   "inside": false,
+   "day": 1
+  },
+  {
+   "id": "K032",
+   "title": "Auditorium becomes Crescent Ballroom",
+   "fact": "A Tacoma history blog says the Ford Building part of the complex was built in 1918 with E.J. Bresemann as architect, and that the Auditorium opened on January 11, 1922. It says the Gothic structure was designed by Roland Borhek and that in 1931 the two buildings were remodeled, combined and renamed the Crescent Ballroom.",
+   "source": "http://blog.firsttries.com/ford-building-and-crescent-ballroom/",
+   "mark": "documented",
+   "thread": "Crescent Ballroom and the Auditorium",
+   "inside": false,
+   "day": 1
+  },
+  {
+   "id": "K033",
+   "title": "Auditorium Dance Hall renamed Crescent",
+   "fact": "A Tacoma architectural walk series says Borhek was commissioned for the Auditorium Dance Hall, later known as the Crescent Ballroom, and that the north wall was opened to the Manley-Thompson Ford Agency building, prompting the name change to Crescent Ballroom.",
+   "source": "https://www.oldcityhalltacoma.com/news/brick-stone-episode-7-crescent-ballroom-manley-thompson-ford-building",
+   "mark": "documented",
+   "thread": "Crescent Ballroom and the Auditorium",
+   "inside": false,
+   "day": 1
+  },
+  {
+   "id": "K034",
+   "title": "Auditorium equals Crescent (two sources)",
+   "fact": "Two sources (a Tacoma history blog and a Tacoma architectural walk series) connect Borhek's Auditorium Dance Hall to the building later known as the Crescent Ballroom. The Borhek article names the Auditorium but gives the Crescent Ballroom only in its infobox. The identity is documented by two independent sources, which promotes the link from coincidence.",
+   "source": "http://blog.firsttries.com/ford-building-and-crescent-ballroom/",
+   "mark": "documented",
+   "thread": "Crescent Ballroom and the Auditorium",
+   "inside": false,
+   "day": 1
+  },
+  {
+   "id": "K035",
+   "title": "Crescent then Legends",
+   "fact": "A Tacoma music-history blog says that for most of its life as a live music venue the building was called the Crescent Ballroom, and that the last incarnation as a venue, Legends, ran only briefly at the end of the 1980s and early 1990s.",
+   "source": "https://medium.com/@chris_12585/legends-played-at-legends-8f227544fb46",
+   "mark": "documented",
+   "thread": "Crescent Ballroom and the Auditorium",
+   "inside": false,
+   "day": 1
+  },
+  {
+   "id": "K036",
+   "title": "Closing year conflict 1990/1991",
+   "fact": "A Tacoma tourism blog gives the Crescent Ballroom and Legends (at 13th and Fawcett) as closing in 1990, and says it was briefly renamed Legends in 1989. A Tacoma venue listing gives 1918 to 1991 for the Crescent. The sources differ on the closing year.",
+   "source": "https://www.visitpiercecounty.com/blog/post/tacoma-grunge-odyssey/",
+   "mark": "documented",
+   "thread": "Crescent Ballroom and the Auditorium",
+   "inside": false,
+   "day": 1
+  },
+  {
+   "id": "K037",
+   "title": "Twichell confirmed in Heath firms",
+   "fact": "Correction to the absence card on Heath's firms: a Historic Tacoma profile of Frederick Heath says he partnered with Luther Twichell from 1908 for about two years. So the Heath and Twitchell firm named in the Borhek article is confirmed by a second source, though the Wikipedia page for Heath does not name it.",
+   "source": "https://historictacoma.org/notable-architects",
+   "mark": "documented",
+   "thread": "Tacoma firms and theatres",
+   "inside": false,
+   "day": 1
+  },
+  {
+   "id": "K038",
+   "title": "Borhek's Tacoma arrival: 1907 or 1908",
+   "fact": "A Historic Tacoma profile of Borhek says he came to Tacoma in 1908 and worked with the Heath and Twichell firm, where the firm designed the National Realty Building and the First Church of Christ Scientist. The article puts his move to Tacoma two years after the 1905 Seattle move, which is 1907, so the two sources disagree on the year.",
+   "source": "https://historictacoma.org/notable-architects",
+   "mark": "documented",
+   "thread": "Borhek and the Tacoma record",
+   "inside": false,
+   "day": 1
+  },
+  {
+   "id": "K039",
+   "title": "Concrete claim: one author, two pages",
+   "fact": "The Historic Tacoma profile repeats the claim that Borhek and Gould designed the American Savings Bank and Empire buildings as the second and third concrete reinforced structures in the United States. Its author is the same Historic Tacoma volunteer credited with the 2013 post that the Wikipedia article cites, so the claim has one author's text behind it, not two independent sources.",
+   "source": "https://historictacoma.org/notable-architects",
+   "mark": "documented",
+   "thread": "Gould and the concrete buildings",
+   "inside": false,
+   "day": 1
+  },
+  {
+   "id": "K040",
+   "title": "Tacoma architects' body: two versions",
+   "fact": "The Historic Tacoma profile says Borhek was president of the Tacoma Architects Association for ten years, last serving in 1925, and was Washington chapter AIA vice president in 1926 and president in 1930 and 1931. The Wikipedia article gives a different body, the Tacoma Society of Architects, and a 1920 presidency.",
+   "source": "https://historictacoma.org/notable-architects",
+   "mark": "documented",
+   "thread": "Borhek and professional bodies",
+   "inside": false,
+   "day": 1
+  },
+  {
+   "id": "K041",
+   "title": "Marriage year and Walker building",
+   "fact": "The Historic Tacoma profile gives Borhek's Tacoma arrival as 1908, places his marriage in 1914, and lists the Walker Apartment Building (1927) among his most prominent works. The Wikipedia article gives the marriage as 1913 and does not list the Walker building.",
+   "source": "https://historictacoma.org/notable-architects",
+   "mark": "documented",
+   "thread": "The record and its sources",
+   "inside": false,
+   "day": 1
+  },
+  {
+   "id": "K042",
+   "title": "Walker Apartment Building 1927",
+   "fact": "The Historic Tacoma profile says Robert Walker hired Borhek in 1927 to design a seven-story apartment hotel building, which it describes as concrete with a reinforced frame and faced with sandstone from Walker's quarry at Wilkeson. It says the building is on both the Tacoma and National Register lists.",
+   "source": "https://historictacoma.org/notable-architects",
+   "mark": "documented",
+   "thread": "Tacoma firms and theatres",
+   "inside": false,
+   "day": 1
+  },
+  {
+   "id": "K043",
+   "title": "Fort Nisqually structures moved",
+   "fact": "The Historic Tacoma profile says that while Borhek was president of the Young Men's Business Club he helped move Hudson's Bay Company structures from Fort Nisqually to Point Defiance Park.",
+   "source": "https://historictacoma.org/notable-architects",
+   "mark": "documented",
+   "thread": "Borhek and professional bodies",
+   "inside": false,
+   "day": 1
+  },
+  {
+   "id": "K044",
+   "title": "Heath tile-block patent 1917",
+   "fact": "The Historic Tacoma profile of Frederick Heath says he received a patent in 1917 for a lighter tile-block wall construction, and that by 1919 he had secured rights in 24 other countries.",
+   "source": "https://historictacoma.org/notable-architects",
+   "mark": "documented",
+   "thread": "Tacoma firms and theatres",
+   "inside": false,
+   "day": 1
+  },
+  {
+   "id": "K045",
+   "title": "National Realty Building 16 stories",
+   "fact": "The Historic Tacoma profile of George Gove describes the National Realty Building as 16 stories and 232 feet tall, and says Gove lived on its upper level. This settles the height conflict in the Heath page in favour of 16 floors.",
+   "source": "https://historictacoma.org/notable-architects",
+   "mark": "documented",
+   "thread": "Tacoma firms and theatres",
+   "inside": false,
+   "day": 1
+  },
+  {
+   "id": "K046",
+   "title": "Heath and Gove start year",
+   "fact": "The Historic Tacoma profile of George Gove says Heath and Gove formed a firm in 1908 that ran until 1914, and that the firm became Heath, Gove and Bell in 1919. The Heath profile on the same site gives the Gove partnership as beginning in 1912.",
+   "source": "https://historictacoma.org/notable-architects",
+   "mark": "documented",
+   "thread": "Tacoma firms and theatres",
+   "inside": false,
+   "day": 1
+  },
+  {
+   "id": "K047",
+   "title": "Katherine Lockwood Squire",
+   "fact": "The Historic Tacoma profile of Katherine Lockwood Squire says she was Washington's first professional female architect, designed more than two dozen buildings in Tacoma for the Tacoma Building and Savings Association, and left Tacoma in 1888. The profile says very little is known about her professional life after that.",
+   "source": "https://historictacoma.org/notable-architects",
+   "mark": "documented",
+   "thread": "Tacoma architects as people",
+   "inside": false,
+   "day": 1
+  },
+  {
+   "id": "K048",
+   "title": "Walker missing from article list",
+   "fact": "Absence: the Borhek article's completed-projects list omits the Walker Apartment Building (1927), the Pacific garage, and the Auditorium Dance Hall, which the Historic Tacoma profile names as a prominent or documented Borhek work. The article also gives no account of the Walker building's concrete frame.",
+   "source": "https://historictacoma.org/notable-architects",
+   "mark": "absence",
+   "thread": "The record and its sources",
+   "inside": false,
+   "day": 1
+  },
+  {
+   "id": "K049",
+   "title": "Correction: Auditorium is in the article",
+   "fact": "Correction to K048: the Borhek article does name the Auditorium Dance Hall (1921), so it is not missing. The article's completed-projects list does omit the Walker Apartment Building (1927) and the Pacific garage, which the Historic Tacoma profile names among Borhek's works.",
+   "source": "https://en.wikipedia.org/wiki/Roland_E._Borhek",
+   "mark": "absence",
+   "thread": "The record and its sources",
+   "inside": true,
+   "day": 1
+  },
+  {
+   "id": "K050",
+   "title": "Correction: Twichell absence limited",
+   "fact": "Correction to the Twichell absence card: the Heath firms list on the Wikipedia page does not name Twichell, but the Historic Tacoma profile does, so the absence applies only to the Wikipedia page, not to the record as a whole.",
+   "source": "https://en.wikipedia.org/wiki/Frederick_Heath_(architect)",
+   "mark": "absence",
+   "thread": "Tacoma firms and theatres",
+   "inside": false,
+   "day": 1
+  },
+  {
+   "id": "K051",
+   "title": "Fort Nisqually moved 1933",
+   "fact": "Point Defiance Park's timeline records the 1933 relocation of Fort Nisqually buildings, and says that in 1933, at the urging of Tacoma business interests, the Hudson's Bay Company permitted removal of the original fort structures to Point Defiance.",
+   "source": "https://sah-archipedia.org/buildings/WA-01-053-0057",
+   "mark": "documented",
+   "thread": "Fort Nisqually and Point Defiance",
+   "inside": false,
+   "day": 1
+  },
+  {
+   "id": "K052",
+   "title": "Young Men's Business Club led the move",
+   "fact": "Metro Parks Tacoma's record for the Factor's House says the Young Men's Business Club of Tacoma led the effort that moved the two surviving mid-19th-century fort buildings to Point Defiance in the 1930s. The record does not name an architect for the move.",
+   "source": "https://parkstacoma.pastperfectonline.com/webobject/E250E881-9EF3-4C94-B5C3-993438459397",
+   "mark": "documented",
+   "thread": "Fort Nisqually and Point Defiance",
+   "inside": false,
+   "day": 1
+  },
+  {
+   "id": "K053",
+   "title": "Move year 1934 in DuPont museum",
+   "fact": "The DuPont museum says the two surviving buildings, the Factor's House and the new granary, were moved to Tacoma's Point Defiance Park in 1934. This gives 1934 where the Point Defiance Park timeline gives 1933.",
+   "source": "https://www.dupontmuseum.com/fort-nisqually",
+   "mark": "documented",
+   "thread": "Fort Nisqually and Point Defiance",
+   "inside": false,
+   "day": 1
+  },
+  {
+   "id": "K054",
+   "title": "Granary relocated January 1934",
+   "fact": "A Fort Nisqually reconnaissance survey gives the granary's relocation to Point Defiance Park as January 1934, carried out under the Civil Works Administration, and notes that the WPA crew later worked on the fort.",
+   "source": "https://npshistory.com/publications/fova/fort-nisqually-rls-2019.pdf",
+   "mark": "documented",
+   "thread": "Fort Nisqually and Point Defiance",
+   "inside": false,
+   "day": 1
+  },
+  {
+   "id": "K055",
+   "title": "Borhek's role in fort move: one source",
+   "fact": "Absence: none of the Fort Nisqually sources opened so far names Borhek. The Historic Tacoma profile is the only source that places him in the relocation, and it does so through the Young Men's Business Club, which other sources name as the lead without naming any architect.",
+   "source": "https://parkstacoma.pastperfectonline.com/webobject/E250E881-9EF3-4C94-B5C3-993438459397",
+   "mark": "absence",
+   "thread": "Fort Nisqually and Point Defiance",
+   "inside": false,
+   "day": 1
+  },
+  {
+   "id": "K056",
+   "title": "Borhek's club and the fort move",
+   "fact": "Coincidence: the Young Men's Business Club, the club Borhek is said to have led as president, is the same body that led the fort relocation. The two records share an organisation and a decade. No source links Borhek's own role to the club's fort project beyond the Historic Tacoma profile.",
+   "source": "https://parkstacoma.pastperfectonline.com/webobject/E250E881-9EF3-4C94-B5C3-993438459397",
+   "mark": "coincidence",
+   "thread": "Fort Nisqually and Point Defiance",
+   "inside": false,
+   "day": 1
+  },
+  {
+   "id": "K057",
+   "title": "Only surviving HBC buildings in US",
+   "fact": "The Factor's House and granary are described as the only surviving Hudson's Bay Company buildings in the United States, and the granary is described as the oldest building in the state. The fort was established in 1833 and the Factor's House was completed in 1855.",
+   "source": "https://southsoundtalk.com/2019/01/22/fort-nisquallys-history-has-many-chapters-some-still-yet-to-be-written/",
+   "mark": "documented",
+   "thread": "Fort Nisqually and Point Defiance",
+   "inside": false,
+   "day": 1
+  },
+  {
+   "id": "K058",
+   "title": "Correction: SouthSound Talk source",
+   "fact": "Correction to K057: the source URL I entered dropped the www prefix. The page is the SouthSound Talk article at its www address. Also, K056's build dates (fort 1833, Factor's House 1855) come from other pages, not from this one; this page gives only the 'only surviving HBC buildings in the United States' and the oldest-in-state claims.",
+   "source": "https://www.southsoundtalk.com/2019/01/22/fort-nisquallys-history-has-many-chapters-some-still-yet-to-be-written/",
+   "mark": "absence",
+   "thread": "Fort Nisqually and Point Defiance",
+   "inside": false,
+   "day": 1
+  },
+  {
+   "id": "K059",
+   "title": "US patent 1,215,149 (Heath)",
+   "fact": "US patent 1,215,149, 'Hollow-wall construction', lists Frederick Heath of Tacoma as inventor. The application was filed on July 7, 1913 and the patent was published on February 6, 1917.",
+   "source": "https://patents.google.com/patent/US1215149",
+   "mark": "documented",
+   "thread": "Heath tile patent and trade",
+   "inside": false,
+   "day": 1
+  },
+  {
+   "id": "K060",
+   "title": "Heath patent upheld in court",
+   "fact": "A court opinion in Heath Unit Tile Co. v. American Fire Brick Co. held that the 1917 Heath patent for hollow wall construction was not anticipated and was infringed. The record in that case shows rapid commercial success of the Heath construction, which the court says largely replaced Denison tile and common brick.",
+   "source": "https://www.courtlistener.com/opinion/8839567/heath-unit-tile-co-v-american-fire-brick-co/",
+   "mark": "documented",
+   "thread": "Heath tile patent and trade",
+   "inside": false,
+   "day": 1
+  },
+  {
+   "id": "K061",
+   "title": "Acme Brick case over Heath tile",
+   "fact": "A later court opinion in Acme Brick Co. v. Heath Unit Tile Co. says a 1926 reissue of Heath's hollow-tile patent was held valid and infringed by the appellants, and that the Acme tiles were conceded not to infringe the tile claims.",
+   "source": "https://www.courtlistener.com/opinion/6949409/acme-brick-co-v-heath-unit-tile-co/",
+   "mark": "documented",
+   "thread": "Heath tile patent and trade",
+   "inside": false,
+   "day": 1
+  },
+  {
+   "id": "K062",
+   "title": "City chapter on Heath's tile",
+   "fact": "A City of Tacoma historic preservation chapter on architectural styles and architects says Heath received a patent for a hollow wall tile in 1917. It also says the federal government bought Heath's tile for buildings at Rockwell Aviation Field and Navy buildings in San Diego.",
+   "source": "https://cms.cityoftacoma.org/planning/historic-preservation/nominating/architectural-styles-and-architects.pdf",
+   "mark": "documented",
+   "thread": "Heath tile patent and trade",
+   "inside": false,
+   "day": 1
+  },
+  {
+   "id": "K063",
+   "title": "Twitchell in City of Tacoma chapter",
+   "fact": "The City of Tacoma chapter on architectural styles and architects also lists Heath's partnerships, including Heath and Twitchell, and says Heath was the Tacoma school architect from 1902 through 1920. This is a third source, after the Historic Tacoma profile, that names Twitchell as a Heath partner.",
+   "source": "https://cms.cityoftacoma.org/planning/historic-preservation/nominating/architectural-styles-and-architects.pdf",
+   "mark": "documented",
+   "thread": "Tacoma firms and theatres",
+   "inside": false,
+   "day": 1
+  },
+  {
+   "id": "K064",
+   "title": "Patent and concrete claim share a subject",
+   "fact": "Coincidence: the Heath tile patent and the Gould-Borhek concrete claim both concern early methods of building walls and frames in Tacoma and Seattle. They share a subject, not a source or a date, and nothing in the records connects them.",
+   "source": "https://patents.google.com/patent/US1215149",
+   "mark": "coincidence",
+   "thread": "Heath tile patent and trade",
+   "inside": false,
+   "day": 1
+  },
+  {
+   "id": "K065",
+   "title": "Correction: misfiled string K044",
+   "fact": "Correction to the string set: the string from K044 to K043 was entered with the verb about firm history, but K044 is the tile-patent card. The verb should read as the patent claim, not as a firm-history claim, and the string should be read that way.",
+   "source": "https://historictacoma.org/notable-architects",
+   "mark": "absence",
+   "thread": "Heath tile patent and trade",
+   "inside": false,
+   "day": 1
+  },
+  {
+   "id": "K066",
+   "title": "Gould concrete claim, one chain",
+   "fact": "The Gould Wikipedia page credits his firm with the American Savings Bank and Empire buildings (dated 1906) as the second and third concrete reinforced structures in the US, and cites the 2013 Historic Tacoma post for it. That post is the same source the Borhek article cites.",
+   "source": "https://en.wikipedia.org/wiki/A._Warren_Gould",
+   "mark": "documented",
+   "thread": "Gould and the concrete buildings",
+   "inside": false,
+   "day": 2
+  },
+  {
+   "id": "K067",
+   "title": "Seattle 2008 designation report silent on concrete claim",
+   "fact": "The 2008 Seattle Central Building designation report describes the American Savings Bank/Empire Building as a 12-story building (1904-06, destroyed) among the earliest highrise buildings. It does not repeat the second-and-third concrete claim and does not name Borhek.",
+   "source": "https://www.seattle.gov/Documents/Departments/Neighborhoods/HistoricPreservation/Landmarks/RelatedDocuments/central-building-designation.pdf",
+   "mark": "absence",
+   "thread": "Gould and the concrete buildings",
+   "inside": false,
+   "day": 2
+  },
+  {
+   "id": "K068",
+   "title": "American Savings Bank dates conflict",
+   "fact": "Construction dates for the American Savings Bank/Empire building vary by source: 1904-06 in the Seattle designation report, 1905 in the Emporis record (construction 1905 to 1906, 12 floors, demolished), 1906 on the Gould page, 1905 in the photo record and 1911 in PCAD.",
+   "source": "https://www.emporis.com/buildings/119467/american-savings-bank-seattle-wa-usa",
+   "mark": "documented",
+   "thread": "Gould and the concrete buildings",
+   "inside": false,
+   "day": 2
+  },
+  {
+   "id": "K069",
+   "title": "Gould biography: partners, Tacoma, death",
+   "fact": "Gould's Wikipedia page says he was not formally trained as an architect and came from a building and contracting background. It gives his partnership with Édouard Frère Champney as 1909 to 1912, says he designed buildings in Tacoma and Aberdeen, and gives his death as 15 October 1922 in Tacoma.",
+   "source": "https://en.wikipedia.org/wiki/A._Warren_Gould",
+   "mark": "documented",
+   "thread": "Gould's partners and offices",
+   "inside": false,
+   "day": 2
+  },
+  {
+   "id": "K070",
+   "title": "Édouard Frère Champney",
+   "fact": "Édouard Frère Champney (1874 to 1929), born in France and son of the American painter James Wells Champney, partnered with Gould from 1909 to 1912. His listed works include the 1911 Rogers Building in Vancouver and the 1914 Seattle YWCA, and he was later principal of a Berkeley practice from 1926 to 1929.",
+   "source": "https://en.wikipedia.org/wiki/Edouard_Frere_Champney",
+   "mark": "documented",
+   "thread": "Gould's partners and offices",
+   "inside": false,
+   "day": 2
+  },
+  {
+   "id": "K071",
+   "title": "Gould and Champney civic plan 1911",
+   "fact": "The Seattle designation report says an initial 1908 civic center plan was prepared by A. Warren Gould, and a revised civic center plan was presented by Gould and Champney in January 1911. The Bogue Plan was later commissioned by the city instead.",
+   "source": "https://www.seattle.gov/Documents/Departments/Neighborhoods/HistoricPreservation/Landmarks/RelatedDocuments/central-building-designation.pdf",
+   "mark": "documented",
+   "thread": "Seattle civic center plans",
+   "inside": false,
+   "day": 2
+  },
+  {
+   "id": "K072",
+   "title": "Charles Ronald Aldrich",
+   "fact": "Charles Ronald Aldrich (1866 to 1939) taught at the University of Minnesota for about fifteen years before moving to Seattle around 1905. The designation report credits him with the Central Building design as architect for the Trustee Company, and he later formed Aldrich and Hunt and was superintendent of construction for the King County Courthouse.",
+   "source": "https://www.seattle.gov/Documents/Departments/Neighborhoods/HistoricPreservation/Landmarks/RelatedDocuments/central-building-designation.pdf",
+   "mark": "documented",
+   "thread": "Seattle highrise and Trustee Company",
+   "inside": false,
+   "day": 2
+  },
+  {
+   "id": "K073",
+   "title": "W.D. Wood and A.L. Hawley",
+   "fact": "The Seattle designation report describes W.D. Wood (1858 to 1917) as a state senator from 1889, Seattle mayor in 1895 and a UW regent, and Arthur L. Hawley as a Yukon-trade businessman. Together they founded the Trustee Company in 1903 to build the Central Building under a unit-ownership scheme.",
+   "source": "https://www.seattle.gov/Documents/Departments/Neighborhoods/HistoricPreservation/Landmarks/RelatedDocuments/central-building-designation.pdf",
+   "mark": "documented",
+   "thread": "Seattle highrise and Trustee Company",
+   "inside": false,
+   "day": 2
+  },
+  {
+   "id": "K074",
+   "title": "Robert Walker hires Borhek 1927",
+   "fact": "The Northwest ORCA record says Robert Walker of the Walker Cut Stone Co. hired Tacoma architect Roland E. Borhek to design the Walker Apartments faced with Wilkeson sandstone, which it calls the first apartment building in the Northwest with a stone exterior.",
+   "source": "https://northwestroom.tacomalibrary.org/informationobject/browse?places=372455&collection=184939&sortDir=asc&sort=lastUpdated&subjects=221974&view=table&repos=19266&topLod=0",
+   "mark": "documented",
+   "thread": "Walker Apartments 1927",
+   "inside": false,
+   "day": 2
+  },
+  {
+   "id": "K075",
+   "title": "Walker Apartments builder and contractor",
+   "fact": "The Historic Tacoma Magazine entry lists the Walker Apartments at 405 Sixth Avenue, dated 1927, with Robert Walker as builder and J.E. Bonnell and Son as contractor. It describes a seven-story building with 68 two- and three-room suites and an L-shaped plan with a garden court.",
+   "source": "http://zine.historictacoma.org/walker-apartments/",
+   "mark": "documented",
+   "thread": "Walker Apartments 1927",
+   "inside": false,
+   "day": 2
+  },
+  {
+   "id": "K076",
+   "title": "Walker listing date conflict",
+   "fact": "The Walker Apartments' listing dates differ. The Tacoma landmarks register gives designation on 12/15/1992. TreeAlive gives National Register listing on May 16, 1994 under reference 94000420. The ORCA record says the building went onto both registers in 1995.",
+   "source": "https://treealive.com/nr/94000420",
+   "mark": "documented",
+   "thread": "Walker Apartments 1927",
+   "inside": false,
+   "day": 2
+  },
+  {
+   "id": "K077",
+   "title": "Lehigh Valley cement share 1871 to 1907",
+   "fact": "The Beyond Steel essay on Lehigh Valley cement says companies there produced more than half of US Portland cement until 1907. It ties the cement boom to the growth of reinforced concrete as a building material, with consumption rising almost tenfold from 1890 to 1913.",
+   "source": "https://wordpress.lehigh.edu/beyondsteel/topics/cement/",
+   "mark": "documented",
+   "thread": "Lehigh Valley cement",
+   "inside": false,
+   "day": 2
+  },
+  {
+   "id": "K078",
+   "title": "John W. Eckert, Lehigh graduate chemist",
+   "fact": "The Beyond Steel essay says the chemist for the Coplay Cement Company was John W. Eckert, a recent Lehigh University graduate who had done work for the Pennsylvania Geological Survey while a student. Eckert later moved to become superintendent of American Improved Cements Company.",
+   "source": "https://wordpress.lehigh.edu/beyondsteel/topics/cement/",
+   "mark": "documented",
+   "thread": "Lehigh Valley cement",
+   "inside": false,
+   "day": 2
+  },
+  {
+   "id": "K079",
+   "title": "Hurry-Seaman patent dispute 1912",
+   "fact": "The Beyond Steel essay describes the Hurry-Seaman patent for burning cement with pulverized coal as the most contested intellectual-property dispute in the Lehigh Valley. It says that in 1912 Judge Baker ruled the patent could not be enforced, because the principle was general enough for others to invent around.",
+   "source": "https://wordpress.lehigh.edu/beyondsteel/topics/cement/",
+   "mark": "documented",
+   "thread": "Lehigh Valley cement",
+   "inside": false,
+   "day": 2
+  },
+  {
+   "id": "K080",
+   "title": "Lehigh Portland Cement enters Pacific Northwest 1914",
+   "fact": "The company history of Lehigh Portland Cement says the firm was founded in 1897 by six Allentown businessmen, with Harry J. Trexler as first president. In 1914 it moved into the Pacific Northwest by buying a two-year-old plant at Metaline Falls, Washington, which it sold in 1989 to Lafarge.",
+   "source": "https://www.referenceforbusiness.com/history2/26/Lehigh-Portland-Cement-Company.html",
+   "mark": "documented",
+   "thread": "Lehigh Valley cement",
+   "inside": false,
+   "day": 2
+  },
+  {
+   "id": "K081",
+   "title": "Competing concrete firsts in Seattle record",
+   "fact": "A 2025 Seattle landmark nomination says the Unity Church is widely recognized as the first all-concrete building in America, but that architect S. Jennings, a local ferroconcrete advocate, claimed in 1904 to have designed the first entirely reinforced concrete building. It also calls the Ransome system the basis of the world's first reinforced concrete skyscraper, the Ingalls Building.",
+   "source": "https://www.seattle.gov/documents/departments/neighborhoods/historicpreservation/landmarks/currentnominations/2025/lpbamericancancompanybuildingnom.pdf",
+   "mark": "documented",
+   "thread": "Gould and the concrete buildings",
+   "inside": false,
+   "day": 2
+  },
+  {
+   "id": "K082",
+   "title": "Exchange Building second-tallest claim",
+   "fact": "The Exchange Building in Seattle is described as the second-tallest reinforced concrete skyscraper in the United States when completed. The word \"second\" is used in the record for a different building from the one in the Borhek article's claim.",
+   "source": "https://en.wikipedia.org/wiki/Exchange_Building_(Seattle)",
+   "mark": "documented",
+   "thread": "Gould and the concrete buildings",
+   "inside": false,
+   "day": 2
+  },
+  {
+   "id": "K083",
+   "title": "Ranking of firsts depends on definition",
+   "fact": "Made reading: \"second and third concrete reinforced structures\" is a ranking whose terms are not fixed in the sources. Unity Church, the Jennings 1904 claim, the Ingalls Building and the Exchange Building each answer a slightly different question (first all-concrete, first entirely reinforced, first RC skyscraper, second-tallest RC skyscraper). The Borhek claim does not say which question it answers.",
+   "source": "https://en.wikipedia.org/wiki/A._Warren_Gould",
+   "mark": "made",
+   "thread": "Gould and the concrete buildings",
+   "inside": false,
+   "day": 2
+  },
+  {
+   "id": "K084",
+   "title": "Borhek and Eckert both at Lehigh",
+   "fact": "Coincidence: Borhek attended Lehigh University before his Gould years, and John W. Eckert, a recent Lehigh graduate, worked as chemist for a Lehigh Valley cement firm in the 1870s to 1880s. They share an institution, nothing else in the sources links them.",
+   "source": "https://en.wikipedia.org/wiki/Roland_E._Borhek",
+   "mark": "coincidence",
+   "thread": "Lehigh Valley cement",
+   "inside": false,
+   "day": 2
+  },
+  {
+   "id": "K085",
+   "title": "Patent fights in concrete era",
+   "fact": "Coincidence: the Heath hollow-wall patent litigation (1917 patent upheld in court) and the Hurry-Seaman cement-kiln patent dispute (ruled unenforceable in 1912) are both patent fights over concrete-era building technology. They share a subject and a decade, and no source connects them.",
+   "source": "https://www.courtlistener.com/opinion/8839567/heath-unit-tile-co-v-american-fire-brick-co/",
+   "mark": "coincidence",
+   "thread": "Lehigh Valley cement",
+   "inside": false,
+   "day": 2
+  },
+  {
+   "id": "K086",
+   "title": "Lehigh cement reaches Washington; Borhek in Tacoma",
+   "fact": "Coincidence: Lehigh Portland Cement bought its Metaline Falls, Washington plant in 1914, and Borhek was practising in Tacoma in the same decade. Both are Washington State facts of one period. No source links the firm to Borhek or to any Tacoma building.",
+   "source": "https://www.referenceforbusiness.com/history2/26/Lehigh-Portland-Cement-Company.html",
+   "mark": "coincidence",
+   "thread": "Lehigh Valley cement",
+   "inside": false,
+   "day": 2
+  },
+  {
+   "id": "K087",
+   "title": "Correction to K084 dates",
+   "fact": "Correction to K084: the Beyond Steel essay does not date Eckert's chemist role to any decade. It says only that he was a recent Lehigh graduate working as chemist for Coplay Cement. The phrase \"1870s to 1880s\" in K084 was my own gloss and is withdrawn.",
+   "source": "https://wordpress.lehigh.edu/beyondsteel/topics/cement/",
+   "mark": "absence",
+   "thread": "Lehigh Valley cement",
+   "inside": false,
+   "day": 2
+  },
+  {
+   "id": "K088",
+   "title": "Robert Walker and the Wilkeson quarry lease dates",
+   "fact": "Sources give different dates for Robert Walker's quarry lease at Wilkeson: a Tacoma library post says the company was founded in 1908 and that by 1911 Walker had the lease, a Black Diamond history post says Walker took the quarry over in 1911, and a Tacoma landmark nomination quotes a county history saying he leased it in 1914. The company's 1959 sale is recorded in the library post.",
+   "source": "https://www.tacomalibrary.org/blogs/post/the-legacy-of-tacomas-walker-cut-stone-company/",
+   "mark": "documented",
+   "thread": "Walker Apartments 1927",
+   "inside": false,
+   "day": 2
+  },
+  {
+   "id": "K089",
+   "title": "Walker Apartments: builder and designer on NPS form",
+   "fact": "The National Register form for the Walker Apartments names Robert Walker, president of the Walker Cut Stone Company, as owner and builder, and says the building was designed by Roland Bohrek, a Tacoma architect. It gives construction completed in September 1927 by J. E. Bonnell and Son. The form spells the architect's name differently from the Wikipedia article.",
+   "source": "https://npgallery.nps.gov/GetAsset/39c5bf52-7f72-461b-b17c-2df9d35fcffd",
+   "mark": "documented",
+   "thread": "Walker Apartments 1927",
+   "inside": false,
+   "day": 2
+  },
+  {
+   "id": "K090",
+   "title": "Three people named in Walker Apartment nomination",
+   "fact": "The Tacoma landmark nomination for the Walker Apartment Hotel says the building is historically significant because it was directly associated with Robert Walker, president of the Walker Cut Stone Company, J. Frank Hickey, a civic leader, and Roland E. Borhek, A.I.A. The nomination also says Walker first planned the building as a venture for another party.",
+   "source": "https://cms.tacoma.gov/planning/historic-preservation/nominationdocs/405%20Sixth%20Ave,%20Walker%20Apartments.pdf",
+   "mark": "documented",
+   "thread": "Walker Apartments 1927",
+   "inside": false,
+   "day": 2
+  },
+  {
+   "id": "K091",
+   "title": "Walker arrives in Pacific Northwest 1907",
+   "fact": "The National Register form says Walker came to the Pacific Northwest in 1907 and formed a stonecutting company. The Tacoma nomination says he bought out a partner and incorporated the Walker Cut Stone company in 1908. The two sources differ by a year on the company's start.",
+   "source": "https://npgallery.nps.gov/GetAsset/39c5bf52-7f72-461b-b17c-2df9d35fcffd",
+   "mark": "documented",
+   "thread": "Walker Apartments 1927",
+   "inside": false,
+   "day": 2
+  },
+  {
+   "id": "K092",
+   "title": "Harry Clay Trexler, Lehigh Portland",
+   "fact": "Harry Clay Trexler (1854 to 1933), an Allentown lumber man, was one of the 1897 organizers of Lehigh Portland Cement. Sources disagree on his post: one calls him the first president, another calls him the first chief executive officer. He was chairman of the board until his death in 1933.",
+   "source": "https://en.wikipedia.org/wiki/Harry_Clay_Trexler",
+   "mark": "documented",
+   "thread": "Lehigh Valley cement",
+   "inside": false,
+   "day": 2
+  },
+  {
+   "id": "K093",
+   "title": "Charles Matcham, cement founder",
+   "fact": "Charles Arthur Matcham (1862 to 1911) founded a cement plant at Phillipsburg, New Jersey, with his brother-in-law in 1890, and established Lehigh Portland Cement in 1897, where he stayed about ten years. He held a patent for a cement stone pulveriser.",
+   "source": "https://en.wikipedia.org/wiki/Charles_Matcham",
+   "mark": "documented",
+   "thread": "Lehigh Valley cement",
+   "inside": false,
+   "day": 2
+  },
+  {
+   "id": "K094",
+   "title": "Trexler papers reportedly destroyed",
+   "fact": "Absence: a WFMZ history column reports, citing an Allentown attorney's interview, that Trexler's business papers and correspondence were destroyed after his 1933 death. The company's founding correspondence is therefore not in the public record the column draws on. I have not found the papers in any archive.",
+   "source": "https://www.wfmz.com/features/historys-headlines/historys-headlines-allentowns-big-bridge/article_e8f6871e-26cf-11ec-8665-4fb74b4801dd.html",
+   "mark": "absence",
+   "thread": "Lehigh Valley cement",
+   "inside": false,
+   "day": 2
+  },
+  {
+   "id": "K095",
+   "title": "Heath designed Wilkeson School 1912",
+   "fact": "The Wikipedia article on the Wilkeson School gives its build date as 1912 and its architect as Frederick Heath. It describes a two-story sandstone building with load-bearing walls of locally quarried, cut sandstone, in the town where the Walker quarry is.",
+   "source": "https://en.wikipedia.org/wiki/Wilkeson_School",
+   "mark": "documented",
+   "thread": "Heath and the Wilkeson stone",
+   "inside": false,
+   "day": 2
+  },
+  {
+   "id": "K096",
+   "title": "Correction to misfiled string from K095",
+   "fact": "Correction: an earlier string was filed from K095 to K089 with the verb about architect spelling. K095 is the Heath Wilkeson School card, not the Walker 1907 card (K091). That string should be read as a mis-filed entry; the spelling point belongs to K089 alone.",
+   "source": "https://en.wikipedia.org/wiki/Wilkeson_School",
+   "mark": "absence",
+   "thread": "Heath and the Wilkeson stone",
+   "inside": false,
+   "day": 2
+  },
+  {
+   "id": "K097",
+   "title": "Walker's apprenticeship and moves",
+   "fact": "The 1992 Tacoma landmark nomination says Robert Walker was apprenticed to stonecutting in Bristol, England at fourteen, moved to Winnipeg at 23, then to Minneapolis, and later managed a stonecutting company in Kasota, Minnesota for eleven years.",
+   "source": "https://cms.tacoma.gov/planning/historic-preservation/nominationdocs/405%20Sixth%20Ave,%20Walker%20Apartments.pdf",
+   "mark": "documented",
+   "thread": "Walker and the stone trade",
+   "inside": false,
+   "day": 3
+  },
+  {
+   "id": "K098",
+   "title": "Walker in Tacoma 1907-1908",
+   "fact": "The nomination says Walker visited the Pacific Northwest in January 1907, formed a partnership with Thomas S. Wilcox in Tacoma, and later that year bought out the partner and incorporated the company in 1908. The Tacoma library blog gives the same 1907 arrival.",
+   "source": "https://cms.tacoma.gov/planning/historic-preservation/nominationdocs/405%20Sixth%20Ave,%20Walker%20Apartments.pdf",
+   "mark": "documented",
+   "thread": "Walker and the stone trade",
+   "inside": false,
+   "day": 3
+  },
+  {
+   "id": "K099",
+   "title": "Walker's 1926 'first stone apartment' claim",
+   "fact": "The nomination quotes a December 1926 Tacoma Ledger report of Walker's announcement that the building would be the first apartment house in the northwest, if not on the coast, to be faced with stone, as he put it.",
+   "source": "https://cms.tacoma.gov/planning/historic-preservation/nominationdocs/405%20Sixth%20Ave,%20Walker%20Apartments.pdf",
+   "mark": "documented",
+   "thread": "Walker Apartments 1927",
+   "inside": false,
+   "day": 3
+  },
+  {
+   "id": "K100",
+   "title": "Lessee who died on site 1927",
+   "fact": "The nomination says Walker first planned the building as a venture for another party: a lessee who had signed a ten-year lease died in August 1927 while piling lumber at the site, before the building opened. The lessee is not named here because he is a private person who appears only in the record.",
+   "source": "https://cms.tacoma.gov/planning/historic-preservation/nominationdocs/405%20Sixth%20Ave,%20Walker%20Apartments.pdf",
+   "mark": "documented",
+   "thread": "Walker Apartments 1927",
+   "inside": false,
+   "day": 3
+  },
+  {
+   "id": "K101",
+   "title": "J. Frank Hickey, civic leader",
+   "fact": "The nomination describes J. Frank Hickey as a civic leader in truck sales and motor transit, a former president of the Tacoma Chamber of Commerce, who bought the Walker building in 1938 and renamed it the Hickey Apartment Hotel in 1940.",
+   "source": "https://cms.tacoma.gov/planning/historic-preservation/nominationdocs/405%20Sixth%20Ave,%20Walker%20Apartments.pdf",
+   "mark": "documented",
+   "thread": "Hickey and the motor trade",
+   "inside": false,
+   "day": 3
+  },
+  {
+   "id": "K102",
+   "title": "Hickey's bus line 1913",
+   "fact": "The nomination says Hickey began in railroad work, took a White Line truck agency in 1910, and founded a motor bus line in 1913 by interesting eighteen other investors who each put in a thousand dollars.",
+   "source": "https://cms.tacoma.gov/planning/historic-preservation/nominationdocs/405%20Sixth%20Ave,%20Walker%20Apartments.pdf",
+   "mark": "documented",
+   "thread": "Hickey and the motor trade",
+   "inside": false,
+   "day": 3
+  },
+  {
+   "id": "K103",
+   "title": "Nomination credits Borhek with design",
+   "fact": "The nomination says the plans for the Walker Apartment Hotel were drawn up in the office of Roland E. Borhek, and that Borhek designed the entire structure, a claim also quoted from a 1927 trade magazine.",
+   "source": "https://cms.tacoma.gov/planning/historic-preservation/nominationdocs/405%20Sixth%20Ave,%20Walker%20Apartments.pdf",
+   "mark": "documented",
+   "thread": "Walker Apartments 1927",
+   "inside": false,
+   "day": 3
+  },
+  {
+   "id": "K104",
+   "title": "Concrete claim in 1992 nomination",
+   "fact": "The nomination says Borhek came to Seattle in 1905 as chief draftsman for A. Warren Gould and, under Gould, designed the American Savings Bank and the Empire Building, which it calls the second reinforced concrete structures in the United States. The same form says the Walker building was built with reinforced concrete.",
+   "source": "https://cms.tacoma.gov/planning/historic-preservation/nominationdocs/405%20Sixth%20Ave,%20Walker%20Apartments.pdf",
+   "mark": "documented",
+   "thread": "Gould and the concrete buildings",
+   "inside": false,
+   "day": 3
+  },
+  {
+   "id": "K105",
+   "title": "Earliest found text of concrete claim",
+   "fact": "The concrete-firsts claim for Borhek and Gould appears in the 1992 owner-prepared nomination, which is earlier than the 2013 Historic Tacoma post the Borhek article cites. The order of the texts cannot be settled from the pages opened: the nomination may be a source for the later posts, or they may share an earlier source.",
+   "source": "https://cms.tacoma.gov/planning/historic-preservation/nominationdocs/405%20Sixth%20Ave,%20Walker%20Apartments.pdf",
+   "mark": "made",
+   "thread": "Gould and the concrete buildings",
+   "inside": false,
+   "day": 3
+  },
+  {
+   "id": "K106",
+   "title": "Nomination preparers are owners",
+   "fact": "The 1992 Walker nomination was prepared by the building's then owners, who are named as the form's preparers; the form is a claim by the property's owners, not an independent historian's review.",
+   "source": "https://cms.tacoma.gov/planning/historic-preservation/nominationdocs/405%20Sixth%20Ave,%20Walker%20Apartments.pdf",
+   "mark": "absence",
+   "thread": "Gould and the concrete buildings",
+   "inside": false,
+   "day": 3
+  },
+  {
+   "id": "K107",
+   "title": "Floors and units conflict, Walker",
+   "fact": "The record disagrees on the Walker building's size: the nomination quotes a 1927 Tacoma Ledger report of an eight-story building, the nomination's own text says seven stories with 73 units after the 1943-45 dining-room conversion, and the Historic Tacoma magazine says seven stories and 68 suites.",
+   "source": "https://cms.tacoma.gov/planning/historic-preservation/nominationdocs/405%20Sixth%20Ave,%20Walker%20Apartments.pdf",
+   "mark": "documented",
+   "thread": "Walker Apartments 1927",
+   "inside": false,
+   "day": 3
+  },
+  {
+   "id": "K108",
+   "title": "Borhek state award 1927",
+   "fact": "The nomination says that on completion Borhek received an architecture award from a state committee set up in 1927 to improve architecture in Tacoma. The Borhek Wikipedia article does not mention the Walker building or this award.",
+   "source": "https://cms.tacoma.gov/planning/historic-preservation/nominationdocs/405%20Sixth%20Ave,%20Walker%20Apartments.pdf",
+   "mark": "documented",
+   "thread": "unthreaded",
+   "inside": false,
+   "day": 3
+  },
+  {
+   "id": "K109",
+   "title": "Samuel Wilkeson, namesake",
+   "fact": "HistoryLink says the Northern Pacific line to Wilkeson opened in November 1877, and the post office was named for Samuel Wilkeson, a Northern Pacific secretary who surveyed the region in 1869.",
+   "source": "https://www.historylink.org/File/21132",
+   "mark": "documented",
+   "thread": "Wilkeson, the namesake and the town",
+   "inside": false,
+   "day": 3
+  },
+  {
+   "id": "K110",
+   "title": "Wilkeson namesake: two identities",
+   "fact": "A MyNorthwest history column says the namesake, born in New York in 1817, was a New York Times correspondent and Washington bureau chief before he joined the railroad board, and died in New York City in 1889. A Wikipedia page for a Samuel Wilkeson Jr. describes a railroad executive from 1870 until his death, so the two pages do not agree on which Wilkeson the town honours.",
+   "source": "https://mynorthwest.com/local/wilkeson-washington-namesake/1442111",
+   "mark": "documented",
+   "thread": "Wilkeson, the namesake and the town",
+   "inside": false,
+   "day": 3
+  },
+  {
+   "id": "K111",
+   "title": "Wilkeson 1869 survey and pamphlet",
+   "fact": "The same MyNorthwest column says the namesake took part in the survey of possible Cascade routes for the Northern Pacific and published a 1869 pamphlet on Puget Sound.",
+   "source": "https://mynorthwest.com/local/wilkeson-washington-namesake/1442111",
+   "mark": "documented",
+   "thread": "Wilkeson, the namesake and the town",
+   "inside": false,
+   "day": 3
+  },
+  {
+   "id": "K112",
+   "title": "Town plat date conflict",
+   "fact": "The town's plat date differs by source: a Pierce County trails page gives a platting on March 29, 1889, while the county history quoted in a 2023 Wilkeson essay gives a town plat filed on March 31, 1891.",
+   "source": "https://piercecountytrails.org/cities/wilkeson-carbonado/",
+   "mark": "documented",
+   "thread": "Wilkeson, the namesake and the town",
+   "inside": false,
+   "day": 3
+  },
+  {
+   "id": "K113",
+   "title": "Wilkeson incorporated 1909",
+   "fact": "Two sources agree that Wilkeson was incorporated in 1909, after a July 1909 vote to unify under the town name.",
+   "source": "https://www.courierherald.com/2023/01/13/wilkeson-a-town-built-on-hope-the-wilkeson-weigh/",
+   "mark": "documented",
+   "thread": "Wilkeson, the namesake and the town",
+   "inside": false,
+   "day": 3
+  },
+  {
+   "id": "K114",
+   "title": "Wilkeson sandstone and the Capitol",
+   "fact": "A Seattle Times feature says Wilkeson sandstone was in high demand and most notably used for the Capitol building in Olympia, and that the coke ovens and logging were the town's other industries in its first sixty years.",
+   "source": "https://www.seattletimes.com/life/food-drink/the-best-pizza-in-washington-is-in-a-former-coal-town-20-miles-from-mount-rainier/",
+   "mark": "documented",
+   "thread": "Wilkeson sandstone and the quarry",
+   "inside": false,
+   "day": 3
+  },
+  {
+   "id": "K115",
+   "title": "Wilkeson Arch 1925 of sandstone",
+   "fact": "The Revisiting Washington guide says the Wilkeson Arch was built by the Wilkeson Booster Club in 1925, with two square sandstone columns about 25 feet tall, and its sign reads 'Wilkeson Sandstone'.",
+   "source": "https://revisitwa.org/waypoint/wilkeson/",
+   "mark": "documented",
+   "thread": "Wilkeson sandstone and the quarry",
+   "inside": false,
+   "day": 3
+  },
+  {
+   "id": "K116",
+   "title": "Walker firm sold 1959, quarry bankrupt 1982",
+   "fact": "The Tacoma Public Library blog says the Walker family sold the business and the quarry in 1959, that the quarry was listed on the National Register in 1978, and that the company went bankrupt in 1982.",
+   "source": "https://www.tacomalibrary.org/blogs/post/the-legacy-of-tacomas-walker-cut-stone-company/",
+   "mark": "documented",
+   "thread": "Walker and the stone trade",
+   "inside": false,
+   "day": 3
+  },
+  {
+   "id": "K117",
+   "title": "Capitol: 15,400 tons of Wilkeson stone",
+   "fact": "The Tacoma Public Library blog says the Washington State Capitol in Olympia, built between 1911 and 1928, required an estimated 15,400 tons of Wilkeson stone, and that Walker's company was among its main suppliers.",
+   "source": "https://www.tacomalibrary.org/blogs/post/the-legacy-of-tacomas-walker-cut-stone-company/",
+   "mark": "documented",
+   "thread": "Wilkeson sandstone and the quarry",
+   "inside": false,
+   "day": 3
+  },
+  {
+   "id": "K118",
+   "title": "Wilkeson fires 1910 and 1912",
+   "fact": "The Wilkeson Wikipedia article says much of the town burned in fires in 1910 and 1912, the same years Walker's company was expanding its stone operations at the quarry.",
+   "source": "https://en.wikipedia.org/wiki/Wilkeson,_Washington",
+   "mark": "coincidence",
+   "thread": "Wilkeson, the namesake and the town",
+   "inside": false,
+   "day": 3
+  },
+  {
+   "id": "K119",
+   "title": "1914 in stone and cement",
+   "fact": "Two records each give 1914 as a turning year in the Northwest: the nomination says Walker leased the Wilkeson quarry and sons joined the firm then, and the company history says Lehigh Portland Cement bought its Metaline Falls plant. No source connects the two.",
+   "source": "https://www.referenceforbusiness.com/history2/26/Lehigh-Portland-Cement-Company.html",
+   "mark": "coincidence",
+   "thread": "Lehigh Valley cement and the Northwest",
+   "inside": false,
+   "day": 3
+  },
+  {
+   "id": "K120",
+   "title": "Who counts, by material",
+   "fact": "In the Walker record the stone is credited to a named stone man and the design to a named architect, so credit splits by material: the quarry and the cutting plant appear under Walker, the drawings under Borhek, and the concrete frame under neither by name.",
+   "source": "https://cms.tacoma.gov/planning/historic-preservation/nominationdocs/405%20Sixth%20Ave,%20Walker%20Apartments.pdf",
+   "mark": "made",
+   "thread": "Walker Apartments 1927",
+   "inside": false,
+   "day": 3
+  },
+  {
+   "id": "K121",
+   "title": "Correction to K117 supplier wording",
+   "fact": "Correction to the Capitol card: the library blog says the Capitol project required 15,400 tons of Wilkeson stone and names Walker's company's work there; it does not say the company was one of the main suppliers. That wording was my gloss and is withdrawn.",
+   "source": "https://www.tacomalibrary.org/blogs/post/the-legacy-of-tacomas-walker-cut-stone-company/",
+   "mark": "absence",
+   "thread": "Wilkeson sandstone and the quarry",
+   "inside": false,
+   "day": 3
+  },
+  {
+   "id": "K122",
+   "title": "NRHP 1994 listing of the Walker",
+   "fact": "The federal National Register form, certified by the state office and entered by the National Park Service on May 16, 1994, describes the Walker as a reinforced concrete frame building faced with sandstone, and names Roland Borhek as its designer and Robert Walker as its owner.",
+   "source": "https://npgallery.nps.gov/GetAsset/39c5bf52-7f72-461b-b17c-2df9d35fcffd",
+   "mark": "documented",
+   "thread": "Walker Apartments 1927",
+   "inside": false,
+   "day": 3
+  },
+  {
+   "id": "K123",
+   "title": "Federal form omits the Gould concrete claim",
+   "fact": "The 1994 federal form says Borhek became head draftsman of Gould's Seattle office in 1905, but does not repeat the claim that the Gould buildings were the second and third reinforced concrete structures in the United States, which the 1992 Tacoma nomination makes.",
+   "source": "https://npgallery.nps.gov/GetAsset/39c5bf52-7f72-461b-b17c-2df9d35fcffd",
+   "mark": "absence",
+   "thread": "Gould and the concrete buildings",
+   "inside": false,
+   "day": 3
+  },
+  {
+   "id": "K124",
+   "title": "Federal form: no residential work",
+   "fact": "The 1994 federal form says Borhek's practice seemed to fasten on large public and commercial buildings and apparently did not include residential commissions, yet the same form describes the Walker, an apartment hotel he designed, as a central work of his career.",
+   "source": "https://npgallery.nps.gov/GetAsset/39c5bf52-7f72-461b-b17c-2df9d35fcffd",
+   "mark": "documented",
+   "thread": "Borhek and the Tacoma record",
+   "inside": false,
+   "day": 3
+  },
+  {
+   "id": "K125",
+   "title": "Borhek birth year 1884 in federal form",
+   "fact": "The 1994 federal form gives Borhek's life dates as 1884 to 1955, while the Wikipedia article gives 1883 to 1955.",
+   "source": "https://npgallery.nps.gov/GetAsset/39c5bf52-7f72-461b-b17c-2df9d35fcffd",
+   "mark": "documented",
+   "thread": "Borhek and the Tacoma record",
+   "inside": false,
+   "day": 3
+  },
+  {
+   "id": "K126",
+   "title": "Walker's quarry lease 1914 in federal form",
+   "fact": "The 1994 federal form says Walker leased the Wilkeson quarry in 1914, that the quarry was one of three principal sources of building stone in the state, and that stone from it went to the Temple of Justice, the Insurance Building and the Legislative Building at Olympia.",
+   "source": "https://npgallery.nps.gov/GetAsset/39c5bf52-7f72-461b-b17c-2df9d35fcffd",
+   "mark": "documented",
+   "thread": "Walker and the stone trade",
+   "inside": false,
+   "day": 3
+  },
+  {
+   "id": "K127",
+   "title": "Lessee as 'business venture' is an assumption",
+   "fact": "The 1994 federal form says it is reasonable to assume that the lessee's involvement showed Walker had begun the building as a venture for another party, and that Walker, then 68, needed a partner. The form labels this an assumption, not a documented fact.",
+   "source": "https://npgallery.nps.gov/GetAsset/39c5bf52-7f72-461b-b17c-2df9d35fcffd",
+   "mark": "documented",
+   "thread": "Walker Apartments 1927",
+   "inside": false,
+   "day": 3
+  },
+  {
+   "id": "K128",
+   "title": "Fort Nisqually role, second record",
+   "fact": "Promotion of K055: the 1994 federal form says Borhek assisted the Young Men's Business Club in moving the surviving Hudson's Bay structures from Fort Nisqually to Point Defiance Park. This is a second record naming Borhek in the move, after the Historic Tacoma profile. The two may share research by the same owners, so this is partial promotion, not independent confirmation.",
+   "source": "https://npgallery.nps.gov/GetAsset/39c5bf52-7f72-461b-b17c-2df9d35fcffd",
+   "mark": "documented",
+   "thread": "Fort Nisqually and Point Defiance",
+   "inside": false,
+   "day": 3
+  },
+  {
+   "id": "K129",
+   "title": "No engineer named in federal form",
+   "fact": "The 1994 federal form names an owner, a builder (J. E. Bonnell and Son), a designer and a quarry owner, but names no structural engineer for the concrete frame.",
+   "source": "https://npgallery.nps.gov/GetAsset/39c5bf52-7f72-461b-b17c-2df9d35fcffd",
+   "mark": "absence",
+   "thread": "Walker Apartments 1927",
+   "inside": false,
+   "day": 3
+  },
+  {
+   "id": "K130",
+   "title": "Federal form: eight or seven stories",
+   "fact": "Within the 1994 federal form, the statement of significance calls the facade eight-story, while the description says the building rises seven stories above a monumental ground floor, so the form itself gives two heights.",
+   "source": "https://npgallery.nps.gov/GetAsset/39c5bf52-7f72-461b-b17c-2df9d35fcffd",
+   "mark": "documented",
+   "thread": "Walker Apartments 1927",
+   "inside": false,
+   "day": 3
+  },
+  {
+   "id": "K131",
+   "title": "Auditorium NRHP 2007 nomination",
+   "fact": "The 2007 nomination for the Auditorium Dance Hall (later the Crescent Ballroom) names Roland E. Borhek as architect and says the Anton Huth Estate authorised the building, which was commissioned through its administrator. The form dates construction to 1922 in one place and 1921 in another.",
+   "source": "https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/07001458.pdf",
+   "mark": "documented",
+   "thread": "Auditorium and Crescent Ballroom",
+   "inside": false,
+   "day": 4
+  },
+  {
+   "id": "K132",
+   "title": "Auditorium: Crescent name from 1930s",
+   "fact": "The nomination says the Auditorium was linked to the neighbouring Manley-Thompson Ford building in the 1930s and the combined business took the Crescent Ballroom name. Directories list the two as separate entities from 1922 to 1942, while newspapers always called the hall the Crescent.",
+   "source": "https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/07001458.pdf",
+   "mark": "documented",
+   "thread": "Auditorium and Crescent Ballroom",
+   "inside": false,
+   "day": 4
+  },
+  {
+   "id": "K133",
+   "title": "Auditorium: predecessor hall and Moose fire",
+   "fact": "The site first held Germania Hall, built in 1889 on land leased from a German immigrant brewer's estate. The Loyal Order of the Moose later leased it, and the Moose hall burned in November 1921, after which the new auditorium was begun within a year.",
+   "source": "https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/07001458.pdf",
+   "mark": "documented",
+   "thread": "Auditorium and Crescent Ballroom",
+   "inside": false,
+   "day": 4
+  },
+  {
+   "id": "K134",
+   "title": "Anton Huth, brewer and estate",
+   "fact": "The nomination describes Anton Huth, a German immigrant and early Tacoma entrepreneur tied to the Puget Sound Brewing Company and the Carlton Hotel, who died in 1916. His estate kept ownership of the land while the dance hall was developed.",
+   "source": "https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/07001458.pdf",
+   "mark": "documented",
+   "thread": "Auditorium and Crescent Ballroom",
+   "inside": false,
+   "day": 4
+  },
+  {
+   "id": "K135",
+   "title": "Borhek education conflict",
+   "fact": "The 2007 nomination says Borhek was educated in Boston and gives his birth year as 1884. The Wikipedia article says he attended Lehigh University and gives 1883. The nomination does not mention Lehigh.",
+   "source": "https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/07001458.pdf",
+   "mark": "documented",
+   "thread": "Borhek biography conflicts",
+   "inside": false,
+   "day": 4
+  },
+  {
+   "id": "K136",
+   "title": "Borhek in Gould office, 2007 nomination",
+   "fact": "The 2007 nomination says Borhek joined the Gould Seattle office in 1905 as head draftsman, and credits him with designs for the American Savings Bank and the Empire Building. It does not state the second-and-third concrete ranking.",
+   "source": "https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/07001458.pdf",
+   "mark": "documented",
+   "thread": "Gould and the concrete buildings",
+   "inside": false,
+   "day": 4
+  },
+  {
+   "id": "K137",
+   "title": "Borhek 1927 award, Jason Lee school",
+   "fact": "The 2007 nomination says the Washington State Chapter of the AIA gave Borhek an Honor Award in 1927 for the Jason Lee School. The 1992 Walker nomination describes a 1927 award from a state committee for the Walker building. Both awards are 1927 but for different buildings.",
+   "source": "https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/07001458.pdf",
+   "mark": "documented",
+   "thread": "Borhek and professional bodies",
+   "inside": false,
+   "day": 4
+  },
+  {
+   "id": "K138",
+   "title": "Pat O'Day unanswered inquiry",
+   "fact": "The nomination says its preparers tried to contact people who might know the interior layout of the ballroom, including a Seattle radio figure, and had no replies when the form was written.",
+   "source": "https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/07001458.pdf",
+   "mark": "absence",
+   "thread": "Auditorium and Crescent Ballroom",
+   "inside": false,
+   "day": 4
+  },
+  {
+   "id": "K139",
+   "title": "Auditorium preparers: Gallacci",
+   "fact": "The 2007 nomination was prepared by an architecture and planning firm, with Caroline Gallacci named as co-preparer. The Wikipedia Borhek article cites two Arcadia local-history books co-written by a Caroline Gallacci.",
+   "source": "https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/07001458.pdf",
+   "mark": "documented",
+   "thread": "Who writes the Tacoma record",
+   "inside": false,
+   "day": 4
+  },
+  {
+   "id": "K140",
+   "title": "Borhek article cites Gallacci books",
+   "fact": "The Borhek Wikipedia article's reference list includes two books by Caroline Gallacci with a co-author, Vanishing Tacoma and Downtown Tacoma, both published by Arcadia.",
+   "source": "https://en.wikipedia.org/wiki/Roland_E._Borhek",
+   "mark": "documented",
+   "thread": "Who writes the Tacoma record",
+   "inside": false,
+   "day": 4
+  },
+  {
+   "id": "K141",
+   "title": "Authorship network, made reading",
+   "fact": "Made reading: the Auditorium nomination and the Borhek article draw on one local-history authorship network, so the two records are not independent confirmation of Borhek's work.",
+   "source": "https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/07001458.pdf",
+   "mark": "made",
+   "thread": "Who writes the Tacoma record",
+   "inside": false,
+   "day": 4
+  },
+  {
+   "id": "K142",
+   "title": "Gould Seattle office, PCAD arrival 1904",
+   "fact": "The PCAD biography of Gould says he moved to Seattle in 1904 according to his obituary, while the 1905 Seattle city directory places him in an office in the Arcade Building. The Borhek article gives 1905 as the move year.",
+   "source": "https://pcad.lib.washington.edu/person/1842/",
+   "mark": "documented",
+   "thread": "Gould and the concrete buildings",
+   "inside": false,
+   "day": 4
+  },
+  {
+   "id": "K143",
+   "title": "PCAD Gould page names no Borhek",
+   "fact": "The PCAD person page for Gould lists his firms, buildings, patent, education and death, and does not name Borhek anywhere in the biography or the works table.",
+   "source": "https://pcad.lib.washington.edu/person/1842/",
+   "mark": "absence",
+   "thread": "Gould and the concrete buildings",
+   "inside": false,
+   "day": 4
+  },
+  {
+   "id": "K144",
+   "title": "Pat O'Day, public broadcaster",
+   "fact": "Pat O'Day, a Seattle disc jockey and dance promoter who died in 2020, is described by HistoryLink as the region's dominant dance promoter in the 1960s. He attended broadcasting school in Tacoma and started on air in 1956, and the nomination's unanswered inquiry names him as someone who might know the ballroom's interior.",
+   "source": "https://www.historylink.org/file/3130",
+   "mark": "documented",
+   "thread": "Auditorium and Crescent Ballroom",
+   "inside": false,
+   "day": 4
+  },
+  {
+   "id": "K145",
+   "title": "O'Day's teen dances, 1956",
+   "fact": "A 2020 obituary in CelebrityAccess says O'Day launched a series of teen dances in the Northwest in 1956 and later faced a 1967 federal antitrust suit from local rivals over his dominance of the concert scene.",
+   "source": "https://celebrityaccess.com/2020/08/06/legendary-concert-promoter-and-seattle-dj-pat-oday-passes/",
+   "mark": "documented",
+   "thread": "Auditorium and Crescent Ballroom",
+   "inside": false,
+   "day": 4
+  },
+  {
+   "id": "K146",
+   "title": "Ford building 1918, Bresemann",
+   "fact": "A Tacoma blog post citing the Tacoma Public Library says the Ford building next to the Auditorium was built in 1918 with architect E.J. Bresemann and first housed the Manley-Thompson Ford agency. The NRHP form instead calls the adjoining building an automobile agency.",
+   "source": "http://blog.firsttries.com/ford-building-and-crescent-ballroom/",
+   "mark": "documented",
+   "thread": "Auditorium and Crescent Ballroom",
+   "inside": false,
+   "day": 4
+  },
+  {
+   "id": "K147",
+   "title": "Auditorium opening date, Jan 1922",
+   "fact": "A blog citing the library gives January 11, 1922 as the Auditorium's opening, while the nomination cites a Tacoma Daily Ledger notice of January 1, 1922 announcing the opening. The two early-1922 dates differ by ten days.",
+   "source": "http://blog.firsttries.com/ford-building-and-crescent-ballroom/",
+   "mark": "documented",
+   "thread": "Auditorium and Crescent Ballroom",
+   "inside": false,
+   "day": 4
+  },
+  {
+   "id": "K148",
+   "title": "Crescent: Borhek infobox now checked",
+   "fact": "The Crescent Ballroom is the Auditorium Dance Hall at 1308-1310 Fawcett Avenue, listed on the National Register on January 23, 2008 under reference 07001458. The Borhek infobox entry for the Crescent is therefore backed by a primary nomination that names Borhek as architect.",
+   "source": "https://historypointer.com/nris/resource/07001458/",
+   "mark": "documented",
+   "thread": "Auditorium and Crescent Ballroom",
+   "inside": false,
+   "day": 4
+  },
+  {
+   "id": "K149",
+   "title": "Gould Wikipedia cites Historic Tacoma post",
+   "fact": "The Gould Wikipedia article repeats the concrete claim, which it credits to Gould's firm, and cites the 2010 Historic Tacoma post by the same volunteer author as its source. That post's URL returns a 404 page when opened.",
+   "source": "https://www.historictacoma.org/2010/07/11/251/",
+   "mark": "absence",
+   "thread": "Gould and the concrete buildings",
+   "inside": false,
+   "day": 4
+  },
+  {
+   "id": "K150",
+   "title": "Gould concrete railway tie patent 1918",
+   "fact": "PCAD says the US Patent Office issued patent 1,268,235 to Augustus Warren Gould for a reinforced concrete railroad tie on June 4, 1918. A later patent's citation list gives the same number, date and surname.",
+   "source": "https://pcad.lib.washington.edu/person/1842/",
+   "mark": "documented",
+   "thread": "Gould concrete patent",
+   "inside": false,
+   "day": 4
+  },
+  {
+   "id": "K151",
+   "title": "Patent 1268235 in later citation lists",
+   "fact": "A 2000 synthetic railroad tie patent lists the 1918 Gould patent among its cited references, giving the number, June 1918 date and the surname Gould. I did not open the 1918 patent text itself.",
+   "source": "https://patents.justia.com/patent/6021958",
+   "mark": "documented",
+   "thread": "Gould concrete patent",
+   "inside": false,
+   "day": 4
+  },
+  {
+   "id": "K152",
+   "title": "1917 Shearer concrete tie patent",
+   "fact": "A Texas patent collection lists a June 1917 railway-tie patent by Frederick C. Shearer, which describes a tie adapted to be built of reinforced concrete. The Gould 1918 patent is the same kind of invention a year later.",
+   "source": "https://texashistory.unt.edu/ark:/67531/metapth854115/",
+   "mark": "coincidence",
+   "thread": "Gould concrete patent",
+   "inside": false,
+   "day": 4
+  },
+  {
+   "id": "K153",
+   "title": "Gould died in Tacoma 1922",
+   "fact": "PCAD says Gould moved to Mount Angel, Oregon around 1921 to work on a quarry investment, and died of a heart attack in the Tacoma Union Station on October 15, 1922. The Seattle paper's front-page report of his death is cited.",
+   "source": "https://pcad.lib.washington.edu/person/1842/",
+   "mark": "documented",
+   "thread": "Gould and the concrete buildings",
+   "inside": false,
+   "day": 4
+  },
+  {
+   "id": "K154",
+   "title": "Seattle 2008 designation: no Borhek",
+   "fact": "The 2008 Seattle designation report for the Central Building describes the American Savings Bank and Empire Building as twelve stories, built 1904 to 1906, and destroyed. It credits the Central Building to C.R. Aldrich and names no architect for the Savings Bank or Empire Building.",
+   "source": "https://www.seattle.gov/Documents/Departments/Neighborhoods/HistoricPreservation/Landmarks/RelatedDocuments/central-building-designation.pdf",
+   "mark": "absence",
+   "thread": "Gould and the concrete buildings",
+   "inside": false,
+   "day": 4
+  },
+  {
+   "id": "K155",
+   "title": "Seattle Post-Intelligencer 1906 on Savings Bank",
+   "fact": "The designation report says the Post-Intelligencer reported in September 1906 on a shortage of office space and on the final phase of construction of the American Savings Bank and Empire Building. The building had its basement and first three floors finished before the upper floors were built.",
+   "source": "https://www.seattle.gov/Documents/Departments/Neighborhoods/HistoricPreservation/Landmarks/RelatedDocuments/central-building-designation.pdf",
+   "mark": "documented",
+   "thread": "Gould and the concrete buildings",
+   "inside": false,
+   "day": 4
+  },
+  {
+   "id": "K156",
+   "title": "Savings Bank photo: Gould 1905, 1907",
+   "fact": "A Seattle Historical Photograph Collection record of a 1907 photo of the American Savings Bank and Empire Building says 'Built 1905' and names A. Warren Gould as architect. The record names no other architect.",
+   "source": "https://cdm16118.contentdm.oclc.org/digital/collection/p15015coll4/id/1769",
+   "mark": "documented",
+   "thread": "Gould and the concrete buildings",
+   "inside": false,
+   "day": 4
+  },
+  {
+   "id": "K157",
+   "title": "Lehigh alumni list names Borhek",
+   "fact": "A Wikipedia list of Lehigh University alumni lists Roland E. Borhek (1883) under architecture. Its wording matches the Borhek article, so the list may be drawn from that article rather than from a Lehigh record.",
+   "source": "https://en.wikipedia.org/wiki/List_of_Lehigh_University_alumni",
+   "mark": "documented",
+   "thread": "Borhek biography conflicts",
+   "inside": false,
+   "day": 4
+  },
+  {
+   "id": "K158",
+   "title": "City of Tacoma chapter on Borhek",
+   "fact": "A City of Tacoma historic-preservation chapter on architects says Borhek studied at Lehigh before moving to Boston to work for Gould, followed Gould to Seattle in 1905, and in 1908 took a post with the Tacoma firm Heath and Twichell before opening his own firm by 1910.",
+   "source": "https://cms.cityoftacoma.org/planning/historic-preservation/nominating/architectural-styles-and-architects.pdf",
+   "mark": "documented",
+   "thread": "Borhek biography conflicts",
+   "inside": false,
+   "day": 4
+  },
+  {
+   "id": "K159",
+   "title": "Jason Lee fees and dismissal",
+   "fact": "The City of Tacoma chapter says Borhek's Jason Lee and Stewart school designs cost well above his estimates, and that period sources link the dispute over raised fees to his dismissal by the school district. The 2007 nomination praises the same school.",
+   "source": "https://cms.cityoftacoma.org/planning/historic-preservation/nominating/architectural-styles-and-architects.pdf",
+   "mark": "documented",
+   "thread": "Borhek and professional bodies",
+   "inside": false,
+   "day": 4
+  },
+  {
+   "id": "K160",
+   "title": "Tacoma arrival: 1907 or 1908",
+   "fact": "The Historic Tacoma notable-architects page says Borhek came to Tacoma in 1908 and went to work with Heath and Twichell, placing his move two years after the Seattle move. The 2007 nomination dates the Tacoma move two years after 1905 as well, so the sources differ only on whether the Tacoma move was in 1907 or 1908.",
+   "source": "https://historictacoma.org/notable-architects",
+   "mark": "documented",
+   "thread": "Borhek biography conflicts",
+   "inside": false,
+   "day": 4
+  },
+  {
+   "id": "K161",
+   "title": "Borhek and James Schack after Gould",
+   "fact": "The Historic Tacoma Magazine profile says that soon after leaving Gould, Borhek took a position with James Schack, who designed the Melhorn building and First United Methodist Church in Seattle. The 2008 Seattle designation report lists the Melhorn Building as a 1906-07 highrise that was not fully realised.",
+   "source": "https://zine.historictacoma.org/roland-e-borhek/",
+   "mark": "documented",
+   "thread": "Gould and the concrete buildings",
+   "inside": false,
+   "day": 4
+  },
+  {
+   "id": "K162",
+   "title": "Arctic Building form, Gould credit",
+   "fact": "The 1978 state-certified Arctic Building nomination credits A. Warren Gould with the American Savings Bank and adjoining Empire Building and names no other architect for them. It does not name Borhek.",
+   "source": "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/78002749_text",
+   "mark": "documented",
+   "thread": "Gould and the concrete buildings",
+   "inside": false,
+   "day": 5
+  },
+  {
+   "id": "K163",
+   "title": "Gould: 1872 birth, MIT, 1904 arrival",
+   "fact": "The 1978 Arctic Building nomination gives Gould's birth as Nova Scotia in 1872, says he studied architecture at MIT, and says he came to Seattle in 1904 after designing projects in the Boston area.",
+   "source": "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/78002749_text",
+   "mark": "documented",
+   "thread": "Gould's public life",
+   "inside": false,
+   "day": 5
+  },
+  {
+   "id": "K164",
+   "title": "Gould: state society and examining board",
+   "fact": "The Arctic Building nomination says Gould was elected president of the Washington State Society of Architects in 1917 and appointed in 1919 to the state architect's examining board.",
+   "source": "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/78002749_text",
+   "mark": "documented",
+   "thread": "Gould's public life",
+   "inside": false,
+   "day": 5
+  },
+  {
+   "id": "K165",
+   "title": "Arctic site: Judge Joseph R. Lewis",
+   "fact": "The Arctic Building nomination says the site was first the property of Judge Joseph R. Lewis, Chief Justice of Washington Territory, whose house was built there after he arrived in Seattle in 1875 and was torn down in 1892.",
+   "source": "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/78002749_text",
+   "mark": "documented",
+   "thread": "Arctic Building and its site",
+   "inside": false,
+   "day": 5
+  },
+  {
+   "id": "K166",
+   "title": "Gould designed in Tacoma (1978 form)",
+   "fact": "The Arctic Building nomination says Gould also designed buildings in Vancouver B.C., Aberdeen and Tacoma, Washington, in addition to many residences across the Northwest.",
+   "source": "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/78002749_text",
+   "mark": "documented",
+   "thread": "Gould's partners and offices",
+   "inside": false,
+   "day": 5
+  },
+  {
+   "id": "K167",
+   "title": "Gould birth date: Wikipedia vs form",
+   "fact": "The Gould Wikipedia article gives a birth date of January 15, 1871 in Amherst, Nova Scotia, and cites the 1978 Arctic nomination for it. The nomination itself gives 1872 and does not name Amherst.",
+   "source": "https://en.wikipedia.org/wiki/A._Warren_Gould",
+   "mark": "documented",
+   "thread": "Gould's public life",
+   "inside": false,
+   "day": 5
+  },
+  {
+   "id": "K168",
+   "title": "Wikipedia Gould repeats concrete claim",
+   "fact": "The Gould Wikipedia article says his Seattle bank and Empire buildings of 1906 were the second and third concrete reinforced structures in the United States, and cites the Historic Tacoma profile for that sentence.",
+   "source": "https://en.wikipedia.org/wiki/A._Warren_Gould",
+   "mark": "documented",
+   "thread": "Who repeats the concrete claim",
+   "inside": false,
+   "day": 5
+  },
+  {
+   "id": "K169",
+   "title": "Seattle YWCA designation: steel frame",
+   "fact": "The 2010 Seattle YWCA designation report describes the American Savings Bank and Empire Building as a 12-story, steel-frame building built 1904-06 and since destroyed, and credits Gould with it. It does not repeat the concrete ranking.",
+   "source": "https://www.seattle.gov/documents/Departments/Neighborhoods/HistoricPreservation/Landmarks/RelatedDocuments/ywca-building-designation.pdf",
+   "mark": "documented",
+   "thread": "Gould and the concrete buildings",
+   "inside": false,
+   "day": 5
+  },
+  {
+   "id": "K170",
+   "title": "DocuSign Tower page: steel skyscraper",
+   "fact": "The Wikipedia article on DocuSign Tower calls the 1906 building on the site one of the city's first steel skyscrapers and says it was also known as the American Savings Bank and the Empire Building. The same page's demolition sentence concerns a different 12-story building, the Olympic National Life building.",
+   "source": "https://en.wikipedia.org/wiki/DocuSign_Tower",
+   "mark": "documented",
+   "thread": "Gould and the concrete buildings",
+   "inside": false,
+   "day": 5
+  },
+  {
+   "id": "K171",
+   "title": "Champney: birth and training",
+   "fact": "The 2010 YWCA designation report says Édouard Frère Champney was born to American parents in Écouen, France, the son of a landscape and portrait painter, took a Harvard B.A. in 1896, and studied at the École des Beaux-Arts in 1899 and 1900.",
+   "source": "https://www.seattle.gov/documents/Departments/Neighborhoods/HistoricPreservation/Landmarks/RelatedDocuments/ywca-building-designation.pdf",
+   "mark": "documented",
+   "thread": "Gould's partners and offices",
+   "inside": false,
+   "day": 5
+  },
+  {
+   "id": "K172",
+   "title": "YWCA: Champney credited, Gould supervises",
+   "fact": "The YWCA designation report says the Seattle YWCA was designed by Champney with Gould, but that Champney is primarily credited, and that a 1912 newspaper article had Gould assisting with construction supervision.",
+   "source": "https://www.seattle.gov/documents/Departments/Neighborhoods/HistoricPreservation/Landmarks/RelatedDocuments/ywca-building-designation.pdf",
+   "mark": "documented",
+   "thread": "Gould's partners and offices",
+   "inside": false,
+   "day": 5
+  },
+  {
+   "id": "K173",
+   "title": "Gould expelled from AIA chapter",
+   "fact": "The YWCA designation report says Gould was expelled from the Washington State Chapter of the AIA over a purported breach of ethics in securing the King County Courthouse commission, and that his partnership with Champney ended around 1913 amid the Bogue Plan dispute.",
+   "source": "https://www.seattle.gov/documents/Departments/Neighborhoods/HistoricPreservation/Landmarks/RelatedDocuments/ywca-building-designation.pdf",
+   "mark": "documented",
+   "thread": "Gould's public life",
+   "inside": false,
+   "day": 5
+  },
+  {
+   "id": "K174",
+   "title": "Champney in Tacoma: Elks Temple",
+   "fact": "The YWCA designation report says Champney later designed the Tacoma Elks Temple, built 1914-15, a Beaux-Arts building in the same city as Borhek's firm.",
+   "source": "https://www.seattle.gov/documents/Departments/Neighborhoods/HistoricPreservation/Landmarks/RelatedDocuments/ywca-building-designation.pdf",
+   "mark": "documented",
+   "thread": "Tacoma firms and theatres",
+   "inside": false,
+   "day": 5
+  },
+  {
+   "id": "K175",
+   "title": "Gould arrival date: four versions",
+   "fact": "Gould's move to Seattle is dated in the record in more than one way: the YWCA designation report says he arrived in 1903, the Arctic Building nomination says 1904, and the Borhek Wikipedia article says 1905.",
+   "source": "https://www.seattle.gov/documents/Departments/Neighborhoods/HistoricPreservation/Landmarks/RelatedDocuments/ywca-building-designation.pdf",
+   "mark": "documented",
+   "thread": "Gould and the concrete buildings",
+   "inside": false,
+   "day": 5
+  },
+  {
+   "id": "K176",
+   "title": "Gould training: contractor or Beaux-Arts",
+   "fact": "The Rogers Building site says Gould was not formally trained as an architect and had a background in building and contracting, yet elsewhere on the same site it describes his Beaux-Arts training.",
+   "source": "https://www.rogersbuilding.org/architecture/",
+   "mark": "documented",
+   "thread": "Gould's public life",
+   "inside": false,
+   "day": 5
+  },
+  {
+   "id": "K177",
+   "title": "Rogers site repeats concrete claim",
+   "fact": "A website for the Vancouver Rogers Building repeats the second-and-third concrete ranking in its Gould biography, and its own sources note says dates and terminology should be verified against primary sources before formal publication.",
+   "source": "https://www.rogersbuilding.org/architecture/",
+   "mark": "documented",
+   "thread": "Who repeats the concrete claim",
+   "inside": false,
+   "day": 5
+  },
+  {
+   "id": "K178",
+   "title": "Albert Wood: from Seattle to Vancouver",
+   "fact": "The Rogers Building site says Albert Gardner Wood, born in New York, moved with his family to Seattle as a teenager, was working as an architect by 1910, and moved to Vancouver to manage the local Gould and Champney office.",
+   "source": "https://www.rogersbuilding.org/architecture/",
+   "mark": "documented",
+   "thread": "Gould's partners and offices",
+   "inside": false,
+   "day": 5
+  },
+  {
+   "id": "K179",
+   "title": "Correction: Wood's full name",
+   "fact": "Correction to K178: the Rogers Building page I opened names only 'Wood'. The full name Albert Gardner Wood Jr. comes from a PCAD firm-network page seen in search results and not opened in full. The Wood card is withdrawn as worded.",
+   "source": "https://www.rogersbuilding.org/architecture/",
+   "mark": "absence",
+   "thread": "Gould's partners and offices",
+   "inside": false,
+   "day": 5
+  },
+  {
+   "id": "K180",
+   "title": "2011 Tacoma guide repeats concrete claim",
+   "fact": "A July 2011 Historic Tacoma resource-guide chapter on architects, hosted on a City of Tacoma address, says Borhek assisted in the design of the American Savings Bank and Empire buildings and calls them the second and third reinforced concrete structures in the United States.",
+   "source": "https://cms.cityoftacoma.org/planning/historic-preservation/nominating/architectural-styles-and-architects.pdf",
+   "mark": "documented",
+   "thread": "Who repeats the concrete claim",
+   "inside": false,
+   "day": 5
+  },
+  {
+   "id": "K181",
+   "title": "Correction: K158 is a 2011 Historic Tacoma guide",
+   "fact": "Correction to K158: the Borhek chapter I cited as a City of Tacoma chapter is a July 2011 Historic Tacoma resource-guide chapter, hosted at a City of Tacoma address. Its Borhek entry gives Tacoma service from 1908 and the concrete ranking, so it is not an independent institutional review.",
+   "source": "https://cms.cityoftacoma.org/planning/historic-preservation/nominating/architectural-styles-and-architects.pdf",
+   "mark": "absence",
+   "thread": "Who repeats the concrete claim",
+   "inside": false,
+   "day": 5
+  },
+  {
+   "id": "K182",
+   "title": "Borhek AIA vice-presidency: 1926 or 1930",
+   "fact": "The 2011 Historic Tacoma guide says Borhek was vice-president of the Washington State chapter of the AIA in 1926 and president of the Tacoma Society of Architects for a decade. The Borhek Wikipedia article gives his state-chapter offices as 1930 and 1931.",
+   "source": "https://cms.cityoftacoma.org/planning/historic-preservation/nominating/architectural-styles-and-architects.pdf",
+   "mark": "documented",
+   "thread": "Borhek and professional bodies",
+   "inside": false,
+   "day": 5
+  },
+  {
+   "id": "K183",
+   "title": "Twichell: Architects' Club and Point Defiance",
+   "fact": "The 2011 Historic Tacoma guide says Luther Twichell came to Tacoma in 1908, partnered with Frederick Heath that year, was founder and first president of the Architects' Club of Tacoma, and designed the Point Defiance Pagoda in 1914.",
+   "source": "https://cms.cityoftacoma.org/planning/historic-preservation/nominating/architectural-styles-and-architects.pdf",
+   "mark": "documented",
+   "thread": "Fort Nisqually and Point Defiance",
+   "inside": false,
+   "day": 5
+  },
+  {
+   "id": "K184",
+   "title": "Heath: school architect and hollow tile",
+   "fact": "The 2011 Historic Tacoma guide says Frederick Heath was official school architect for Tacoma from 1902 through 1920, received a patent for a hollow wall tile in 1917, and worked until his death in 1953 at age 91.",
+   "source": "https://cms.cityoftacoma.org/planning/historic-preservation/nominating/architectural-styles-and-architects.pdf",
+   "mark": "documented",
+   "thread": "Heath tile patent and trade",
+   "inside": false,
+   "day": 5
+  },
+  {
+   "id": "K185",
+   "title": "Lehigh 1904 notebook, same surname",
+   "fact": "Lehigh University Special Collections holds a 1904 set of civil-engineering lecture notes taken by a student who shares Roland Borhek's surname. The record does not connect that student to the architect, and no shared first name or family link is recorded.",
+   "source": "https://archivesspace.lib.lehigh.edu/repositories/3/resources?q%5B%5D=*&op%5B%5D=&field%5B%5D=title&from_year%5B%5D=&to_year%5B%5D=&limit=resource,+The+University+Center&filter_fields%5B%5D=subjects&filter_values%5B%5D=Engineering&filter_fields%5B%5D=langcode&filter_values%5B%5D=eng&sort=title_sort+asc&page=4",
+   "mark": "coincidence",
+   "thread": "Borhek education conflicts",
+   "inside": false,
+   "day": 5
+  },
+  {
+   "id": "K186",
+   "title": "Wikidata: educated at Lehigh, undated",
+   "fact": "The Wikidata entry for Roland E. Borhek records him as educated at Lehigh University, with no start or end date and no cited source on the statement.",
+   "source": "https://www.wikidata.org/wiki/Q43189603",
+   "mark": "documented",
+   "thread": "Borhek education conflicts",
+   "inside": false,
+   "day": 5
+  },
+  {
+   "id": "K187",
+   "title": "Lehigh list: birth year in place of class",
+   "fact": "A Wikipedia list of Lehigh University alumni gives Borhek's entry as '(1883)', the year the Borhek article gives as his birth year, with no class year or degree shown.",
+   "source": "https://www.wikiwand.com/en/articles/List_of_Lehigh_University_alumni",
+   "mark": "documented",
+   "thread": "Borhek education conflicts",
+   "inside": false,
+   "day": 5
+  }
+ ],
+ "strings": [
+  {
+   "from": "K003",
+   "to": "K016",
+   "verb": "dates the move that the record calls",
+   "type": "documented",
+   "reason": "The Borhek article gives 1905 for Gould's Seattle move; the Gould page gives by 1905, so the two sources agree on the move's timing.",
+   "day": 1
+  },
+  {
+   "from": "K017",
+   "to": "K024",
+   "verb": "disagrees with",
+   "type": "documented",
+   "reason": "The 1904 date in the nomination is the one dissenting year against the 1905 date in the article.",
+   "day": 1
+  },
+  {
+   "from": "K019",
+   "to": "K021",
+   "verb": "credits Gould alone where the article claims co-design",
+   "type": "documented",
+   "reason": "The 1905 photo record names Gould alone as architect of the American Savings Bank and Empire building, which the article says Borhek co-designed.",
+   "day": 1
+  },
+  {
+   "from": "K020",
+   "to": "K021",
+   "verb": "dates the Empire Building later than",
+   "type": "documented",
+   "reason": "PCAD gives 1911 for the same building (also called Empire Building) that the photo record dates to 1905; the two dates cannot both be the construction date.",
+   "day": 1
+  },
+  {
+   "from": "K025",
+   "to": "K022",
+   "verb": "names the firm that the Borhek article never names",
+   "type": "absence",
+   "reason": "The article says Borhek joined Heath and Twitchell; Heath's own page lists other firms and no Twitchell.",
+   "day": 1
+  },
+  {
+   "from": "K026",
+   "to": "K028",
+   "verb": "shares a surname and profession with",
+   "type": "coincidence",
+   "reason": "Two Goulds practising architecture in Seattle is a shared name and place only; no source links them.",
+   "day": 1
+  },
+  {
+   "from": "K027",
+   "to": "K029",
+   "verb": "is the Gould whose Seattle commission the Arctic Club building is",
+   "type": "coincidence",
+   "reason": "Both entries name A. Warren Gould's Arctic Club commission and Carl Gould's Seattle career, but they are separate people; the string only records which Gould each card belongs to.",
+   "day": 1
+  },
+  {
+   "from": "K023",
+   "to": "K018",
+   "verb": "cites a year for the same Gould building that the photo record also gives",
+   "type": "documented",
+   "reason": "The 1904 move date in the nomination and the 1905 building date in the photo record come from the same era of Gould's Seattle work.",
+   "day": 1
+  },
+  {
+   "from": "K037",
+   "to": "K025",
+   "verb": "corrects the absence of",
+   "type": "documented",
+   "reason": "The Historic Tacoma profile names Luther Twichell as Heath's partner in 1908, so the firm the article names is confirmed by a second source.",
+   "day": 1
+  },
+  {
+   "from": "K038",
+   "to": "K003",
+   "verb": "disagrees with the year of the move set by",
+   "type": "documented",
+   "reason": "The Historic Tacoma profile puts Borhek's Tacoma arrival at 1908; the article's own dates imply 1907.",
+   "day": 1
+  },
+  {
+   "from": "K039",
+   "to": "K004",
+   "verb": "repeats the concrete claim of",
+   "type": "documented",
+   "reason": "The same second and third concrete claim appears in both, and the Historic Tacoma text has the same author as the article's 2013 source, so it is not an independent check.",
+   "day": 1
+  },
+  {
+   "from": "K040",
+   "to": "K005",
+   "verb": "names a different body than",
+   "type": "documented",
+   "reason": "The two accounts of Borhek's professional presidencies differ in the body named and the years.",
+   "day": 1
+  },
+  {
+   "from": "K041",
+   "to": "K050",
+   "verb": "is the building that the article leaves out of its list",
+   "type": "absence",
+   "reason": "The Walker building is one of the works the article's project list does not give.",
+   "day": 1
+  },
+  {
+   "from": "K044",
+   "to": "K043",
+   "verb": "gives the same Heath firm history as",
+   "type": "documented",
+   "reason": "Heath's firm and partnership dates in the Historic Tacoma profile and the Gove profile disagree only on the year Gove joined.",
+   "day": 1
+  },
+  {
+   "from": "K045",
+   "to": "K023",
+   "verb": "settles the height of the building named in",
+   "type": "documented",
+   "reason": "The Gove profile gives 16 stories, resolving the conflict in the Heath page.",
+   "day": 1
+  },
+  {
+   "from": "K042",
+   "to": "K013",
+   "verb": "cites the same Historic Tacoma author as",
+   "type": "documented",
+   "reason": "The Historic Tacoma profile is written by the volunteer whose 2013 post the article cites, so the article's chief source is also the profile's source.",
+   "day": 1
+  },
+  {
+   "from": "K030",
+   "to": "K007",
+   "verb": "is the Rialto that the article counts among Borhek's early jobs",
+   "type": "documented",
+   "reason": "The Rialto page gives the theatre's build year 1918; the article says Borhek had secured the job by 1910.",
+   "day": 1
+  },
+  {
+   "from": "K034",
+   "to": "K008",
+   "verb": "names the Auditorium built in 1921 as the building later called",
+   "type": "documented",
+   "reason": "Two independent sources tie the Auditorium Dance Hall to the Crescent Ballroom, promoting the link from coincidence.",
+   "day": 1
+  },
+  {
+   "from": "K036",
+   "to": "K035",
+   "verb": "gives a closing year conflicting with",
+   "type": "documented",
+   "reason": "The Crescent's last years differ between two Tacoma sources, so the end date is itself unsettled.",
+   "day": 1
+  },
+  {
+   "from": "K059",
+   "to": "K044",
+   "verb": "is the federal record behind the patent claim in",
+   "type": "documented",
+   "reason": "The Historic Tacoma profile's 1917 patent claim now has the patent record itself, so the claim is checked against a primary document.",
+   "day": 1
+  },
+  {
+   "from": "K060",
+   "to": "K059",
+   "verb": "upholds the validity of",
+   "type": "documented",
+   "reason": "The court opinion treats the 1917 patent as valid and infringed, which goes beyond the patent record's bare grant.",
+   "day": 1
+  },
+  {
+   "from": "K061",
+   "to": "K060",
+   "verb": "reissues and tests the claims of",
+   "type": "documented",
+   "reason": "The later case concerns a 1926 reissue and the same tile claims, extending the patent's life in court.",
+   "day": 1
+  },
+  {
+   "from": "K062",
+   "to": "K044",
+   "verb": "corroborates the patent claim in",
+   "type": "documented",
+   "reason": "The city chapter gives the same 1917 patent year as the Historic Tacoma profile, from a separate institution.",
+   "day": 1
+  },
+  {
+   "from": "K063",
+   "to": "K037",
+   "verb": "corroborates the Twichell partnership in",
+   "type": "documented",
+   "reason": "A city document independent of Historic Tacoma names the Heath and Twitchell partnership, so the firm the article names now has a third source.",
+   "day": 1
+  },
+  {
+   "from": "K064",
+   "to": "K004",
+   "verb": "shares a subject with, without a shared source, the concrete claim in",
+   "type": "coincidence",
+   "reason": "Both concern early wall and frame construction; no source links the two.",
+   "day": 1
+  },
+  {
+   "from": "K066",
+   "to": "K068",
+   "verb": "gives a date that conflicts with",
+   "type": "documented",
+   "reason": "The Gould page dates the buildings 1906; the Seattle report and the photo record give 1904-06 and 1905.",
+   "day": 2
+  },
+  {
+   "from": "K067",
+   "to": "K066",
+   "verb": "does not repeat",
+   "type": "absence",
+   "reason": "The 2008 designation report, an independent municipal source, carries no version of the second-and-third concrete claim.",
+   "day": 2
+  },
+  {
+   "from": "K069",
+   "to": "K070",
+   "verb": "partnered with",
+   "type": "documented",
+   "reason": "Both Wikipedia pages give Gould and Champney's partnership as 1909 to 1912.",
+   "day": 2
+  },
+  {
+   "from": "K070",
+   "to": "K071",
+   "verb": "co-presented a civic plan with",
+   "type": "documented",
+   "reason": "The designation report records the January 1911 revised civic center plan by Gould and Champney.",
+   "day": 2
+  },
+  {
+   "from": "K072",
+   "to": "K066",
+   "verb": "was credited as designer of the buildings in",
+   "type": "documented",
+   "reason": "The designation report credits Aldrich with the Central Building, a different building from the Gould concrete claim; the link is the shared Seattle highrise period.",
+   "day": 2
+  },
+  {
+   "from": "K074",
+   "to": "K073",
+   "verb": "shares a name list with",
+   "type": "coincidence",
+   "reason": "Walker and the Trustee Company men are both Seattle or Tacoma business figures in the same years; no source ties them.",
+   "day": 2
+  },
+  {
+   "from": "K076",
+   "to": "K034",
+   "verb": "conflicts with the register year of",
+   "type": "documented",
+   "reason": "Both cards are listing-date records for Tacoma buildings in the same Borhek file, and the dates disagree across sources.",
+   "day": 2
+  },
+  {
+   "from": "K078",
+   "to": "K084",
+   "verb": "shares an institution with",
+   "type": "coincidence",
+   "reason": "Both men attended Lehigh; the link is the school, not a shared project.",
+   "day": 2
+  },
+  {
+   "from": "K079",
+   "to": "K085",
+   "verb": "shares a subject with",
+   "type": "coincidence",
+   "reason": "Both are patent disputes over concrete-era technology; the sources share a subject only.",
+   "day": 2
+  },
+  {
+   "from": "K081",
+   "to": "K083",
+   "verb": "shows the phrase in question depends on",
+   "type": "made",
+   "reason": "My reading: the competing firsts show the second-and-third ranking has no fixed definition in the record.",
+   "day": 2
+  },
+  {
+   "from": "K080",
+   "to": "K086",
+   "verb": "shares a decade and state with",
+   "type": "coincidence",
+   "reason": "Lehigh Portland's Washington entry and Borhek's Tacoma years overlap; nothing connects them.",
+   "day": 2
+  },
+  {
+   "from": "K095",
+   "to": "K089",
+   "verb": "names the same architect spelling as",
+   "type": "documented",
+   "reason": "The NPS form and the Borhek Wikipedia article name the same 1927 building; the NPS form spells the architect's surname differently.",
+   "day": 2
+  },
+  {
+   "from": "K090",
+   "to": "K089",
+   "verb": "names Robert Walker in the same Walker Apartments record as",
+   "type": "documented",
+   "reason": "The Tacoma nomination and the NPS form both name Robert Walker and the architect for the same building.",
+   "day": 2
+  },
+  {
+   "from": "K092",
+   "to": "K094",
+   "verb": "lost papers of",
+   "type": "absence",
+   "reason": "Trexler's reported destroyed papers are the absence the founder record leaves open.",
+   "day": 2
+  },
+  {
+   "from": "K093",
+   "to": "K079",
+   "verb": "worked on the same company as",
+   "type": "documented",
+   "reason": "Matcham's Lehigh Portland tenure is in the same firm whose 1914 Washington plant is pinned at K080; links the founder record to the trade.",
+   "day": 2
+  },
+  {
+   "from": "K091",
+   "to": "K088",
+   "verb": "gives a different start year from",
+   "type": "documented",
+   "reason": "The NPS form dates Walker's arrival to 1907 and the Tacoma nomination dates the company to 1908; the quarry lease dates in K088 differ again.",
+   "day": 2
+  },
+  {
+   "from": "K095",
+   "to": "K088",
+   "verb": "shares the Wilkeson stone record with",
+   "type": "coincidence",
+   "reason": "Heath's Wilkeson school and Walker's Wilkeson quarry share a town and a material; no source ties the two commissions.",
+   "day": 2
+  },
+  {
+   "from": "K098",
+   "to": "K097",
+   "verb": "follows",
+   "type": "documented",
+   "reason": "Walker's 1907 Tacoma arrival comes after the Bristol, Winnipeg and Minnesota years in the same nomination.",
+   "day": 3
+  },
+  {
+   "from": "K099",
+   "to": "K098",
+   "verb": "claimed from the company founded in",
+   "type": "documented",
+   "reason": "The 1926 stone-facade claim is Walker's own, made by the firm he founded in Tacoma in 1907-08.",
+   "day": 3
+  },
+  {
+   "from": "K102",
+   "to": "K101",
+   "verb": "precedes",
+   "type": "documented",
+   "reason": "The 1913 bus line is the earlier business in Hickey's career, before the 1938 building purchase.",
+   "day": 3
+  },
+  {
+   "from": "K103",
+   "to": "K104",
+   "verb": "repeats",
+   "type": "documented",
+   "reason": "The design credit and the concrete claim sit together in the same nomination text.",
+   "day": 3
+  },
+  {
+   "from": "K105",
+   "to": "K104",
+   "verb": "may precede",
+   "type": "made",
+   "reason": "Made reading: the 1992 nomination is the earliest concrete-claim text opened, so it may be the source of the later repeats; this is not established.",
+   "day": 3
+  },
+  {
+   "from": "K106",
+   "to": "K104",
+   "verb": "qualifies",
+   "type": "absence",
+   "reason": "The owner-prepared form weakens the concrete claim as independent evidence, because its preparers had a stake in the building's reputation.",
+   "day": 3
+  },
+  {
+   "from": "K107",
+   "to": "K099",
+   "verb": "conflicts with",
+   "type": "documented",
+   "reason": "The eight-story newspaper report and the seven-story later text cannot both describe the building as completed in 1927.",
+   "day": 3
+  },
+  {
+   "from": "K108",
+   "to": "K103",
+   "verb": "awards",
+   "type": "documented",
+   "reason": "The 1927 state award is for the design credited to Borhek in the same nomination.",
+   "day": 3
+  },
+  {
+   "from": "K116",
+   "to": "K097",
+   "verb": "closes the record opened by",
+   "type": "documented",
+   "reason": "The 1959 sale ends the company whose founder's apprenticeship and moves are recorded in the nomination.",
+   "day": 3
+  },
+  {
+   "from": "K117",
+   "to": "K115",
+   "verb": "names the stone of",
+   "type": "documented",
+   "reason": "The Capitol tonnage refers to the same Wilkeson sandstone the town's record describes.",
+   "day": 3
+  },
+  {
+   "from": "K118",
+   "to": "K115",
+   "verb": "shares a town with",
+   "type": "coincidence",
+   "reason": "The fires and the sandstone trade share a town and a decade; no source ties the fires to the quarry.",
+   "day": 3
+  },
+  {
+   "from": "K119",
+   "to": "K098",
+   "verb": "shares a decade with",
+   "type": "coincidence",
+   "reason": "Walker's 1908 incorporation and the 1914 Lehigh purchase are two Northwest dates with no shared source.",
+   "day": 3
+  },
+  {
+   "from": "K120",
+   "to": "K104",
+   "verb": "asks who is credited for",
+   "type": "made",
+   "reason": "Made reading: the concrete claim credits Borhek with the Gould buildings; the split by material shows who gets named.",
+   "day": 3
+  },
+  {
+   "from": "K117",
+   "to": "K120",
+   "verb": "qualifies",
+   "type": "absence",
+   "reason": "The correction removes the supplier wording, so the credit split rests on the nomination's own text alone.",
+   "day": 3
+  },
+  {
+   "from": "K122",
+   "to": "K104",
+   "verb": "confirms the concrete frame but not the ranking of",
+   "type": "documented",
+   "reason": "The federal form confirms the building is reinforced concrete, which is one half of the claim; it says nothing on the second-and-third ranking.",
+   "day": 3
+  },
+  {
+   "from": "K123",
+   "to": "K104",
+   "verb": "does not repeat",
+   "type": "absence",
+   "reason": "The state-certified federal form leaves out the ranking that the owner-prepared 1992 nomination states.",
+   "day": 3
+  },
+  {
+   "from": "K124",
+   "to": "K103",
+   "verb": "contradicts",
+   "type": "documented",
+   "reason": "The federal form says Borhek's practice did not include residential work, while the Walker design credit is for an apartment hotel.",
+   "day": 3
+  },
+  {
+   "from": "K126",
+   "to": "K088",
+   "verb": "adds a third date to",
+   "type": "documented",
+   "reason": "The federal form gives the 1914 quarry lease, a third date alongside the 1911 and 1914 dates already in the record.",
+   "day": 3
+  },
+  {
+   "from": "K127",
+   "to": "K100",
+   "verb": "is the form's reading of",
+   "type": "documented",
+   "reason": "The federal form's assumption about the lessee is the same inference the 1992 nomination's lessee card records as a fact of purpose.",
+   "day": 3
+  },
+  {
+   "from": "K128",
+   "to": "K055",
+   "verb": "partly promotes",
+   "type": "documented",
+   "reason": "A second record names Borhek in the Fort Nisqually move; the sharing of research by owners keeps it partial.",
+   "day": 3
+  },
+  {
+   "from": "K129",
+   "to": "K122",
+   "verb": "names no engineer for",
+   "type": "absence",
+   "reason": "The federal form describes the concrete frame and credits the designer and builder, but no engineer.",
+   "day": 3
+  },
+  {
+   "from": "K130",
+   "to": "K107",
+   "verb": "restates the height conflict in",
+   "type": "documented",
+   "reason": "The federal form gives the same eight-or-seven conflict as the 1992 nomination and the magazine.",
+   "day": 3
+  },
+  {
+   "from": "K139",
+   "to": "K140",
+   "verb": "shares an author with",
+   "type": "documented",
+   "reason": "The same Caroline Gallacci is named as co-preparer of the 2007 nomination and as co-author of the books cited in the Borhek article.",
+   "day": 4
+  },
+  {
+   "from": "K131",
+   "to": "K148",
+   "verb": "identifies the building in",
+   "type": "documented",
+   "reason": "The 2007 nomination's identity of the Auditorium with the Crescent Ballroom is the primary record behind the infobox claim.",
+   "day": 4
+  },
+  {
+   "from": "K143",
+   "to": "K136",
+   "verb": "omits the Borhek credit in",
+   "type": "absence",
+   "reason": "The PCAD Gould page names no Borhek, while the 2007 nomination puts Borhek in Gould's Seattle office.",
+   "day": 4
+  },
+  {
+   "from": "K142",
+   "to": "K156",
+   "verb": "dates the move against",
+   "type": "documented",
+   "reason": "The PCAD obituary-based 1904 move and the 1905 directory listing differ from the photo record's 'built 1905' label, so the arrival and building dates are not settled.",
+   "day": 4
+  },
+  {
+   "from": "K150",
+   "to": "K151",
+   "verb": "is cited in",
+   "type": "documented",
+   "reason": "The 1918 Gould patent number and date appear in a later patent's citation list, which is an independent record of the patent's existence.",
+   "day": 4
+  },
+  {
+   "from": "K152",
+   "to": "K150",
+   "verb": "shares a subject with",
+   "type": "coincidence",
+   "reason": "Both are 1917-1918 reinforced concrete railway tie inventions; no source connects the two inventors.",
+   "day": 4
+  },
+  {
+   "from": "K153",
+   "to": "K131",
+   "verb": "shares a city with",
+   "type": "coincidence",
+   "reason": "Gould died in Tacoma in 1922, the year the Auditorium opened there; no source connects the two events.",
+   "day": 4
+  },
+  {
+   "from": "K137",
+   "to": "K131",
+   "verb": "dates a second award beside",
+   "type": "documented",
+   "reason": "The 1927 AIA honour for the Jason Lee School is a second 1927 award for Borhek, which the 2007 nomination records and the Walker record does not.",
+   "day": 4
+  },
+  {
+   "from": "K138",
+   "to": "K144",
+   "verb": "names as a possible witness",
+   "type": "documented",
+   "reason": "The nomination's unanswered inquiry names O'Day, a public broadcaster whose biography confirms his Tacoma training and dance-promotion career.",
+   "day": 4
+  },
+  {
+   "from": "K154",
+   "to": "K149",
+   "verb": "leaves out, like the Wikipedia citation,",
+   "type": "absence",
+   "reason": "The Seattle designation report omits the concrete ranking that the Gould article credits to a Historic Tacoma post the wiki cites and I could not open.",
+   "day": 4
+  },
+  {
+   "from": "K157",
+   "to": "K158",
+   "verb": "repeats the Lehigh claim of",
+   "type": "documented",
+   "reason": "The Wikipedia alumni list and the City of Tacoma chapter both put Borhek at Lehigh, but the list may derive from the Borhek article, so the two are not independent.",
+   "day": 4
+  },
+  {
+   "from": "K161",
+   "to": "K154",
+   "verb": "places the Melhorn building beside",
+   "type": "documented",
+   "reason": "The Historic Tacoma profile links Borhek's post-Gould work to the Melhorn building, which the Seattle designation report also describes, without naming Borhek.",
+   "day": 4
+  },
+  {
+   "from": "K169",
+   "to": "K168",
+   "verb": "contradicts in material",
+   "type": "documented",
+   "reason": "The 2010 city report calls the same bank and Empire steel-frame; the Wikipedia Gould article calls them concrete reinforced.",
+   "day": 5
+  },
+  {
+   "from": "K170",
+   "to": "K169",
+   "verb": "calls steel alongside",
+   "type": "documented",
+   "reason": "A second, independent web text calls the 1906 building steel; the city designation report says the same. Two of the steel readings agree.",
+   "day": 5
+  },
+  {
+   "from": "K168",
+   "to": "K177",
+   "verb": "repeats wording of",
+   "type": "made",
+   "reason": "Made reading: the Rogers site and the Gould Wikipedia article share the concrete ranking wording; neither names an original source for the ranking.",
+   "day": 5
+  },
+  {
+   "from": "K167",
+   "to": "K162",
+   "verb": "cites birth date from",
+   "type": "documented",
+   "reason": "The Wikipedia birth-date sentence cites the 1978 form, which gives 1872; the citation does not match the form's date.",
+   "day": 5
+  },
+  {
+   "from": "K171",
+   "to": "K172",
+   "verb": "is credited in",
+   "type": "documented",
+   "reason": "Champney's training and background are the reason the report credits him as primary designer of the YWCA building.",
+   "day": 5
+  },
+  {
+   "from": "K174",
+   "to": "K171",
+   "verb": "extends the practice of",
+   "type": "documented",
+   "reason": "The same report that gives Champney's training also places his Beaux-Arts Tacoma work, linking his practice to the Tacoma record.",
+   "day": 5
+  },
+  {
+   "from": "K173",
+   "to": "K164",
+   "verb": "names a public role of",
+   "type": "documented",
+   "reason": "Both cards describe Gould's public life in the state professional body: an 1917 presidency and a 1919 board post, and an earlier expulsion from the chapter.",
+   "day": 5
+  },
+  {
+   "from": "K175",
+   "to": "K162",
+   "verb": "dates the arrival differently from",
+   "type": "documented",
+   "reason": "The Arctic form's 1904 and the YWCA report's 1903 both sit against the 1905 date in the Borhek article.",
+   "day": 5
+  },
+  {
+   "from": "K165",
+   "to": "K163",
+   "verb": "is named on the same site as",
+   "type": "documented",
+   "reason": "Both cards come from the same 1978 Arctic nomination; the Lewis card names the site's first owner and the Gould card names its architect.",
+   "day": 5
+  },
+  {
+   "from": "K166",
+   "to": "K174",
+   "verb": "places work in Tacoma alongside",
+   "type": "coincidence",
+   "reason": "Gould and Champney both have Tacoma commissions in the record; no source connects the two Tacoma jobs.",
+   "day": 5
+  },
+  {
+   "from": "K180",
+   "to": "K168",
+   "verb": "repeats the ranking of",
+   "type": "documented",
+   "reason": "The 2011 Historic Tacoma guide and the Gould Wikipedia article carry the same second-and-third concrete ranking; both trace back to the Tacoma-side family.",
+   "day": 5
+  },
+  {
+   "from": "K181",
+   "to": "K158",
+   "verb": "corrects the label of",
+   "type": "absence",
+   "reason": "The source I cited as a City chapter is a Historic Tacoma guide; the correction changes how independent it is.",
+   "day": 5
+  },
+  {
+   "from": "K182",
+   "to": "K137",
+   "verb": "dates Borhek's AIA offices differently from",
+   "type": "documented",
+   "reason": "Both cards concern Borhek's professional recognition in the AIA; the 1926 vice-presidency and the 1927 award are different records of his standing.",
+   "day": 5
+  },
+  {
+   "from": "K183",
+   "to": "K160",
+   "verb": "dates the 1908 Heath partnership in the same year as",
+   "type": "documented",
+   "reason": "The guide puts Twichell's Heath partnership in 1908, the year the Historic Tacoma profile puts Borhek's arrival with Heath and Twichell.",
+   "day": 5
+  },
+  {
+   "from": "K184",
+   "to": "K183",
+   "verb": "names the same Heath partnership as",
+   "type": "documented",
+   "reason": "Heath's guide entry and Twichell's guide entry describe one 1908 to 1910 firm from both partners' sides.",
+   "day": 5
+  },
+  {
+   "from": "K185",
+   "to": "K157",
+   "verb": "shares a surname with",
+   "type": "coincidence",
+   "reason": "Shared surname and the same university only; no record links the 1904 student to the architect.",
+   "day": 5
+  },
+  {
+   "from": "K186",
+   "to": "K157",
+   "verb": "repeats the Lehigh claim of",
+   "type": "documented",
+   "reason": "Wikidata's Lehigh statement and the Wikipedia alumni list give the same claim without a registrar source.",
+   "day": 5
+  },
+  {
+   "from": "K187",
+   "to": "K157",
+   "verb": "shows the same entry as",
+   "type": "documented",
+   "reason": "Both list entries carry the 1883 date in place of a class year.",
+   "day": 5
+  }
+ ],
+ "hypotheses": [
+  {
+   "id": "H1",
+   "text": "H1 (made, Day 1): The article's central claim, that Borhek co-designed the second and third reinforced concrete buildings in the United States, rests on one text. The Historic Tacoma profile repeats it with the same author, the photo record and the PCAD entry name Gould alone or Gould's firm, and the dates conflict (1905, 1911). Until a named source credits Borhek with the concrete, the claim is a made reading of the family of sources, not a finding.",
+   "day": 1,
+   "status": "kept",
+   "breaker": "The 2007 Auditorium nomination, a state-reviewed NRHP form, names Borhek as Gould's Seattle head draftsman and credits him with the Savings Bank and Empire designs (K131, K136). That is a later primary record that names him, against the reading that only one text carries the credit. It still does not repeat the second-and-third ranking."
+  },
+  {
+   "id": "H2",
+   "day": 1,
+   "status": "broken",
+   "by": "Filed empty by mistake, with no text. It makes no claim and is struck so the record shows the error. No replacement is made here."
+  },
+  {
+   "id": "H3",
+   "text": "H1 (made, sharpened Day 2): The Borhek article's concrete claim has one traceable chain: the Borhek article, the Gould Wikipedia page and a 2013 Historic Tacoma post by one volunteer. The municipal designation report on the same building omits the claim, and the record uses 'first' and 'second' for several different concrete buildings in Seattle. Made reading: the claim is a ranking whose definition the article never states, not a documented fact about Borhek.",
+   "day": 2,
+   "status": "broken",
+   "by": "The 1992 Walker nomination (K104) repeats the concrete claim with Borhek named, a chain older than the 2013 Historic Tacoma post the H3 reading treated as the start. The 'one traceable chain' reading no longer holds, though the 1992 text is still an owner-prepared form with no source of its own given for the claim."
+  },
+  {
+   "id": "H4",
+   "text": "H3 (made, Day 2): The record decides who counts in this file. The people who appear in the concrete and Seattle highrise records are the firm principals (Gould, Champney, Aldrich, Wood, Hawley). Borhek, as a draftsman or junior, appears only where a later source names him. The gap is in who gets credited for work done under a principal's name. This is a reading, not a finding; the Walker commission shows Borhek credited directly in 1927.",
+   "day": 2,
+   "status": "kept",
+   "breaker": "The 1992 nomination names Borhek as chief draftsman for Gould, and the 1927 Walker record credits him by name; the claim that Borhek appears only where a later source names him is partly supported and partly broken, since the nomination names him as the designer of work under Gould's name."
+  },
+  {
+   "id": "H5",
+   "text": "H5 (made, Day 3): The file's human record splits by material. Named people in the Walker chain are the stone man (Walker), a civic promoter (Hickey), and the architect (Borhek); the cutters, drawers and the lessee who died on site are unnamed or unnamed-by-choice. The record credits whoever held a contract, not whoever worked the stone. Piece I hold against it: the nomination is an owner-prepared form, and its own credit lines may be promotional.",
+   "day": 3,
+   "status": "kept"
+  },
+  {
+   "id": "H6",
+   "text": "H6 (made, Day 3, the working claim): The 'second and third concrete structures' ranking is the least checked part of the Borhek record. The building itself is documented as reinforced concrete, and Borhek's design credit for the Walker is documented in three records. But the ranking appears in one owner-prepared 1992 nomination and in later repeats of it, and the state-certified 1994 federal form does not carry it. Someone could dispute this by finding a permit or directory that puts the ranking, or Borhek's name, on the Gould buildings. Strongest evidence against: the Seattle 2025 nomination and the Exchange Building entry show Seattle concrete firsts were widely claimed, so the ranking may have a real basis that no record I opened has yet.",
+   "day": 3,
+   "status": "kept",
+   "breaker": "Day 5 check: the 2010 Seattle YWCA designation report calls its own 1913 building 'steel-reinforced concrete' while calling the bank 'steel-frame', so the two terms are not exclusive in Seattle usage. A steel-framed building with concrete floors could still fit the reinforced-concrete ranking, which keeps H6 open."
+  },
+  {
+   "id": "H7",
+   "text": "H7 (made, Day 4): The Borhek record splits by city. Tacoma-prepared records (the 1992 Walker nomination, the 1994 federal form, the 2007 Auditorium nomination, the Borhek article) credit Borhek with the Seattle Savings Bank and Empire buildings. Seattle-side records (the 2008 designation report, the PCAD Gould page, the 1907 photo record, Emporis) credit Gould alone and name no Borhek. The Tacoma records are also written by one local-history network. So the Seattle credit to Borhek rests on the Tacoma side only.",
+   "day": 4,
+   "status": "kept"
+  },
+  {
+   "id": "H8",
+   "text": "H7 status after Day 4 extra reading: the Lehigh claim (Wikipedia list, Tacoma city chapter, Historic Tacoma pages) comes from the same family of texts. The city chapter is the only one with a different institutional origin, and it still repeats Lehigh without a registrar record. Education remains unverified, not broken.",
+   "day": 4,
+   "status": "kept"
+  },
+  {
+   "id": "H9",
+   "text": "H9 (made, Day 5): The 'second and third concrete structures' ranking for the Seattle bank and Empire buildings is carried by the Tacoma-side family (1992 nomination, 2007 and 1994 forms, 2011 Historic Tacoma guide, Borhek and Gould Wikipedia articles, Rogers site). The Seattle-side records I opened call the same buildings steel-frame (2010 YWCA designation report, DocuSign Tower page) or name Gould alone (1978 Arctic form, 1907 photo record). So the ranking should not be cited as documented work of Borhek. Made reading, not a finding. | breaker: The 2010 YWCA report calls the 1913 Seattle YWCA 'steel-reinforced concrete', so Seattle usage does not treat steel frame and reinforced concrete as exclusive; the bank may have had both.",
+   "day": 5,
+   "status": "kept"
+  }
+ ],
+ "leads": [
+  {
+   "text": "Obtain the National Register nomination for the Auditorium Dance Hall (the file the Borhek article cites). It would settle the Crescent Ballroom identity and the 1921 or 1922 date from a primary source. The npgallery link is not fetchable from this session; try the Washington DAHP or NPS listing pages.",
+   "day": 1,
+   "status": "open"
+  },
+  {
+   "text": "The Auditorium opening date conflicts across sources: the article gives 1921 as construction, a Tacoma blog gives January 11, 1922 as opening. Check the NRHP nomination and the Tacoma Daily Ledger reviews the article cites.",
+   "day": 1,
+   "status": "open"
+  },
+  {
+   "text": "Find the American Savings Bank and Empire building primary record (Seattle permit or City directory). The 1905 photo caption and the 1911 PCAD date cannot both be right; a permit date would settle which Gould building the concrete claim refers to, and whether Borhek appears on the permit.",
+   "day": 1,
+   "status": "open"
+  },
+  {
+   "text": "Check the Walker Apartment Building's NRHP nomination. The Historic Tacoma profile says it is concrete with a reinforced frame and 1927; the article omits it. Does it carry a named engineer or a second designer?",
+   "day": 1,
+   "status": "open"
+  },
+  {
+   "text": "Third jump still needed (floor requires three). Candidate: the Lehigh University or Bethlehem record for Borhek's schooling (a place and education field), or the reinforced concrete patent record of the period (a science and trade field). Day 2.",
+   "day": 1,
+   "status": "open"
+  },
+  {
+   "text": "Find the Seattle permit or building record for the American Savings Bank/Empire building (City of Seattle permit microfilm is cited in the designation report). It would show whether Borhek is named on any drawing, which decides H1.",
+   "day": 2,
+   "status": "open"
+  },
+  {
+   "text": "Read the Seattle 2025 American Can Company nomination in full (the PDF did not open this session); it names S. Jennings and the Unity Church and may name the earliest Seattle reinforced concrete buildings and their designers.",
+   "day": 2,
+   "status": "open"
+  },
+  {
+   "text": "Resolve the Walker NRHP date: National Archives nomination file (catalog.archives.gov/id/75612928, linked from TreeAlive) would settle 1992 Tacoma register, 1994 NRHP, and the 1995 ORCA date.",
+   "day": 2,
+   "status": "open"
+  },
+  {
+   "text": "Robert Walker and Walker Cut Stone: the Wilkeson quarry and the stone-faced apartments. Find a public business record of the company (not family details) to check the 1927 commission beyond the Historic Tacoma and ORCA entries.",
+   "day": 2,
+   "status": "open"
+  },
+  {
+   "text": "Day 4 target: find one primary record for the Gould Seattle buildings (permit, city directory, or the 1906 trade press) that names Borhek or Gould on the American Savings Bank or Empire building. The 1994 federal form now shows Borhek as Gould's head draftsman in 1905, which makes a permit under his name more likely to exist.",
+   "day": 3,
+   "status": "open"
+  },
+  {
+   "text": "Hickey: the 1994 federal form and the 1992 nomination both describe him as a civic leader and truck and bus operator. A public record of the 1913 Tacoma-Puyallup Transit line or of the Tacoma Chamber of Commerce presidency would test his public life without reaching private family detail.",
+   "day": 3,
+   "status": "open"
+  },
+  {
+   "text": "Walker's Winnipeg and Kasota years: the nomination names C. W. Babcock and Company in Kasota, Minnesota, a public firm. A Minnesota stone-trade record would test the apprenticeship account from outside the Tacoma record.",
+   "day": 3,
+   "status": "open"
+  },
+  {
+   "text": "Day 5 target: find a Seattle permit, city directory entry or 1906 trade-press item that names Borhek on the American Savings Bank or Empire building. Also settle whether the 1905 office and the 1904 obituary date are the same Gould move.",
+   "day": 4,
+   "status": "open"
+  },
+  {
+   "text": "Borhek education: Lehigh (Wikipedia) versus Boston (2007 nomination). A Lehigh alumni or catalogue record would settle it; if none exists, the Lehigh link is unsupported.",
+   "day": 4,
+   "status": "open"
+  },
+  {
+   "text": "The 1918 Gould patent text was not opened; only citation lists and PCAD were. Open the patent full text to check the inventor's name and claimed structure before the patent is used further.",
+   "day": 4,
+   "status": "open"
+  },
+  {
+   "text": "Auditorium 1921/1922 date: the form says 1921 construction in one place and 1922 in another. A Tacoma Daily Ledger November 1921 notice describes the hall as planned, so build date likely 1921-22; check a building permit if one is indexed.",
+   "day": 4,
+   "status": "open"
+  },
+  {
+   "text": "Seattle permit for the 1904-06 American Savings Bank and Empire buildings is still not found. The 2010 YWCA report says steel-frame; the Tacoma guides say concrete. A permit or drawing signed by Gould or Borhek would settle which, and whether Borhek is named on any sheet.",
+   "day": 5,
+   "status": "open"
+  },
+  {
+   "text": "The Gould Wikipedia article cites the 1978 Arctic nomination for a January 1871 birth in Amherst; the nomination gives 1872 and does not name Amherst. Find a Nova Scotia birth record (public archive) before any birth year is used again.",
+   "day": 5,
+   "status": "open"
+  },
+  {
+   "text": "Champney's Tacoma Elks Temple (1914-15) is a second Beaux-Arts commission in Tacoma with a named architect, and it is absent from the Borhek record. Check whether the Tacoma Elks Temple has a National Register or city record that names its architect, to test whether Tacoma credits flow through named architects only.",
+   "day": 5,
+   "status": "open"
+  },
+  {
+   "text": "Ten human stories for the constraint card (public figures only, so far): Gould (state-society president, expelled from the state AIA chapter); Champney (Paris-trained designer, Seattle 1907-1926); Joseph R. Lewis (territorial chief justice, first owner of the Arctic site); Frederick Heath (school architect 1902-1920, hollow tile patent); Luther Twichell (Architects' Club founder, Point Defiance Pagoda); Robert Walker (stone quarry lessee); Hickey (bus line founder); Samuel Wilkeson (railroad surveyor, namesake); Pat O'Day (dance promoter); Anton Huth (brewer, estate owner). Private people are counted, not named.",
+   "day": 5,
+   "status": "open"
+  }
+ ],
+ "trail": [
+  {
+   "day": 1,
+   "kind": "fetch",
+   "text": "https://en.wikipedia.org/wiki/Roland_E._Borhek",
+   "url": "https://en.wikipedia.org/wiki/Roland_E._Borhek"
+  },
+  {
+   "day": 1,
+   "kind": "opened",
+   "text": "Roland E. Borhek",
+   "url": "https://en.wikipedia.org/wiki/Roland_E._Borhek"
+  },
+  {
+   "day": 1,
+   "kind": "notice",
+   "text": "Out of the Borhek article I fixed on the claim that Borhek and A. Warren Gould built the second and third reinforced concrete structures in the United States, and on the Crescent Ballroom, which the infobox names but the body never mentions. The article is a short list of credits, and most of its people appear only as names attached to buildings."
+  },
+  {
+   "day": 1,
+   "kind": "question",
+   "text": "Who are the people around Borhek's buildings (Gould, Heath, Twitchell, the Tacoma and AIA bodies), what does the public record say about each, and which of them does the article's own record leave out? I will gather ten human stories before any theory, as the constraint card asks."
+  },
+  {
+   "day": 1,
+   "kind": "search",
+   "text": "A. Warren Gould architect Boston Seattle"
+  },
+  {
+   "day": 1,
+   "kind": "fetch",
+   "text": "https://en.wikipedia.org/wiki/Frederick_Heath_(architect)",
+   "url": "https://en.wikipedia.org/wiki/Frederick_Heath_(architect)"
+  },
+  {
+   "day": 1,
+   "kind": "move",
+   "text": "name everyone: The constraint card asks for ten human stories before theory. Start by naming every person the article attaches to a building or office, then check which are public figures.",
+   "options": [
+    {
+     "link": "A. Warren Gould biography",
+     "strangeness": 1
+    },
+    {
+     "link": "Frederick Heath (architect) Wikipedia page",
+     "strangeness": 2
+    },
+    {
+     "link": "Historic Tacoma notable architects page",
+     "strangeness": 2
+    },
+    {
+     "link": "Lehigh University alumni records",
+     "strangeness": 3
+    }
+   ]
+  },
+  {
+   "day": 1,
+   "kind": "opened",
+   "text": "Frederick Heath (architect)",
+   "url": "https://en.wikipedia.org/wiki/Frederick_Heath_(architect)"
+  },
+  {
+   "day": 1,
+   "kind": "fetch",
+   "text": "https://en.wikipedia.org/wiki/Rialto_Theater_(Tacoma,_Washington)",
+   "url": "https://en.wikipedia.org/wiki/Rialto_Theater_(Tacoma,_Washington)"
+  },
+  {
+   "day": 1,
+   "kind": "search",
+   "text": "Crescent Ballroom Tacoma Borhek"
+  },
+  {
+   "day": 1,
+   "kind": "move",
+   "text": "what vanished: The infobox names the Crescent Ballroom as a notable Borhek work, but the body never mentions it. Check whether the building exists in any other record before I treat the infobox as the only trace.",
+   "options": [
+    {
+     "link": "Rialto Theater (Tacoma) Wikipedia page",
+     "strangeness": 1
+    },
+    {
+     "link": "Crescent Ballroom Tacoma search",
+     "strangeness": 2
+    },
+    {
+     "link": "Reinforced concrete history, Ransome, early US concrete buildings",
+     "strangeness": 5
+    }
+   ]
+  },
+  {
+   "day": 1,
+   "kind": "opened",
+   "text": "Rialto Theater (Tacoma, Washington)",
+   "url": "https://en.wikipedia.org/wiki/Rialto_Theater_(Tacoma,_Washington)"
+  },
+  {
+   "day": 1,
+   "kind": "fetch",
+   "text": "https://npgallery.nps.gov/GetAsset/c439b4d8-3255-4428-b104-64796edbc41a",
+   "url": "https://npgallery.nps.gov/GetAsset/c439b4d8-3255-4428-b104-64796edbc41a"
+  },
+  {
+   "day": 1,
+   "kind": "fetch",
+   "text": "https://historictacoma.org/notable-architects",
+   "url": "https://historictacoma.org/notable-architects"
+  },
+  {
+   "day": 1,
+   "kind": "opened",
+   "text": "Tacoma\\'s Notable Architects",
+   "url": "https://historictacoma.org/notable-architects"
+  },
+  {
+   "day": 1,
+   "kind": "search",
+   "text": "Fort Nisqually buildings moved Point Defiance Park"
+  },
+  {
+   "day": 1,
+   "kind": "move",
+   "text": "jump: The Historic Tacoma profile says Borhek helped move Hudson's Bay Company structures from Fort Nisqually to Point Defiance Park. This leaves the architecture record for a place's history, to see whether that move is recorded elsewhere.",
+   "options": [
+    {
+     "link": "Fort Nisqually Wikipedia page",
+     "strangeness": 3
+    },
+    {
+     "link": "Point Defiance Park history",
+     "strangeness": 2
+    },
+    {
+     "link": "Heath tile-block wall patent",
+     "strangeness": 4
+    }
+   ]
+  },
+  {
+   "day": 1,
+   "kind": "pull",
+   "text": "Heath tile-block wall patent"
+  },
+  {
+   "day": 1,
+   "kind": "search",
+   "text": "Frederick Heath tile block patent 1917 Tacoma wall construction"
+  },
+  {
+   "day": 1,
+   "kind": "move",
+   "text": "jump: The registrar pulled the strangest option, Heath's tile-block wall patent, so I take it now. It moves from place history into a patent and building-material trade, to see whether the 1917 patent is recorded outside the Historic Tacoma profile.",
+   "options": [
+    {
+     "link": "Frederick Heath tile block patent 1917",
+     "strangeness": 4
+    },
+    {
+     "link": "Fort Nisqually Granary NHL record",
+     "strangeness": 2
+    },
+    {
+     "link": "Early reinforced concrete buildings in the US",
+     "strangeness": 3
+    }
+   ]
+  },
+  {
+   "day": 1,
+   "kind": "hyp",
+   "text": "H1: H1 (made, Day 1): The article's central claim, that Borhek co-designed the second and third reinforced concrete buildings in the United States, rests on one text. The Historic Tacoma profile repeats it with the same author, the photo record and the PCAD entry name Gould alone or Gould's firm, and the dates conflict (1905, 1911). Until a named source credits Borhek with the concrete, the claim is a made reading of the family of sources, not a finding."
+  },
+  {
+   "day": 1,
+   "kind": "breaker",
+   "text": "H1: The photo record and PCAD name Gould alone, but an absence of a named second designer does not prove absence. The Historic Tacoma profile says Borhek worked under Gould's wing, which is consistent with Borhek drafting for a firm whose principal is named on the building. So the breaker is weak: it shows a naming gap, not a denial."
+  },
+  {
+   "day": 1,
+   "kind": "hyp",
+   "text": "H2: undefined"
+  },
+  {
+   "day": 1,
+   "kind": "hyp_broken",
+   "text": "H2 broken: Filed empty by mistake, with no text. It makes no claim and is struck so the record shows the error. No replacement is made here."
+  },
+  {
+   "day": 1,
+   "kind": "lead",
+   "text": "Obtain the National Register nomination for the Auditorium Dance Hall (the file the Borhek article cites). It would settle the Crescent Ballroom identity and the 1921 or 1922 date from a primary source. The npgallery link is not fetchable from this session; try the Washington DAHP or NPS listing pages."
+  },
+  {
+   "day": 1,
+   "kind": "lead",
+   "text": "The Auditorium opening date conflicts across sources: the article gives 1921 as construction, a Tacoma blog gives January 11, 1922 as opening. Check the NRHP nomination and the Tacoma Daily Ledger reviews the article cites."
+  },
+  {
+   "day": 1,
+   "kind": "lead",
+   "text": "Find the American Savings Bank and Empire building primary record (Seattle permit or City directory). The 1905 photo caption and the 1911 PCAD date cannot both be right; a permit date would settle which Gould building the concrete claim refers to, and whether Borhek appears on the permit."
+  },
+  {
+   "day": 1,
+   "kind": "lead",
+   "text": "Check the Walker Apartment Building's NRHP nomination. The Historic Tacoma profile says it is concrete with a reinforced frame and 1927; the article omits it. Does it carry a named engineer or a second designer?"
+  },
+  {
+   "day": 1,
+   "kind": "lead",
+   "text": "Third jump still needed (floor requires three). Candidate: the Lehigh University or Bethlehem record for Borhek's schooling (a place and education field), or the reinforced concrete patent record of the period (a science and trade field). Day 2."
+  },
+  {
+   "day": 1,
+   "kind": "unused",
+   "text": "Current event listing for a venue that uses the Crescent name; it says nothing about the building's history or Borhek.",
+   "url": "https://www.eventbrite.com/o/crescent-ballroom-18118164533"
+  },
+  {
+   "day": 1,
+   "kind": "unused",
+   "text": "Community page with a single photo caption and an address field; no history of the building.",
+   "url": "https://nextdoor.com/pages/the-crescent-ballroom-tacoma-wa/"
+  },
+  {
+   "day": 1,
+   "kind": "unused",
+   "text": "Read in search. It gives the Gould commission and the 1916 date; the Seattle guide already covers the same facts, so it was not pinned.",
+   "url": "https://en.wikipedia.org/wiki/Arctic_Building"
+  },
+  {
+   "day": 1,
+   "kind": "unused",
+   "text": "Read in search. It gives Heath's partnerships and the 'Heath Cubes' sales with his son; the son is a family detail about a private person, so nothing was pinned.",
+   "url": "https://aweymo.github.io/losttacoma/heath.html"
+  },
+  {
+   "day": 1,
+   "kind": "unused",
+   "text": "Note: this was used (K060). Logged here only to record that the search snippet was enough for pinning and the full opinion was not read in full.",
+   "url": "https://www.courtlistener.com/opinion/8839567/heath-unit-tile-co-v-american-fire-brick-co/"
+  },
+  {
+   "day": 1,
+   "kind": "end",
+   "text": "Day 1 close. About 65 cards pinned across nine threads, 11 cards from inside the Borhek article, and 2 jumps so far (Fort Nisqually and place history; Heath's tile patent and building trade). One more jump is needed by the floor. The first claim is a made reading, H1: the article's central concrete claim rests on one text repeated by its own author, and the early records name Gould alone, so the co-design is not yet confirmed. H1 is held against the naming-gap breaker and stays open. H2 was filed empty by mistake and struck. The people stories for the constraint card are in hand: Borhek, A. Warren Gould, Carl Gould, Frederick Heath, Luther Twichell, George Gove, Katherine Lockwood Squire, Robert Walker, Warren H. Hayes, and Joseph R. Lewis. Day 1 also has one bad log entry: a courtlistener page was logged as unused though it was used (K060). Correction filed in the wall above."
+  },
+  {
+   "day": 2,
+   "kind": "search",
+   "text": "American Savings Bank Seattle 1905 Gould concrete reinforced"
+  },
+  {
+   "day": 2,
+   "kind": "search",
+   "text": "Walker Apartment Building Tacoma 1927 National Register"
+  },
+  {
+   "day": 2,
+   "kind": "move",
+   "text": "hinge date: Day 2 opens on the date conflicts: Gould's Seattle arrival (1904, 1905), the American Savings Bank and Empire building (1905 photo record, 1911 PCAD), and Borhek's Tacoma arrival (1907 or 1908). A permit or directory date would settle which building the concrete claim refers to.",
+   "options": [
+    {
+     "link": "Seattle permit record for American Savings Bank building",
+     "strangeness": 1
+    },
+    {
+     "link": "Lehigh University record for Borhek's schooling",
+     "strangeness": 4
+    },
+    {
+     "link": "Historic Tacoma profile of Robert Walker and the 1927 apartment building",
+     "strangeness": 2
+    }
+   ]
+  },
+  {
+   "day": 2,
+   "kind": "fetch",
+   "text": "https://en.wikipedia.org/wiki/A._Warren_Gould",
+   "url": "https://en.wikipedia.org/wiki/A._Warren_Gould"
+  },
+  {
+   "day": 2,
+   "kind": "fetch",
+   "text": "https://www.seattle.gov/Documents/Departments/Neighborhoods/HistoricPreservation/Landmarks/RelatedDocuments/central-building-designation.pdf",
+   "url": "https://www.seattle.gov/Documents/Departments/Neighborhoods/HistoricPreservation/Landmarks/RelatedDocuments/central-building-designation.pdf"
+  },
+  {
+   "day": 2,
+   "kind": "fetch",
+   "text": "http://zine.historictacoma.org/walker-apartments/",
+   "url": "http://zine.historictacoma.org/walker-apartments/"
+  },
+  {
+   "day": 2,
+   "kind": "fetch",
+   "text": "https://treealive.com/nr/94000420",
+   "url": "https://treealive.com/nr/94000420"
+  },
+  {
+   "day": 2,
+   "kind": "opened",
+   "text": "A. Warren Gould",
+   "url": "https://en.wikipedia.org/wiki/A._Warren_Gould"
+  },
+  {
+   "day": 2,
+   "kind": "opened",
+   "text": "https://www.seattle.gov/Documents/Departments/Neighborhoods/HistoricPreservation/Landmarks/RelatedDocuments/central-building-designation.pdf",
+   "url": "https://www.seattle.gov/Documents/Departments/Neighborhoods/HistoricPreservation/Landmarks/RelatedDocuments/central-building-designation.pdf"
+  },
+  {
+   "day": 2,
+   "kind": "opened",
+   "text": "Walker Apartment Hotel | TreeAlive",
+   "url": "https://treealive.com/nr/94000420"
+  },
+  {
+   "day": 2,
+   "kind": "search",
+   "text": "second reinforced concrete building in the United States Seattle claim"
+  },
+  {
+   "day": 2,
+   "kind": "fetch",
+   "text": "https://en.wikipedia.org/wiki/Edouard_Frere_Champney",
+   "url": "https://en.wikipedia.org/wiki/Edouard_Frere_Champney"
+  },
+  {
+   "day": 2,
+   "kind": "move",
+   "text": "good neighbour: Check whether the concrete claim is backed by anyone other than the Historic Tacoma post. The Seattle designation report describes the American Savings Bank/Empire building without the claim, so I test the claim's independent sources directly.",
+   "options": [
+    {
+     "link": "other claims of earliest reinforced concrete buildings in Seattle or US",
+     "strangeness": 2
+    },
+    {
+     "link": "Lehigh Valley cement and Borhek's birthplace",
+     "strangeness": 5
+    },
+    {
+     "link": "Edouard Frere Champney biography",
+     "strangeness": 1
+    }
+   ]
+  },
+  {
+   "day": 2,
+   "kind": "pull",
+   "text": "Lehigh Valley cement and Borhek's birthplace"
+  },
+  {
+   "day": 2,
+   "kind": "opened",
+   "text": "Edouard Frere Champney",
+   "url": "https://en.wikipedia.org/wiki/Edouard_Frere_Champney"
+  },
+  {
+   "day": 2,
+   "kind": "fetch",
+   "text": "https://www.seattle.gov/documents/departments/neighborhoods/historicpreservation/landmarks/currentnominations/2025/lpbamericancancompanybuildingnom.pdf",
+   "url": "https://www.seattle.gov/documents/departments/neighborhoods/historicpreservation/landmarks/currentnominations/2025/lpbamericancancompanybuildingnom.pdf"
+  },
+  {
+   "day": 2,
+   "kind": "fetch",
+   "text": "https://www.historictacoma.org/2010/07/11/251/",
+   "url": "https://www.historictacoma.org/2010/07/11/251/"
+  },
+  {
+   "day": 2,
+   "kind": "opened",
+   "text": "404 Error : Historic Tacoma",
+   "url": "https://www.historictacoma.org/2010/07/11/251/"
+  },
+  {
+   "day": 2,
+   "kind": "search",
+   "text": "Lehigh Portland cement company history Lehigh Valley 1900s"
+  },
+  {
+   "day": 2,
+   "kind": "search",
+   "text": "Unity Church Seattle 1906 first concrete church claim Jennings"
+  },
+  {
+   "day": 2,
+   "kind": "fetch",
+   "text": "https://wordpress.lehigh.edu/beyondsteel/topics/cement/",
+   "url": "https://wordpress.lehigh.edu/beyondsteel/topics/cement/"
+  },
+  {
+   "day": 2,
+   "kind": "fetch",
+   "text": "https://en.wikipedia.org/wiki/Ingalls_Building",
+   "url": "https://en.wikipedia.org/wiki/Ingalls_Building"
+  },
+  {
+   "day": 2,
+   "kind": "opened",
+   "text": "Cement | Beyond Steel",
+   "url": "https://wordpress.lehigh.edu/beyondsteel/topics/cement/"
+  },
+  {
+   "day": 2,
+   "kind": "fetch",
+   "text": "https://www.referenceforbusiness.com/history2/26/Lehigh-Portland-Cement-Company.html",
+   "url": "https://www.referenceforbusiness.com/history2/26/Lehigh-Portland-Cement-Company.html"
+  },
+  {
+   "day": 2,
+   "kind": "fetch",
+   "text": "https://www.findingmrwright.com/17-buildings/unity-church/",
+   "url": "https://www.findingmrwright.com/17-buildings/unity-church/"
+  },
+  {
+   "day": 2,
+   "kind": "move",
+   "text": "jump: The strangest option, taken as the registrar pulled it. Borhek was born in Bethlehem and attended Lehigh. The Lehigh Valley made most of the country's Portland cement before 1907, which is the material under the concrete claim. A jump to the cement trade tests whether the concrete story has a supply-side record that names people the architecture record leaves out.",
+   "options": [
+    {
+     "link": "Lehigh Portland Cement entry into Pacific Northwest 1914",
+     "strangeness": 4
+    },
+    {
+     "link": "Seattle 2025 nomination on early concrete firsts",
+     "strangeness": 2
+    },
+    {
+     "link": "Hurry-Seaman cement patent dispute",
+     "strangeness": 3
+    }
+   ]
+  },
+  {
+   "day": 2,
+   "kind": "opened",
+   "text": "Lehigh Portland Cement Company - Company Profile, Information, Business Description, History, Background Information on Lehigh Portland Cement Company",
+   "url": "https://www.referenceforbusiness.com/history2/26/Lehigh-Portland-Cement-Company.html"
+  },
+  {
+   "day": 2,
+   "kind": "hyp",
+   "text": "H3: H1 (made, sharpened Day 2): The Borhek article's concrete claim has one traceable chain: the Borhek article, the Gould Wikipedia page and a 2013 Historic Tacoma post by one volunteer. The municipal designation report on the same building omits the claim, and the record uses 'first' and 'second' for several different concrete buildings in Seattle. Made reading: the claim is a ranking whose definition the article never states, not a documented fact about Borhek."
+  },
+  {
+   "day": 2,
+   "kind": "breaker",
+   "text": "H1: Strongest evidence against: the Seattle 2025 nomination and the Exchange Building entry show that Seattle buildings of this period were widely described as concrete firsts. A claim with this much local currency may rest on a real building, and a designation report that omits a point is not proof the point is false. Borhek's name is still absent from every source that names the building's designer."
+  },
+  {
+   "day": 2,
+   "kind": "hyp",
+   "text": "H4: H3 (made, Day 2): The record decides who counts in this file. The people who appear in the concrete and Seattle highrise records are the firm principals (Gould, Champney, Aldrich, Wood, Hawley). Borhek, as a draftsman or junior, appears only where a later source names him. The gap is in who gets credited for work done under a principal's name. This is a reading, not a finding; the Walker commission shows Borhek credited directly in 1927."
+  },
+  {
+   "day": 2,
+   "kind": "lead",
+   "text": "Find the Seattle permit or building record for the American Savings Bank/Empire building (City of Seattle permit microfilm is cited in the designation report). It would show whether Borhek is named on any drawing, which decides H1."
+  },
+  {
+   "day": 2,
+   "kind": "lead",
+   "text": "Read the Seattle 2025 American Can Company nomination in full (the PDF did not open this session); it names S. Jennings and the Unity Church and may name the earliest Seattle reinforced concrete buildings and their designers."
+  },
+  {
+   "day": 2,
+   "kind": "lead",
+   "text": "Resolve the Walker NRHP date: National Archives nomination file (catalog.archives.gov/id/75612928, linked from TreeAlive) would settle 1992 Tacoma register, 1994 NRHP, and the 1995 ORCA date."
+  },
+  {
+   "day": 2,
+   "kind": "lead",
+   "text": "Robert Walker and Walker Cut Stone: the Wilkeson quarry and the stone-faced apartments. Find a public business record of the company (not family details) to check the 1927 commission beyond the Historic Tacoma and ORCA entries."
+  },
+  {
+   "day": 2,
+   "kind": "search",
+   "text": "Walker Cut Stone Company Wilkeson quarry history"
+  },
+  {
+   "day": 2,
+   "kind": "search",
+   "text": "Harry J. Trexler Allentown Lehigh Portland Cement founder"
+  },
+  {
+   "day": 2,
+   "kind": "move",
+   "text": "find the person: The day is 8 cards short. Robert Walker is the one client named in the Borhek record with a 1927 commission, and I have only secondary entries on him. A public business record of Walker Cut Stone would add a human story that is not a principal's name.",
+   "options": [
+    {
+     "link": "Walker Cut Stone Company Wilkeson quarry record",
+     "strangeness": 1
+    },
+    {
+     "link": "Harry J. Trexler, Lehigh Portland founder",
+     "strangeness": 4
+    },
+    {
+     "link": "Seattle 2025 nomination full text",
+     "strangeness": 2
+    }
+   ]
+  },
+  {
+   "day": 2,
+   "kind": "unused",
+   "text": "Access refused by the domain. The Unity Church claim was taken from a search result and not opened; it is not pinned as a fetched source.",
+   "url": "https://www.findingmrwright.com/17-buildings/unity-church/"
+  },
+  {
+   "day": 2,
+   "kind": "unused",
+   "text": "Returned a 404 page. The 2010 post that the Gould page cites could not be read, so the concrete claim's original source remains unopened.",
+   "url": "https://www.historictacoma.org/2010/07/11/251/"
+  },
+  {
+   "day": 2,
+   "kind": "end",
+   "text": "Day 2 closes at 31 cards pinned today (96 on the wall), with about 17 strings added. Threads now include: Gould and the concrete buildings; Gould's partners and offices; Seattle civic center plans; Seattle highrise and Trustee Company; Walker Apartments 1927; Lehigh Valley cement; Heath and the Wilkeson stone. Jumps: three (architecture to place history, to patents, and to the cement trade). Human stories gathered (public figures or public-record business figures, no family details): Gould, Champney, Aldrich, Wood, Hawley, Robert Walker, Trexler, Matcham, Eckert, J. Frank Hickey (named only in the nomination). That is about nine of ten, so one more human story is needed before stopping. Current reading (made): the concrete claim rests on one chain; municipal sources omit it; the record gives the Walker commission to Borhek directly in 1927, so Borhek is credited as a principal only where his own name is on the work. Two housekeeping points: a card-id mismatch made one string (K095 to K089) wrong, now flagged by correction card K096; K084 contained an unsupported date gloss, corrected in K087. Open: the Seattle permit record, the 2025 Seattle nomination (PDF not opened), and the Walker NRHP date."
+  },
+  {
+   "day": 3,
+   "kind": "visit",
+   "text": "You set the constraint as ten human stories before theory, but the trail so far is mostly buildings, firms and patents. The cement essay names a company, not a person. Which of the people in the file could you describe without a building attached to them? Pick one and tell me what the public record says about that person's life, not their credits."
+  },
+  {
+   "day": 3,
+   "kind": "search",
+   "text": "Walker Cut Stone Company Tacoma history"
+  },
+  {
+   "day": 3,
+   "kind": "move",
+   "text": "find the person: Day 3 opens on the curator's question: name one person in the file and describe their public life, not their credits. Robert Walker, the 1927 client, is the person with the most entries, so I read the Walker Cut Stone business record for his public role only.",
+   "options": [
+    {
+     "link": "Walker Cut Stone Company Tacoma business record",
+     "strangeness": 1
+    },
+    {
+     "link": "Wilkeson quarry sandstone history",
+     "strangeness": 3
+    },
+    {
+     "link": "Tacoma county history Walker quarry lease 1914",
+     "strangeness": 2
+    }
+   ]
+  },
+  {
+   "day": 3,
+   "kind": "pull",
+   "text": "Wilkeson quarry sandstone history"
+  },
+  {
+   "day": 3,
+   "kind": "fetch",
+   "text": "https://cms.tacoma.gov/planning/historic-preservation/nominationdocs/405%20Sixth%20Ave,%20Walker%20Apartments.pdf",
+   "url": "https://cms.tacoma.gov/planning/historic-preservation/nominationdocs/405%20Sixth%20Ave,%20Walker%20Apartments.pdf"
+  },
+  {
+   "day": 3,
+   "kind": "fetch",
+   "text": "https://www.tacomalibrary.org/blogs/post/the-legacy-of-tacomas-walker-cut-stone-company/",
+   "url": "https://www.tacomalibrary.org/blogs/post/the-legacy-of-tacomas-walker-cut-stone-company/"
+  },
+  {
+   "day": 3,
+   "kind": "opened",
+   "text": "https://cms.tacoma.gov/planning/historic-preservation/nominationdocs/405%20Sixth%20Ave,%20Walker%20Apartments.pdf",
+   "url": "https://cms.tacoma.gov/planning/historic-preservation/nominationdocs/405%20Sixth%20Ave,%20Walker%20Apartments.pdf"
+  },
+  {
+   "day": 3,
+   "kind": "opened",
+   "text": "The Legacy of Tacoma’s Walker Cut Stone Company",
+   "url": "https://www.tacomalibrary.org/blogs/post/the-legacy-of-tacomas-walker-cut-stone-company/"
+  },
+  {
+   "day": 3,
+   "kind": "move",
+   "text": "name everyone: Having opened the 1992 Tacoma landmark nomination, I pin the people it names, public figures only: Walker, Hickey and Borhek, with a lessee and the owners left unnamed. Private people stay counted, not named.",
+   "options": [
+    {
+     "link": "NPS Walker Apartments National Register form (npgallery 39c5bf52)",
+     "strangeness": 1
+    },
+    {
+     "link": "Sam Wilkeson, Northern Pacific secretary, 1869 stone identification",
+     "strangeness": 3
+    },
+    {
+     "link": "J. Frank Hickey, Tacoma Chamber of Commerce, truck and bus history",
+     "strangeness": 2
+    }
+   ]
+  },
+  {
+   "day": 3,
+   "kind": "search",
+   "text": "Sam Wilkeson Northern Pacific secretary Wilkeson town history"
+  },
+  {
+   "day": 3,
+   "kind": "move",
+   "text": "zoom out: The quarry town is named for a railroad secretary. Zooming out from Walker to the place name shows a second public figure in the record, and a naming conflict to check.",
+   "options": [
+    {
+     "link": "Samuel Wilkeson, NYT correspondent and NP secretary (public figure)",
+     "strangeness": 2
+    },
+    {
+     "link": "Wilkeson town plat and incorporation records",
+     "strangeness": 1
+    },
+    {
+     "link": "Wilkeson sandstone in state buildings",
+     "strangeness": 2
+    }
+   ]
+  },
+  {
+   "day": 3,
+   "kind": "hyp_broken",
+   "text": "H3 broken: The 1992 Walker nomination (K104) repeats the concrete claim with Borhek named, a chain older than the 2013 Historic Tacoma post the H3 reading treated as the start. The 'one traceable chain' reading no longer holds, though the 1992 text is still an owner-prepared form with no source of its own given for the claim."
+  },
+  {
+   "day": 3,
+   "kind": "breaker",
+   "text": "H4: The 1992 nomination names Borhek as chief draftsman for Gould, and the 1927 Walker record credits him by name; the claim that Borhek appears only where a later source names him is partly supported and partly broken, since the nomination names him as the designer of work under Gould's name."
+  },
+  {
+   "day": 3,
+   "kind": "hyp",
+   "text": "H5: H5 (made, Day 3): The file's human record splits by material. Named people in the Walker chain are the stone man (Walker), a civic promoter (Hickey), and the architect (Borhek); the cutters, drawers and the lessee who died on site are unnamed or unnamed-by-choice. The record credits whoever held a contract, not whoever worked the stone. Piece I hold against it: the nomination is an owner-prepared form, and its own credit lines may be promotional."
+  },
+  {
+   "day": 3,
+   "kind": "unused",
+   "text": "Blog post; the incorporation date is already confirmed by the Courier-Herald essay, and the piece is commercial travel writing.",
+   "url": "https://simplegoodnesssisters.com/blogs/cocktail-farm/toughest-town-west-of-montana"
+  },
+  {
+   "day": 3,
+   "kind": "unused",
+   "text": "Photo blog with a restated namesake claim; no source of its own, so not pinned.",
+   "url": "https://pnwphotoblog.com/wilkeson-washington/"
+  },
+  {
+   "day": 3,
+   "kind": "unused",
+   "text": "Only snippets opened; the conflict with the MyNorthwest column is noted but the page's family details are out of scope and not pinned.",
+   "url": "https://en.wikipedia.org/wiki/Samuel_Wilkeson_Jr."
+  },
+  {
+   "day": 3,
+   "kind": "fetch",
+   "text": "https://npgallery.nps.gov/GetAsset/39c5bf52-7f72-461b-b17c-2df9d35fcffd",
+   "url": "https://npgallery.nps.gov/GetAsset/39c5bf52-7f72-461b-b17c-2df9d35fcffd"
+  },
+  {
+   "day": 3,
+   "kind": "move",
+   "text": "good neighbour: Before ending the day, I check the federal National Register form for the Walker building, the neighbour source to the 1992 Tacoma nomination, to see whether it repeats the Borhek and concrete wording or gives its own design credit.",
+   "options": [
+    {
+     "link": "NPS Walker Apartments National Register form (npgallery 39c5bf52)",
+     "strangeness": 1
+    },
+    {
+     "link": "Tacoma landmarks register listing record",
+     "strangeness": 2
+    },
+    {
+     "link": "Lehigh Valley cement share, Beyond Steel essay",
+     "strangeness": 4
+    }
+   ]
+  },
+  {
+   "day": 3,
+   "kind": "pull",
+   "text": "Lehigh Valley cement share, Beyond Steel essay"
+  },
+  {
+   "day": 3,
+   "kind": "opened",
+   "text": "https://npgallery.nps.gov/GetAsset/39c5bf52-7f72-461b-b17c-2df9d35fcffd",
+   "url": "https://npgallery.nps.gov/GetAsset/39c5bf52-7f72-461b-b17c-2df9d35fcffd"
+  },
+  {
+   "day": 3,
+   "kind": "breaker",
+   "text": "H1: The 1994 federal National Register form confirms the Walker is a reinforced concrete frame building designed by Borhek (K122). That is evidence against the reading that the concrete itself is unreal. It does not confirm the second-and-third ranking, which the same form leaves out (K123)."
+  },
+  {
+   "day": 3,
+   "kind": "hyp",
+   "text": "H6: H6 (made, Day 3, the working claim): The 'second and third concrete structures' ranking is the least checked part of the Borhek record. The building itself is documented as reinforced concrete, and Borhek's design credit for the Walker is documented in three records. But the ranking appears in one owner-prepared 1992 nomination and in later repeats of it, and the state-certified 1994 federal form does not carry it. Someone could dispute this by finding a permit or directory that puts the ranking, or Borhek's name, on the Gould buildings. Strongest evidence against: the Seattle 2025 nomination and the Exchange Building entry show Seattle concrete firsts were widely claimed, so the ranking may have a real basis that no record I opened has yet."
+  },
+  {
+   "day": 3,
+   "kind": "lead",
+   "text": "Day 4 target: find one primary record for the Gould Seattle buildings (permit, city directory, or the 1906 trade press) that names Borhek or Gould on the American Savings Bank or Empire building. The 1994 federal form now shows Borhek as Gould's head draftsman in 1905, which makes a permit under his name more likely to exist."
+  },
+  {
+   "day": 3,
+   "kind": "lead",
+   "text": "Hickey: the 1994 federal form and the 1992 nomination both describe him as a civic leader and truck and bus operator. A public record of the 1913 Tacoma-Puyallup Transit line or of the Tacoma Chamber of Commerce presidency would test his public life without reaching private family detail."
+  },
+  {
+   "day": 3,
+   "kind": "lead",
+   "text": "Walker's Winnipeg and Kasota years: the nomination names C. W. Babcock and Company in Kasota, Minnesota, a public firm. A Minnesota stone-trade record would test the apprenticeship account from outside the Tacoma record."
+  },
+  {
+   "day": 3,
+   "kind": "end",
+   "text": "Day 3 closed with 34 cards pinned (K097 to K130), a day share met. Threads: Walker and the stone trade; Walker Apartments 1927; Hickey and the motor trade; Gould and the concrete buildings; Wilkeson namesake and the town; Wilkeson sandstone and the quarry; Borhek and the Tacoma record; Fort Nisqually and Point Defiance; Lehigh Valley cement and the Northwest. The curator's question is answered in part: Walker is the person with a documented life in the file (apprenticeship in Bristol, Winnipeg, Minnesota, Tacoma 1907, sons, quarry lease, the 1959 sale), and Hickey is a second. The wife stays unnamed; no source opened names her, and she stays an absence, not one of the ten. Held claim (H6, made): the concrete ranking is the least checked part of the Borhek record, though the building is documented as reinforced concrete. The 1992 owner-prepared nomination carries the ranking; the state-certified 1994 federal form omits it. Breaks: H3 struck by the 1992 text; H4 given a partial breaker. Still short of the 150-card floor by about 20; no new jump today, so a third jump must come on Day 4. Day 4 should look for a primary record of the Gould Seattle buildings and open a Minnesota stone-trade record."
+  },
+  {
+   "day": 4,
+   "kind": "search",
+   "text": "American Savings Bank building Seattle Gould 1905 concrete"
+  },
+  {
+   "day": 4,
+   "kind": "move",
+   "text": "hinge date: Day 4 target: find one primary record (permit, directory, 1906 trade press) that names Borhek or Gould on the American Savings Bank or Empire building. The concrete claim turns on which year and which building.",
+   "options": [
+    {
+     "link": "Seattle Empire Building 1905 permit or trade press",
+     "strangeness": 2
+    },
+    {
+     "link": "Tacoma Daily Ledger Auditorium Dance Hall review",
+     "strangeness": 2
+    },
+    {
+     "link": "Lehigh University alumni record for Borhek",
+     "strangeness": 3
+    },
+    {
+     "link": "Ransome reinforced concrete patent licensing",
+     "strangeness": 4
+    }
+   ]
+  },
+  {
+   "day": 4,
+   "kind": "fetch",
+   "text": "https://www.seattle.gov/Documents/Departments/Neighborhoods/HistoricPreservation/Landmarks/RelatedDocuments/central-building-designation.pdf",
+   "url": "https://www.seattle.gov/Documents/Departments/Neighborhoods/HistoricPreservation/Landmarks/RelatedDocuments/central-building-designation.pdf"
+  },
+  {
+   "day": 4,
+   "kind": "fetch",
+   "text": "https://pcad.lib.washington.edu/person/1842/",
+   "url": "https://pcad.lib.washington.edu/person/1842/"
+  },
+  {
+   "day": 4,
+   "kind": "move",
+   "text": "good neighbour: The search gave Gould-only credit in the photo record, Emporis and PCAD. I open the Seattle designation report in full to check whether Borhek is named anywhere on the American Savings Bank or Empire building.",
+   "options": [
+    {
+     "link": "Seattle designation report full text (central-building-designation.pdf)",
+     "strangeness": 1
+    },
+    {
+     "link": "PCAD Gould person page (pcad.lib.washington.edu/person/1842)",
+     "strangeness": 2
+    },
+    {
+     "link": "Emporis American Savings Bank entry",
+     "strangeness": 2
+    }
+   ]
+  },
+  {
+   "day": 4,
+   "kind": "opened",
+   "text": "https://www.seattle.gov/Documents/Departments/Neighborhoods/HistoricPreservation/Landmarks/RelatedDocuments/central-building-designation.pdf",
+   "url": "https://www.seattle.gov/Documents/Departments/Neighborhoods/HistoricPreservation/Landmarks/RelatedDocuments/central-building-designation.pdf"
+  },
+  {
+   "day": 4,
+   "kind": "opened",
+   "text": "https://pcad.lib.washington.edu/person/1842/",
+   "url": "https://pcad.lib.washington.edu/person/1842/"
+  },
+  {
+   "day": 4,
+   "kind": "search",
+   "text": "Crescent Ballroom Tacoma history building"
+  },
+  {
+   "day": 4,
+   "kind": "fetch",
+   "text": "https://en.wikipedia.org/wiki/A._Warren_Gould",
+   "url": "https://en.wikipedia.org/wiki/A._Warren_Gould"
+  },
+  {
+   "day": 4,
+   "kind": "move",
+   "text": "what vanished: The designation report and PCAD bio are opened. The Gould-Borhek concrete buildings are described as destroyed (American Savings Bank/Empire, 1904-06). Next, check what the record keeps of the Crescent Ballroom, the infobox building the article never explains.",
+   "options": [
+    {
+     "link": "Historic Tacoma Borhek profile (historictacoma.org)",
+     "strangeness": 1
+    },
+    {
+     "link": "Gould 1918 reinforced concrete railroad tie patent",
+     "strangeness": 4
+    },
+    {
+     "link": "Crescent Ballroom Tacoma history search",
+     "strangeness": 2
+    }
+   ]
+  },
+  {
+   "day": 4,
+   "kind": "pull",
+   "text": "Gould 1918 reinforced concrete railroad tie patent"
+  },
+  {
+   "day": 4,
+   "kind": "opened",
+   "text": "A. Warren Gould",
+   "url": "https://en.wikipedia.org/wiki/A._Warren_Gould"
+  },
+  {
+   "day": 4,
+   "kind": "fetch",
+   "text": "https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/07001458.pdf",
+   "url": "https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/07001458.pdf"
+  },
+  {
+   "day": 4,
+   "kind": "fetch",
+   "text": "https://www.historictacoma.org/2010/07/11/251/",
+   "url": "https://www.historictacoma.org/2010/07/11/251/"
+  },
+  {
+   "day": 4,
+   "kind": "move",
+   "text": "catalogue first: The Crescent Ballroom is real and sits in a 2008 NRHP listing (07001458) that the Borhek article cites. Before any reading I catalogue that primary nomination in full, since it resolves the open lead on the 1921/1922 date and the building's architect.",
+   "options": [
+    {
+     "link": "Auditorium Dance Hall NRHP nomination PDF (npgallery pdfhost 07001458)",
+     "strangeness": 1
+    },
+    {
+     "link": "Manley-Thompson Ford Agency NRHP 07001386",
+     "strangeness": 2
+    },
+    {
+     "link": "Historic Tacoma Borhek profile",
+     "strangeness": 2
+    }
+   ]
+  },
+  {
+   "day": 4,
+   "kind": "opened",
+   "text": "https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/07001458.pdf",
+   "url": "https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/07001458.pdf"
+  },
+  {
+   "day": 4,
+   "kind": "opened",
+   "text": "404 Error : Historic Tacoma",
+   "url": "https://www.historictacoma.org/2010/07/11/251/"
+  },
+  {
+   "day": 4,
+   "kind": "fetch",
+   "text": "https://patents.google.com/patent/US1268235A/en",
+   "url": "https://patents.google.com/patent/US1268235A/en"
+  },
+  {
+   "day": 4,
+   "kind": "move",
+   "text": "jump: Taking the registrar's strangest option: Gould's 1918 reinforced concrete railroad tie patent, cited in the PCAD bio. A jump from architecture to the patent and railway-hardware trade tests whether Gould's concrete work has an inventor's record that names him alone.",
+   "options": [
+    {
+     "link": "Google Patents US1268235 reinforced concrete railroad tie",
+     "strangeness": 4
+    },
+    {
+     "link": "Seattle Post-Intelligencer 1918 patents list",
+     "strangeness": 3
+    },
+    {
+     "link": "Gould 1922 death in Tacoma Union Station (PCAD)",
+     "strangeness": 2
+    }
+   ]
+  },
+  {
+   "day": 4,
+   "kind": "search",
+   "text": "US1268235 reinforced concrete railroad tie Gould patent"
+  },
+  {
+   "day": 4,
+   "kind": "move",
+   "text": "bridge: The 2007 Auditorium nomination was prepared by a co-author of two books cited in the Borhek article. I bridge the Auditorium record to the Borhek article's own source list to test whether the 'record' comes from one author network.",
+   "options": [
+    {
+     "link": "Borhek article reference list (Vanishing Tacoma, Downtown Tacoma co-authors)",
+     "strangeness": 2
+    },
+    {
+     "link": "Anton Huth brewing and Carlton Hotel record",
+     "strangeness": 2
+    },
+    {
+     "link": "Pat O'Day public radio record",
+     "strangeness": 3
+    }
+   ]
+  },
+  {
+   "day": 4,
+   "kind": "pull",
+   "text": "Pat O'Day public radio record"
+  },
+  {
+   "day": 4,
+   "kind": "search",
+   "text": "Pat O'Day Northwest radio Tacoma Crescent Ballroom"
+  },
+  {
+   "day": 4,
+   "kind": "hyp",
+   "text": "H7: H7 (made, Day 4): The Borhek record splits by city. Tacoma-prepared records (the 1992 Walker nomination, the 1994 federal form, the 2007 Auditorium nomination, the Borhek article) credit Borhek with the Seattle Savings Bank and Empire buildings. Seattle-side records (the 2008 designation report, the PCAD Gould page, the 1907 photo record, Emporis) credit Gould alone and name no Borhek. The Tacoma records are also written by one local-history network. So the Seattle credit to Borhek rests on the Tacoma side only."
+  },
+  {
+   "day": 4,
+   "kind": "breaker",
+   "text": "H1: The 2007 Auditorium nomination, a state-reviewed NRHP form, names Borhek as Gould's Seattle head draftsman and credits him with the Savings Bank and Empire designs (K131, K136). That is a later primary record that names him, against the reading that only one text carries the credit. It still does not repeat the second-and-third ranking."
+  },
+  {
+   "day": 4,
+   "kind": "lead",
+   "text": "Day 5 target: find a Seattle permit, city directory entry or 1906 trade-press item that names Borhek on the American Savings Bank or Empire building. Also settle whether the 1905 office and the 1904 obituary date are the same Gould move."
+  },
+  {
+   "day": 4,
+   "kind": "lead",
+   "text": "Borhek education: Lehigh (Wikipedia) versus Boston (2007 nomination). A Lehigh alumni or catalogue record would settle it; if none exists, the Lehigh link is unsupported."
+  },
+  {
+   "day": 4,
+   "kind": "lead",
+   "text": "The 1918 Gould patent text was not opened; only citation lists and PCAD were. Open the patent full text to check the inventor's name and claimed structure before the patent is used further."
+  },
+  {
+   "day": 4,
+   "kind": "lead",
+   "text": "Auditorium 1921/1922 date: the form says 1921 construction in one place and 1922 in another. A Tacoma Daily Ledger November 1921 notice describes the hall as planned, so build date likely 1921-22; check a building permit if one is indexed."
+  },
+  {
+   "day": 4,
+   "kind": "unused",
+   "text": "Seen in search results only; the HistoryLink and CelebrityAccess entries already covered O'Day's public record, so I did not open it.",
+   "url": "https://www.seattletimes.com/seattle-news/seattle-broadcasting-legend-pat-oday-has-died-his-son-says/"
+  },
+  {
+   "day": 4,
+   "kind": "unused",
+   "text": "Blog-level history of the Crescent with no dates or architect; the NRHP nomination gives the same building in primary detail.",
+   "url": "https://www.tacomatales.org/2022/04/22/the-crescent-ballroom/"
+  },
+  {
+   "day": 4,
+   "kind": "search",
+   "text": "Borhek Lehigh University alumni architect Bethlehem 1883"
+  },
+  {
+   "day": 4,
+   "kind": "move",
+   "text": "catalogue first: Four cards short of today's share. I follow the open education lead: test the Lehigh claim against a university record before using it again.",
+   "options": [
+    {
+     "link": "Lehigh University alumni directory Borhek",
+     "strangeness": 1
+    },
+    {
+     "link": "Seattle city directory 1905 Borhek draftsman",
+     "strangeness": 2
+    },
+    {
+     "link": "Bethlehem Pennsylvania architect records",
+     "strangeness": 3
+    }
+   ]
+  },
+  {
+   "day": 4,
+   "kind": "hyp",
+   "text": "H8: H7 status after Day 4 extra reading: the Lehigh claim (Wikipedia list, Tacoma city chapter, Historic Tacoma pages) comes from the same family of texts. The city chapter is the only one with a different institutional origin, and it still repeats Lehigh without a registrar record. Education remains unverified, not broken."
+  },
+  {
+   "day": 4,
+   "kind": "end",
+   "text": "Day 4 close. 31 cards pinned today (K131 to K161), 161 on the wall. Threads now include the Auditorium and Crescent Ballroom, Borhek biography conflicts, Gould and the concrete buildings, Gould concrete patent, Who writes the Tacoma record, and Borhek and professional bodies. Three jumps logged, the patent being the strangest. Strongest new finding: the 2007 NRHP nomination for the Crescent Ballroom is a primary, state-certified source that names Borhek as architect; it is prepared by a co-author of the Borhek article's books. Held claim (made, H7): credit for Borhek's Seattle work rests on Tacoma-side records, while Seattle-side records name Gould alone. Pinned breaker against H1. Lehigh education is still unverified. Next day: a Seattle permit or directory is the open test."
+  },
+  {
+   "day": 5,
+   "kind": "search",
+   "text": "American Savings Bank Empire Building Seattle 1906 architect Gould"
+  },
+  {
+   "day": 5,
+   "kind": "move",
+   "text": "hinge date: Day 5 opens on the open lead: a Seattle permit, directory or 1906 trade-press item that names Borhek or Gould on the American Savings Bank or Empire building. The concrete claim turns on which year and which building, so I search for the primary record first.",
+   "options": [
+    {
+     "link": "Seattle 1906 trade press American Savings Bank Empire Building Borhek",
+     "strangeness": 1
+    },
+    {
+     "link": "Seattle Empire Building 1906 reinforced concrete second structure",
+     "strangeness": 2
+    },
+    {
+     "link": "Lehigh Valley Portland cement 1905 concrete buildings Seattle",
+     "strangeness": 4
+    }
+   ]
+  },
+  {
+   "day": 5,
+   "kind": "fetch",
+   "text": "https://www.rogersbuilding.org/architecture/",
+   "url": "https://www.rogersbuilding.org/architecture/"
+  },
+  {
+   "day": 5,
+   "kind": "fetch",
+   "text": "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/78002749_text",
+   "url": "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/78002749_text"
+  },
+  {
+   "day": 5,
+   "kind": "opened",
+   "text": "Architecture of the Rogers Building | Terracotta, Granite & Edwardian Design",
+   "url": "https://www.rogersbuilding.org/architecture/"
+  },
+  {
+   "day": 5,
+   "kind": "opened",
+   "text": "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/78002749_text",
+   "url": "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/78002749_text"
+  },
+  {
+   "day": 5,
+   "kind": "fetch",
+   "text": "https://en.wikipedia.org/wiki/DocuSign_Tower",
+   "url": "https://en.wikipedia.org/wiki/DocuSign_Tower"
+  },
+  {
+   "day": 5,
+   "kind": "search",
+   "text": "Édouard Frère Champney architect Seattle Vancouver Gould & Champney"
+  },
+  {
+   "day": 5,
+   "kind": "opened",
+   "text": "Docusign Tower",
+   "url": "https://en.wikipedia.org/wiki/DocuSign_Tower"
+  },
+  {
+   "day": 5,
+   "kind": "fetch",
+   "text": "https://www.seattle.gov/documents/Departments/Neighborhoods/HistoricPreservation/Landmarks/RelatedDocuments/ywca-building-designation.pdf",
+   "url": "https://www.seattle.gov/documents/Departments/Neighborhoods/HistoricPreservation/Landmarks/RelatedDocuments/ywca-building-designation.pdf"
+  },
+  {
+   "day": 5,
+   "kind": "fetch",
+   "text": "http://dictionaryofarchitectsincanada.org/node/2677",
+   "url": "http://dictionaryofarchitectsincanada.org/node/2677"
+  },
+  {
+   "day": 5,
+   "kind": "opened",
+   "text": "https://www.seattle.gov/documents/Departments/Neighborhoods/HistoricPreservation/Landmarks/RelatedDocuments/ywca-building-designation.pdf",
+   "url": "https://www.seattle.gov/documents/Departments/Neighborhoods/HistoricPreservation/Landmarks/RelatedDocuments/ywca-building-designation.pdf"
+  },
+  {
+   "day": 5,
+   "kind": "opened",
+   "text": "Welcome to Biographical Dictionary of Architects in Canada | Biographical Dictionary of Architects in Canada",
+   "url": "http://dictionaryofarchitectsincanada.org/node/2677"
+  },
+  {
+   "day": 5,
+   "kind": "fetch",
+   "text": "https://en.wikipedia.org/wiki/A._Warren_Gould",
+   "url": "https://en.wikipedia.org/wiki/A._Warren_Gould"
+  },
+  {
+   "day": 5,
+   "kind": "opened",
+   "text": "A. Warren Gould",
+   "url": "https://en.wikipedia.org/wiki/A._Warren_Gould"
+  },
+  {
+   "day": 5,
+   "kind": "search",
+   "text": "Lehigh University Borhek architecture student 1900s"
+  },
+  {
+   "day": 5,
+   "kind": "move",
+   "text": "catalogue first: Four cards short of the day's share. The open education lead needs a university record before Lehigh is used again, so I catalogue the Lehigh-side record first.",
+   "options": [
+    {
+     "link": "Lehigh University Borhek architecture alumni record",
+     "strangeness": 1
+    },
+    {
+     "link": "Bethlehem Pennsylvania architect Borhek 1883 birth record",
+     "strangeness": 3
+    },
+    {
+     "link": "Lehigh Portland cement Metaline Falls 1914",
+     "strangeness": 4
+    }
+   ]
+  },
+  {
+   "day": 5,
+   "kind": "pull",
+   "text": "Lehigh Portland cement Metaline Falls 1914"
+  },
+  {
+   "day": 5,
+   "kind": "fetch",
+   "text": "https://cms.cityoftacoma.org/planning/historic-preservation/nominating/architectural-styles-and-architects.pdf",
+   "url": "https://cms.cityoftacoma.org/planning/historic-preservation/nominating/architectural-styles-and-architects.pdf"
+  },
+  {
+   "day": 5,
+   "kind": "opened",
+   "text": "https://cms.cityoftacoma.org/planning/historic-preservation/nominating/architectural-styles-and-architects.pdf",
+   "url": "https://cms.cityoftacoma.org/planning/historic-preservation/nominating/architectural-styles-and-architects.pdf"
+  },
+  {
+   "day": 5,
+   "kind": "hyp",
+   "text": "H9: H9 (made, Day 5): The 'second and third concrete structures' ranking for the Seattle bank and Empire buildings is carried by the Tacoma-side family (1992 nomination, 2007 and 1994 forms, 2011 Historic Tacoma guide, Borhek and Gould Wikipedia articles, Rogers site). The Seattle-side records I opened call the same buildings steel-frame (2010 YWCA designation report, DocuSign Tower page) or name Gould alone (1978 Arctic form, 1907 photo record). So the ranking should not be cited as documented work of Borhek. Made reading, not a finding. | breaker: The 2010 YWCA report calls the 1913 Seattle YWCA 'steel-reinforced concrete', so Seattle usage does not treat steel frame and reinforced concrete as exclusive; the bank may have had both."
+  },
+  {
+   "day": 5,
+   "kind": "breaker",
+   "text": "H6: Day 5 check: the 2010 Seattle YWCA designation report calls its own 1913 building 'steel-reinforced concrete' while calling the bank 'steel-frame', so the two terms are not exclusive in Seattle usage. A steel-framed building with concrete floors could still fit the reinforced-concrete ranking, which keeps H6 open."
+  },
+  {
+   "day": 5,
+   "kind": "unused",
+   "text": "Opened the full 30-page guide. Only the Borhek, Heath, Twichell and Gove entries were used; the style sections (Victorian, Craftsman, Tudor, Colonial Revival) and the other architects' entries were not used for this thread.",
+   "url": "https://cms.cityoftacoma.org/planning/historic-preservation/nominating/architectural-styles-and-architects.pdf"
+  },
+  {
+   "day": 5,
+   "kind": "lead",
+   "text": "Seattle permit for the 1904-06 American Savings Bank and Empire buildings is still not found. The 2010 YWCA report says steel-frame; the Tacoma guides say concrete. A permit or drawing signed by Gould or Borhek would settle which, and whether Borhek is named on any sheet."
+  },
+  {
+   "day": 5,
+   "kind": "lead",
+   "text": "The Gould Wikipedia article cites the 1978 Arctic nomination for a January 1871 birth in Amherst; the nomination gives 1872 and does not name Amherst. Find a Nova Scotia birth record (public archive) before any birth year is used again."
+  },
+  {
+   "day": 5,
+   "kind": "lead",
+   "text": "Champney's Tacoma Elks Temple (1914-15) is a second Beaux-Arts commission in Tacoma with a named architect, and it is absent from the Borhek record. Check whether the Tacoma Elks Temple has a National Register or city record that names its architect, to test whether Tacoma credits flow through named architects only."
+  },
+  {
+   "day": 5,
+   "kind": "lead",
+   "text": "Ten human stories for the constraint card (public figures only, so far): Gould (state-society president, expelled from the state AIA chapter); Champney (Paris-trained designer, Seattle 1907-1926); Joseph R. Lewis (territorial chief justice, first owner of the Arctic site); Frederick Heath (school architect 1902-1920, hollow tile patent); Luther Twichell (Architects' Club founder, Point Defiance Pagoda); Robert Walker (stone quarry lessee); Hickey (bus line founder); Samuel Wilkeson (railroad surveyor, namesake); Pat O'Day (dance promoter); Anton Huth (brewer, estate owner). Private people are counted, not named."
+  },
+  {
+   "day": 5,
+   "kind": "end",
+   "text": "Day 5, Season 2. Pinned 26 cards (K162 to K187, one correction included) from Seattle, Tacoma and Lehigh records; about four short of the day's share, and the overall floor was already met. Opened the 1978 Arctic Building nomination, the 2010 YWCA designation report, the Gould Wikipedia article, the DocuSign Tower page, the Rogers Building site and the 2011 Historic Tacoma guide chapter. Moves: hinge date (permit search, Seattle side), catalogue first (Lehigh education record), with the strangest option (Lehigh cement) taken by the registrar's pull and not followed beyond the search.\n\nMade claim, held against evidence (H9): the 'second and third concrete structures' ranking for the Seattle bank and Empire buildings is carried by the Tacoma-side family of texts. The Seattle-side records I opened either call the same building steel-frame (2010 YWCA report; DocuSign Tower page) or name Gould alone (1978 Arctic form; 1907 photo record). Strongest evidence against: the 2010 YWCA report calls its own building steel-reinforced concrete, so steel and concrete are not exclusive terms in the Seattle record. The ranking may still be true of a steel-framed building with concrete floors. The claim is unresolved until a permit or drawing turns up.\n\nAlso new: a 1904 Lehigh student shares Borhek's surname (coincidence only; not named, since a private person). The Lehigh claim remains unsupported by any registrar record. Champney, Gould and Heath pinned as public-life human stories. The Gould birth year is cited to a source that gives a different year. Constraint card: about ten public human stories are on the wall; they are listed in the leads."
+  }
+ ]
+}

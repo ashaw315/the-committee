@@ -1,0 +1,36 @@
+{
+ "first_notice": "Out of the Borhek article I fixed on the claim that Borhek and A. Warren Gould built the second and third reinforced concrete structures in the United States, and on the Crescent Ballroom, which the infobox names but the body never mentions. The article is a short list of credits, and most of its people appear only as names attached to buildings.",
+ "cards": 187,
+ "strings": 94,
+ "by_mark": {
+  "documented": 145,
+  "coincidence": 11,
+  "made": 4,
+  "absence": 27
+ },
+ "moves": 21,
+ "move_counts": {
+  "name everyone": 2,
+  "what vanished": 2,
+  "jump": 4,
+  "hinge date": 3,
+  "good neighbour": 3,
+  "find the person": 2,
+  "zoom out": 1,
+  "catalogue first": 3,
+  "bridge": 1
+ },
+ "searches": 21,
+ "fetches": 32,
+ "sources_used": 64,
+ "pages_opened_not_used": 95,
+ "hypotheses": 9,
+ "broken": 2,
+ "stopped": null,
+ "susceptibility": 0.36,
+ "tokens": {
+  "input": 214,
+  "output": 208634
+ },
+ "next_susceptibility": 0.26
+}
