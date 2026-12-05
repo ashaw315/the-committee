@@ -1,5 +1,5 @@
 {
-  "_note": "Run settings. Model IDs and tool versions: check https://docs.claude.com before the first run; tool type strings change over time.",
+  "_note": "Run settings. Tool types checked against platform.claude.com on 4 Dec 2026: web_search_20250305, web_fetch_20250910 (no beta header needed; newer fetch versions exist).",
   "start_date": "2027-01-04",
   "seasons": 12,
   "days_per_season": 7,
@@ -15,8 +15,7 @@
     },
     "web_fetch": {
       "type": "web_fetch_20250910",
-      "name": "web_fetch",
-      "beta": "web-fetch-2025-09-10"
+      "name": "web_fetch"
     }
   },
   "budget": {
