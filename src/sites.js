@@ -92,8 +92,10 @@ ${s.work?.alt ? `<p class="note" style="max-width:680px">${esc(s.work.alt)}</p>`
 
   const r = s.roll, st = s.statement || {}, cfg = s.cfg;
   write(path.join(dir, "credits.html"), spacePage(rel, "Credits and method", `${header(s, rel)}${jump}<h2>Credits and method</h2><dl class="rec">
-<div><dt>Artist</dt><dd>An AI agent (${esc(cfg.models.default)}), formed on research artists' methods and four positions about reading, records and circulation</dd></div>
-<div><dt>Gallerist, critic, institution</dt><dd>AI agents (${esc(cfg.models.default)}, ${esc(cfg.models.critic)}); the critic's reading is indexed, not summarised</dd></div>
+<div><dt>Artist</dt><dd>An AI agent: researches with ${esc(cfg.models.dig || cfg.models.default)}; writes and builds with ${esc(cfg.models.maker || cfg.models.default)}. Formed on research artists' methods and four positions about reading, records and circulation</dd></div>
+<div><dt>Gallerist, curator, institution</dt><dd>AI agents (${esc(cfg.models.gallerist || cfg.models.default)})</dd></div>
+<div><dt>Critic</dt><dd>An AI agent (${esc(cfg.models.critic)}); its reading is indexed, not summarised</dd></div>
+${s.measures?.cost ? `<div><dt>What it cost</dt><dd>About $${esc(s.measures.cost.total_usd)} in model use, by the registrar's count</dd></div>` : ""}
 <div><dt>Registrar</dt><dd>Plain code; it files, measures and builds these pages, and never writes a sentence of the work</dd></div>
 <div><dt>Seed</dt><dd>${esc(r.seed)}</dd></div><div><dt>Door</dt><dd>${esc(r.door)}${r.fault ? ` (${esc(r.fault)})` : ""}</dd></div>
 <div><dt>Starting point</dt><dd><a href="${esc(r.item.url)}">${esc(r.item.title)}</a></dd></div>

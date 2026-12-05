@@ -3,6 +3,10 @@ import fs from "node:fs";
 import path from "node:path";
 import { Archive } from "./lib/archive.js";
 import { webShape } from "./web.js";
+import { costOf } from "./lib/claude.js";
+import fs_ from "node:fs";
+import path_ from "node:path";
+const PRICES = (() => { try { return JSON.parse(fs_.readFileSync(path_.join(path_.dirname(new URL(import.meta.url).pathname), "..", "config", "run.json"), "utf8")).prices_per_million; } catch { return {}; } })();
 
 const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
 
@@ -28,7 +32,8 @@ export function measures(state) {
     broken: state.hypotheses.filter(h => h.status === "broken").length,
     stopped: state.stopped,
     susceptibility: state.susceptibility,
-    tokens: { input: state.usage.input_tokens, output: state.usage.output_tokens }
+    tokens: { input: state.usage.input_tokens, output: state.usage.output_tokens },
+    cost: costOf(state.usage, PRICES)
   };
 }
 

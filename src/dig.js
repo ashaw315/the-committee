@@ -156,8 +156,8 @@ export async function session({ client, root, cfg, state, roll, day, extras, log
   let nudges = 0; state.out_of_turns = false;
   for (let turn = 0; turn < maxTurns; turn++) {
     if (turn >= maxTurns - 3) state.out_of_turns = true;
-    const msg = await client.create({ model: cfg.models.default, max_tokens: B.max_tokens, system, tools, messages, betas: cfg.tools.web_fetch.beta ? [cfg.tools.web_fetch.beta] : undefined });
-    track(state, msg);
+    const msg = await client.create({ model: cfg.models.dig || cfg.models.default, max_tokens: B.max_tokens, system, tools, messages, betas: cfg.tools.web_fetch.beta ? [cfg.tools.web_fetch.beta] : undefined });
+    track(state, msg, "artist: dig");
     recordServerBlocks(state, day, msg.content);
     messages.push({ role: "assistant", content: msg.content });
     if (msg.stop_reason === "pause_turn") continue;

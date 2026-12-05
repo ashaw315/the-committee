@@ -37,10 +37,12 @@ export function jsonOf(msg) {
   return JSON.parse(t.slice(start, end + 1));
 }
 
-export function track(state, msg) {
+export function track(state, msg, role = "other") {
   const u = msg.usage || {};
   state.usage.input_tokens += u.input_tokens || 0;
   state.usage.output_tokens += u.output_tokens || 0;
+  const k = `${role}|${msg.model || "?"}`, b = ((state.usage.by ||= {})[k] ||= { input: 0, output: 0, cache_read: 0, cache_write: 0, calls: 0 });
+  b.input += u.input_tokens || 0; b.output += u.output_tokens || 0; b.cache_read += u.cache_read_input_tokens || 0; b.cache_write += u.cache_creation_input_tokens || 0; b.calls++;
   const st = u.server_tool_use || {};
   state.usage.searches += st.web_search_requests || 0;
   state.usage.fetches += st.web_fetch_requests || 0;
@@ -58,4 +60,14 @@ function cache(p) {
     content[content.length - 1] = { ...content[content.length - 1], cache_control: C };
     return { ...m, content };
   });
+}
+
+// What the season cost, by agent and model, from the tracked usage and the prices in config.
+export function costOf(usage, prices = {}) {
+  const rows = Object.entries(usage.by || {}).map(([k, b]) => {
+    const [role, model] = k.split("|"), p = prices[model] || prices[model?.replace(/-\d{8}$/, "")] || null;
+    const usd = p ? (b.input * p.input + b.cache_write * p.input * 1.25 + b.cache_read * p.cache_read + b.output * p.output) / 1e6 : null;
+    return { role, model, ...b, usd: usd == null ? null : +usd.toFixed(3) };
+  });
+  return { rows, total_usd: +rows.reduce((a, r) => a + (r.usd || 0), 0).toFixed(2), note: prices._note || "" };
 }

@@ -53,8 +53,8 @@ export async function make({ client, root, cfg, state, roll, statementDoc, outDi
   const written = new Set();
   let done = null;
   for (let turn = 0; turn < 30 && !done; turn++) {
-    const msg = await client.create({ model: cfg.models.default, max_tokens: 16000, system, tools: TOOLS, messages });
-    track(state, msg);
+    const msg = await client.create({ model: cfg.models.maker || cfg.models.default, max_tokens: 16000, system, tools: TOOLS, messages });
+    track(state, msg, "artist: build");
     messages.push({ role: "assistant", content: msg.content });
     const uses = msg.content.filter(b => b.type === "tool_use");
     if (!uses.length) { messages.push({ role: "user", content: "Use write_page for each file, then done_building." }); continue; }

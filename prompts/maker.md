@@ -7,6 +7,7 @@ Finish, to the standard of the best museum, editorial and studio sites:
 - A reading column of 650 to 700 px where there is reading. Plates: one thing given a whole screen, numbered, with a caption and credit line in small type.
 - Records: ruled tables of facts under the thing, where the material has facts.
 - Colour taken from the material; otherwise paper and ink, plus at most one colour.
+- At least one plate is a picture: drawn in SVG or canvas from the material itself (a diagram of the actual record, a map from real coordinates, a measured drawing of the object, the web of strings), not a box of text. Never reproduce someone else's image.
 - Motion that holds still: pin a plate while text moves past, reveal a figure when the reader reaches it. Never decoration.
 - Sparse in the body, dense in the margins: the apparatus carries the detail.
 

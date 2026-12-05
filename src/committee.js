@@ -11,11 +11,11 @@ export function position(root, agent) {
 const wallText = (state, n = 80) => state.cards.slice(0, n).map(c => `${c.id} [${c.mark}] ${c.title}: ${c.fact}`).join("\n");
 const trailText = state => state.trail.filter(t => ["move", "hyp", "hyp_broken", "breaker", "notice", "question"].includes(t.kind)).map(t => `Day ${t.day} ${t.kind}: ${t.text}`).join("\n");
 
-async function ask(client, cfg, state, system, user, model) {
+async function ask(client, cfg, state, system, user, model, role = "other") {
   const messages = [{ role: "user", content: user }];
   for (let attempt = 0; attempt < 2; attempt++) {
     const msg = await client.create({ model: model || cfg.models.default, max_tokens: cfg.budget.max_tokens_writing || 16000, system, messages });
-    track(state, msg);
+    track(state, msg, role);
     try { return jsonOf(msg); }
     catch (e) {
       if (attempt) throw e;
@@ -27,7 +27,7 @@ async function ask(client, cfg, state, system, user, model) {
 export async function curatorVisit({ client, root, cfg, state, roll }) {
   const system = prompt(root, "shared", "curator") + "\n\nPOSITION PAPER:\n" + position(root, "institution");
   const user = `Starting point: ${roll.item.title}. Constraint: ${roll.constraint.name}.\nArtist's question: ${state.question}\nArtist's susceptibility: ${state.susceptibility.toFixed(2)}\n\nTRAIL SO FAR:\n${trailText(state)}\n\nWALL SO FAR:\n${wallText(state)}`;
-  const v = await ask(client, cfg, state, system, user);
+  const v = await ask(client, cfg, state, system, user, cfg.models.curator, "curator");
   state.trail.push({ day: 3, kind: "visit", text: v.exchanges?.[0]?.text || "" });
   return v;
 }
@@ -37,7 +37,7 @@ export async function statement({ client, root, cfg, state, roll }) {
   const strings = state.strings.map(s => `${s.from} ${s.verb} ${s.to} [${s.type}] (${s.reason})`).join("\n");
   const hyps = state.hypotheses.map(h => `${h.id} (${h.status}) ${h.text}${h.breaker ? " | breaker: " + h.breaker : ""}${h.by ? " | broken by: " + h.by : ""}`).join("\n");
   const user = `Starting point: ${roll.item.title} (${roll.item.url}). Constraint: ${roll.constraint.name}.\nFirst notice: ${state.first_notice}\nQuestion: ${state.question}\nWhy the dig stopped: ${state.stopped?.why || "budget"}\n\nWALL:\n${wallText(state, 300)}\n\nSTRINGS:\n${strings}\n\nHYPOTHESES:\n${hyps}\n\nSOURCES OPENED: ${[...new Set(state.opened)].slice(0, 200).join(" ")}`;
-  return ask(client, cfg, state, system, user, cfg.models.statement);
+  return ask(client, cfg, state, system, user, cfg.models.statement, "artist: statement");
 }
 
 function retrieve(root, query, k = 8) {
@@ -57,7 +57,7 @@ export async function day7({ client, root, cfg, state, roll, statementDoc, work,
   const workText = `Title: ${work.title}\nForm: ${work.description}\nSpine: strategy ${work.spine} (${work.spine_finding || ""})${work.second ? `; second: strategy ${work.second} (${work.second_finding || ""})` : ""}\nAccess: ${work.access_note || ""}`;
   const stText = `${statementDoc.title} (argues from position ${statementDoc.position ?? "?"}, against ${statementDoc.against_position ?? "?"})\n${statementDoc.paragraphs.map(p => `[${p.mark}] ${p.text}`).join("\n")}`;
   const g = await ask(client, cfg, state, prompt(root, "shared", "gallerist") + "\n\nPOSITION PAPER:\n" + position(root, "gallerist"),
-    `Season ${state.season} of ${cfg.seasons}.\nTHE WORK:\n${workText}\n\nTHE ARTIST'S STATEMENT:\n${stText}\n\n${facts}\n\nSome of the wall:\n${wallText(state, 50)}\n\nEarlier seasons and the story so far:\n${earlier || "(first season)"}`);
+    `Season ${state.season} of ${cfg.seasons}.\nTHE WORK:\n${workText}\n\nTHE ARTIST'S STATEMENT:\n${stText}\n\n${facts}\n\nSome of the wall:\n${wallText(state, 50)}\n\nEarlier seasons and the story so far:\n${earlier || "(first season)"}`, cfg.models.gallerist, "gallerist");
   const query = [statementDoc.title, statementDoc.claim || "", ...statementDoc.paragraphs.filter(p => p.part === "means").map(p => p.text), work.description].join(" ");
   const passages = await retrieve(root, query);
   const every4 = state.season % 4 === 0, final = state.season === cfg.seasons;
@@ -65,10 +65,10 @@ export async function day7({ client, root, cfg, state, roll, statementDoc, work,
   const release = [pr.opening, pr.key_work, ...(pr.rest || []), pr.lineage, pr.quote ? `"${pr.quote.text}"` : "", pr.bio].filter(Boolean).join("\n");
   const priorReviews = previous.map(p => `Season ${p.season}: "${p.critic?.headline || p.critic?.title || ""}" (${p.critic?.verdict || "?"})`).join("\n");
   const c = await ask(client, cfg, state, prompt(root, "shared", "critic") + "\n\nPOSITION PAPER:\n" + position(root, "critic"),
-    `Season ${state.season} of ${cfg.seasons}${every4 ? " (write the longer essay too)" : ""}${final ? " (final season: write the monograph essay)" : ""}.\nTHE WORK:\n${workText}\n\nTHE ARTIST'S STATEMENT:\n${stText}\n\nSPACE'S PRESS RELEASE:\n${release}\n\nSPACE'S EXHIBITION TEXT:\n${(g.exhibition_text || []).join("\n")}\n\n${facts}\n\nFrames:\n${wallText(state, 60)}\n\nThe dig:\n${trailText(state)}\n\nYOUR EARLIER REVIEWS:\n${priorReviews || "(none: this is the first)"}\n\nPASSAGES FROM YOUR READING:\n${passages.map(p => `[${p.id}] ${p.title}, p.${p.page}: ${p.text}`).join("\n\n") || "(no reading indexed yet; say so)"}`, cfg.models.critic);
+    `Season ${state.season} of ${cfg.seasons}${every4 ? " (write the longer essay too)" : ""}${final ? " (final season: write the monograph essay)" : ""}.\nTHE WORK:\n${workText}\n\nTHE ARTIST'S STATEMENT:\n${stText}\n\nSPACE'S PRESS RELEASE:\n${release}\n\nSPACE'S EXHIBITION TEXT:\n${(g.exhibition_text || []).join("\n")}\n\n${facts}\n\nFrames:\n${wallText(state, 60)}\n\nThe dig:\n${trailText(state)}\n\nYOUR EARLIER REVIEWS:\n${priorReviews || "(none: this is the first)"}\n\nPASSAGES FROM YOUR READING:\n${passages.map(p => `[${p.id}] ${p.title}, p.${p.page}: ${p.text}`).join("\n\n") || "(no reading indexed yet; say so)"}\n\nEVERY CARD WITH ITS SOURCE (check here before you say something was or wasn't opened):\n${state.cards.map(c => `${c.id} [${c.mark}] ${c.title}${c.source ? " <" + c.source + ">" : " (no source)"}`).join("\n")}\n\nPAGES THE ARTIST OPENED OR SAW IN RESULTS:\n${[...new Set(state.opened)].slice(0, 250).join("\n")}`, cfg.models.critic, "critic");
   const visit = state.visit ? state.visit.exchanges.map(e => `${e.speaker}: ${e.text}`).join("\n") : "";
   const i = await ask(client, cfg, state, prompt(root, "shared", "institution") + "\n\nPOSITION PAPER:\n" + position(root, "institution"),
-    `THE WORK:\n${workText}\nStatement: ${statementDoc.title}. Claim: ${statementDoc.claim || ""}\nCurator's studio visit:\n${visit}\nThe critic's review, "${c.headline || ""}":\n${(c.review || []).join("\n")}`);
+    `THE WORK:\n${workText}\nStatement: ${statementDoc.title}. Claim: ${statementDoc.claim || ""}\nCurator's studio visit:\n${visit}\nThe critic's review, "${c.headline || ""}":\n${(c.review || []).join("\n")}`, cfg.models.institution, "institution");
   return { gallerist: g, critic: { ...c, passages }, institution: i };
 }
 
