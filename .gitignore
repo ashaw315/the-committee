@@ -5,3 +5,8 @@ critic/corpus/
 critic/*-notes.md
 .env
 .DS_Store
+critic/index.json
+artist/corpus/
+artist/index.json
+# media lives on R2 once configured; the folder below is only a local working copy
+site/work/*/media/

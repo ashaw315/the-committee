@@ -4,7 +4,9 @@
   "private": true,
   "type": "module",
   "description": "An AI artist researches a random starting point each week for 12 weeks; a critic, a gallerist and an institution respond.",
-  "engines": { "node": ">=20" },
+  "engines": {
+    "node": ">=20"
+  },
   "scripts": {
     "season": "node src/run.js",
     "auto": "node src/run.js --auto",
@@ -15,6 +17,7 @@
   },
   "dependencies": {
     "@anthropic-ai/sdk": "^0.68.0",
+    "aws4fetch": "^1.0.20",
     "minisearch": "^7.1.0"
   }
 }

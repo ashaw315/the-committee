@@ -40,10 +40,15 @@ jobs:
       - name: Run
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          R2_ACCOUNT_ID: ${{ secrets.R2_ACCOUNT_ID }}
+          R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+          R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+          R2_PUBLIC_URL: ${{ secrets.R2_PUBLIC_URL || vars.R2_PUBLIC_URL }}
           IN_SEASON: ${{ inputs.season }}
           IN_STEP: ${{ inputs.step }}
           IN_SEASONS: ${{ inputs.seasons }}
         run: |
+          if [ -n "$R2_ACCOUNT_ID" ]; then node src/lib/r2.js check || echo "R2 check failed: media will stay in the repo"; fi
           if [ -n "$IN_SEASONS" ]; then
             node src/run.js --seasons "$IN_SEASONS"
           elif [ -n "$IN_SEASON" ]; then

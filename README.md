@@ -45,6 +45,13 @@ Or in GitHub: Actions → Season step → Run workflow, and type `1-1` or `1-12`
 - **Second Reading**, the critic's fictional magazine, at `site/second-reading/`: one review a season, testing space's press release against the work's marks.
 - **The plain list**, at `site/work/SXX/roll.html`: every claim with its mark and source.
 
+## Storage
+
+- **git**: the archive (`archive/SXX/`) and the generated site, small text files whose history is the record.
+- **Cloudflare R2, `committee-media` (public)**: images, video, stills and data the artist kept. Uploaded after each build; the work's pages point at `R2_PUBLIC_URL`. Without R2 they stay in `site/work/SXX/media/` (gitignored).
+- **Cloudflare R2, `committee-private`**: the critic's and artist's reading (PDFs, text, search index). Fetched at run time, never committed. Upload with `node src/lib/r2.js put-private critic/index.json critic/index.json`.
+- Secrets: `ANTHROPIC_API_KEY`, `R2_ACCOUNT_ID`, `R2_ACCESS_KEY_ID`, `R2_SECRET_ACCESS_KEY`, `R2_PUBLIC_URL`. Each run first checks it can read and write both buckets.
+
 ## Layout
 
 - `src/run.js`: entry point. `src/roll.js` the dice, `src/dig.js` research sessions and the wall's tools, `src/committee.js` curator, statement and Day 7, `src/make.js` the artist's page builder and the ceiling checks, `src/registrar.js` data files, the plain list, measures and the index.

@@ -18,6 +18,7 @@ import { make } from "./make.js";
 import { measures, writeData, writePlainList } from "./registrar.js";
 import { buildSites } from "./sites.js";
 import { captureViews } from "./views.js";
+import { r2Ready, publishMedia, get as r2get, BUCKETS } from "./lib/r2.js";
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const args = process.argv.slice(2);
@@ -64,6 +65,10 @@ async function step(client, season, n) {
   let state = A.state() || freshState(season, cfg);
   if (prev.at(-1)?.next_susceptibility != null && !A.state()) state.susceptibility = prev.at(-1).next_susceptibility;
   const siteDir = path.join(OUT, "site", "work", `S${String(season).padStart(2, "0")}`);
+  if (n === 6 && !mock && r2Ready() && !fs.existsSync(path.join(ROOT, "critic/index.json"))) {
+    try { log(`  critic's reading: ${await r2get(BUCKETS.private, "critic/index.json", path.join(ROOT, "critic/index.json")) ? "fetched from R2" : "not on R2 yet"}`); }
+    catch (e) { log(`  critic's reading: could not fetch (${e.message})`); }
+  }
   (state.dates ||= {})[n] = new Date().toISOString();
   const d = state.dates, fmt = x => x ? new Date(x).toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric", timeZone: "America/New_York" }) : null, dates = { research_from: fmt(d[0]), research_to: fmt(d[4] || d[n]), opened: fmt(d[6] || d[5]) };
   const extras = extrasFor(prev);
@@ -94,6 +99,7 @@ async function step(client, season, n) {
     writePlainList(siteDir, payload);
     A.saveState(state);
     if (!mock) await captureViews(siteDir, work.live_window || "index.html", log);
+    if (!mock) await publishMedia(siteDir, `S${String(season).padStart(2, "0")}`, log).catch(e => log(`  media upload failed, kept in the repo: ${e.message}`));
     buildSites(OUT, path.join(OUT, "site"), cfg);
     log(`  built: ${work.title} (${work.files.length} files)`);
   } else if (n === 6) {
