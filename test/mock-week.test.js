@@ -54,7 +54,7 @@ console.log("mock week: all checks passed");
 // The size floor, jumps and the pull
 {
   const s2 = freshState(1, { susceptibility_start: 0.3 });
-  s2.floor = { min_cards: 3, min_threads: 2, min_jumps: 1, web: { min_reach: 0, min_connected_share: 0, min_cross_strings: 0 } }; s2.pull_every = 2;
+  s2.floor = { min_cards: 3, min_threads: 2, min_jumps: 1, min_inside: 0, web: { min_reach: 0, min_connected_share: 0, min_cross_strings: 0 } }; s2.pull_every = 2;
   assert.match(applyWallTool(s2, 2, "stop_dig", { why: "done" }), /too small/, "no stopping below the floor");
   assert.match(applyWallTool(s2, 5, "end_session", { note: "n" }), /Not yet/, "Day 5 can't end below the floor");
   assert.match(applyWallTool(s2, 2, "log_move", { move: "jump", reason: "r", from_field: "policy", to_field: "policy" }), /different/, "a jump changes field");
