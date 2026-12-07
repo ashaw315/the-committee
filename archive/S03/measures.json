@@ -1,0 +1,160 @@
+{
+ "first_notice": "I fixed on the 1963 Bundesliga selection. The article says Neunkirchen had a longer record of top-flight play than the sixteen clubs chosen, yet was bypassed in favour of 1. FC Saarbrücken, and that protests followed because the entry seemed to rest on a committee member's affiliation. Secondary to that: the infobox's 23,000 capacity for a sixth-tier ground, and the 2025–26 row with no position.",
+ "richness": {
+  "score": 7.2,
+  "of": 10,
+  "kind": "rich",
+  "stub": false,
+  "first_move": "name everyone",
+  "counts": {
+   "names": 48,
+   "years": 86,
+   "numbers": 246,
+   "record_ids": 0,
+   "raw_fields": 3,
+   "words": 1245
+  },
+  "sample_names": [
+   "Borussia Neunkirchen",
+   "Borussia Neunkirchen German",
+   "Alexander Kunz",
+   "Thorsten Lahm",
+   "Borussia Neunkirchen Full",
+   "Neunkirchen Founded",
+   "Ground Ellenfeldstadion Capacity",
+   "Chairman Alexander Kunz Manager Thorsten Lahm League Saarlandliga",
+   "History Historical",
+   "Kreisliga Saar",
+   "Bezirksliga Rhein-",
+   "Third Reich"
+  ]
+ },
+ "web": {
+  "cards": 159,
+  "connected": 111,
+  "connected_share": 0.7,
+  "reach": 9,
+  "branching": 29,
+  "cross_strings": 62,
+  "threads": 12,
+  "threads_touching": 12,
+  "loose_leads": 12,
+  "isolated": 25,
+  "far": [
+   "K124 Three in-season snapshots of 2025–26 (9 hops)",
+   "K122 2025–26 Saarlandliga: Neunkirchen relegated (8 hops)",
+   "K116 Saarbrücken in French second division 1948–49 (8 hops)"
+  ]
+ },
+ "cards": 159,
+ "strings": 127,
+ "by_mark": {
+  "documented": 135,
+  "coincidence": 5,
+  "made": 3,
+  "absence": 16
+ },
+ "moves": 27,
+ "move_counts": {
+  "catalogue first": 5,
+  "hinge date": 3,
+  "find the person": 1,
+  "zoom out": 1,
+  "jump": 3,
+  "good neighbour": 4,
+  "return": 3,
+  "go deeper": 2,
+  "name everyone": 1,
+  "what vanished": 2,
+  "bridge": 2
+ },
+ "searches": 16,
+ "fetches": 39,
+ "sources_used": 43,
+ "pages_opened_not_used": 61,
+ "hypotheses": 6,
+ "broken": 3,
+ "stopped": null,
+ "susceptibility": 0.26,
+ "tokens": {
+  "input": 248,
+  "output": 242919
+ },
+ "cost": {
+  "rows": [
+   {
+    "role": "artist: dig",
+    "model": "claude-haiku-5-5",
+    "input": 214,
+    "output": 177664,
+    "cache_read": 8517307,
+    "cache_write": 716504,
+    "calls": 89,
+    "usd": 0.264
+   },
+   {
+    "role": "curator",
+    "model": "claude-sonnet-5-5",
+    "input": 4,
+    "output": 1517,
+    "cache_read": 0,
+    "cache_write": 10539,
+    "calls": 1,
+    "usd": 0.042
+   },
+   {
+    "role": "artist: statement",
+    "model": "claude-opus-5-5",
+    "input": 4,
+    "output": 4960,
+    "cache_read": 0,
+    "cache_write": 33419,
+    "calls": 1,
+    "usd": 0.266
+   },
+   {
+    "role": "artist: build",
+    "model": "claude-opus-5-5",
+    "input": 14,
+    "output": 46560,
+    "cache_read": 131184,
+    "cache_write": 54567,
+    "calls": 6,
+    "usd": 1.23
+   },
+   {
+    "role": "gallerist",
+    "model": "claude-sonnet-5-5",
+    "input": 4,
+    "output": 5671,
+    "cache_read": 0,
+    "cache_write": 11275,
+    "calls": 1,
+    "usd": 0.085
+   },
+   {
+    "role": "critic",
+    "model": "claude-opus-5-5",
+    "input": 4,
+    "output": 5945,
+    "cache_read": 0,
+    "cache_write": 32139,
+    "calls": 1,
+    "usd": 0.28
+   },
+   {
+    "role": "institution",
+    "model": "claude-sonnet-5-5",
+    "input": 4,
+    "output": 602,
+    "cache_read": 0,
+    "cache_write": 3906,
+    "calls": 1,
+    "usd": 0.016
+   }
+  ],
+  "total_usd": 2.18,
+  "note": "USD, from platform.claude.com/docs/en/about-claude/pricing, 4 Dec 2026. Cache writes billed at 1.25x input. Haiku uses its <=100k-token rates; prompts over 100k cost more, so Haiku figures are a floor."
+ },
+ "next_susceptibility": 0.35
+}

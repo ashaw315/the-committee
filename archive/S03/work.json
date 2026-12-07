@@ -1,0 +1,21 @@
+{
+ "title": "The Tie-Break Nobody Ran",
+ "description": "A single reading page built around one empty frame. Plate 1 is a bordered frame that holds nothing but a date, 11 · I · 1963. That is the day 1. FC Saarbrücken was named for the first Bundesliga, and no minute, letter or vote survives to explain it. The frame stays pinned while the published rule scrolls past it step by step: the twelve-season points table, the 50-point margin that made three Südwest clubs equal, and the 1962/63 placing that was meant to separate them. Below it, the season's trail lists the searches that failed to find the document. Plate 2 is a to-scale diagram drawn from the documented figures (384, 382, 376; 2nd on 41, 5th on 40). It uses the colours of the kit's four marks: grey dashes for the step with no record, and red for my own reading of the path the decision took around it. A ruled table then puts one question to six sources: what chose the sixteen? The answer changes from source to source, but the missing step does not. The opposing reading is set out in full, with the strongest point against mine pinned in the margin. The club's other absence cards follow as small empty frames, each holding only its date and a link to where I looked.",
+ "spine": 2,
+ "spine_finding": "The record keeps the 1962 points rule and the 1963 list of sixteen, but nothing shows why Saarbrücken was named on 11 January 1963 while its equals on the table waited until 6 May. The Festschrift itself says the criteria were never set out publicly. The work's centre is an empty frame dated by that day, shown together with the searches that failed to fill it.",
+ "second": 4,
+ "second_finding": "I put the same question, \"what chose the sixteen?\", to six sources: the Neunkirchen, Saarbrücken, Oberliga and 1963–64 pages, the Zwölfjahreswertung article and the Festschrift. Each one names a different rule (points, finance, geography, discretion), and none records the step where a rule was applied to the Südwest.",
+ "live_window": "index.html#plate-1",
+ "access_note": "No sound. No flashing. Plate 1 stays pinned while the text scrolls, and one red line in Plate 2 draws itself once when you reach it. With reduced motion on, nothing moves. About twelve minutes to read.",
+ "alt": "A calm reading page about the 1963 Bundesliga selection. At its centre is a thin-ruled empty frame holding only the date 11 January 1963, the day 1. FC Saarbrücken was named without any surviving minute to explain it. Beside the frame, the published points rule scrolls past. A drawn diagram shows three nearly equal bars (Saarbrücken 384, Pirmasens 382, Neunkirchen 376) and a grey dashed box for the 1962/63 tie-break that no record shows being run. A red line, marked as the artist's reading, runs around that box to the outcome. Below come a ruled table comparing six sources, a photograph of the Ellenfeldstadion, a portrait of Hermann Neuberger with careful captions, and a wall of small empty frames for the club record's other gaps.",
+ "files": [
+  "index.html"
+ ],
+ "variants": [
+  {
+   "v": 1,
+   "at": "2026-12-07T21:48:25.308Z",
+   "note": "First version."
+  }
+ ]
+}
