@@ -71,7 +71,8 @@
       "min_connected_share": 0.7,
       "max_isolated": 8,
       "min_cross_strings": 8
-    }
+    },
+    "min_inside": 20
   },
   "prices_per_million": {
     "_note": "USD, from platform.claude.com/docs/en/about-claude/pricing, 4 Dec 2026. Cache writes billed at 1.25x input. Haiku uses its <=100k-token rates; prompts over 100k cost more, so Haiku figures are a floor.",

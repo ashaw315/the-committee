@@ -1,0 +1,55 @@
+# One-off: turn the PDFs you uploaded to R2 into an agent's reading, then form that agent.
+#   critic: upload PDFs to committee-private/critic/pdfs/   artist: committee-private/artist/pdfs/
+#   museum: no upload needed; reads MoMA's open collection and exhibition data
+# The PDFs, text, index and notes stay on R2. Only the position paper (the agent's own writing) is committed.
+name: Reading and formation
+on:
+  workflow_dispatch:
+    inputs:
+      which:
+        description: "critic, artist or museum"
+        required: true
+        default: critic
+jobs:
+  form:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    permissions: { contents: write }
+    env:
+      ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+      R2_ACCOUNT_ID: ${{ secrets.R2_ACCOUNT_ID }}
+      R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+      R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+      WHICH: ${{ inputs.which }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 20, cache: npm }
+      - run: npm ci
+      - name: Read the PDFs into text and an index
+        if: inputs.which != 'museum'
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq poppler-utils
+          node src/lib/r2.js pull-dir "$WHICH/pdfs/" "$WHICH/pdfs"
+          mkdir -p "$WHICH/corpus"
+          find "$WHICH/pdfs" -iname '*.pdf' -print0 | while IFS= read -r -d '' f; do
+            out="$WHICH/corpus/$(basename "${f%.*}").txt"
+            pdftotext -layout "$f" "$out" 2>/dev/null || echo "could not read: $f"
+            [ -s "$out" ] || echo "no text (scanned? needs OCR): $f"
+          done
+          find "$WHICH/pdfs" \( -iname '*.txt' -o -iname '*.md' \) -exec cp {} "$WHICH/corpus/" \;
+          node critic/build-index.js "$WHICH/corpus" "$WHICH/index.json"
+          node src/lib/r2.js put-private "$WHICH/index.json" "$WHICH/index.json"
+      - name: Formation
+        run: node src/formation.js "$WHICH"
+      - name: Keep the notes private
+        if: always() && inputs.which != 'museum'
+        run: if [ -d "$WHICH/private" ]; then node src/lib/r2.js push-dir "$WHICH/private" "$WHICH/private"; fi
+      - name: File the position paper
+        run: |
+          git config user.name "the registrar"
+          git config user.email "registrar@users.noreply.github.com"
+          git add archive/formation/*.md
+          git diff --cached --quiet || git commit -m "Formation: $WHICH"
+          git pull --rebase -X theirs origin main || true
+          git push

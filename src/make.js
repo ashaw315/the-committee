@@ -4,6 +4,7 @@ import path from "node:path";
 import { prompt, track, textOf } from "./lib/claude.js";
 import { mediaList } from "./media.js";
 import { lookAt } from "./views.js";
+import { artistPosition } from "./dig.js";
 
 const TOOLS = [
   { name: "write_page", description: "Write one file of the work, relative to the season folder (e.g. index.html, desktop.html, style.css). Overwrites your own earlier draft of that file.", input_schema: { type: "object", properties: { path: { type: "string" }, content: { type: "string" } }, required: ["path", "content"] } },
@@ -39,7 +40,7 @@ export function checkPage(rel, content) {
 
 export async function make({ client, root, cfg, state, roll, statementDoc, outDir, previous = [], mock = false, log = () => {} }) {
   fs.mkdirSync(outDir, { recursive: true });
-  const system = prompt(root, "shared", "maker");
+  const system = prompt(root, "shared", "maker") + artistPosition(root);
   const strategies = JSON.parse(fs.readFileSync(path.join(root, "config/strategies.json"), "utf8"));
   const used = previous.reduce((o, p) => (p.work?.spine && (o[p.work.spine] = (o[p.work.spine] || 0) + 1), o), {});
   const left = strategies.map(s => ({ ...s, left: 2 - (used[s.n] || 0) }));

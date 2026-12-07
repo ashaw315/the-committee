@@ -2,6 +2,10 @@
 import { prompt, track, textOf } from "./lib/claude.js";
 import { webShape, webAdvice } from "./web.js";
 import { MEDIA_TOOLS, mediaTool } from "./media.js";
+import fs from "node:fs";
+import path from "node:path";
+// The artist's own position paper, written once from its reading (formation); empty until formation has run.
+export const artistPosition = root => { const p = path.join(root, "archive", "formation", "artist.md"); return fs.existsSync(p) ? "\n\nYOUR POSITION PAPER, written from your reading before the run:\n" + fs.readFileSync(p, "utf8") : ""; };
 
 const MARKS = ["documented", "coincidence", "made", "absence"];
 
@@ -27,6 +31,8 @@ export const floorOf = state => {
   const short = [];
   const w = webShape(state), wt = f.web || {};
   if (state.cards.length < f.min_cards) short.push(`${f.min_cards - state.cards.length} more cards`);
+  const inside = state.cards.filter(c => c.inside).length;
+  if (inside < (f.min_inside ?? 20)) short.push(`${(f.min_inside ?? 20) - inside} more cards from inside the primary material itself (inside: true)`);
   if (w.reach < (wt.min_reach ?? 4)) short.push(`a card at least ${wt.min_reach ?? 4} hops from the starting point (now ${w.reach})`);
   if (w.connected_share < (wt.min_connected_share ?? 0.7)) short.push(`${Math.round((wt.min_connected_share ?? 0.7) * 100)}% of cards connected to the starting point (now ${Math.round(w.connected_share * 100)}%)`);
   if (w.cross_strings < (wt.min_cross_strings ?? 8)) short.push(`${(wt.min_cross_strings ?? 8) - w.cross_strings} more strings between threads`);
@@ -142,7 +148,7 @@ export function briefing(state, roll, extras) {
 
 export async function session({ client, root, cfg, state, roll, day, extras, mediaDir, log = () => {} }) {
   const B = cfg.budget;
-  const system = prompt(root, "shared", "artist");
+  const system = prompt(root, "shared", "artist") + artistPosition(root);
   const tools = [
     { type: cfg.tools.web_search.type, name: cfg.tools.web_search.name, max_uses: B.searches_per_day },
     { type: cfg.tools.web_fetch.type, name: cfg.tools.web_fetch.name, max_uses: B.fetches_per_day },
@@ -152,7 +158,7 @@ export async function session({ client, root, cfg, state, roll, day, extras, med
   state.floor = cfg.dig || state.floor;
   state.pull_every = (cfg.dig?.pull_every || [])[state.season - 1] || 3;
   const opener = day === 1
-    ? "Day 1. Start inside the material, not with writing about it: read the primary material above, fetch more of it if you can (the full data file, the full record, the full text), and pin at least ten cards from inside it (inside: true) before you search for anything about it. Then call set_question with your first notice and question (or reject_roll, once), and begin digging: name each move with its options, search and fetch, pin cards with their thread, string them, file leads."
+    ? "Day 1. Start inside the material, not with writing about it: read the primary material above, fetch more of it if you can (the full data file, the full record, the full text), and pin at least twenty cards from inside it (inside: true) before you search for anything about it. Then call set_question with your first notice and question (or reject_roll, once), and begin digging: name each move with its options, search and fetch, pin cards with their thread, string them, file leads."
     : `Day ${day}. Continue the dig. Name each move, search and fetch, pin cards, string them, note or break hypotheses. End the session with end_session, or stop_dig if a loop has closed.`;
   const messages = [{ role: "user", content: briefing(state, roll, extras) + "\n\n" + opener }];
   const maxTurns = B.turns_per_session + (day === 5 ? (cfg.dig?.day5_extra_turns || 0) : 0);

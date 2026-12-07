@@ -1,6 +1,7 @@
 // The curator's studio visit (Day 3) and the committee's responses (Day 7).
 import fs from "node:fs";
 import path from "node:path";
+import { artistPosition } from "./dig.js";
 import { prompt, jsonOf, track } from "./lib/claude.js";
 
 export function position(root, agent) {
@@ -33,11 +34,17 @@ export async function curatorVisit({ client, root, cfg, state, roll }) {
 }
 
 export async function statement({ client, root, cfg, state, roll }) {
-  const system = prompt(root, "shared", "statement");
+  const system = prompt(root, "shared", "artist") + "\n\n" + prompt(root, "statement") + artistPosition(root);
   const strings = state.strings.map(s => `${s.from} ${s.verb} ${s.to} [${s.type}] (${s.reason})`).join("\n");
   const hyps = state.hypotheses.map(h => `${h.id} (${h.status}) ${h.text}${h.breaker ? " | breaker: " + h.breaker : ""}${h.by ? " | broken by: " + h.by : ""}`).join("\n");
   const user = `Starting point: ${roll.item.title} (${roll.item.url}). Constraint: ${roll.constraint.name}.\nFirst notice: ${state.first_notice}\nQuestion: ${state.question}\nWhy the dig stopped: ${state.stopped?.why || "budget"}\n\nWALL:\n${wallText(state, 300)}\n\nSTRINGS:\n${strings}\n\nHYPOTHESES:\n${hyps}\n\nSOURCES OPENED: ${[...new Set(state.opened)].slice(0, 200).join(" ")}`;
-  return ask(client, cfg, state, system, user, cfg.models.statement, "artist: statement");
+  const draft = await ask(client, cfg, state, system, user, cfg.models.statement, "artist: statement");
+  // Before anyone sees it, the artist tests its own claim against everything on its wall: dates, sequence, and which "documented" lines are really inferences.
+  const fullWall = state.cards.map(c => `${c.id} [${c.mark}] day ${c.day} ${c.title}: ${c.fact}${c.source ? " <" + c.source + ">" : ""}`).join("\n");
+  const checked = await ask(client, cfg, state, system,
+    `Here is your draft statement, then every card on your wall. Before anyone sees the statement, test it against the wall as a hostile reader would.\n1. Check every date and sequence your claim depends on: could the thing you say was skipped, hidden or ignored have existed at that moment?\n2. Find any card that contradicts or undercuts the claim, especially your own cards.\n3. Find any sentence marked documented that is really your inference, and mark it made.\n4. If the claim survives, keep it and put the strongest card against it in the "against" paragraph. If it does not, narrow it to what the wall does support; a smaller true claim beats a larger broken one.\nReturn the revised statement in the same JSON shape, with one extra field "check": a short list of what you tested and what you changed.\n\nDRAFT:\n${JSON.stringify(draft)}\n\nEVERY CARD:\n${fullWall}\n\nSTRINGS:\n${strings}`,
+    cfg.models.statement, "artist: claim check");
+  return { ...checked, draft_claim: draft.claim };
 }
 
 function retrieve(root, query, k = 8) {

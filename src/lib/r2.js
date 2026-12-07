@@ -26,6 +26,18 @@ export async function get(bucket, key, file) {
   fs.writeFileSync(file, Buffer.from(await r.arrayBuffer()));
   return true;
 }
+export async function list(bucket, prefix = "") {
+  const keys = []; let token = "";
+  do {
+    const u = `https://${process.env.R2_ACCOUNT_ID}.r2.cloudflarestorage.com/${bucket}?list-type=2&prefix=${encodeURIComponent(prefix)}${token ? "&continuation-token=" + encodeURIComponent(token) : ""}`;
+    const r = await aws().fetch(u);
+    if (!r.ok) throw new Error(`R2 list ${bucket}/${prefix}: ${r.status}`);
+    const x = await r.text();
+    for (const m of x.matchAll(/<Key>([^<]+)<\/Key>/g)) keys.push(m[1].replace(/&amp;/g, "&").replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&quot;/g, '"').replace(/&apos;/g, "'"));
+    token = (x.match(/<NextContinuationToken>([^<]+)</) || [])[1] || "";
+  } while (token);
+  return keys;
+}
 export const publicUrl = key => `${(process.env.R2_PUBLIC_URL || "").replace(/\/+$/, "")}/${key}`;
 
 // Upload a season's kept media to the public bucket, and point the work's pages and data at R2 instead of the repo.
@@ -50,6 +62,8 @@ if (import.meta.url === `file://${process.argv[1]}`) {
   if (!r2Ready()) { console.error("Set R2_ACCOUNT_ID, R2_ACCESS_KEY_ID and R2_SECRET_ACCESS_KEY."); process.exit(1); }
   if (cmd === "put-private") console.log("uploaded", await put(BUCKETS.private, b, a));
   else if (cmd === "get-private") console.log(await get(BUCKETS.private, a, b) ? "downloaded" : "not found");
+  else if (cmd === "pull-dir") { const keys = (await list(BUCKETS.private, a)).filter(k => !k.endsWith("/")); for (const k of keys) await get(BUCKETS.private, k, path.join(b, path.relative(a, k))); console.log(`downloaded ${keys.length} files from ${a}`); }
+  else if (cmd === "push-dir") { let n = 0; const walk = d => fs.readdirSync(d, { withFileTypes: true }).flatMap(e => e.isDirectory() ? walk(path.join(d, e.name)) : [path.join(d, e.name)]); for (const f of walk(a)) { await put(BUCKETS.private, path.posix.join(b, path.relative(a, f).split(path.sep).join("/")), f); n++; } console.log(`uploaded ${n} files to ${b}`); }
   else if (cmd === "check") { const k = `check/${Date.now()}.txt`, f = "/tmp/r2check.txt"; fs.writeFileSync(f, "ok"); await put(BUCKETS.private, k, f); await put(BUCKETS.media, k, f); console.log("R2 read & write ok on both buckets"); }
   else console.log("usage: put-private <file> <key> | get-private <key> <file> | check");
 }

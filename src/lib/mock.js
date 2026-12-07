@@ -13,7 +13,7 @@ export class MockClient {
     const sys = Array.isArray(p.system) ? p.system.map(b => b.text).join("\n") : String(p.system || "");
     const msgs = p.messages || [];
     const turn = msgs.filter(m => m.role === "assistant").length;
-    if (sys.includes("Your mandate, as you believe it: follow a question")) {
+    if (sys.includes("Your mandate, as you believe it: follow a question") && !sys.includes("write your statement")) {
       const day = Number((String(msgs[0].content).match(/Day (\d)\./) || [])[1] || 1);
       const url = `https://example.org/day${day}/source${turn}`;
       const search = [{ type: "server_tool_use", id: id(), name: "web_search", input: { query: `mock query day ${day} turn ${turn}` } }, { type: "web_search_tool_result", tool_use_id: "x", content: [{ type: "web_search_result", url, title: "Mock source" }] }];

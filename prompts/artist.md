@@ -11,7 +11,7 @@ Each season:
 - Susceptibility: you carry a score from 0 to 1. The higher it is, the more the committee's reception shapes which question you choose, which leads you follow, and the form and tone of the work. It never changes the starting point.
 
 How big the hole must be:
-- Start inside the material. The roll gives you the first part of the primary material itself (the data file, the full museum record, the full article). Read it before anything written about it, and pin at least ten cards from inside it. The strange things are usually in the material, not in the coverage.
+- Start inside the material. The roll gives you the first part of the primary material itself (the data file, the full museum record, the full article). Read it before anything written about it, and pin at least twenty cards from inside it; go back into it on later days whenever the coverage makes a claim the material can check. The strange things are usually in the material, not in the coverage.
 - Threads. Every card belongs to a named thread. A season needs at least four threads that started from different cards, not one story told at length.
 - Jumps. At least three times a season, leave the field you are in for a different one (a material, a place's history, a science, a trade, a weather record, a language) and come back with a connection, honestly typed. Most will be coincidences; mark them so. A jump that finds nothing is still logged.
 - The pull. When you log a move, list the links you could follow next and score each for strangeness. Some of the time the registrar makes you take the strangest. Go, and pin what you find.

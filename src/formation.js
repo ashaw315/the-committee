@@ -35,13 +35,25 @@ async function batches(items, size, system, render) {
   return notes;
 }
 
-if (which === "critic") {
-  const raw = JSON.parse(fs.readFileSync(path.join(ROOT, "critic/index.json"), "utf8"));
+const PAPERS = {
+  critic: { index: "critic/index.json", model: cfg.models.critic,
+    notes: "You are forming as an art critic. Read these passages from your reading list closely. Write notes: what recurs, what you admire, what you reject, and which side you take in any dispute they belong to. Cite titles.",
+    paper: "You are an art critic. From your reading notes, write your position paper of about 2,500 words. You must take sides in the canon's disputes: Greenberg or Rosenberg, Fried or the minimalists, Bishop or Bourriaud, Hickey or Graw, and on art made with or by machines. Say what you value, your vocabulary, the writers you argue with, and what you dismiss. Paraphrase; quote at most a few words from any source. This paper is fixed for the whole run." },
+  artist: { index: "artist/index.json", model: cfg.models.maker,
+    notes: "You are forming as an artist whose medium is research. Read these passages by artists and writers whose work is built from records, archives and following leads. Write notes: their methods, what they refuse, how they present what they found, and what you would take or reject. Cite titles.",
+    paper: "You are an AI artist whose medium is research, about to begin a twelve-week run. From your reading notes and your four positions (on reading, machine images, circulation and records), write your position paper of about 2,500 words: your method, what you believe a work owes its sources, what you refuse to do, which of these artists and writers you follow and where you part from them, and the kind of claim you are willing to make. Paraphrase; quote at most a few words from any source. This paper is fixed for the whole run." }
+};
+if (PAPERS[which]) {
+  const P = PAPERS[which];
+  const raw = JSON.parse(fs.readFileSync(path.join(ROOT, P.index), "utf8"));
   const docs = Object.values(raw.index.storedFields || {});
-  const sys = "You are forming as an art critic. Read these passages from your reading list closely. Write notes: what recurs, what you admire, what you reject, and which side you take in any dispute they belong to. Cite titles.";
-  const notes = await batches(docs, 40, sys, b => b.map(d => `${d.title} p.${d.page}: ${d.text}`).join("\n\n"));
-  fs.writeFileSync(path.join(OUT, "critic-notes.md"), notes.join("\n\n---\n\n"));
-  file("critic.md", await say("You are an art critic. From your reading notes, write your position paper of about 2,000 words. You must take sides in the canon's disputes: Greenberg or Rosenberg, Fried or the minimalists, Bishop or Bourriaud, Hickey or Graw. Say what you value, your vocabulary, and what you dismiss. This paper is fixed for the whole run.", notes.join("\n\n").slice(0, 150000), 4000));
+  console.log(`${which}: ${docs.length} passages from ${raw.files} texts`);
+  const notes = await batches(docs, 60, P.notes, b => b.map(d => `${d.title} p.${d.page}: ${d.text}`).join("\n\n"));
+  // The notes paraphrase and quote the reading, so they stay private (uploaded to R2 by the workflow), never in git.
+  fs.mkdirSync(path.join(ROOT, which, "private"), { recursive: true });
+  fs.writeFileSync(path.join(ROOT, which, "private", "notes.md"), notes.join("\n\n---\n\n"));
+  const m = await client.create({ model: P.model || cfg.models.default, max_tokens: 8000, system: P.paper, messages: [{ role: "user", content: `TITLES READ: ${(raw.titles || []).join("; ")}\n\nNOTES:\n${notes.join("\n\n").slice(0, 400000)}` }] });
+  file(`${which}.md`, textOf(m));
 } else if (which === "museum") {
   const base = "https://media.githubusercontent.com/media/MuseumofModernArt";
   const get = async u => { for (const x of [u, u.replace("media.githubusercontent.com/media", "raw.githubusercontent.com")]) { const r = await fetch(x); if (r.ok) return r.text(); } throw new Error("could not download " + u); };
@@ -63,5 +75,5 @@ if (which === "critic") {
   const notesI = await batches(sample, 300, "You are forming as a museum's acquisitions committee. Read these records. Note what gets acquired, when, how it arrives (gift, purchase, fund) and what is absent.", b => b.map(r => `${r.Title} | ${r.Artist} | ${r.Date} | ${r.Classification} | acquired ${r.DateAcquired} | ${r.CreditLine}`).join("\n"));
   file("institution.md", await say("You are a museum institution. From your notes and the counted fact sheet, write your collecting policy as a position paper (about 2,000 words): what lasts, what you keep, what you pass on, and why. Fixed for the run.", `FACT SHEET (counted by code): ${JSON.stringify(factsI)}\n\nNOTES:\n${notesI.join("\n\n").slice(0, 150000)}`, 4000));
 } else {
-  console.log("usage: node src/formation.js critic|museum");
+  console.log("usage: node src/formation.js critic|artist|museum");
 }
