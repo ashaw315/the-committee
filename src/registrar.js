@@ -33,7 +33,8 @@ export function measures(state) {
     stopped: state.stopped,
     susceptibility: state.susceptibility,
     tokens: { input: state.usage.input_tokens, output: state.usage.output_tokens },
-    cost: costOf(state.usage, PRICES)
+    cost: costOf(state.usage, PRICES),
+    originality: { fingerprints: (state.fp || []).length, checks: state.originality || [], rewritten: (state.originality || []).reduce((a, o) => a + o.rewritten, 0), withdrawn: (state.originality || []).reduce((a, o) => a + o.withdrawn, 0) }
   };
 }
 

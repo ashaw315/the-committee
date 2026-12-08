@@ -5,6 +5,7 @@ import { prompt, track, textOf } from "./lib/claude.js";
 import { mediaList } from "./media.js";
 import { lookAt } from "./views.js";
 import { artistPosition } from "./dig.js";
+import { check, fromStore, QUOTE_MAX } from "./originality.js";
 
 const TOOLS = [
   { name: "write_page", description: "Write one file of the work, relative to the season folder (e.g. index.html, desktop.html, style.css). Overwrites your own earlier draft of that file.", input_schema: { type: "object", properties: { path: { type: "string" }, content: { type: "string" } }, required: ["path", "content"] } },
@@ -78,6 +79,12 @@ export async function make({ client, root, cfg, state, roll, statementDoc, outDi
       } else if (u.name === "done_building") {
         const missing = [];
         if (!written.has("index.html")) missing.push("index.html, the work's door");
+        const has = fromStore(state);
+        for (const f of [...written].filter(x => x.endsWith(".html"))) {
+          const visible = fs.readFileSync(path.join(outDir, f), "utf8").replace(/<(script|style)[\s\S]*?<\/\1>/gi, " ").replace(/<[^>]+>/g, " ").replace(/&[a-z#0-9]+;/gi, " ");
+          const o = check(visible, has);
+          if (!o.ok) missing.push(`${f} in your own words: it repeats its sources word for word at ${[...o.copied, ...o.long_quotes].slice(0, 6).map(c => `"${c.slice(0, 80)}"`).join("; ")}. Rewrite those passages; quote at most ${QUOTE_MAX} words in quotation marks, attributed`);
+        }
         const sp = left.find(s => s.n === u.input.spine);
         if (!sp) missing.push("a spine from the ten strategies");
         else if (sp.left <= 0) missing.push(`a different spine: "${sp.name}" has been the spine twice already`);

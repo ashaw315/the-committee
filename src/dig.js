@@ -2,6 +2,7 @@
 import { prompt, track, textOf } from "./lib/claude.js";
 import { webShape, webAdvice } from "./web.js";
 import { MEDIA_TOOLS, mediaTool } from "./media.js";
+import { remember, check, fromStore, QUOTE_MAX } from "./originality.js";
 import fs from "node:fs";
 import path from "node:path";
 // The artist's own position paper, written once from its reading (formation); empty until formation has run.
@@ -71,6 +72,8 @@ export function applyWallTool(state, day, name, input) {
       return "Logged.";
     case "pin_card": {
       if (!MARKS.includes(input.mark)) return "Mark must be one of " + MARKS.join(", ");
+      { const o = check(`${input.title || ""}. ${input.fact || ""}`, fromStore(state));
+        if (!o.ok) return `Refused: this card repeats its source word for word (${[...o.copied, ...o.long_quotes].map(c => `"${c.slice(0, 90)}"`).join("; ")}). Put the fact in your own words, or quote at most ${QUOTE_MAX} words in quotation marks.`; }
       if ((input.mark === "documented" || input.mark === "coincidence")) {
         if (!input.source) return "Refused: a documented or coincidence card needs a source URL.";
         const h = host(input.source);
@@ -112,7 +115,11 @@ function recordServerBlocks(state, day, content) {
     if (b.type === "server_tool_use" && b.name === "web_search") state.trail.push({ day, kind: "search", text: b.input?.query });
     if (b.type === "server_tool_use" && b.name === "web_fetch") state.trail.push({ day, kind: "fetch", text: b.input?.url, url: b.input?.url });
     if (b.type === "web_search_tool_result" && Array.isArray(b.content)) for (const r of b.content) if (r.url) state.opened.push(r.url);
-    if (b.type === "web_fetch_tool_result") { const u = b.content?.url || b.content?.content?.source?.url; if (u) { state.opened.push(u); state.trail.push({ day, kind: "opened", text: b.content?.content?.title || u, url: u }); } }
+    if (b.type === "web_fetch_tool_result") {
+      const u = b.content?.url || b.content?.content?.source?.url; if (u) { state.opened.push(u); state.trail.push({ day, kind: "opened", text: b.content?.content?.title || u, url: u }); }
+      const src = b.content?.content?.source;
+      if (src && src.type === "text" && typeof src.data === "string") remember(state, src.data);
+    }
   }
 }
 
@@ -161,6 +168,7 @@ export async function session({ client, root, cfg, state, roll, day, extras, med
     ? "Day 1. Start inside the material, not with writing about it: read the primary material above, fetch more of it if you can (the full data file, the full record, the full text), and pin at least twenty cards from inside it (inside: true) before you search for anything about it. Then call set_question with your first notice and question (or reject_roll, once), and begin digging: name each move with its options, search and fetch, pin cards with their thread, string them, file leads."
     : `Day ${day}. Continue the dig. Name each move, search and fetch, pin cards, string them, note or break hypotheses. End the session with end_session, or stop_dig if a loop has closed.`;
   const messages = [{ role: "user", content: briefing(state, roll, extras) + "\n\n" + opener }];
+  if (roll.primary?.text && !state.fp_primary) { remember(state, roll.primary.text); state.fp_primary = true; }
   const maxTurns = B.turns_per_session + (day === 5 ? (cfg.dig?.day5_extra_turns || 0) : 0);
   let nudges = 0; state.out_of_turns = false;
   for (let turn = 0; turn < maxTurns; turn++) {

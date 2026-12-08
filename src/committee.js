@@ -2,6 +2,7 @@
 import fs from "node:fs";
 import path from "node:path";
 import { artistPosition } from "./dig.js";
+import { check, strings, setAt, withdraw, report, fromStore, fromTexts, either, QUOTE_MAX } from "./originality.js";
 import { prompt, jsonOf, track } from "./lib/claude.js";
 
 export function position(root, agent) {
@@ -12,7 +13,26 @@ export function position(root, agent) {
 const wallText = (state, n = 80) => state.cards.slice(0, n).map(c => `${c.id} [${c.mark}] ${c.title}: ${c.fact}`).join("\n");
 const trailText = state => state.trail.filter(t => ["move", "hyp", "hyp_broken", "breaker", "notice", "question"].includes(t.kind)).map(t => `Day ${t.day} ${t.kind}: ${t.text}`).join("\n");
 
-async function ask(client, cfg, state, system, user, model, role = "other") {
+async function ask(client, cfg, state, system, user, model, role = "other", has = null) {
+  const out = await askJSON(client, cfg, state, system, user, model, role);
+  return has ? original(client, cfg, state, system, model, role, out, has) : out;
+}
+
+// No plagiarism: check every string in the reply against what was read; one rewrite, then withdraw what is still too close.
+async function original(client, cfg, state, system, model, role, obj, has) {
+  const scan = o => strings(o).map(x => ({ ...check(x.v, has), where: x.p.join("."), p: x.p, v: x.v }));
+  let res = scan(obj), log = { role, rewritten: 0, withdrawn: 0 };
+  if (res.some(r => !r.ok)) {
+    log.rewritten = res.filter(r => !r.ok).length;
+    const fixed = await askJSON(client, cfg, state, system, `Your reply below repeats its sources word for word in these places:\n${report(res)}\n\nRewrite those passages entirely in your own words: new sentences, not rearranged ones. You may keep a quotation of at most ${QUOTE_MAX} words in quotation marks, attributed, at most once per source. Change nothing else. Return the whole reply in the same JSON shape.\n\nYOUR REPLY:\n${JSON.stringify(obj)}`, model, role + ": originality");
+    obj = fixed; res = scan(obj);
+    for (const r of res.filter(r => !r.ok)) { setAt(obj, r.p, withdraw(r.v, has)); log.withdrawn++; }
+  }
+  (state.originality ||= []).push(log);
+  return obj;
+}
+
+async function askJSON(client, cfg, state, system, user, model, role = "other") {
   const messages = [{ role: "user", content: user }];
   for (let attempt = 0; attempt < 2; attempt++) {
     const msg = await client.create({ model: model || cfg.models.default, max_tokens: cfg.budget.max_tokens_writing || 16000, system, messages });
@@ -28,7 +48,7 @@ async function ask(client, cfg, state, system, user, model, role = "other") {
 export async function curatorVisit({ client, root, cfg, state, roll }) {
   const system = prompt(root, "shared", "curator") + "\n\nPOSITION PAPER:\n" + position(root, "institution");
   const user = `Starting point: ${roll.item.title}. Constraint: ${roll.constraint.name}.\nArtist's question: ${state.question}\nArtist's susceptibility: ${state.susceptibility.toFixed(2)}\n\nTRAIL SO FAR:\n${trailText(state)}\n\nWALL SO FAR:\n${wallText(state)}`;
-  const v = await ask(client, cfg, state, system, user, cfg.models.curator, "curator");
+  const v = await ask(client, cfg, state, system, user, cfg.models.curator, "curator", fromStore(state));
   state.trail.push({ day: 3, kind: "visit", text: v.exchanges?.[0]?.text || "" });
   return v;
 }
@@ -38,12 +58,12 @@ export async function statement({ client, root, cfg, state, roll }) {
   const strings = state.strings.map(s => `${s.from} ${s.verb} ${s.to} [${s.type}] (${s.reason})`).join("\n");
   const hyps = state.hypotheses.map(h => `${h.id} (${h.status}) ${h.text}${h.breaker ? " | breaker: " + h.breaker : ""}${h.by ? " | broken by: " + h.by : ""}`).join("\n");
   const user = `Starting point: ${roll.item.title} (${roll.item.url}). Constraint: ${roll.constraint.name}.\nFirst notice: ${state.first_notice}\nQuestion: ${state.question}\nWhy the dig stopped: ${state.stopped?.why || "budget"}\n\nWALL:\n${wallText(state, 300)}\n\nSTRINGS:\n${strings}\n\nHYPOTHESES:\n${hyps}\n\nSOURCES OPENED: ${[...new Set(state.opened)].slice(0, 200).join(" ")}`;
-  const draft = await ask(client, cfg, state, system, user, cfg.models.statement, "artist: statement");
+  const draft = await ask(client, cfg, state, system, user, cfg.models.statement, "artist: statement", fromStore(state));
   // Before anyone sees it, the artist tests its own claim against everything on its wall: dates, sequence, and which "documented" lines are really inferences.
   const fullWall = state.cards.map(c => `${c.id} [${c.mark}] day ${c.day} ${c.title}: ${c.fact}${c.source ? " <" + c.source + ">" : ""}`).join("\n");
   const checked = await ask(client, cfg, state, system,
     `Here is your draft statement, then every card on your wall. Before anyone sees the statement, test it against the wall as a hostile reader would.\n1. Check every date and sequence your claim depends on: could the thing you say was skipped, hidden or ignored have existed at that moment?\n2. Find any card that contradicts or undercuts the claim, especially your own cards.\n3. Find any sentence marked documented that is really your inference, and mark it made.\n4. If the claim survives, keep it and put the strongest card against it in the "against" paragraph. If it does not, narrow it to what the wall does support; a smaller true claim beats a larger broken one.\nReturn the revised statement in the same JSON shape, with one extra field "check": a short list of what you tested and what you changed.\n\nDRAFT:\n${JSON.stringify(draft)}\n\nEVERY CARD:\n${fullWall}\n\nSTRINGS:\n${strings}`,
-    cfg.models.statement, "artist: claim check");
+    cfg.models.statement, "artist: claim check", fromStore(state));
   return { ...checked, draft_claim: draft.claim };
 }
 
@@ -64,7 +84,7 @@ export async function day7({ client, root, cfg, state, roll, statementDoc, work,
   const workText = `Title: ${work.title}\nForm: ${work.description}\nSpine: strategy ${work.spine} (${work.spine_finding || ""})${work.second ? `; second: strategy ${work.second} (${work.second_finding || ""})` : ""}\nAccess: ${work.access_note || ""}`;
   const stText = `${statementDoc.title} (argues from position ${statementDoc.position ?? "?"}, against ${statementDoc.against_position ?? "?"})\n${statementDoc.paragraphs.map(p => `[${p.mark}] ${p.text}`).join("\n")}`;
   const g = await ask(client, cfg, state, prompt(root, "shared", "gallerist") + "\n\nPOSITION PAPER:\n" + position(root, "gallerist"),
-    `Season ${state.season} of ${cfg.seasons}.\nTHE WORK:\n${workText}\n\nTHE ARTIST'S STATEMENT:\n${stText}\n\n${facts}\n\nSome of the wall:\n${wallText(state, 50)}\n\nEarlier seasons and the story so far:\n${earlier || "(first season)"}`, cfg.models.gallerist, "gallerist");
+    `Season ${state.season} of ${cfg.seasons}.\nTHE WORK:\n${workText}\n\nTHE ARTIST'S STATEMENT:\n${stText}\n\n${facts}\n\nSome of the wall:\n${wallText(state, 50)}\n\nEarlier seasons and the story so far:\n${earlier || "(first season)"}`, cfg.models.gallerist, "gallerist", fromStore(state));
   const query = [statementDoc.title, statementDoc.claim || "", ...statementDoc.paragraphs.filter(p => p.part === "means").map(p => p.text), work.description].join(" ");
   const passages = await retrieve(root, query);
   const every4 = state.season % 4 === 0, final = state.season === cfg.seasons;
@@ -72,10 +92,10 @@ export async function day7({ client, root, cfg, state, roll, statementDoc, work,
   const release = [pr.opening, pr.key_work, ...(pr.rest || []), pr.lineage, pr.quote ? `"${pr.quote.text}"` : "", pr.bio].filter(Boolean).join("\n");
   const priorReviews = previous.map(p => `Season ${p.season}: "${p.critic?.headline || p.critic?.title || ""}" (${p.critic?.verdict || "?"})`).join("\n");
   const c = await ask(client, cfg, state, prompt(root, "shared", "critic") + "\n\nPOSITION PAPER:\n" + position(root, "critic"),
-    `Season ${state.season} of ${cfg.seasons}${every4 ? " (write the longer essay too)" : ""}${final ? " (final season: write the monograph essay)" : ""}.\nTHE WORK:\n${workText}\n\nTHE ARTIST'S STATEMENT:\n${stText}\n\nSPACE'S PRESS RELEASE:\n${release}\n\nSPACE'S EXHIBITION TEXT:\n${(g.exhibition_text || []).join("\n")}\n\n${facts}\n\nFrames:\n${wallText(state, 60)}\n\nThe dig:\n${trailText(state)}\n\nYOUR EARLIER REVIEWS:\n${priorReviews || "(none: this is the first)"}\n\nPASSAGES FROM YOUR READING:\n${passages.map(p => `[${p.id}] ${p.title}, p.${p.page}: ${p.text}`).join("\n\n") || "(no reading indexed yet; say so)"}\n\nEVERY CARD WITH ITS SOURCE (check here before you say something was or wasn't opened):\n${state.cards.map(c => `${c.id} [${c.mark}] ${c.title}${c.source ? " <" + c.source + ">" : " (no source)"}`).join("\n")}\n\nPAGES THE ARTIST OPENED OR SAW IN RESULTS:\n${[...new Set(state.opened)].slice(0, 250).join("\n")}`, cfg.models.critic, "critic");
+    `Season ${state.season} of ${cfg.seasons}${every4 ? " (write the longer essay too)" : ""}${final ? " (final season: write the monograph essay)" : ""}.\nTHE WORK:\n${workText}\n\nTHE ARTIST'S STATEMENT:\n${stText}\n\nSPACE'S PRESS RELEASE:\n${release}\n\nSPACE'S EXHIBITION TEXT:\n${(g.exhibition_text || []).join("\n")}\n\n${facts}\n\nFrames:\n${wallText(state, 60)}\n\nThe dig:\n${trailText(state)}\n\nYOUR EARLIER REVIEWS:\n${priorReviews || "(none: this is the first)"}\n\nPASSAGES FROM YOUR READING:\n${passages.map(p => `[${p.id}] ${p.title}, p.${p.page}: ${p.text}`).join("\n\n") || "(no reading indexed yet; say so)"}\n\nEVERY CARD WITH ITS SOURCE (check here before you say something was or wasn't opened):\n${state.cards.map(c => `${c.id} [${c.mark}] ${c.title}${c.source ? " <" + c.source + ">" : " (no source)"}`).join("\n")}\n\nPAGES THE ARTIST OPENED OR SAW IN RESULTS:\n${[...new Set(state.opened)].slice(0, 250).join("\n")}`, cfg.models.critic, "critic", either(fromStore(state), fromTexts(passages.map(p => p.text))));
   const visit = state.visit ? state.visit.exchanges.map(e => `${e.speaker}: ${e.text}`).join("\n") : "";
   const i = await ask(client, cfg, state, prompt(root, "shared", "institution") + "\n\nPOSITION PAPER:\n" + position(root, "institution"),
-    `THE WORK:\n${workText}\nStatement: ${statementDoc.title}. Claim: ${statementDoc.claim || ""}\nCurator's studio visit:\n${visit}\nThe critic's review, "${c.headline || ""}":\n${(c.review || []).join("\n")}`, cfg.models.institution, "institution");
+    `THE WORK:\n${workText}\nStatement: ${statementDoc.title}. Claim: ${statementDoc.claim || ""}\nCurator's studio visit:\n${visit}\nThe critic's review, "${c.headline || ""}":\n${(c.review || []).join("\n")}`, cfg.models.institution, "institution", fromStore(state));
   return { gallerist: g, critic: { ...c, passages }, institution: i };
 }
 

@@ -94,3 +94,18 @@ console.log("web shape and richness: all checks passed");
   assert.deepEqual(checkPage("a.html", '<script src="../../kit/kit.js"></script><script>KIT.legend()</script><img src="media/MD01.jpg" alt="x">'), [], "kept media is fine");
 }
 console.log("media: all checks passed");
+
+// No plagiarism
+{
+  const O = await import("../src/originality.js");
+  const src = "The Bundesliga was founded in 1962 in Dortmund and the first season began in August 1963 with sixteen clubs drawn from the five regional leagues of West Germany.";
+  const has = O.fromTexts([src]);
+  assert.equal(O.check("Sixteen clubs from five regional leagues opened the first season in 1963.", has).ok, true, "a paraphrase passes");
+  assert.equal(O.check("As one source puts it, the first season began in August 1963 with sixteen clubs drawn from the five regional leagues.", has).ok, false, "nine copied words are caught");
+  assert.equal(O.check('The league "began in August 1963 with sixteen clubs drawn from the five" regional leagues.', has).ok, true, "a short quotation in quotation marks is allowed");
+  assert.equal(O.check('It says "the Bundesliga was founded in 1962 in Dortmund and the first season began in August 1963 with sixteen clubs".', has).ok, false, "a quotation over 15 words is caught");
+  assert.ok(O.withdraw("A fine sentence of mine. The first season began in August 1963 with sixteen clubs drawn from the five regional leagues.", has).includes("Withdrawn"), "what stays too close is withdrawn");
+  const s5 = freshState(1, { susceptibility_start: 0.3 }); O.remember(s5, src);
+  assert.match(applyWallTool(s5, 1, "pin_card", { title: "Founding", fact: "the first season began in August 1963 with sixteen clubs drawn from the five regional leagues of West Germany", mark: "made", thread: "t" }), /word for word/, "a card can't copy its source");
+}
+console.log("no plagiarism: all checks passed");

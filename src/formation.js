@@ -7,6 +7,18 @@ import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { makeClient, textOf } from "./lib/claude.js";
+import { check, fingerprints, fromTexts, withdraw, QUOTE_MAX } from "./originality.js";
+
+// No plagiarism in what formation writes: rewrite once in its own words, then withdraw sentences still too close.
+// hasFor(text) gives the fingerprint test for that text (so a rewrite is checked afresh).
+async function ownWords(text, hasFor, system, max, model) {
+  let o = check(text, hasFor(text));
+  if (o.ok) return { text, rewritten: false, withdrawn: 0 };
+  const again = await say(system + `\nWrite entirely in your own words. Quote at most ${QUOTE_MAX} words, in quotation marks, attributed, at most once per source.`, `These passages of your text repeat the reading word for word:\n${[...o.copied, ...o.long_quotes].map(c => `- "${c}"`).join("\n")}\n\nRewrite them in your own words and return the whole text.\n\n${text}`, max, model);
+  const has = hasFor(again);
+  o = check(again, has);
+  return { text: o.ok ? again : withdraw(again, has), rewritten: true, withdrawn: o.ok ? 0 : o.copied.length + o.long_quotes.length };
+}
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const cfg = JSON.parse(fs.readFileSync(path.join(ROOT, "config/run.json"), "utf8"));
@@ -15,8 +27,8 @@ fs.mkdirSync(OUT, { recursive: true });
 const which = process.argv[2];
 const client = await makeClient({ mock: process.argv.includes("--mock"), cfg });
 
-async function say(system, user, max = 2500) {
-  const m = await client.create({ model: cfg.models.default, max_tokens: max, system, messages: [{ role: "user", content: user }] });
+async function say(system, user, max = 2500, model = cfg.models.default) {
+  const m = await client.create({ model, max_tokens: max, system, messages: [{ role: "user", content: user }] });
   return textOf(m);
 }
 function file(name, text) {
@@ -64,7 +76,9 @@ if (PAPERS[which]) {
     for (let i = 0; i < ps.length; i += 60) chunks.push(await say(P.notes, ps.slice(i, i + 60).map(d => `${d.title} p.${d.page}: ${d.text}`).join("\n\n"), 1200));
     // Condense a long book's notes so every text weighs the same in the final paper, whatever its length.
     const note = chunks.length > 2 ? await say(`${P.notes}\nCondense these notes on one text into one page: its argument, what you take, what you reject, and the disputes it belongs to. Keep page references.`, `TEXT: ${t}\n\n${chunks.join("\n\n")}`, 1500) : chunks.join("\n\n");
-    fs.writeFileSync(path.join(dir, slug(t) + ".md"), `# ${t}\n\n${note}\n`);
+    const book = fromTexts(ps.map(d => d.text));
+    const clean = await ownWords(note, () => book, P.notes, 2000);
+    fs.writeFileSync(path.join(dir, slug(t) + ".md"), `# ${t}\n\n${clean.text}\n`);
     console.log(`  ${++done}/${todo.length} ${t}`);
   }
   const queue = [...todo];
@@ -72,7 +86,11 @@ if (PAPERS[which]) {
   const notes = titles.map(t => path.join(dir, slug(t) + ".md")).filter(f => fs.existsSync(f)).map(f => fs.readFileSync(f, "utf8"));
   // The notes paraphrase and quote the reading, so they stay private (uploaded to R2 by the workflow), never in git.
   const m = await client.create({ model: P.model || cfg.models.default, max_tokens: 8000, system: P.paper, messages: [{ role: "user", content: `TITLES READ (${titles.length}): ${titles.join("; ")}\n\nNOTES, ONE PER TEXT:\n${notes.join("\n\n").slice(0, 600000)}` }] });
-  file(`${which}.md`, textOf(m));
+  // Check the paper against the whole reading without holding it all in memory: keep only the paper's own fingerprints, then scan the corpus for them.
+  const corpusHas = txt => { const mine = new Set(fingerprints(txt)), shared = new Set(); for (const d of docs) for (const h of fingerprints(d.text)) if (mine.has(h)) shared.add(h); return h => shared.has(h); };
+  const res = await ownWords(textOf(m), corpusHas, P.paper, 8000, P.model);
+  console.log(`  originality: ${res.rewritten ? "rewritten once" : "clean"}${res.withdrawn ? `, ${res.withdrawn} passages withdrawn` : ""}`);
+  file(`${which}.md`, res.text);
 } else if (which === "museum") {
   const base = "https://media.githubusercontent.com/media/MuseumofModernArt";
   const get = async u => { for (const x of [u, u.replace("media.githubusercontent.com/media", "raw.githubusercontent.com")]) { const r = await fetch(x); if (r.ok) return r.text(); } throw new Error("could not download " + u); };
