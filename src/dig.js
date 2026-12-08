@@ -30,7 +30,7 @@ export const floorOf = state => {
   const threads = new Set(state.cards.map(c => c.thread).filter(Boolean)).size;
   const jumps = (state.jumps || []).length;
   const short = [];
-  const w = webShape(state), wt = f.web || {};
+  const w = webShape(state), wt = state.web_floor === false ? { min_reach: 0, min_connected_share: 0, min_cross_strings: 0 } : (f.web || {});
   if (state.cards.length < f.min_cards) short.push(`${f.min_cards - state.cards.length} more cards`);
   const inside = state.cards.filter(c => c.inside).length;
   if (inside < (f.min_inside ?? 20)) short.push(`${(f.min_inside ?? 20) - inside} more cards from inside the primary material itself (inside: true)`);
@@ -155,15 +155,16 @@ export function briefing(state, roll, extras) {
 
 export async function session({ client, root, cfg, state, roll, day, extras, mediaDir, log = () => {} }) {
   const B = cfg.budget;
-  const system = prompt(root, "shared", "artist") + artistPosition(root);
+  const system = prompt(root, "shared", "artist") + (cfg.features?.artist_position === false ? "" : artistPosition(root));
   const tools = [
     { type: cfg.tools.web_search.type, name: cfg.tools.web_search.name, max_uses: B.searches_per_day },
     { type: cfg.tools.web_fetch.type, name: cfg.tools.web_fetch.name, max_uses: B.fetches_per_day },
     ...WALL_TOOLS,
-    ...(mediaDir ? MEDIA_TOOLS : [])
+    ...(mediaDir && cfg.features?.media !== false ? MEDIA_TOOLS : [])
   ];
   state.floor = cfg.dig || state.floor;
-  state.pull_every = (cfg.dig?.pull_every || [])[state.season - 1] || 3;
+  state.pull_every = cfg.features?.pull === false ? Infinity : (cfg.dig?.pull_every || [])[state.season - 1] || 3;
+  state.web_floor = cfg.features?.web_floor !== false;
   const opener = day === 1
     ? "Day 1. Start inside the material, not with writing about it: read the primary material above, fetch more of it if you can (the full data file, the full record, the full text), and pin at least twenty cards from inside it (inside: true) before you search for anything about it. Then call set_question with your first notice and question (or reject_roll, once), and begin digging: name each move with its options, search and fetch, pin cards with their thread, string them, file leads."
     : `Day ${day}. Continue the dig. Name each move, search and fetch, pin cards, string them, note or break hypotheses. End the session with end_session, or stop_dig if a loop has closed.`;

@@ -17,6 +17,7 @@ import { curatorVisit, statement, day7, nextSusceptibility } from "./committee.j
 import { make } from "./make.js";
 import { measures, writeData, writePlainList } from "./registrar.js";
 import { buildSites } from "./sites.js";
+import { scorecard } from "./scorecard.js";
 import { captureViews } from "./views.js";
 import { r2Ready, publishMedia, get as r2get, BUCKETS } from "./lib/r2.js";
 
@@ -26,6 +27,7 @@ const flag = n => args.includes("--" + n);
 const opt = n => { const i = args.indexOf("--" + n); return i >= 0 ? args[i + 1] : undefined; };
 const cfg = JSON.parse(fs.readFileSync(path.join(ROOT, "config/run.json"), "utf8"));
 const OUT = opt("out") ? path.resolve(opt("out")) : ROOT;
+if (OUT !== ROOT && !fs.existsSync(path.join(OUT, "site", "kit"))) { fs.mkdirSync(path.join(OUT, "site"), { recursive: true }); fs.cpSync(path.join(ROOT, "site", "kit"), path.join(OUT, "site", "kit"), { recursive: true }); }
 const mock = flag("mock");
 const log = (...a) => console.log(...a);
 
@@ -116,6 +118,7 @@ async function step(client, season, n) {
     A.saveState(state);
     buildSites(OUT, path.join(OUT, "site"), cfg);
     log(`  committee: ${committee.institution.decision}; susceptibility ${state.susceptibility} -> ${m.next_susceptibility}`);
+    const sc = scorecard(OUT, season, cfg); log(sc.failing.length ? `  scorecard: failing ${sc.failing.join(", ")}` : "  scorecard: all checked layers pass");
   }
   A.saveState(state);
 }

@@ -89,7 +89,7 @@ export async function make({ client, root, cfg, state, roll, statementDoc, outDi
         if (!sp) missing.push("a spine from the ten strategies");
         else if (sp.left <= 0) missing.push(`a different spine: "${sp.name}" has been the spine twice already`);
         if (missing.length) { results.push({ type: "tool_result", tool_use_id: u.id, is_error: true, content: "Not done: missing " + missing.join("; ") }); continue; }
-        const rounds = cfg.studio_rounds ?? 2;
+        const rounds = cfg.features?.studio_loop === false ? 0 : (cfg.studio_rounds ?? 2);
         const shots = !mock && looked < rounds ? await lookAt(outDir).catch(() => null) : null;
         if (shots?.length) {
           looked++;

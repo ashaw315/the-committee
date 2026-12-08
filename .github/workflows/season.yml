@@ -13,6 +13,9 @@ on:
       step:
         description: "Step 0-6, a range such as 5-6 to resume, or 'all' for the whole week"
         required: false
+      proof:
+        description: "Proof run: write to proof/ instead of the real archive (type yes)"
+        required: false
       seasons:
         description: "Fast run: a range such as 1-1 (one season) or 1-12 (the whole piece), every step back to back"
         required: false
@@ -47,13 +50,15 @@ jobs:
           IN_SEASON: ${{ inputs.season }}
           IN_STEP: ${{ inputs.step }}
           IN_SEASONS: ${{ inputs.seasons }}
+          IN_PROOF: ${{ inputs.proof }}
         run: |
           if [ -n "$R2_ACCOUNT_ID" ]; then node src/lib/r2.js check || echo "R2 check failed: media will stay in the repo"; fi
+          OUTARG=""; if [ "$IN_PROOF" = "yes" ]; then OUTARG="--out proof"; fi
           if [ -n "$IN_SEASONS" ]; then
-            node src/run.js --seasons "$IN_SEASONS"
+            node src/run.js --seasons "$IN_SEASONS" $OUTARG
           elif [ -n "$IN_SEASON" ]; then
-            if [ "$IN_STEP" = "all" ]; then node src/run.js --season "$IN_SEASON" --all;
-            else node src/run.js --season "$IN_SEASON" --step "${IN_STEP:-0}"; fi
+            if [ "$IN_STEP" = "all" ]; then node src/run.js --season "$IN_SEASON" --all $OUTARG;
+            else node src/run.js --season "$IN_SEASON" --step "${IN_STEP:-0}" $OUTARG; fi
           else
             node src/run.js --auto
           fi
@@ -63,6 +68,7 @@ jobs:
           git config user.name "the registrar"
           git config user.email "registrar@users.noreply.github.com"
           git add archive site
+          [ -d proof ] && git add proof || true
           git diff --cached --quiet || git commit -m "Registrar: $(date -u +%F) step"
           git pull --rebase -X theirs origin main || true
           git push

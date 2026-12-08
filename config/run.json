@@ -92,5 +92,16 @@
       "cache_read": 0.2
     }
   },
-  "studio_rounds": 2
+  "studio_rounds": 2,
+  "features": {
+    "_note": "Switches for each layer. During the run, turn a misbehaving layer off rather than patching it live. The plagiarism checks have no switch: they are always on.",
+    "primary_material": true,
+    "pull": true,
+    "web_floor": true,
+    "media": true,
+    "claim_check": true,
+    "studio_loop": true,
+    "critic_reading": true,
+    "artist_position": true
+  }
 }

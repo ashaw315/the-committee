@@ -95,7 +95,7 @@ export async function roll({ root, season, cfg, archive, mock, previous }) {
   }
   const finalDoor = fault ? "wikipedia_random" : door;
   let primary = null;
-  if (!mock) { try { primary = await primarySample(finalDoor, item, cfg.user_agent, cfg.dig?.primary_sample_chars || 12000); } catch (e) { primary = { what: "unavailable", url: item.url, text: `Could not read the primary material automatically (${e.message}). Fetch it yourself first.` }; } }
+  if (!mock && cfg.features?.primary_material !== false) { try { primary = await primarySample(finalDoor, item, cfg.user_agent, cfg.dig?.primary_sample_chars || 12000); } catch (e) { primary = { what: "unavailable", url: item.url, text: `Could not read the primary material automatically (${e.message}). Fetch it yourself first.` }; } }
   const out = {
     season, seed, door: finalDoor, item, fault, primary,
     constraint: card,

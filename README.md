@@ -45,6 +45,13 @@ Or in GitHub: Actions → Season step → Run workflow, and type `1-1` or `1-12`
 - **Second Reading**, the critic's fictional magazine, at `site/second-reading/`: one review a season, testing space's press release against the work's marks.
 - **The plain list**, at `site/work/SXX/roll.html`: every claim with its mark and source.
 
+## Baseline and the run
+
+- Seasons from December 2026 were development runs; they are in `archive/dev/` and are not part of the piece. The real run starts at Season 1 on 4 January 2027.
+- Before then the code is frozen at a baseline: no new features, bug fixes only, proven by a proof run (Actions → Season step, Fast run `1-1`, Proof `yes`, which writes to `proof/`) and its scorecard (`archive/SXX/scorecard.md`).
+- Every layer has a switch in `config/run.json` under `features`. During the run, a misbehaving layer is switched off, not patched live. The plagiarism checks have no switch.
+- During the run, code changes are bug fixes only, each logged in the work's variant history. The piece's complexity grows from its own design: the chaos dial, the artist's susceptibility, the cross-season web, and the critic's essays at Seasons 4, 8 and 12.
+
 ## Storage
 
 - **git**: the archive (`archive/SXX/`) and the generated site, small text files whose history is the record.

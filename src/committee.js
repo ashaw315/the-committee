@@ -59,6 +59,7 @@ export async function statement({ client, root, cfg, state, roll }) {
   const hyps = state.hypotheses.map(h => `${h.id} (${h.status}) ${h.text}${h.breaker ? " | breaker: " + h.breaker : ""}${h.by ? " | broken by: " + h.by : ""}`).join("\n");
   const user = `Starting point: ${roll.item.title} (${roll.item.url}). Constraint: ${roll.constraint.name}.\nFirst notice: ${state.first_notice}\nQuestion: ${state.question}\nWhy the dig stopped: ${state.stopped?.why || "budget"}\n\nWALL:\n${wallText(state, 300)}\n\nSTRINGS:\n${strings}\n\nHYPOTHESES:\n${hyps}\n\nSOURCES OPENED: ${[...new Set(state.opened)].slice(0, 200).join(" ")}`;
   const draft = await ask(client, cfg, state, system, user, cfg.models.statement, "artist: statement", fromStore(state));
+  if (cfg.features?.claim_check === false) return draft;
   // Before anyone sees it, the artist tests its own claim against everything on its wall: dates, sequence, and which "documented" lines are really inferences.
   const fullWall = state.cards.map(c => `${c.id} [${c.mark}] day ${c.day} ${c.title}: ${c.fact}${c.source ? " <" + c.source + ">" : ""}`).join("\n");
   const checked = await ask(client, cfg, state, system,
@@ -86,7 +87,7 @@ export async function day7({ client, root, cfg, state, roll, statementDoc, work,
   const g = await ask(client, cfg, state, prompt(root, "shared", "gallerist") + "\n\nPOSITION PAPER:\n" + position(root, "gallerist"),
     `Season ${state.season} of ${cfg.seasons}.\nTHE WORK:\n${workText}\n\nTHE ARTIST'S STATEMENT:\n${stText}\n\n${facts}\n\nSome of the wall:\n${wallText(state, 50)}\n\nEarlier seasons and the story so far:\n${earlier || "(first season)"}`, cfg.models.gallerist, "gallerist", fromStore(state));
   const query = [statementDoc.title, statementDoc.claim || "", ...statementDoc.paragraphs.filter(p => p.part === "means").map(p => p.text), work.description].join(" ");
-  const passages = await retrieve(root, query);
+  const passages = cfg.features?.critic_reading === false ? [] : await retrieve(root, query);
   const every4 = state.season % 4 === 0, final = state.season === cfg.seasons;
   const pr = g.press_release || {};
   const release = [pr.opening, pr.key_work, ...(pr.rest || []), pr.lineage, pr.quote ? `"${pr.quote.text}"` : "", pr.bio].filter(Boolean).join("\n");

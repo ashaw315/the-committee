@@ -1,0 +1,35 @@
+// The scorecard: one page per season that says whether each layer did its job. Used to prove the baseline before the run,
+// and filed every season after. Plain code: it reads the archive and judges nothing it can't count.
+import fs from "node:fs";
+import path from "node:path";
+import { Archive } from "./lib/archive.js";
+
+export function scorecard(out, n, cfg) {
+  const L = f => Archive.load(out, n, f) || {};
+  const st = L("state.json"), m = L("measures.json"), s = L("statement.json"), w = L("work.json"), c = L("committee.json");
+  const web = m.web || {}, d = cfg.dig || {}, wt = d.web || {}, ori = m.originality || {};
+  const inside = (st.cards || []).filter(x => x.inside).length;
+  const rows = [
+    ["Dig size", `${(st.cards || []).length} cards`, (st.cards || []).length >= (d.min_cards ?? 150)],
+    ["Inside the material", `${inside} cards`, inside >= (d.min_inside ?? 20)],
+    ["Threads and jumps", `${web.threads ?? "?"} threads, ${(st.jumps || []).length} jumps`, (web.threads ?? 0) >= (d.min_threads ?? 4) && (st.jumps || []).length >= (d.min_jumps ?? 3)],
+    ["Web reach", `${web.reach ?? "?"} hops`, (web.reach ?? 0) >= (wt.min_reach ?? 4)],
+    ["Web connected", `${Math.round((web.connected_share ?? 0) * 100)}%`, (web.connected_share ?? 0) >= (wt.min_connected_share ?? 0.7)],
+    ["Strings between threads", `${web.cross_strings ?? "?"}`, (web.cross_strings ?? 0) >= (wt.min_cross_strings ?? 8)],
+    ["Media kept", `${(st.media || []).filter(x => x.kind !== "data").length} pictures or videos, ${(st.media || []).filter(x => x.kind === "data").length} data files`, (st.media || []).length > 0],
+    ["Claim check ran", s.check ? "yes" : "no", !!s.check],
+    ["Claim changed by the check", s.draft_claim && s.claim !== s.draft_claim ? "narrowed" : "kept", null],
+    ["Studio visits", `${(st.trail || []).filter(t => /studio visit/.test(t.text || "")).length || "see log"}`, null],
+    ["Spine", w.spine ? `strategy ${w.spine}` : "none", !!w.spine],
+    ["Plagiarism", `${ori.rewritten ?? 0} passages rewritten, ${ori.withdrawn ?? 0} withdrawn; ${ori.fingerprints ?? 0} fingerprints`, (ori.withdrawn ?? 0) === 0 && (ori.fingerprints ?? 0) > 0],
+    ["Critic leaned on its reading", `${(c.critic?.leaned_on || []).length} texts`, (c.critic?.leaned_on || []).length > 0],
+    ["Critic's verdict", c.critic?.verdict || "?", null],
+    ["Institution", c.institution?.decision || "?", null],
+    ["Cost", m.cost ? `$${m.cost.total_usd}` : "?", m.cost ? m.cost.total_usd < 15 : null]
+  ];
+  const mark = v => v === true ? "pass" : v === false ? "FAIL" : "note";
+  const md = `# Scorecard, Season ${n}\n\n| Layer | Result | |\n|---|---|---|\n${rows.map(r => `| ${r[0]} | ${r[1]} | ${mark(r[2])} |`).join("\n")}\n\n${rows.filter(r => r[2] === false).length} failing of ${rows.filter(r => r[2] !== null).length} checked.\n`;
+  const file = path.join(out, "archive", `S${String(n).padStart(2, "0")}`, "scorecard.md");
+  fs.writeFileSync(file, md);
+  return { md, failing: rows.filter(r => r[2] === false).map(r => r[0]) };
+}
