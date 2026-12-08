@@ -13,7 +13,7 @@ on:
 jobs:
   form:
     runs-on: ubuntu-latest
-    timeout-minutes: 180
+    timeout-minutes: 360
     permissions: { contents: write }
     env:
       ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
@@ -38,11 +38,15 @@ jobs:
             [ -s "$out" ] || echo "no text (scanned? needs OCR): $f"
           done
           find "$WHICH/pdfs" \( -iname '*.txt' -o -iname '*.md' \) -exec cp {} "$WHICH/corpus/" \;
+          echo "PDFs: $(find "$WHICH/pdfs" -iname '*.pdf' | wc -l), $(du -sh "$WHICH/pdfs" | cut -f1); text: $(du -sh "$WHICH/corpus" | cut -f1), $(cat "$WHICH"/corpus/*.txt 2>/dev/null | wc -w) words"
           node critic/build-index.js "$WHICH/corpus" "$WHICH/index.json"
           node src/lib/r2.js put-private "$WHICH/index.json" "$WHICH/index.json"
+      - name: Resume from notes already taken
+        if: inputs.which != 'museum'
+        run: node src/lib/r2.js pull-dir "$WHICH/private/" "$WHICH/private" || true
       - name: Formation
         run: node src/formation.js "$WHICH"
-      - name: Keep the notes private
+      - name: Keep the notes private (also lets a timed-out run resume)
         if: always() && inputs.which != 'museum'
         run: if [ -d "$WHICH/private" ]; then node src/lib/r2.js push-dir "$WHICH/private" "$WHICH/private"; fi
       - name: File the position paper

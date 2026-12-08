@@ -47,12 +47,31 @@ if (PAPERS[which]) {
   const P = PAPERS[which];
   const raw = JSON.parse(fs.readFileSync(path.join(ROOT, P.index), "utf8"));
   const docs = Object.values(raw.index.storedFields || {});
-  console.log(`${which}: ${docs.length} passages from ${raw.files} texts`);
-  const notes = await batches(docs, 60, P.notes, b => b.map(d => `${d.title} p.${d.page}: ${d.text}`).join("\n\n"));
+  const byTitle = docs.reduce((m, d) => ((m[d.title] ||= []).push(d), m), {});
+  const titles = Object.keys(byTitle).sort();
+  console.log(`${which}: ${docs.length} passages from ${titles.length} texts`);
+  // Book by book, several at once; each book's notes are saved as they finish, so a run that times out resumes where it stopped.
+  const dir = path.join(ROOT, which, "private", "notes");
+  fs.mkdirSync(dir, { recursive: true });
+  const slug = t => t.replace(/[^\w.-]+/g, "_").slice(0, 120);
+  const todo = titles.filter(t => !fs.existsSync(path.join(dir, slug(t) + ".md")));
+  console.log(`  ${titles.length - todo.length} texts already noted; ${todo.length} to read`);
+  const CONC = Number(process.env.FORMATION_CONCURRENCY || 6);
+  let done = 0;
+  async function readText(t) {
+    const ps = byTitle[t].sort((a, b) => a.page - b.page || Number(a.id) - Number(b.id));
+    const chunks = [];
+    for (let i = 0; i < ps.length; i += 60) chunks.push(await say(P.notes, ps.slice(i, i + 60).map(d => `${d.title} p.${d.page}: ${d.text}`).join("\n\n"), 1200));
+    // Condense a long book's notes so every text weighs the same in the final paper, whatever its length.
+    const note = chunks.length > 2 ? await say(`${P.notes}\nCondense these notes on one text into one page: its argument, what you take, what you reject, and the disputes it belongs to. Keep page references.`, `TEXT: ${t}\n\n${chunks.join("\n\n")}`, 1500) : chunks.join("\n\n");
+    fs.writeFileSync(path.join(dir, slug(t) + ".md"), `# ${t}\n\n${note}\n`);
+    console.log(`  ${++done}/${todo.length} ${t}`);
+  }
+  const queue = [...todo];
+  await Promise.all(Array.from({ length: CONC }, async () => { while (queue.length) { const t = queue.shift(); try { await readText(t); } catch (e) { console.log(`  could not read ${t}: ${e.message}`); } } }));
+  const notes = titles.map(t => path.join(dir, slug(t) + ".md")).filter(f => fs.existsSync(f)).map(f => fs.readFileSync(f, "utf8"));
   // The notes paraphrase and quote the reading, so they stay private (uploaded to R2 by the workflow), never in git.
-  fs.mkdirSync(path.join(ROOT, which, "private"), { recursive: true });
-  fs.writeFileSync(path.join(ROOT, which, "private", "notes.md"), notes.join("\n\n---\n\n"));
-  const m = await client.create({ model: P.model || cfg.models.default, max_tokens: 8000, system: P.paper, messages: [{ role: "user", content: `TITLES READ: ${(raw.titles || []).join("; ")}\n\nNOTES:\n${notes.join("\n\n").slice(0, 400000)}` }] });
+  const m = await client.create({ model: P.model || cfg.models.default, max_tokens: 8000, system: P.paper, messages: [{ role: "user", content: `TITLES READ (${titles.length}): ${titles.join("; ")}\n\nNOTES, ONE PER TEXT:\n${notes.join("\n\n").slice(0, 600000)}` }] });
   file(`${which}.md`, textOf(m));
 } else if (which === "museum") {
   const base = "https://media.githubusercontent.com/media/MuseumofModernArt";
