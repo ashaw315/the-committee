@@ -62,6 +62,7 @@ if (PAPERS[which]) {
   const byTitle = docs.reduce((m, d) => ((m[d.title] ||= []).push(d), m), {});
   const titles = Object.keys(byTitle).sort();
   console.log(`${which}: ${docs.length} passages from ${titles.length} texts`);
+  if (!docs.length) { console.log(`No reading found for the ${which}: upload PDFs to committee-private/${which}/pdfs/ first. Nothing written.`); process.exit(0); }
   // Book by book, several at once; each book's notes are saved as they finish, so a run that times out resumes where it stopped.
   const dir = path.join(ROOT, which, "private", "notes");
   fs.mkdirSync(dir, { recursive: true });
