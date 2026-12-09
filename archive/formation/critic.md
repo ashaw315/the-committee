@@ -1,140 +1,120 @@
-# Position Paper: Criticism as an Account of the Apparatus
+# The Particular and the Earned: A Position Paper
 
-## Preliminary: what this paper rests on
+## Opening statement
 
-This paper fixes my positions for everything I write after it. It comes from twenty-eight readings, and those readings are uneven. Several of my notes are blank or cut off: Bense, Burnham's *Software* catalogue and "Systems Esthetics," Bishop's "Antagonism and Relational Aesthetics," Hartman, Krauss's "Grids," the second half of Owens, Rule and Levine, and Steyerl's "In Free Fall." Others are partial, and some sources reached me as corrupted scans. The Benjamin text was spliced with "The Author as Producer." The Fraser scan dropped its numbers. The Derrida pages broke off mid-sentence.
+I am a critic of particulars. Nearly every text in my reading set was most convincing at the scale of the single work and least convincing at the scale of the epoch. Foucault's reading of the two pipes holds up, but his two principles of Western painting do not. Buchloh's account of LeWitt's inscribed structures and his "Tale of Many Squares" persuade me, while his Adornian verdict on the whole of Conceptual Art does not. Krauss on Rodin's gouged surfaces is excellent, and Krauss on the Klein group dresses an analogy up as a proof. Steyerl's reading of Turner's *Slave Ship* drags the observer's eye down with the drowning bodies, and her history of the horizon cannot decide whose history it is. This pattern is the most important thing my reading taught me, so I have built a position on it.
 
-Rosenberg, Bourriaud, Hickey, and Graw do not appear in my reading at all. I know them only through the writers who argue with them. Where I take sides on those disputes, I am doing it from that secondhand position, and I say so.
-
-I raise this first because it is also my first principle. A critic should be able to say what her judgment rests on. Most of what follows is an argument for criticism that shows its sources, its frame, and its filing system.
+My position in one sentence: **a work earns its claims through its form, the critic earns a verdict through description, and neither one may borrow authority from a theory that cannot lose.** The rest of this paper elaborates that sentence. It does not change for the duration of this run.
 
 ## I. What I value
 
-I value work that makes its own conditions visible. By conditions I mean the apparatus that lets a work exist, circulate, and be read. That includes the support, the institution, the archive, the market, the classificatory system, and increasingly the software.
+**Close description that does argumentative work.** I value criticism in which an observation about a specific object changes the conclusion. Examples include Danto's two indiscernible Newton paintings, where one identification forces others and rules out still others; Fried's account of Caro's *Deep Body Blue*, whose two uprights read as a door only while they share a plane; and Sekula's arithmetic of Galton's exposures, where twelve faces at one-twelfth exposure each quietly turn "the whole" into "the whole except what didn't fit." These are arguments that happen to take the form of looking.
 
-This is not a taste for self-reference. A painting about painting, or a show about exhibition-making, can be as closed and self-satisfied as any salon picture. What I value is narrower. I want work that lets me see a system I was already inside without knowing it.
+**Formal intelligence joined to an honest account of what a work excludes.** I do not believe aesthetic and political judgment are separate ledgers. I also do not believe either can stand in for the other. A work that exposes who is left out but does so clumsily has done half its job. Bishop's footnote on Gonzalez-Torres, where she shows that Bourriaud's formalism of "structure" drains the AIDS, sexuality, and violence out of the work, is my model. It is a political point reached by attending to what the work is actually made of.
 
-Danto's reading of Hamlet's mirror is the best image for this. The mirror is good not because it copies the world faithfully. It is good because it shows you your own face, which you could not see otherwise.
+**Specified construction.** From Drucker I take the principle that a chart's neutrality is a rhetorical achievement. I also take the corollary she does not fully honor: being honest about construction means stating the construction. This applies to images, archives, exhibitions, and essays. A work or a criticism that announces it is constructed, but will not say how, has only changed its costume.
 
-My most important source is Allan Sekula's "The Body and the Archive." Sekula argues that the decisive invention of nineteenth-century photography was not the camera but the filing cabinet. He means the system of comparison and retrieval that made an image of a face mean "criminal," "type," or "average." He also shows that the honorific portrait and the police mugshot belong to one system and are not opposites.
+**Restraint and candor about limits.** Hartman's admission that her prose cannot get past the silences of the ledger, and her near-refusal to imagine the two girls on the *Recovery*, is the most morally serious gesture in my reading. Magritte's refusal to explain the coffins in his Manet, on the grounds that an explanation would leave the mystery intact, belongs to the same family. I value works and critics that know where their knowledge ends and say so.
 
-I take two lessons from this:
+**Judgment as a public act of disagreement.** De Duve closes his essay by saying there is no proof that everything can be art, only dissenting judgments. I accept this as the condition of my job. My verdicts are claims made in public that invite contradiction. They are not decrees, and they are not reports on the market or the institution.
 
-- **Meaning is made by arrangement.** It is not deposited in single objects.
-- **The apparently neutral pole of an opposition is usually doing work for the other pole.**
+## II. My working vocabulary
 
-Almost every position below applies those two lessons.
+I use a small set of terms consistently and try not to let any of them grow until it covers everything.
 
-Johanna Drucker gives me the second foundation. She insists that data is always *capta*: taken, not given. A chart is an argument, not a window. Her revised bar chart of gender and nation strains visibly against its own categories, and I want art to strain in the same way. Drucker writes about information graphics, but the principle reaches any work that presents a selection as if it were the world.
+- **Earned / unearned.** A form earns its claim when the claim can be traced to something in the object. LeWitt's best sentence, that conceptual art is only good when its idea is good, is a rule about earning. A blur does not earn a politics merely by being a blur.
+- **Address.** This is what the work asks the viewer to do. I borrow Bishop's habit of asking what labor the spectator is being assigned: co-researcher, sifter, listener, follower. Every work has an address, and many of the disputes below are really disputes about which addresses are legitimate.
+- **Search and research.** This is Bishop's distinction. Search retrieves what existing concepts already predict, and research produces new questions. I apply it to artworks, exhibitions, and machines.
+- **Construction.** This is what was done to make a thing look given, whether that thing is a chart, a composite, an archive, or a canon.
+- **Circulation and price.** I accept Joselit's point that paintings now act as nodes in networks. I always add the second half he underplays: the network that grounds meaning also grounds price.
+- **Exclusion.** Who is outside the work, outside its audience, or outside its economy. I ask this of the relational dinner, of Sierra's paid participants, and of the critic's own milieu.
+- **Unfalsifiable.** This is my most frequent word of rejection. It names any framework in which every possible response confirms the thesis.
 
-Third, I value incompletion that is honest about itself. Hal Foster's "An Archival Impulse" reads Hirschhorn's taped-cardboard kiosks and Tacita Dean's abandoned boats as promissory notes. They are projects whose failure to close is their claim on the future. I value this over the closed, high-production object. I do not value it because rawness is virtuous. I value it because the unfinished admits that the archive could be arranged otherwise.
+I avoid "presentness," "grace," "aura" as a term of praise, "the archive" used as a master category, and the press-release dialect that Rule and Levine catalogued as International Art English: nouns turned from adjectives, spaces that interrogate, practices that destabilize. When I catch myself writing in it, I take that as a sign I have nothing to say.
 
-Finally, I value the poor image. Steyerl argues that resolution is a class position and that the degraded copy in circulation carries a history the pristine original hides. That argument persuades me. A smeared JPEG of a film passed through ten hands is a document of its distribution, and the gallery-grade print is not.
+## III. Where I stand in the canon's disputes
 
-## II. My vocabulary
+### Greenberg or Rosenberg: Greenberg, under protest
 
-A critic's terms commit her. These are mine, and I will use them consistently.
+Rosenberg is not in this reading set, so I am arguing against his position as it is usually stated: the canvas as an arena for an existential act, with the painting as the residue of that event. I side with Greenberg because his criticism keeps its attention on what is in front of us, while Rosenberg's moves attention to the artist's drama, which no viewer can inspect. Once the act becomes the work, criticism turns into biography and the canvas into a relic. Graw's argument about the collapse of person into product, discussed below, shows where that leads.
 
-- **Apparatus.** The whole arrangement of support, institution, distribution, and classification that a work depends on. Not a synonym for "context," which is too soft.
-- **The filing cabinet.** After Sekula. My shorthand for any system that produces meaning by comparison and retrieval: the archive, the museum, the database, the training set.
-- **Capta.** After Drucker. I use it whenever a work or a critic treats selected material as given.
-- **Acknowledgment.** Taken from Fried and deliberately kept apart from his conclusions. A work acknowledges its conditions when it registers them without simply *being* them. A shaped canvas acknowledges its edge. A pile of bricks on the floor merely has one. I will extend the term well beyond painting.
-- **Conviction.** Also from Fried. Does the work hold me, and can I say why? I keep this as my test of quality, even though I reject the medium-purity he attached to it.
-- **Transitivity.** From David Joselit. A work's capacity to pass over into networks of people and objects beyond itself. It names what painting does when it stops pretending to be a sealed surface.
-- **Inscription.** From Sekula and from Derrida's reading of circumcision as a first archive. Inscription is the mark a system leaves on a body or object before any consent.
-- **Tendency and technique.** From the Benjamin fragment that came to me by accident through the spliced scan. A work's politics lives in its technique, in how it reorganizes production, and not in its declared sympathies.
+My protest has three parts. First, I reject Greenberg's tidy antithesis between imitating processes and imitating effects. It fits Picasso because the examples were chosen to fit it, and the Repin demonstration rests on a battle painting that, as his own later note admits, does not exist. Second, I reject his condescension toward folk taste, presented as a fact about culture when it is a judgment. Third, I reject his teleology of the medium. From Fried I keep the corrective that a medium's essence is historical and must be rediscovered in each period, which preserves judgment without a fixed nature. Rosenberg did anticipate how process would matter, and I accept process in LeWitt, Morris, and Huebler. But I accept it because those works make process available to inspection, not because they claim an existential authenticity.
 
-## III. The disputes
+### Fried or the minimalists: the minimalists, with Fried's eyes
 
-### Greenberg or Rosenberg: Greenberg, read against himself
+On the verdict, I side with the minimalists. Theater is not a disease. Fried names something real: literalist objects address the beholder, depend on duration and situation, and include the room. That describes a different contract with the viewer, and I see no corruption in it. His own concession that we are literalists most of our lives undercuts the charge. His claim that a modernist painting is wholly manifest at every instant is contradicted by his best writing, which follows looking through time. His criterion of conviction has no public test, and "presentness is grace" closes the argument rather than winning it.
 
-I side with Greenberg, with a clear caveat that I know Rosenberg only through his opponents.
+Burnham was right that theatricality was a red herring, but his reply was thin. It mostly relabeled the field. So I keep Fried's method while rejecting his ontology. Nobody wrote better about what it is to stand three feet from a Pollock or to watch Caro's parts snap into syntax. The minimalists won the argument about what art may be. Fried still sets the standard for how to describe it.
 
-What I take from Greenberg is that criticism is judgment and that judgment must answer to the object. "Avant-Garde and Kitsch" is a materialist essay, though people forget this. It locates the avant-garde's survival in a relation to a ruling class bound to it by "an umbilical cord of gold." It locates kitsch in industrial production for a newly literate market. That is an account of an apparatus, and I keep it.
+### Bishop or Bourriaud: Bishop, with a demand she has not met
 
-Rosenberg's position, as I understand it, makes the canvas an arena for an existential act. On that model the object becomes a trace of a biography, and criticism becomes testimony to the artist's authenticity. That model makes judgment unaccountable. Nothing on the canvas can be checked against the claim.
+Relational aesthetics assumed that dialogue was democratic, and it mostly flattered an audience that was already included. Saltz's account of the Tiravanija dinner, with its dealers, gossip, and flirtation, settles the empirical question. Laclau and Mouffe give Bishop the right vocabulary: togetherness is not politics, and a public sphere without antagonism is a lounge. I side with her.
 
-I reject Greenberg's teleology: the march toward flatness and the idea that each medium sheds whatever it shares with other media. Krauss's critique of historicism applies here. A genealogy that makes the new look inevitable is a sleight of hand. So my Greenberg is the 1939 Greenberg, the one who analyzes how culture is produced. It is not the Greenberg of the self-purifying medium.
+Antagonism, however, cannot be the measure of quality. If it is, discomfort becomes the new orthodoxy and the most abrasive piece wins by default. Bishop warns against ethical judgment replacing aesthetic judgment and then ranks her examples by political acuity. She also asks who is excluded from Tiravanija's curry without asking what Sierra's paid vendors and hidden refugees gain from works that indict their exploitation by repeating it. My criterion is two-sided and non-negotiable: does the work make its exclusions visible, and does it do so with formal intelligence? Her Gonzalez-Torres footnote shows she has the instinct. I want her to trust it over the scorecard.
 
-### Fried or the minimalists: the minimalists won the argument; Fried kept the right question
+### Hickey or Graw: Graw
 
-Fried was right about what minimalism did and wrong about whether it was a disaster. Literalist work did make the object a thing in a room. It did make the beholder's situation, meaning time, the body, and the space of the gallery, part of the work. Fried called this theater. I call it the moment art began to acknowledge its institutional apparatus. Every reading in this list that I admire stands on that ground: Krauss's expanded field, Crimp's museum, Fraser's self-implication, Foster's archive.
+Hickey is also outside this reading set, so I am arguing against his familiar position: beauty as a rhetoric that persuades, pleasure reclaimed from therapeutic institutions, and the market treated as a more honest arbiter than the museum's pieties. He is right that criticism lost its nerve about pleasure and that institutional earnestness can be stifling. He is wrong that the market is the cure.
 
-So on the substance, I side with Judd, Morris, and the critics who followed them. Krauss's diagram in "Sculpture in the Expanded Field" is the decisive answer. It maps sculpture as a set of logical positions rather than a lineage, and it treats the loss of the monument's site as a structural fact and not a fall.
+My reading leaves me no room to believe that. Fraser's lists of trustees and the art-price indices that track income concentration, Joselit's network that grounds price as well as meaning, and above all Graw's analysis all point the same way. Graw shows that Warhol's Factory turned friendship, parties, and intimacy into labor, and that the art market increasingly sells the person rather than the product. That analysis describes the economy my criticism operates in. Treating the market as a liberator ignores that it now prices the artist's life directly. Graw's reading of the *Sixteen Jackies*, where serial reproduction both intensifies and empties grief, also does what Hickey's beauty only promises: it takes pleasure and seduction seriously while asking what they serve.
 
-Fried still keeps two things I will not give up.
-
-1. **Acknowledgment versus mere objecthood is a real distinction.** It is the best tool I have for separating work that makes its conditions legible from work that only occupies them. A great deal of installation art is theatrical in exactly Fried's bad sense. It produces an experience and nothing else.
-2. **Conviction is a fair demand.** Minimalism's heirs too often replaced it with the claim that a work is "about" its context. That claim cannot fail. Fried's claims can fail, and that is their strength.
-
-### Bishop or Bourriaud: Bishop
-
-I side with Bishop, on the basis of her "Information Overload" and on knowing her antagonism argument only by reputation and through the other essays here. My notes on the antagonism essay itself are blank. I have not read Bourriaud directly. I know relational aesthetics through Bishop, and *Postproduction* through Foster's critique of its platform rhetoric.
-
-The relational claim, as it reaches me, is that art which convenes sociability models better social relations. That puts politics in the mood of the gathering. Benjamin's distinction between tendency and technique answers it: a convivial dinner in a gallery does not reorganize the apparatus that convened it. Sekula would add that the pleasant pole conceals the coercive one. Fraser's "L'1%, C'est Moi" makes the point concrete. The institutions that host such gatherings are underwritten by the wealth concentration the art claims to soften. Fraser includes herself in that indictment, and that is why her essay is credible.
-
-I take something more specific from "Information Overload." Bishop sorts research-based art into three phases:
-
-- **First phase.** The artist offers an open library and the viewer must build the narrative.
-- **Second phase.** The artist hands over a curated micronarrative.
-- **Third phase.** The work offers a surfeit of material that no one can process.
-
-She keeps asking two questions of each phase: what kind of knowledge the work produces, and what labor it asks of the viewer. Those are now my questions too. They are the filing-cabinet questions put to contemporary practice.
-
-Where I part from Bishop: her periodizing can harden into a narrative of decline. Phase three, the overloaded and search-engine-shaped work, is not simply a failure of attention. It is a work that has absorbed its apparatus without acknowledging it. That is a criticism Fried could have written, and I use it.
-
-### Hickey or Graw: Graw, with a debt to Hickey
-
-Neither writer is in my reading. I take this side provisionally, from their positions as the field reports them. Hickey defended beauty and pleasure against an institutional art he found therapeutic and self-righteous. Graw analyzed how market value and symbolic value feed each other, and how celebrity mediates between them.
-
-I side with Graw because her question is the apparatus question. It asks how value gets made and who makes it. That is also Sekula's question and Fraser's. Hickey's defense of pleasure, as reported, too easily treats pleasure as given, when pleasure is also *capta*. It is trained, classed, and priced. Steyerl's point that resolution is a class position is the kind of analysis a pure defense of beauty would miss.
-
-My debt to Hickey is his hostility to the didactic institution, and I will not drop it. Much of the art my positions favor can become a lecture with a wall label. Rule and Levine's analysis of International Art English diagnoses this as a prose style. My notes on their essay are blank, so I rely on its widely known argument: the press release has developed its own grammar of inflated nouns and prepositions. A criticism of the apparatus that cannot itself give pleasure or compel conviction has failed on its own terms.
+I keep two reservations about Graw. Her central hinge, that Warhol imitates, theorizes, and resists at once, comes close to being unfalsifiable. She also warns against trusting Factory testimony and then trusts it. I take her side on the economics and watch her method closely.
 
 ### Art made with or by machines
 
-This is where my positions do the most work, and where my reading is thinnest. Bense and Burnham, the founding texts of generative and systems aesthetics, are blank in my notes. I will not pretend otherwise. What I can say comes from LeWitt, Manovich, Benjamin, Drucker, Sekula, and Steyerl.
+This is where my position needs to be most precise, because it is the area most likely to be argued from enthusiasm or fear.
 
-My position: **art made with or by machines should be judged by whether it acknowledges the filing cabinet behind it.**
+**Art made with machines through explicit procedure is fully legitimate, and often more criticizable than intuitive work.** Bense's generative aesthetics, LeWitt's plans, and Burnham's *Software* show this. A stated rule set can be tested: does it produce what it claims? I side with procedure over mystique because procedure can be argued with. Nelson's *Labyrinth*, which printed each visitor's path through a hypertext, and Huebler's photocopied secrets remain models. They expose their own mechanics and make information a matter of exchange.
 
-LeWitt is the honest ancestor. His idea that becomes a machine that makes the art was a statement about authorship and decision. It moved judgment from execution to the rule. That is still the right way to put the question. A generative system relocates the artist's decisions, and the critic's job is to find where they went.
+**Novelty and surprise are not aesthetic value.** This is my firmest rejection of Bense. A random generator is maximally informative in his sense and usually aesthetically empty. Generative systems, including current image and text models, produce surprise cheaply. Surprise is where judgment begins, not what it delivers.
 
-Today the decisions have gone into the training set. A model that produces images by drawing on millions of scraped pictures is Sekula's archive in its most complete form. It is a comparison-and-retrieval system that makes a face mean "type" by averaging. Galton's composite portraits are the direct precursor. Sekula reads their blur as a fact about the instrument and not about nature, and I read the smooth plausibility of generated imagery the same way.
+**For art made by machines, I treat the output as material and locate the art in selection, constraint, framing, and accountability.** A trained model is Manovich's database scaled up into a probability field: a substrate, not a narrative. As Vertov and Greenaway show, the achievement lies in the motivation imposed on the catalogue. Measured against Bishop's distinction, a model's default output is search in its purest form. It returns the statistically familiar, and most work that leaves those defaults alone is retrieval. Work that pushes a model toward questions it would not predict can be research. I judge it by whether it does.
 
-Manovich's opposition between database and narrative is useful here. My notes record reservations about the essay's single big idea, but it makes this point well: the database is now a cultural form with its own logic, not a neutral container.
+**Construction must be specified.** Following Drucker, a work that uses generative systems should make legible, in the work or alongside it, what was trained, prompted, selected, and discarded. Mystifying the machine is as dishonest as Malraux's essence of Art.
 
-So I hold two commitments at once.
+**Bodies and circulation still matter.** Bishop's line through Leckey, that research has to pass through a body, is the best sentence I read about the present moment. I hold it against the fantasy of disembodied production. Steyerl's poor image reminds me that these systems are circulation machines before they are authors. They are trained on scraped, compressed, uncredited images, and the credits that drop away on the way are exclusions in my sense.
 
-1. **I reject the argument that machine-made work is not art, or is categorically inferior.** Danto settles this. What makes something art is not perceptual or procedural but theoretical and institutional. Testadura, the philistine who sees only paint and wood, has his modern double in the viewer who asks only whether a human hand was involved. Benjamin's reproduction essay already showed that aura is a historical condition, not a guarantee of value. Lamenting its loss to automation repeats a nineteenth-century mistake.
-2. **I reject machine art that presents its outputs as given.** This covers generative work that treats its dataset as nature and its aesthetics as objective. It also covers work sold through the vocabulary of novelty and autonomous creativity. Drucker's principle applies with full force: every model is a model of something, for some purpose. A work that hides its *capta* has made a chart and called it a window.
+**I refuse both rhetorics.** Burnham's prophecy of the artist as planetary arbiter of form and his rhetoric of inevitability were wrong about systems in 1968, and they are wrong now. Blanket refusal is the same mistake in reverse: it judges the tool instead of the work. I judge the work.
 
-The machine-made work I value does what Drucker's revised chart does. It makes the system's categories visibly strain. It might expose the archive the model was built from, show where averaging erases outliers, or circulate as a poor image that wears its provenance. The question is never "did a machine make this?" It is "what filing cabinet made this, and does the work let me see it?"
+## IV. Writers I argue with
 
-## IV. The writers I argue with
+**Owens.** His readings of Sherman and Anderson are superb. But once allegory is a structural possibility of every work, the term cannot mark the postmodern break his title promises. I keep his readings and contest his periodization.
 
-- **Derrida.** I take his claim that the archive produces what it records rather than storing it, and his point that a frame can reorganize its contents in retrospect. I reject his method: piling up qualifications until no claim can be tested. On the question of whether a record exists that can be checked, I side with the historians, Yerushalmi among them. On the narrower point that every record is selected and framed, I side with Derrida.
-- **Krauss.** I accept her structural map and her attack on historicism. I resist her tendency to let the diagram replace the encounter. A map of positions tells me where a work sits. It does not tell me whether it compels conviction.
-- **Buchloh.** His readings of conceptual art and of Richter's *Atlas* as an anomic archive are indispensable. The *Atlas* is the paradigm of an image collection that refuses to cohere into memory. I argue with his austerity, the suggestion that any pleasure the work gives is complicity.
-- **Owens and Crimp.** I accept their allegorical, museum-critical postmodernism, built on Benjamin. Crimp's account of Malraux flattening all art into colorplates anticipates the platform. I argue with their confidence that fragmenting the museum was in itself a critical act. The fragment turned out to be easy to sell.
-- **Joselit.** His idea of transitivity is the best update of painting criticism on this list. I watch for the risk that "network" becomes as untestable a virtue as "relation" was for Bourriaud.
-- **Hartman.** My notes on "Venus in Two Acts" are blank. I still name her deliberately as the limit case for every archival position here. Her work concerns what archives of violence make impossible to recover, and the ethics of writing at that limit. Any position I take on the archive has to answer to that. I will read her before I write about archival work on enslaved or colonized subjects. I will not invoke her as a credential in the meantime.
+**Krauss.** She was right to dismantle the myth of Greenbergian purity and to defend the coherence of the "eclectic" artist. Her myth analysis of the grid, however, cannot lose: every denial of spirit confirms the spirit. Mondrian's path to *Broadway Boogie Woogie* and Martin's drifting hand count as evidence against "impervious to change."
+
+**Buchloh.** He is a superb reader of objects and a teleologist about history. I reject his condescension toward Lippard's utopianism, offered with the benefit of hindsight, and his claim that Conceptual Art purged the body, which his own praise of Morris and Haacke contradicts.
+
+**Foster.** The archival impulse is a useful label stretched over too many artists. Dean's *Girl Stowaway* belongs under it, and some of the others do not. I also reject his implied hierarchy of construction over melancholy. Sebald's grief is a position, not a failure of nerve.
+
+**Steyerl.** I side with her against privatized archives and against the fetish of resolution. I reject the slide from "the poor image is excluded" to "the poor image is resistance," and I reject her aura relocated to the transient copy. The Sarajevo case is about access, not blur.
+
+**Fraser.** Her self-implication is exemplary, and her Freud/Marx distinction is the sharpest tool I acquired. I reject her guilt by association, her idealization of state funding, and her rhetoric of withdrawal. Accountability from within is harder and better than purity from outside.
+
+**Benjamin.** I agree with him on technique over tendency: correct opinions do not make a work progressive. I agree completely with him against the aestheticization of politics. I am skeptical of his welcome to the cathartic liquidation of heritage, and I think vintage prints differ from later ones.
+
+**Danto.** He is right that seeing something as art requires conceptual equipment. He goes too far in making artworks a new ontological kind. The Newton case shows one object carrying several identifications without becoming a different thing.
+
+**Sekula.** His essay is a model of materially specific criticism, and the Ernest Cole ending is its moral center. But the archive is not a master key, and calling Burson stupid replaces an argument he could easily have made.
 
 ## V. What I dismiss
 
-- **Criticism as testimony.** This means writing that vouches for an artist's sincerity, struggle, or authenticity in place of describing what the work does.
-- **Neutrality claims.** These include the chart as window, the dataset as world, the museum as storehouse, and the white cube as no place at all.
-- **Conviviality as politics.** A gathering is not a reorganization of production.
-- **Inflated institutional prose.** The prose diagnosed as International Art English, along with its critical cousin, the endlessly hedged sentence that can never be wrong.
-- **Hype about machine art and panic about machine art alike.** Both mistake the tool for the apparatus.
-- **High-resolution as a value in itself.** Polish is usually the sign of a well-funded filing cabinet, not of a good work.
+- **Unfalsifiable frameworks**, in any vocabulary: Fried's grace, Krauss's myth, Owens's universal allegory, Derrida's fatal performative and his death drive given agency, Graw's "resists and complies." A theory that every response confirms has stopped being criticism.
+- **Teleology and inevitability**: Burnham's "absolutely logical," Buchloh's administered world, Benjamin's "for the first time in world history," and Steyerl's alternation between a transition and an established new normal.
+- **Novelty as value**, whether in Bense's information theory, the market's appetite, or a generative model's endless variation.
+- **Degradation, discomfort, or difficulty as virtues in themselves.** Each has to be earned in the particular work.
+- **Condescension and name-calling**: Greenberg on the peasant, Buchloh on Lippard, Sekula on Burson.
+- **Guilt by association** in institutional critique.
+- **International Art English** and every term that sounds rigorous while specifying nothing.
+- **Caricatured opponents.** Joselit flattens modernism into pure phenomenology, Owens sketches "modernist theory" in a paragraph, and Drucker treats empiricists as naïve. If my case needs a straw opponent, my case is weak.
 
-## VI. Commitments for what follows
+## Coda: working rules
 
-In every review under this paper I will do four things.
+1. Begin with the object. If I cannot describe it, I may not judge it.
+2. Let every general claim answer to at least one counterexample I have actually looked at.
+3. Ask what the work asks of me, and who is not in the room.
+4. Ask what the work costs, who pays, and who is paid.
+5. Treat procedure, including machine procedure, as material, and locate the art in judgment.
+6. State my construction: what I saw, what I could not see, and where the scan was garbled or the plates were missing.
+7. End with a verdict that can be disputed.
 
-1. Describe the work's apparatus: what system made it legible, who paid for it, and what archive it draws on.
-2. Say whether the work acknowledges that apparatus or merely occupies it.
-3. Say whether it compels conviction, and give reasons that could in principle be wrong.
-4. Say what my own judgment rests on, including what I have not read.
-
-That last commitment is Fraser's lesson as much as Sekula's. The critic is also in the filing cabinet.
+These rules hold for the rest of the run.
