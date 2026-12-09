@@ -115,9 +115,11 @@ console.log("no plagiarism: all checks passed");
   const { trimContext } = await import("../src/dig.js");
   const big = "x".repeat(400000);
   const msgs = [{ role: "user", content: "go" }];
-  for (let i = 0; i < 6; i++) msgs.push({ role: "assistant", content: [{ type: "web_fetch_tool_result", tool_use_id: "t" + i, content: { type: "web_fetch_result", url: "u", content: { type: "document", source: { type: "text", media_type: "text/plain", data: big } } } }] }, { role: "user", content: "next" });
+  for (let i = 0; i < 6; i++) msgs.push({ role: "assistant", content: [{ type: "thinking", thinking: "t", signature: "s" }, { type: "web_fetch_tool_result", tool_use_id: "t" + i, content: { type: "web_fetch_result", url: "u", content: { type: "document", source: { type: "text", media_type: "text/plain", data: big } } } }] }, { role: "user", content: "next" });
   const n = trimContext(msgs, 300000);
   assert.ok(n > 0 && JSON.stringify(msgs).length / 4 < 300000, "old pages trimmed below the limit");
-  assert.equal(msgs.at(-2).content[0].content.content.source.data.length, 400000, "the latest page is left whole");
+  assert.equal(msgs.at(-2).content[1].content.content.source.data.length, 400000, "the latest page is left whole");
+  assert.ok(!msgs[1].content.some(b => b.type === "thinking"), "reasoning is dropped from trimmed turns");
+  assert.ok(msgs.at(-2).content.some(b => b.type === "thinking"), "reasoning in untouched recent turns is kept");
 }
 console.log("context trim: all checks passed");
