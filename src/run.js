@@ -66,6 +66,8 @@ async function step(client, season, n) {
   const prev = previousSeasons(season);
   let state = A.state() || freshState(season, cfg);
   if (prev.at(-1)?.next_susceptibility != null && !A.state()) state.susceptibility = prev.at(-1).next_susceptibility;
+  // Bug fix (proof run 2): a crash before the state was first saved left only roll.json; a resume rebuilds from it.
+  if (!state.roll && n > 0) { const filed = Archive.load(OUT, season, "roll.json"); if (filed) { state.roll = filed; log("  resumed from the filed roll"); } }
   const siteDir = path.join(OUT, "site", "work", `S${String(season).padStart(2, "0")}`);
   if (n === 6 && !mock && r2Ready() && !fs.existsSync(path.join(ROOT, "critic/index.json"))) {
     try { log(`  critic's reading: ${await r2get(BUCKETS.private, "critic/index.json", path.join(ROOT, "critic/index.json")) ? "fetched from R2" : "not on R2 yet"}`); }
