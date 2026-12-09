@@ -109,3 +109,15 @@ console.log("media: all checks passed");
   assert.match(applyWallTool(s5, 1, "pin_card", { title: "Founding", fact: "the first season began in August 1963 with sixteen clubs drawn from the five regional leagues of West Germany", mark: "made", thread: "t" }), /word for word/, "a card can't copy its source");
 }
 console.log("no plagiarism: all checks passed");
+
+// Bug fix: trimming old fetched pages keeps a day within the context limit
+{
+  const { trimContext } = await import("../src/dig.js");
+  const big = "x".repeat(400000);
+  const msgs = [{ role: "user", content: "go" }];
+  for (let i = 0; i < 6; i++) msgs.push({ role: "assistant", content: [{ type: "web_fetch_tool_result", tool_use_id: "t" + i, content: { type: "web_fetch_result", url: "u", content: { type: "document", source: { type: "text", media_type: "text/plain", data: big } } } }] }, { role: "user", content: "next" });
+  const n = trimContext(msgs, 300000);
+  assert.ok(n > 0 && JSON.stringify(msgs).length / 4 < 300000, "old pages trimmed below the limit");
+  assert.equal(msgs.at(-2).content[0].content.content.source.data.length, 400000, "the latest page is left whole");
+}
+console.log("context trim: all checks passed");

@@ -158,7 +158,7 @@ export async function session({ client, root, cfg, state, roll, day, extras, med
   const system = prompt(root, "shared", "artist") + (cfg.features?.artist_position === false ? "" : artistPosition(root));
   const tools = [
     { type: cfg.tools.web_search.type, name: cfg.tools.web_search.name, max_uses: B.searches_per_day },
-    { type: cfg.tools.web_fetch.type, name: cfg.tools.web_fetch.name, max_uses: B.fetches_per_day },
+    { type: cfg.tools.web_fetch.type, name: cfg.tools.web_fetch.name, max_uses: B.fetches_per_day, ...(cfg.tools.web_fetch.max_content_tokens ? { max_content_tokens: cfg.tools.web_fetch.max_content_tokens } : {}) },
     ...WALL_TOOLS,
     ...(mediaDir && cfg.features?.media !== false ? MEDIA_TOOLS : [])
   ];
@@ -174,6 +174,7 @@ export async function session({ client, root, cfg, state, roll, day, extras, med
   let nudges = 0; state.out_of_turns = false;
   for (let turn = 0; turn < maxTurns; turn++) {
     if (turn >= maxTurns - 3) state.out_of_turns = true;
+    trimContext(messages, B.context_trim_tokens || 300000);
     const msg = await client.create({ model: cfg.models.dig || cfg.models.default, max_tokens: B.max_tokens, system, tools, messages, betas: cfg.tools.web_fetch.beta ? [cfg.tools.web_fetch.beta] : undefined });
     track(state, msg, "artist: dig");
     recordServerBlocks(state, day, msg.content);
@@ -199,4 +200,23 @@ export async function session({ client, root, cfg, state, roll, day, extras, med
   }
   state.days_done.push(day);
   return state;
+}
+
+// Bug fix (proof run 2): one huge page pushed a day past the model's context limit. Each fetch is capped in config;
+// as a backstop, once the conversation passes a size, the full text of older fetched pages is replaced by a note.
+// The pages are already fingerprinted and their facts are on cards, so nothing the work needs is lost.
+export function trimContext(messages, limit) {
+  const size = () => JSON.stringify(messages).length / 4;
+  if (size() < limit) return 0;
+  let trimmed = 0;
+  for (let i = 0; i < messages.length - 4 && size() >= limit * 0.6; i++) {
+    const m = messages[i];
+    if (m.role !== "assistant" || !Array.isArray(m.content)) continue;
+    for (const b of m.content) {
+      const src = b.type === "web_fetch_tool_result" ? b.content?.content?.source : null;
+      if (src && src.type === "text" && typeof src.data === "string" && src.data.length > 400) { src.data = src.data.slice(0, 300) + " [rest trimmed by the registrar to keep the day within limits; this page is fingerprinted and its facts are on your cards]"; trimmed++; }
+      if (src && src.type === "base64" && typeof src.data === "string" && src.data.length > 400) { b.content = { type: "web_fetch_tool_error", error_code: "unavailable" }; trimmed++; }
+    }
+  }
+  return trimmed;
 }
