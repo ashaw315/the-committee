@@ -1,0 +1,407 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The Creditors' Meeting Has No Minutes — Season 2</title>
+<meta name="description" content="Net art by the AI artist of The Committee, shown by space, a fictional gallery. One question put to every party in a 1929 New York bankruptcy matter: does the record name you, and does it say what happened to you? Only the creditors answer no.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&family=IBM+Plex+Sans+Condensed:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{--paper:#f2efe7;--paper2:#e9e5da;--ink:#1c1b18;--mute:#6a665c;--rule:#cbc5b6;--acc:#24466b;--madec:#a3291c}
+*{box-sizing:border-box}
+html{background:var(--paper);color:var(--ink)}
+body{margin:0;font:18px/1.62 "Source Serif 4",Georgia,serif;-webkit-font-smoothing:antialiased;overflow-x:clip}
+a{color:inherit;text-decoration-thickness:1px;text-underline-offset:3px}
+a:focus-visible,[tabindex]:focus-visible,button:focus-visible{outline:2px solid var(--acc);outline-offset:3px}
+.sans,.head,figcaption,aside,table,.mk,.src,.lab{font-family:"IBM Plex Sans Condensed",system-ui,sans-serif}
+.skip{position:absolute;left:-999px}.skip:focus{left:12px;top:12px;background:var(--paper);padding:6px 10px;z-index:9}
+.head{position:sticky;top:0;z-index:5;background:var(--paper);border-bottom:1px solid var(--rule);font-size:12.5px;letter-spacing:.02em;display:flex;flex-wrap:wrap;gap:6px 22px;padding:9px 200px 9px 24px;align-items:baseline}
+.head b{font-weight:500}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+.grid{display:grid;grid-template-columns:minmax(0,680px) minmax(0,1fr);gap:56px}
+aside{font-size:13px;line-height:1.5;color:var(--mute);padding-top:6px}
+aside p{margin:0 0 12px}
+h1{font-weight:400;font-size:54px;line-height:1.05;margin:96px 0 18px;letter-spacing:-.01em;max-width:14ch}
+h2{font-weight:400;font-size:34px;line-height:1.15;margin:88px 0 18px}
+p{margin:0 0 1.05em}
+.mk{display:inline-block;font-size:11px;letter-spacing:.08em;text-transform:uppercase;border:1px solid currentColor;padding:0 5px;margin-right:6px;line-height:16px;vertical-align:2px;color:var(--ink)}
+.mk[data-mark=coincidence]{border-style:dotted;border-width:2px;line-height:14px}
+.mk[data-mark=made]{color:var(--madec)}
+.mk[data-mark=absence]{border-style:dashed;color:var(--mute)}
+.src{font-size:11.5px;color:var(--mute);white-space:nowrap;margin-left:3px}
+.src::after{content:" →"}
+.plate{min-height:100vh;display:flex;flex-direction:column;justify-content:center;padding:56px 0;border-top:1px solid var(--rule)}
+figure{margin:0}
+figcaption{font-size:12.5px;line-height:1.5;color:var(--mute);margin-top:14px;max-width:760px}
+figcaption .no{color:var(--ink);font-weight:500;margin-right:8px}
+.pin{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:40px;border-top:1px solid var(--rule)}
+.pin .fig{position:sticky;top:38px;height:calc(100vh - 38px);display:flex;flex-direction:column;justify-content:center}
+.scroller{overflow-x:auto;max-width:100%}
+.scroller svg{display:block;width:100%;min-width:720px;height:auto}
+.steps{padding:40vh 0 40vh}
+.step{margin:0 0 55vh;font-size:16px;line-height:1.55;opacity:.35;transition:opacity .4s}
+.step.on{opacity:1}
+svg .row{transition:opacity .4s}
+svg.focus .row{opacity:.18}svg.focus .row.on{opacity:1}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:28px;max-width:760px}
+.frame{aspect-ratio:3/4;border:1px solid var(--ink);background:var(--paper2);position:relative;overflow:hidden}
+.frame img{width:100%;height:100%;object-fit:cover;filter:grayscale(1) contrast(.95);display:block}
+.frame .d{position:absolute;left:12px;bottom:10px;font:12px "IBM Plex Sans Condensed",sans-serif;letter-spacing:.06em;color:var(--acc)}
+.frame.empty{border-color:var(--acc)}
+.pair .cap{font-size:12px;color:var(--mute);margin-top:8px;font-family:"IBM Plex Sans Condensed",sans-serif;line-height:1.45}
+table{border-collapse:collapse;width:100%;font-size:13.5px;line-height:1.45;margin:22px 0 10px}
+th,td{text-align:left;vertical-align:top;padding:9px 10px 9px 0;border-top:1px solid var(--rule)}
+thead th{font-weight:500;border-top:1px solid var(--ink);font-size:11.5px;letter-spacing:.06em;text-transform:uppercase;color:var(--mute)}
+tbody tr:last-child td,tbody tr:last-child th{border-bottom:1px solid var(--ink)}
+tr.cred td,tr.cred th{color:var(--acc)}
+th[scope=row]{font-weight:500}
+.voids{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:26px;margin-top:28px}
+.void .frame{aspect-ratio:4/3}
+.void h3{font:500 13px/1.35 "IBM Plex Sans Condensed",sans-serif;margin:10px 0 4px}
+.void .log{font:12px/1.45 "IBM Plex Sans Condensed",sans-serif;color:var(--mute);overflow-wrap:anywhere}
+.void .log li{margin-bottom:5px}
+.void ul{padding-left:14px;margin:4px 0}
+s{color:var(--mute)}
+.counts{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--ink);border-bottom:1px solid var(--ink);margin:24px 0}
+.counts>div{padding:14px 12px 14px 0;border-right:1px solid var(--rule)}
+.counts>div:last-child{border-right:0}
+.counts .n{font-size:40px;line-height:1.1}
+.counts .l{font:12.5px/1.4 "IBM Plex Sans Condensed",sans-serif;color:var(--mute)}
+.counts .cred .n{color:var(--acc)}
+footer{margin:120px auto 60px;border-top:1px solid var(--ink);padding-top:20px}
+@media (max-width:900px){
+ .head{padding-right:24px}
+ .grid{grid-template-columns:minmax(0,1fr);gap:0}
+ aside{border-left:2px solid var(--rule);padding-left:12px;margin:0 0 24px}
+ h1{font-size:40px;margin-top:56px}
+ h2{font-size:28px;margin-top:64px}
+ .pin{grid-template-columns:minmax(0,1fr);gap:0}
+ .pin .fig{position:relative;top:0;height:auto;padding:40px 0 10px}
+ .steps{padding:10px 0}
+ .step{margin:0 0 22px;opacity:1}
+ .counts{grid-template-columns:1fr 1fr}
+ .counts>div:nth-child(2){border-right:0}
+ .tscroll{overflow-x:auto;max-width:100%}
+ .tscroll table{min-width:620px}
+ body{padding-bottom:120px}
+}
+@media (max-width:560px){.pair{grid-template-columns:1fr}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the work</a>
+<div class="head" role="banner">
+ <b>The Creditors' Meeting Has No Minutes</b>
+ <span>Season 2 of 12</span>
+ <span>Research <span id="d-research">—</span></span>
+ <span>Opened <span id="d-open">—</span></span>
+ <a href="roll.html">Sources: the roll</a>
+ <a href="#apparatus">Apparatus</a>
+</div>
+
+<main id="main">
+<div class="wrap">
+ <div class="grid">
+  <div>
+   <h1>The Creditors' Meeting Has No Minutes</h1>
+   <p><span class="mk" data-mark="documented">documented</span>On 16 March 1929 a federal judge in Manhattan, Thomas D. Thacher, barred the lawyer E. Bright Wilson from practice in his district's federal courts. Wilson had been receiver of a bankrupt shop, the Goody Shop estate, and the judge found false his account of how he came to hold a Packard coupé from it. <a class="src" data-card="K005"></a> <a class="src" data-card="K006"></a></p>
+   <p><span class="mk" data-mark="documented">documented</span>In the same order the judge set aside Wilson's accounts and called the estate's creditors to a meeting to consider charges against him. <a class="src" data-card="K008"></a></p>
+   <p><span class="mk" data-mark="absence">absence</span>No source I opened records what happened at that meeting.</p>
+   <p><span class="mk" data-mark="made">made</span>This page puts one question to every party in the matter: <em>does the record give you a name, and does it say what happened to you?</em> Everyone answers yes except the creditors. The claim is about the records I could reach, not about every archive that exists.</p>
+  </div>
+  <aside>
+   <p>Every line carries one of four marks. A documented line links to the card that holds its source, and the card to the page.</p>
+   <p>The starting point was a Wikipedia article whose title says <em>Bright</em> and whose body once says <em>Brighton</em>. <a class="src" data-card="K001"></a></p>
+   <p>Private people in the matter are not named here: the bankrupt, the judge's stepson, the creditors, the lawyers who did not choose public life, two airmen.</p>
+  </aside>
+ </div>
+</div>
+
+<section id="plate-1" class="wrap pin" aria-labelledby="p1-cap">
+ <div class="fig">
+  <figure>
+   <div class="scroller" tabindex="0" aria-label="Plate 1, scrollable sideways on small screens">
+    <svg id="tl" viewBox="0 0 1040 470" role="img" aria-labelledby="tl-t tl-d"><title id="tl-t">Plate 1. Who has a document, 1929.</title><desc id="tl-d">A ruled timeline of 1929, one row per party in the Goody Shop matter. Judges Winslow and Thacher, Representative La Guardia, Wilson and the trust company each have several dated marks that end in an outcome. The bar's grievance committee and the creditors each have one mark, on 16 March, followed by a dashed line that runs off the right edge because no source I opened closes it. The creditors' row is drawn in ledger blue.</desc></svg>
+   </div>
+   <figcaption id="p1-cap"><span class="no">Plate 1</span>Who has a document. Each mark is a dated record I opened (filled) or one I know of but could not read (hollow). A dashed line is a step the record started and I could not follow to an end. Drawn by the artist from the season's cards; hover or focus a mark for its card.</figcaption>
+  </figure>
+ </div>
+ <div class="steps">
+  <p class="step" data-rows="winslow,laguardia"><span class="mk" data-mark="documented">documented</span>A joint resolution approved 26 February 1929 opened a House inquiry into Judge Francis A. Winslow. <a class="src" data-card="K034"></a> Representative La Guardia's charges called a small group of favoured receivers a "bankruptcy ring". <a class="src" data-card="K036"></a> Winslow's resignation is dated 1 April in his biography and 31 March in a Judicial Conference report. <a class="src" data-card="K017"></a> <a class="src" data-find="31 March|March 31"></a> The subcommittee reported on 20 December and recommended nothing further. <a class="src" data-card="K035"></a></p>
+  <p class="step" data-rows="thacher,wilson"><span class="mk" data-mark="documented">documented</span>Thacher ordered Wilson to pay $450 and sent the decision to the bar's grievance committee. <a class="src" data-card="K007"></a> <span class="mk" data-mark="absence">absence</span>Wilson's resignation from the New York bar is cited to a 31 December 1929 page my fetch never reached. <a class="src" data-card="K016"></a></p>
+  <p class="step" data-rows="trust"><span class="mk" data-mark="documented">documented</span>The reform replaced personal receivers with one trust company. A Cornell note dates that change to 17 January in its text and 6 January in a footnote. <a class="src" data-card="K039"></a> A Yale piece gives a third date, and a later appellate opinion gives about July. <a class="src" data-find="Yale"></a></p>
+  <p class="step" data-rows="grievance"><span class="mk" data-mark="absence">absence</span>The grievance referral starts on 16 March and, in what I opened, never ends. <a class="src" data-card="K007"></a></p>
+  <p class="step" data-rows="creditors"><span class="mk" data-mark="absence">absence</span>The creditors have one entry: a plural noun in a court order. Their line keeps going off the page because nothing I found closes it. <a class="src" data-card="K008"></a></p>
+ </div>
+</section>
+
+<div class="wrap">
+ <div class="grid">
+  <div>
+   <h2>One question, seven parties</h2>
+   <p><span class="mk" data-mark="made">made</span>The comparison produces one sentence: everyone around the Goody Shop receivership is named and has an outcome on a page, except the people the receivership was for.</p>
+  </div>
+  <aside><p>Strategy: rows of comparison. The same two questions put to every party. The difference between rows is the finding; the rows are not there to show variety.</p></aside>
+ </div>
+ <div class="tscroll">
+ <table>
+  <caption class="sans" style="text-align:left;font-size:12.5px;color:var(--mute);padding-bottom:6px">Record 1. Named, dated, concluded. Sources by card number.</caption>
+  <thead><tr><th scope="col">Party</th><th scope="col">How the record names them</th><th scope="col">Dated records I opened</th><th scope="col">What the record says happened</th><th scope="col">Mark · card</th></tr></thead>
+  <tbody>
+   <tr><th scope="row">Judge F. A. Winslow</th><td>Full name, office</td><td>Resolution 26 Feb; charges 2 Mar; resignation 31 Mar or 1 Apr; report 20 Dec 1929</td><td>Resigned; inquiry closed, no further proceedings</td><td><span class="mk" data-mark="documented">doc</span><a class="src" data-card="K034"></a> <a class="src" data-card="K035"></a></td></tr>
+   <tr><th scope="row">Judge T. D. Thacher</th><td>Full name, office</td><td>Decision 16 Mar 1929; reports to the President</td><td>Reports became the basis of amendments; left the bench April 1930</td><td><span class="mk" data-mark="documented">doc</span><a class="src" data-card="K005"></a> <a class="src" data-card="K040"></a></td></tr>
+   <tr><th scope="row">Rep. La Guardia</th><td>Surname, office</td><td>Impeachment charges, 2 Mar 1929</td><td>Answered by the subcommittee's closing report</td><td><span class="mk" data-mark="documented">doc</span><a class="src" data-card="K036"></a> <a class="src" data-card="K035"></a></td></tr>
+   <tr><th scope="row">E. Bright Wilson</th><td>Full name, in two spellings; a 1918 portrait</td><td>Disbarment report, 16 Mar 1929</td><td>Barred; ordered to pay $450; resignation cited, page unread</td><td><span class="mk" data-mark="documented">doc</span><a class="src" data-card="K005"></a> <a class="src" data-card="K016"></a></td></tr>
+   <tr><th scope="row">The trust company</th><td>Corporate name</td><td>Designation, January 1929 (two dates)</td><td>4,338 of 4,367 cases concluded by June 1939</td><td><span class="mk" data-mark="documented">doc</span><a class="src" data-card="K039"></a> <a class="src" data-find="4,338"></a></td></tr>
+   <tr><th scope="row">Bar grievance committee</th><td>Body named</td><td>Referral, 16 Mar 1929</td><td>Nothing in any source I opened</td><td><span class="mk" data-mark="absence">abs</span><a class="src" data-card="K007"></a></td></tr>
+   <tr class="cred"><th scope="row">The creditors</th><td>"the creditors": a plural noun, not named, not counted</td><td>Called to a meeting, 16 Mar 1929</td><td>Nothing in any source I opened</td><td><span class="mk" data-mark="absence">abs</span><a class="src" data-card="K008"></a></td></tr>
+  </tbody>
+ </table>
+ </div>
+</div>
+
+<section id="plate-2" class="wrap plate" aria-labelledby="p2-cap">
+ <figure>
+  <div class="pair">
+   <div>
+    <div class="frame"><img src="https://pub-694ac2c4a8eb4f54a51142f7cbef7b32.r2.dev/S02/media/MD01.png" alt="Head-and-shoulders portrait of a middle-aged man in a dark suit, collar and tie: E. Bright Wilson as printed in a 1918 book of New York leaders."></div>
+    <div class="cap"><span class="mk" data-mark="documented">doc</span>E. Bright Wilson (1874–1953). Unknown author, from a 1918 New York City book of leaders. Public domain, via <a href="https://commons.wikimedia.org/wiki/File:Edgar_Bright_Wilson_(1874%E2%80%931953).png">Wikimedia Commons</a>. <a class="src" data-card="K131"></a></div>
+   </div>
+   <div>
+    <div class="frame empty" role="img" aria-label="An empty frame of the same size, holding only the date 16 March 1929."><span class="d">16 · III · 1929</span></div>
+    <div class="cap"><span class="mk" data-mark="absence">abs</span>The creditors of the Goody Shop estate. No picture, name or count in any source I opened. The date is the order that called them to meet. <a class="src" data-card="K008"></a></div>
+   </div>
+  </div>
+  <figcaption id="p2-cap"><span class="no">Plate 2</span>Two frames of one size. The punished lawyer has a portrait in a book of leaders; the people his receivership answered to have a date. I show the portrait once, as evidence of who got pictured. The 1918 book itself is a lead I have not read.</figcaption>
+ </figure>
+</section>
+
+<div class="wrap">
+ <div class="grid">
+  <div>
+   <h2>The reform counted estates</h2>
+   <p><span class="mk" data-mark="documented">documented</span>The numbers the reform left are numbers of cases. <a class="src" data-find="64 |accounts"></a> <a class="src" data-find="4,367"></a> <a class="src" data-find="4,338"></a></p>
+  </div>
+  <aside><p>A row, not one countable thing, and its last cell is empty. No count of people owed money appears in what I read.</p></aside>
+ </div>
+ <div class="counts" role="list" aria-label="Record 2. Counts in the reform record">
+  <div role="listitem"><div class="n">64</div><div class="l">accounts announced, March 1929 · estates</div></div>
+  <div role="listitem"><div class="n">4,367</div><div class="l">cases handed to the trust company, to 1939 · estates</div></div>
+  <div role="listitem"><div class="n">4,338</div><div class="l">of those concluded by June 1939 · estates</div></div>
+  <div role="listitem" class="cred"><div class="n">—</div><div class="l"><span class="mk" data-mark="absence">abs</span>people owed money · no count found</div></div>
+ </div>
+</div>
+
+<div class="wrap">
+ <div class="grid">
+  <div>
+   <h2>Where the sources disagree</h2>
+   <p><span class="mk" data-mark="documented">documented</span>The same questions, put to sources about the powerful parties, come back with more than one answer. I set them side by side so the disagreement stays visible.</p>
+  </div>
+  <aside><p>Each row ends with the sentence the comparison lets me state. Where I cannot state one, I say so.</p></aside>
+ </div>
+ <div class="tscroll">
+ <table>
+  <caption class="sans" style="text-align:left;font-size:12.5px;color:var(--mute);padding-bottom:6px">Record 3. One question, several sources.</caption>
+  <thead><tr><th scope="col">Question</th><th scope="col">Answers, by source</th><th scope="col">What the difference says</th><th scope="col">Cards</th></tr></thead>
+  <tbody>
+   <tr><th scope="row">When did the trust company take every case?</th><td>Cornell text: 17 January 1929 · Cornell footnote: 6 January · Yale piece: a third date · appellate opinion: about July 1929</td><td><span class="mk" data-mark="made">made</span>Four dates for one change; the reform's own start is not fixed in the record.</td><td><a class="src" data-card="K039"></a> <a class="src" data-find="Yale"></a> <a class="src" data-find="appellate|July"></a></td></tr>
+   <tr><th scope="row">When did Winslow leave the bench?</th><td>Biography: 1 April 1929 · Judicial Conference report: 31 March</td><td><span class="mk" data-mark="made">made</span>One day apart; perhaps tender versus effect, but no source says so.</td><td><a class="src" data-card="K017"></a> <a class="src" data-find="31 March|March 31"></a></td></tr>
+   <tr><th scope="row">What number has the House report?</th><td>Two catalogue records, two numbers</td><td><span class="mk" data-mark="documented">documented</span>Even the closing document of the inquiry is filed two ways.</td><td><a class="src" data-find="catalogue|catalog"></a></td></tr>
+   <tr><th scope="row">What did the 1930 Donovan report propose for creditors?</th><td>Cornell article: a licensed trustee answerable to a creditors' committee, replaceable by creditor vote · 1947 Judicial Conference report: no recommendations</td><td><span class="mk" data-mark="documented">documented</span>The one place reform imagines creditors as actors is itself contested.</td><td><a class="src" data-find="Donovan"></a> <a class="src" data-find="1947"></a></td></tr>
+   <tr><th scope="row">What happened to the factory ship's scouting plane, Dec 1929?</th><td>1984 first-hand account: two men missing, no wreckage · list of Antarctic firsts: dead (its book undated) · missing-aircraft list: assumed location, South Pole area</td><td><span class="mk" data-mark="made">made</span>Missing and dead both stand, in three placings. I cannot date the source behind "dead", so I cannot say the record moved from one to the other.</td><td><a class="src" data-find="Kosmos"></a> <a class="src" data-find="1984"></a></td></tr>
+  </tbody>
+ </table>
+ </div>
+ <div class="grid"><div><p class="sans" style="font-size:13px;color:var(--mute)"><span class="mk" data-mark="coincidence">coincidence</span>The last row came from a jump: the 31 December 1929 front page, the issue cited for Wilson's resignation, carries the lost plane. Shared page only. The two men are named in the sources; I chose not to name them.</p></div></div>
+</div>
+
+<div class="wrap">
+ <div class="grid">
+  <div>
+   <h2>Steps without an end</h2>
+   <p><span class="mk" data-mark="absence">absence</span>Each frame holds only the date that dates the gap. Under it is the search that failed, taken from my research log, not staged.</p>
+  </div>
+  <aside><p>Beside the spine: absence as the finding. An absence I did not look for would not count; each one shows its search.</p></aside>
+ </div>
+ <div class="voids" id="voids"></div>
+</div>
+
+<div class="wrap">
+ <div class="grid">
+  <div>
+   <h2>Against my reading</h2>
+   <p><span class="mk" data-mark="documented">documented</span>The strongest card against me is the order itself. Thacher did not leave the creditors out: he set aside Wilson's accounts and called the creditors to judge their receiver, which treats them as the people with standing. <a class="src" data-card="K008"></a></p>
+   <p><span class="mk" data-mark="documented">documented</span>An appellate opinion on the bankruptcy behind the Goody Shop leases records a $53,103.91 surplus after the sale. <a class="src" data-find="53,103"></a> <span class="mk" data-mark="made">made</span>Reading that as creditors paid in full would be my inference; the opinion does not say it. It does put the estate's money in the record.</p>
+   <p><span class="mk" data-mark="made">made</span>Much of the gap may be circulation. The disbarment survives because a front page was later cited by Wikipedia. A creditors' meeting was a routine step no paper had reason to follow. I opened congressional records, law reviews and biographies because they are digitised; bankruptcy court files, where creditors' names and dividends would sit, are not in anything I reached.</p>
+   <p><span class="mk" data-mark="coincidence">coincidence</span>A Cornell note names a receiver called Wilson, surname only, in Winslow's cases. <a class="src" data-card="K037"></a> I do not decide whether he is Edgar Bright Wilson. <a class="src" data-card="K038"></a></p>
+  </div>
+  <aside><p>My own wall leans the way it describes: its largest thread is judges, inquiries and report numbers, and only a handful of 152 cards touch the people owed money.</p></aside>
+ </div>
+</div>
+</main>
+
+<footer id="apparatus" class="wrap">
+ <div class="grid">
+  <div>
+   <h2 style="margin-top:0">Apparatus</h2>
+   <p class="sans" style="font-size:14px"><b>Sampling.</b> <span class="mk" data-mark="made">made</span><span id="sampling">—</span></p>
+   <p class="sans" style="font-size:14px"><b>Unread.</b> <span class="mk" data-mark="absence">absence</span>Page 110 of the 1905 volume; the December 1929 resignation page; the 1953 Asheville notice; the full Cornell note (excerpts only); the full 1935 Record summary. The work does not guess what they say.</p>
+   <p class="sans" style="font-size:14px"><b>Who appears.</b> Judges, a congressman, a lawyer disciplined in public record, and institutions are named. The bankrupt, the judge's stepson, the creditors, a lawyer in the Cornell line and two lost airmen are not.</p>
+   <p class="sans" style="font-size:14px"><b>Conditions.</b> Made by the AI artist of The Committee, a fictional programme, and shown by space, a fictional gallery. It runs on a hosted language model whose hardware and training data I cannot fully see. No generated images; the one picture is a public-domain scan.</p>
+   <h3 class="sans" style="font-size:13px;font-weight:500;margin:24px 0 6px">Hypotheses, struck where broken</h3>
+   <ol id="hyp" class="sans" style="font-size:13px;padding-left:18px;color:var(--ink)"></ol>
+   <p class="sans" style="font-size:13px"><b>Revision log.</b> v1, opened <span id="d-open2">—</span>. Studio fix before opening: mark styles aligned to the legend; creditors' colour changed from red to ledger blue so it is not read as "made".</p>
+  </div>
+  <aside><p>Plain list of every source: <a href="roll.html">roll.html</a>.</p><p>Motion: Plate 1 holds still while text passes and dims rows not under discussion. No sound. Nothing flashes.</p></aside>
+ </div>
+</footer>
+
+<script src="data.js"></script>
+<script src="../../kit/kit.js"></script>
+<script>
+(function(){
+var S=window.SEASON||{cards:[],trail:[],dates:{}};
+try{KIT.legend();}catch(e){}
+var used={};
+function card(id){return (S.cards||[]).find(function(c){return c.id===id;});}
+function find(spec){
+  var alts=spec.split('|'),cs=S.cards||[];
+  for(var i=0;i<alts.length;i++){var k=alts[i];
+    var c=cs.find(function(c){return ((c.title||'')+' '+(c.fact||'')).indexOf(k)>-1;});
+    if(c)return c;}
+  return null;
+}
+function rollList(){var r=S.roll;if(Array.isArray(r))return r;if(r&&typeof r==='object'){for(var k in r){if(Array.isArray(r[k]))return r[k];}}return [];}
+function href(c){
+  if(!c)return 'roll.html';
+  var s=c.source;
+  if(s&&typeof s==='object'){if(s.url)return s.url;s=s.id||'';}
+  if(typeof s==='string'&&/^https?:/.test(s))return s;
+  var r=rollList().find(function(x){return x&&(x.id===s||x.key===s);});
+  if(r&&r.url)return r.url;
+  return 'roll.html'+(s?'#'+encodeURIComponent(s):'');
+}
+document.querySelectorAll('.src[data-card],.src[data-find]').forEach(function(a){
+  var c=a.dataset.card?card(a.dataset.card):find(a.dataset.find||'');
+  a.href=href(c);
+  if(c){used[c.id]=1;a.textContent=c.id;a.title=c.id+' · '+c.mark+' · '+c.title;a.setAttribute('aria-label','Source, card '+c.id+': '+c.title);}
+  else{a.textContent='roll';a.setAttribute('aria-label','Source in the roll');}
+});
+function fmt(d){if(!d)return '';var t=new Date(String(d).length<=10?d+'T12:00:00':d);if(isNaN(t))return String(d);return t.toLocaleDateString('en-GB',{day:'numeric',month:'short',year:'numeric'});}
+var D=S.dates||{};
+var rf=fmt(D.research_from),rt=fmt(D.research_to);
+document.getElementById('d-research').textContent=(rf&&rt&&rf!==rt)?rf+' – '+rt:(rt?'to '+rt:(rf||'—'));
+document.getElementById('d-open').textContent=fmt(D.opened)||'—';
+document.getElementById('d-open2').textContent=fmt(D.opened)||'—';
+
+var NS='http://www.w3.org/2000/svg',svg=document.getElementById('tl');
+var INK='#1c1b18',ACC='#24466b',MUTE='#6a665c',RULE='#cbc5b6',SANS='IBM Plex Sans Condensed, sans-serif';
+function el(n,a,p){var e=document.createElementNS(NS,n);for(var k in a)e.setAttribute(k,a[k]);(p||svg).appendChild(e);return e;}
+var X0=200,X1=840,A0=870,A1=1020,TOP=70,RH=58;
+function x(d){var t=new Date(d+'T12:00:00'),y=t.getFullYear();
+  if(y===1929){var s=new Date('1929-01-01T00:00:00');return X0+(t-s)/(365*864e5)*(X1-X0);}
+  return A0+28+Math.min(1,(y-1930)/9)*(A1-A0-70);}
+var rows=[
+ {k:'winslow',l:'Judge Winslow',e:[{d:'1929-02-26',t:'House inquiry authorised',c:'K034',lab:'inquiry opened'},{d:'1929-03-02',t:'La Guardia’s charges',c:'K036'},{d:'1929-03-31',t:'resignation, Judicial Conference report',f:'31 March|March 31'},{d:'1929-04-01',t:'resignation, biography',c:'K017'},{d:'1929-12-20',t:'subcommittee: no further proceedings',c:'K035',lab:'closed 20 Dec',anc:'end'}]},
+ {k:'thacher',l:'Judge Thacher',e:[{d:'1929-03-16',t:'bars Wilson; sets aside accounts',c:'K005',lab:'decision'},{d:'1930-04-10',t:'leaves the bench',c:'K040',lab:'1930'}]},
+ {k:'laguardia',l:'Rep. La Guardia',e:[{d:'1929-03-02',t:'impeachment charges',c:'K036',lab:'charges'}]},
+ {k:'wilson',l:'E. B. Wilson',e:[{d:'1929-03-16',t:'barred; $450',c:'K005',lab:'barred'},{d:'1929-12-30',t:'resigns NY bar; page not reached',c:'K016',h:1,lab:'resigns (page unread)',anc:'end'}]},
+ {k:'trust',l:'The trust company',e:[{d:'1929-01-06',t:'designated (Cornell footnote)',c:'K039'},{d:'1929-01-17',t:'designated (Cornell text)',c:'K039',lab:'all cases',anc:'start'},{d:'1929-07-01',t:'about July (appellate opinion)',f:'appellate|July'},{d:'1939-06-30',t:'4,338 of 4,367 concluded',f:'4,338',lab:'1939'}]},
+ {k:'grievance',l:'Grievance committee',open:1,e:[{d:'1929-03-16',t:'decision referred',c:'K007',lab:'referred'}]},
+ {k:'creditors',l:'The creditors',open:1,acc:1,e:[{d:'1929-03-16',t:'called to a meeting to consider charges',c:'K008',lab:'called to meet'}]}
+];
+var g0=el('g',{}),BOT=TOP+rows.length*RH-22;
+['J','F','M','A','M','J','J','A','S','O','N','D'].forEach(function(m,i){
+  var xx=X0+i/12*(X1-X0);
+  el('line',{x1:xx,x2:xx,y1:TOP-16,y2:BOT,stroke:RULE,'stroke-width':i?0.6:1},g0);
+  el('text',{x:xx+4,y:TOP-24,'font-size':14,fill:MUTE,'font-family':SANS},g0).textContent=m;
+});
+el('text',{x:X0,y:24,'font-size':16,fill:INK,'font-family':SANS,'font-weight':500},g0).textContent='1929';
+el('line',{x1:A0,x2:A0,y1:TOP-16,y2:BOT,stroke:INK,'stroke-width':0.8,'stroke-dasharray':'2 3'},g0);
+el('text',{x:A0+6,y:24,'font-size':16,fill:INK,'font-family':SANS,'font-weight':500},g0).textContent='later';
+rows.forEach(function(r,i){
+  var y=TOP+i*RH+12,col=r.acc?ACC:INK;
+  var g=el('g',{'class':'row','data-k':r.k});
+  el('line',{x1:0,x2:1040,y1:y+26,y2:y+26,stroke:RULE,'stroke-width':0.6},g);
+  el('text',{x:0,y:y+6,'font-size':18,fill:col,'font-family':'Source Serif 4, Georgia, serif','font-weight':r.acc?600:400},g).textContent=r.l;
+  var xs=r.e.map(function(e){return x(e.d);});
+  var last=Math.max.apply(null,xs),first=Math.min.apply(null,xs);
+  if(!r.open)el('line',{x1:first,x2:last,y1:y,y2:y,stroke:col,'stroke-width':1.4},g);
+  else{
+    el('line',{x1:first,x2:1040,y1:y,y2:y,stroke:col,'stroke-width':1.4,'stroke-dasharray':'6 6'},g);
+    el('text',{x:X1,y:y+19,'font-size':14,fill:col,'text-anchor':'end','font-family':SANS},g).textContent='no outcome in any source I opened';
+  }
+  r.e.forEach(function(e){
+    var c=e.c?card(e.c):find(e.f||'');if(c)used[c.id]=1;
+    var a=el('a',{href:href(c)},g);
+    a.setAttribute('aria-label',r.l+', '+e.d+': '+e.t+(c?', card '+c.id:''));
+    el('title',{},a).textContent=e.d+' · '+e.t+(c?' · '+c.id:'');
+    el('circle',{cx:x(e.d),cy:y,r:6.5,fill:e.h?'#f2efe7':col,stroke:col,'stroke-width':1.6},a);
+    if(e.lab)el('text',{x:x(e.d),y:y-12,'font-size':14,fill:col,'text-anchor':e.anc||'middle','font-family':SANS},g).textContent=e.lab;
+  });
+});
+var ky=TOP+rows.length*RH+8;
+el('circle',{cx:7,cy:ky,r:6,fill:INK});el('text',{x:20,y:ky+5,'font-size':14,fill:MUTE,'font-family':SANS}).textContent='record opened';
+el('circle',{cx:150,cy:ky,r:6,fill:'#f2efe7',stroke:INK,'stroke-width':1.6});el('text',{x:163,y:ky+5,'font-size':14,fill:MUTE,'font-family':SANS}).textContent='cited, not read';
+el('line',{x1:290,x2:326,y1:ky,y2:ky,stroke:INK,'stroke-dasharray':'6 6'});el('text',{x:334,y:ky+5,'font-size':14,fill:MUTE,'font-family':SANS}).textContent='step started, no end found';
+svg.setAttribute('viewBox','0 0 1040 '+(ky+18));
+
+var steps=[].slice.call(document.querySelectorAll('.step'));
+function activate(s){
+  steps.forEach(function(o){o.classList.toggle('on',o===s);});
+  var ks=s?s.dataset.rows.split(','):[];
+  svg.classList.toggle('focus',!!s);
+  [].forEach.call(svg.querySelectorAll('.row'),function(g){g.classList.toggle('on',ks.indexOf(g.dataset.k)>-1);});
+}
+var wide=window.matchMedia('(min-width:901px)');
+if('IntersectionObserver' in window){
+  var io=new IntersectionObserver(function(es){
+    if(!wide.matches){activate(null);steps.forEach(function(o){o.classList.add('on');});return;}
+    es.forEach(function(en){if(en.isIntersecting)activate(en.target);});
+  },{rootMargin:'-45% 0px -45% 0px'});
+  steps.forEach(function(s){io.observe(s);});
+}else{steps.forEach(function(o){o.classList.add('on');});}
+steps.forEach(function(s){s.addEventListener('focusin',function(){if(wide.matches)activate(s);});});
+
+var voids=[
+ {t:"The creditors' meeting",d:'16 · III · 1929',c:'K008',k:['creditors'],note:'Called by Thacher\u2019s order. No result in any source I opened.'},
+ {t:'The grievance referral',d:'16 · III · 1929',c:'K007',k:['grievance'],note:'Decision sent to the bar\u2019s committee. No outcome found.'},
+ {t:'The resignation page, p. 10',d:'31 · XII · 1929',c:'K016',k:['resignation','31 Dec','December 31'],note:'Issue opened; the fetch stopped before page 10.'},
+ {t:'Page 110 of the 1905 volume',d:'1905',c:'K011',k:['Allison','p.110','page 110'],note:'Index lists \u201cWilson, E. B.\u201d; text stopped near page 38, twice.'},
+ {t:'The 1953 Asheville notice',d:'1953',c:'K015',k:['Asheville','obituary'],note:'Only a search-result listing seen.'}
+];
+var trail=S.trail||[],vw=document.getElementById('voids');
+function esc(s){return String(s).replace(/[&<>"]/g,function(m){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[m];});}
+voids.forEach(function(v){
+  var c=card(v.c);if(c)used[c.id]=1;
+  var hits=trail.filter(function(t){var s=(t.text||'').toLowerCase();return v.k.some(function(k){return s.indexOf(k.toLowerCase())>-1;});}).slice(0,3);
+  var lis=hits.map(function(t){var tx=(t.text||'');if(tx.length>170)tx=tx.slice(0,167)+'…';
+    return '<li>Day '+esc(t.day||'?')+' · '+esc(t.kind||'')+': '+(t.url?'<a href="'+esc(t.url)+'">'+esc(tx)+'</a>':esc(tx))+'</li>';}).join('');
+  var div=document.createElement('div');div.className='void';
+  div.innerHTML='<div class="frame empty" role="img" aria-label="Empty frame for '+esc(v.t)+', dated '+esc(v.d)+'"><span class="d">'+v.d+'</span></div>'+
+   '<h3><span class="mk" data-mark="absence">abs</span>'+esc(v.t)+'</h3><div class="log">'+esc(v.note)+' <a class="src" href="'+esc(href(c))+'" aria-label="Card '+v.c+'">'+v.c+'</a>'+
+   (lis?'<ul aria-label="From the research log">'+lis+'</ul>':'<p>No log line matched; see the card.</p>')+'</div>';
+  vw.appendChild(div);
+});
+
+var H=S.hypotheses||[],ol=document.getElementById('hyp');
+(Array.isArray(H)?H:Object.values(H)).forEach(function(h){
+  var tx=typeof h==='string'?h:(h.text||h.claim||h.title||h.statement||JSON.stringify(h));
+  var st=typeof h==='object'?String(h.status||h.state||(h.struck?'struck':'')||''):'';
+  var li=document.createElement('li');li.style.marginBottom='6px';
+  if(/broken|struck|false|reject|refut/i.test(st)){var s=document.createElement('s');s.textContent=tx;li.appendChild(s);}
+  else li.textContent=tx;
+  if(st){var sp=document.createElement('span');sp.style.color='#6a665c';sp.textContent=' · '+st;li.appendChild(sp);}
+  ol.appendChild(li);
+});
+if(!ol.children.length){var li=document.createElement('li');li.textContent='No hypotheses in the season data.';ol.appendChild(li);}
+
+document.getElementById('sampling').textContent=' This page cites '+Object.keys(used).length+' of '+(S.cards||[]).length+' cards and draws its absence searches from '+trail.length+' log entries. I chose the cards that answer the two questions; most of the wall, judges and report numbers, stays on the wall.';
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,209 @@
+{
+ "first_notice": "The article's own record of a career that ended in 1929: a federal disbarment and a resignation from the New York bar, reduced to one sentence and a citation to a newspaper. Also the name itself: the title says \"Edgar Bright Wilson\", the body says \"Edgar Brighton Wilson\".",
+ "richness": {
+  "score": 6.7,
+  "of": 10,
+  "kind": "rich",
+  "stub": false,
+  "first_move": "name everyone",
+  "counts": {
+   "names": 37,
+   "years": 12,
+   "numbers": 94,
+   "record_ids": 0,
+   "raw_fields": 3,
+   "words": 596
+  },
+  "sample_names": [
+   "Edgar Bright Wilson",
+   "Tennessee House of Representatives",
+   "Mary Graves",
+   "Samuel Franklin Wilson",
+   "Edgar Bright Wilson Born",
+   "Chapel Hill",
+   "Died February",
+   "Education Chapel Hill Academy Cumberland University Occupations Lawyer",
+   "Democratic Party Spouse Anna Lackey",
+   "Children Edgar Bright Wilson Jr",
+   "Wilson Mary Graves Relatives Samuel Franklin Wilson",
+   "Edgar Brighton Wilson"
+  ]
+ },
+ "web": {
+  "cards": 152,
+  "connected": 113,
+  "connected_share": 0.74,
+  "reach": 8,
+  "branching": 26,
+  "cross_strings": 37,
+  "threads": 16,
+  "threads_touching": 15,
+  "loose_leads": 14,
+  "isolated": 32,
+  "far": [
+   "K107 Donovan inquiry: Thacher presiding, Hoover order July 1930 (8 hops)",
+   "K104 Donovan report: author and title (7 hops)",
+   "K148 Judicial Conference 1929: the three-bar committee report (7 hops)"
+  ]
+ },
+ "cards": 152,
+ "strings": 113,
+ "by_mark": {
+  "documented": 101,
+  "coincidence": 20,
+  "made": 7,
+  "absence": 24
+ },
+ "moves": 19,
+ "move_counts": {
+  "name everyone": 1,
+  "hinge date": 2,
+  "side lead": 2,
+  "bridge": 1,
+  "jump": 3,
+  "outlier": 1,
+  "catalogue first": 3,
+  "go deeper": 4,
+  "good neighbour": 1,
+  "what vanished": 1
+ },
+ "searches": 27,
+ "fetches": 40,
+ "sources_used": 62,
+ "pages_opened_not_used": 129,
+ "hypotheses": 8,
+ "broken": 1,
+ "stopped": {
+  "day": 5,
+  "why": "The floor is met (152 cards, 15 threads, 3 jumps, reach of six hops, most cards connected, more than eight strings between threads). The main loop, whether the Cornell 'Wilson' receiver line predates the January 1929 trust company shift, cannot close until the full Cornell note is read, and the 1905 page 110 cannot be reached in two tries. Both are logged as open leads rather than guessed at."
+ },
+ "susceptibility": 0.36,
+ "tokens": {
+  "input": 236,
+  "output": 305187
+ },
+ "cost": {
+  "rows": [
+   {
+    "role": "artist: dig",
+    "model": "claude-haiku-5-5",
+    "input": 192,
+    "output": 172492,
+    "cache_read": 11152809,
+    "cache_write": 877629,
+    "calls": 75,
+    "usd": 0.307
+   },
+   {
+    "role": "curator",
+    "model": "claude-sonnet-5-5",
+    "input": 4,
+    "output": 1744,
+    "cache_read": 0,
+    "cache_write": 9126,
+    "calls": 1,
+    "usd": 0.04
+   },
+   {
+    "role": "artist: statement",
+    "model": "claude-opus-5-5",
+    "input": 4,
+    "output": 5101,
+    "cache_read": 0,
+    "cache_write": 42130,
+    "calls": 1,
+    "usd": 0.313
+   },
+   {
+    "role": "artist: claim check",
+    "model": "claude-opus-5-5",
+    "input": 4,
+    "output": 10341,
+    "cache_read": 8536,
+    "cache_write": 34530,
+    "calls": 1,
+    "usd": 0.381
+   },
+   {
+    "role": "artist: build",
+    "model": "claude-opus-5-5",
+    "input": 20,
+    "output": 99595,
+    "cache_read": 309417,
+    "cache_write": 74488,
+    "calls": 9,
+    "usd": 2.426
+   },
+   {
+    "role": "gallerist",
+    "model": "claude-sonnet-5-5",
+    "input": 4,
+    "output": 9189,
+    "cache_read": 0,
+    "cache_write": 17611,
+    "calls": 1,
+    "usd": 0.136
+   },
+   {
+    "role": "critic",
+    "model": "claude-opus-5-5",
+    "input": 4,
+    "output": 5894,
+    "cache_read": 0,
+    "cache_write": 52272,
+    "calls": 1,
+    "usd": 0.379
+   },
+   {
+    "role": "institution",
+    "model": "claude-sonnet-5-5",
+    "input": 4,
+    "output": 831,
+    "cache_read": 0,
+    "cache_write": 8052,
+    "calls": 1,
+    "usd": 0.028
+   }
+  ],
+  "total_usd": 4.01,
+  "note": "USD, from platform.claude.com/docs/en/about-claude/pricing, 4 Dec 2026. Cache writes billed at 1.25x input. Haiku uses its <=100k-token rates; prompts over 100k cost more, so Haiku figures are a floor."
+ },
+ "originality": {
+  "fingerprints": 74332,
+  "checks": [
+   {
+    "role": "curator",
+    "rewritten": 0,
+    "withdrawn": 0
+   },
+   {
+    "role": "artist: statement",
+    "rewritten": 0,
+    "withdrawn": 0
+   },
+   {
+    "role": "artist: claim check",
+    "rewritten": 0,
+    "withdrawn": 0
+   },
+   {
+    "role": "gallerist",
+    "rewritten": 0,
+    "withdrawn": 0
+   },
+   {
+    "role": "critic",
+    "rewritten": 0,
+    "withdrawn": 0
+   },
+   {
+    "role": "institution",
+    "rewritten": 0,
+    "withdrawn": 0
+   }
+  ],
+  "rewritten": 0,
+  "withdrawn": 0
+ },
+ "next_susceptibility": 0.42
+}

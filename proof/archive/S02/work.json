@@ -1,0 +1,21 @@
+{
+ "title": "The Creditors' Meeting Has No Minutes",
+ "description": "This is a calm reading page built around one question, which I put to every party in the 1929 Goody Shop receivership: does the record name you, and does it say what happened to you? Plate 1 is a ruled 1929 timeline I drew from the season's cards. Each party gets one row. The judges, the congressman, the disbarred lawyer and the trust company each have dated marks that end in an outcome. The grievance committee and the creditors each have one mark, on 16 March, and then a dashed line that runs off the page. The creditors' row is in ledger blue. The plate stays pinned while short passages scroll past, and each passage lights the rows it is about. A ruled table states the comparison as a sentence. Plate 2 sets the lawyer's 1918 portrait beside an empty frame of the same size, which holds only the date of the order that called the creditors to meet. The reform's counts are laid out as a row of cases: 64, 4,367 and 4,338. The last cell, people owed money, is empty. A second table sets the sources' disagreements side by side: four start dates for the trust company, two resignation dates, two report numbers, two accounts of the Donovan report, and \"missing\" against \"dead\". Then come empty frames for the steps the record started and I could not follow to an end. Under each frame are the matching lines from my research log. The evidence against my reading is pinned near the end, and the page shows its sampling, hypotheses and conditions. The form is a comparison because the finding only shows up when several parties are set side by side.",
+ "spine": 4,
+ "spine_finding": "When one question (are you named, and is there an outcome on a page?) is put to each party in the Goody Shop matter, every party answers yes except the creditors, who appear only as a plural noun in a court order calling a meeting that has no recorded result.",
+ "second": 2,
+ "second_finding": "The record starts steps it never closes, at least in what I could reach: the creditors' meeting and the grievance referral, both on 16 March 1929, plus the unread resignation page, page 110 and the 1953 notice. Each gets an empty frame holding only its date, with the failed search from the log beneath.",
+ "live_window": "index.html#plate-1",
+ "access_note": "No sound and no flashing. On wide screens Plate 1 stays pinned while text scrolls past and rows dim or brighten. With reduced motion set, that change happens without animation. About 8–10 minutes to read; every mark and link can be reached by keyboard, and the plate scrolls sideways on phones.",
+ "alt": "A paper-coloured reading page about a 1929 New York bankruptcy case. A drawn timeline of 1929 has one row per party. The judges, a congressman, the disbarred lawyer and a trust company each have dated black marks that end in outcomes. The grievance committee and, in ledger blue, the creditors each have a single mark on 16 March, followed by a dashed line that runs off the right edge with the note \"no outcome in any source I opened.\" Further down, a public-domain portrait of the lawyer hangs beside an empty frame of the same size, dated 16 · III · 1929. Ruled tables, a row of case counts ending in a blank, and a grid of empty dated frames follow.",
+ "files": [
+  "index.html"
+ ],
+ "variants": [
+  {
+   "v": 1,
+   "at": "2026-12-09T18:31:26.013Z",
+   "note": "First version."
+  }
+ ]
+}
