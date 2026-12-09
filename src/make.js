@@ -99,6 +99,7 @@ export async function make({ client, root, cfg, state, roll, statementDoc, outDi
             ...shots.flatMap(s => [{ type: "text", text: s.label + ":" }, { type: "image", source: { type: "base64", media_type: "image/jpeg", data: s.b64 } }])
           ] });
           log(`  studio visit ${looked}`);
+          state.trail.push({ day: 6, kind: "studio", text: `studio visit ${looked}${errs.length ? ": " + errs.join("; ") : ""}` });
         } else { done = u.input; results.push({ type: "tool_result", tool_use_id: u.id, content: "Done." }); }
       }
     }

@@ -19,7 +19,7 @@ export function scorecard(out, n, cfg) {
     ["Media kept", `${(st.media || []).filter(x => x.kind !== "data").length} pictures or videos, ${(st.media || []).filter(x => x.kind === "data").length} data files`, (st.media || []).length > 0],
     ["Claim check ran", s.check ? "yes" : "no", !!s.check],
     ["Claim changed by the check", s.draft_claim && s.claim !== s.draft_claim ? "narrowed" : "kept", null],
-    ["Studio visits", `${(st.trail || []).filter(t => /studio visit/.test(t.text || "")).length || "see log"}`, null],
+    ["Studio visits", `${(st.trail || []).filter(t => t.kind === "studio").length}`, cfg.features?.studio_loop === false ? null : (st.trail || []).some(t => t.kind === "studio")],
     ["Spine", w.spine ? `strategy ${w.spine}` : "none", !!w.spine],
     ["Plagiarism", `${ori.rewritten ?? 0} passages rewritten, ${ori.withdrawn ?? 0} withdrawn; ${ori.fingerprints ?? 0} fingerprints`, (ori.withdrawn ?? 0) === 0 && (ori.fingerprints ?? 0) > 0],
     ["Critic leaned on its reading", `${(c.critic?.leaned_on || []).length} texts`, (c.critic?.leaned_on || []).length > 0],
