@@ -96,7 +96,7 @@ if (PAPERS[which]) {
   const base = "https://media.githubusercontent.com/media/MuseumofModernArt";
   const get = async u => { for (const x of [u, u.replace("media.githubusercontent.com/media", "raw.githubusercontent.com")]) { const r = await fetch(x); if (r.ok) return r.text(); } throw new Error("could not download " + u); };
   const csv = t => { const rows = []; let row = [], cell = "", q = false; for (let i = 0; i < t.length; i++) { const c = t[i]; if (q) { if (c === '"' && t[i + 1] === '"') { cell += '"'; i++; } else if (c === '"') q = false; else cell += c; } else if (c === '"') q = true; else if (c === ",") { row.push(cell); cell = ""; } else if (c === "\n") { row.push(cell); rows.push(row); row = []; cell = ""; } else if (c !== "\r") cell += c; } if (cell || row.length) { row.push(cell); rows.push(row); } const [h, ...rs] = rows; return rs.map(r => Object.fromEntries(h.map((k, i) => [k, r[i]]))); };
-  const ex = csv(await get(`${base}/exhibitions/main/MoMAExhibitions1929to1989.csv`));
+  const ex = csv(await get(`${base}/exhibitions/master/MoMAExhibitions1929to1989.csv`));
   // Rows are one per person per show; group them, keeping curators (check column names against the CSV's header if MoMA changes it).
   const grouped = new Map();
   for (const r of ex) { const g = grouped.get(r.ExhibitionID) || { ...r, curators: [] }; if (/curator/i.test(r.ExhibitionRole || "")) g.curators.push(r.DisplayName); grouped.set(r.ExhibitionID, g); }
