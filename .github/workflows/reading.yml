@@ -52,7 +52,7 @@ jobs:
         if: inputs.which != 'museum' && inputs.which != 'inventory'
         run: |
           sudo apt-get update -qq && sudo apt-get install -y -qq poppler-utils ocrmypdf tesseract-ocr-eng
-          node src/lib/r2.js pull-dir "$WHICH/pdfs/" "$WHICH/pdfs"
+          node src/lib/r2.js pull-texts "$WHICH/" "$WHICH/pdfs"
           # Scans with no text layer get text recognition first, so no text is silently skipped.
           find "$WHICH/pdfs" -iname '*.pdf' -print0 | while IFS= read -r -d '' f; do
             if [ "$(pdftotext -q "$f" - 2>/dev/null | wc -w)" -lt 50 ]; then

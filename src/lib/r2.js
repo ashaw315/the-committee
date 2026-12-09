@@ -63,6 +63,7 @@ if (import.meta.url === `file://${process.argv[1]}`) {
   if (cmd === "put-private") console.log("uploaded", await put(BUCKETS.private, b, a));
   else if (cmd === "get-private") console.log(await get(BUCKETS.private, a, b) ? "downloaded" : "not found");
   else if (cmd === "pull-dir") { const keys = (await list(BUCKETS.private, a)).filter(k => !k.endsWith("/")); for (const k of keys) await get(BUCKETS.private, k, path.join(b, path.relative(a, k))); console.log(`downloaded ${keys.length} files from ${a}`); }
+  else if (cmd === "pull-texts") { const keys = (await list(BUCKETS.private, a)).filter(k => /\.(pdf|txt|md)$/i.test(k) && !/\/private\//.test(k)); for (const k of keys) await get(BUCKETS.private, k, path.join(b, path.basename(k))); console.log(`downloaded ${keys.length} texts from ${a}`); }
   else if (cmd === "push-dir") { let n = 0; const walk = d => fs.readdirSync(d, { withFileTypes: true }).flatMap(e => e.isDirectory() ? walk(path.join(d, e.name)) : [path.join(d, e.name)]); for (const f of walk(a)) { await put(BUCKETS.private, path.posix.join(b, path.relative(a, f).split(path.sep).join("/")), f); n++; } console.log(`uploaded ${n} files to ${b}`); }
   else if (cmd === "inventory") {
     const r = await aws().fetch(`https://${process.env.R2_ACCOUNT_ID}.r2.cloudflarestorage.com/${BUCKETS.private}?list-type=2&prefix=${encodeURIComponent(a || "")}`);
