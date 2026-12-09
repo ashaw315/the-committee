@@ -7,7 +7,7 @@ on:
   workflow_dispatch:
     inputs:
       which:
-        description: "critic, artist or museum"
+        description: "critic, artist, museum, or inventory (lists what is on R2 and how much text each PDF holds; no AI calls, free)"
         required: true
         default: critic
       replace:
@@ -34,8 +34,22 @@ jobs:
       - uses: actions/setup-node@v4
         with: { node-version: 20, cache: npm }
       - run: npm ci
+      - name: Inventory
+        if: inputs.which == 'inventory'
+        run: |
+          node src/lib/r2.js inventory
+          sudo apt-get update -qq && sudo apt-get install -y -qq poppler-utils
+          for w in critic artist; do
+            node src/lib/r2.js pull-dir "$w/pdfs/" "inv/$w" >/dev/null 2>&1 || true
+            [ -d "inv/$w" ] || continue
+            echo "TEXT INSIDE $w PDFs (words per file; 0 means a scan with no text layer):"
+            find "inv/$w" -iname '*.pdf' -print0 | sort -z | while IFS= read -r -d '' f; do
+              n=$(pdftotext -q "$f" - 2>/dev/null | wc -w); p=$(pdfinfo "$f" 2>/dev/null | awk '/^Pages/{print $2}')
+              printf '  %7s words  %4s pages  %s\n' "$n" "${p:-?}" "$(basename "$f")"
+            done
+          done
       - name: Read the PDFs into text and an index
-        if: inputs.which != 'museum'
+        if: inputs.which != 'museum' && inputs.which != 'inventory'
         run: |
           sudo apt-get update -qq && sudo apt-get install -y -qq poppler-utils
           node src/lib/r2.js pull-dir "$WHICH/pdfs/" "$WHICH/pdfs"
@@ -50,14 +64,16 @@ jobs:
           node critic/build-index.js "$WHICH/corpus" "$WHICH/index.json"
           node src/lib/r2.js put-private "$WHICH/index.json" "$WHICH/index.json"
       - name: Resume from notes already taken
-        if: inputs.which != 'museum'
+        if: inputs.which != 'museum' && inputs.which != 'inventory'
         run: if [ "$FRESH" != "yes" ]; then node src/lib/r2.js pull-dir "$WHICH/private/" "$WHICH/private" || true; fi
       - name: Formation
+        if: inputs.which != 'inventory'
         run: node src/formation.js "$WHICH"
       - name: Keep the notes private (also lets a timed-out run resume)
-        if: always() && inputs.which != 'museum'
+        if: always() && inputs.which != 'museum' && inputs.which != 'inventory'
         run: if [ -d "$WHICH/private" ]; then node src/lib/r2.js push-dir "$WHICH/private" "$WHICH/private"; fi
       - name: File the position paper
+        if: inputs.which != 'inventory'
         run: |
           git config user.name "the registrar"
           git config user.email "registrar@users.noreply.github.com"

@@ -64,6 +64,20 @@ if (import.meta.url === `file://${process.argv[1]}`) {
   else if (cmd === "get-private") console.log(await get(BUCKETS.private, a, b) ? "downloaded" : "not found");
   else if (cmd === "pull-dir") { const keys = (await list(BUCKETS.private, a)).filter(k => !k.endsWith("/")); for (const k of keys) await get(BUCKETS.private, k, path.join(b, path.relative(a, k))); console.log(`downloaded ${keys.length} files from ${a}`); }
   else if (cmd === "push-dir") { let n = 0; const walk = d => fs.readdirSync(d, { withFileTypes: true }).flatMap(e => e.isDirectory() ? walk(path.join(d, e.name)) : [path.join(d, e.name)]); for (const f of walk(a)) { await put(BUCKETS.private, path.posix.join(b, path.relative(a, f).split(path.sep).join("/")), f); n++; } console.log(`uploaded ${n} files to ${b}`); }
+  else if (cmd === "inventory") {
+    const r = await aws().fetch(`https://${process.env.R2_ACCOUNT_ID}.r2.cloudflarestorage.com/${BUCKETS.private}?list-type=2&prefix=${encodeURIComponent(a || "")}`);
+    const x = await r.text(); let token, rows = [];
+    let page = x;
+    for (;;) {
+      for (const m of page.matchAll(/<Contents>[\s\S]*?<Key>([^<]+)<\/Key>[\s\S]*?<Size>(\d+)<\/Size>[\s\S]*?<\/Contents>/g)) rows.push([m[1], +m[2]]);
+      token = (page.match(/<NextContinuationToken>([^<]+)</) || [])[1];
+      if (!token) break;
+      page = await (await aws().fetch(`https://${process.env.R2_ACCOUNT_ID}.r2.cloudflarestorage.com/${BUCKETS.private}?list-type=2&prefix=${encodeURIComponent(a || "")}&continuation-token=${encodeURIComponent(token)}`)).text();
+    }
+    const dirs = rows.reduce((o, [k, n]) => { const d = k.includes("/") ? k.split("/").slice(0, -1).join("/") + "/" : "(top level)"; (o[d] ||= { files: 0, bytes: 0 }); o[d].files++; o[d].bytes += n; return o; }, {});
+    console.log("FOLDERS:"); for (const [d, v] of Object.entries(dirs)) console.log(`  ${d}  ${v.files} files, ${(v.bytes / 1e6).toFixed(1)} MB`);
+    console.log("FILES:"); for (const [k, n] of rows) console.log(`  ${(n / 1e6).toFixed(2).padStart(8)} MB  ${k}`);
+  }
   else if (cmd === "check") { const k = `check/${Date.now()}.txt`, f = "/tmp/r2check.txt"; fs.writeFileSync(f, "ok"); await put(BUCKETS.private, k, f); await put(BUCKETS.media, k, f); console.log("R2 read & write ok on both buckets"); }
   else console.log("usage: put-private <file> <key> | get-private <key> <file> | check");
 }
