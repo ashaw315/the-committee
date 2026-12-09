@@ -10,6 +10,12 @@ on:
         description: "critic, artist or museum"
         required: true
         default: critic
+      replace:
+        description: "Before the run only: type yes to supersede an existing paper (the old one is kept)"
+        required: false
+      fresh:
+        description: "Type yes to discard saved notes and read everything again"
+        required: false
 jobs:
   form:
     runs-on: ubuntu-latest
@@ -21,6 +27,8 @@ jobs:
       R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
       R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
       WHICH: ${{ inputs.which }}
+      FORMATION_REPLACE: ${{ inputs.replace }}
+      FRESH: ${{ inputs.fresh }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -43,7 +51,7 @@ jobs:
           node src/lib/r2.js put-private "$WHICH/index.json" "$WHICH/index.json"
       - name: Resume from notes already taken
         if: inputs.which != 'museum'
-        run: node src/lib/r2.js pull-dir "$WHICH/private/" "$WHICH/private" || true
+        run: if [ "$FRESH" != "yes" ]; then node src/lib/r2.js pull-dir "$WHICH/private/" "$WHICH/private" || true; fi
       - name: Formation
         run: node src/formation.js "$WHICH"
       - name: Keep the notes private (also lets a timed-out run resume)
@@ -53,7 +61,7 @@ jobs:
         run: |
           git config user.name "the registrar"
           git config user.email "registrar@users.noreply.github.com"
-          git add archive/formation/*.md
+          git add archive/formation
           git diff --cached --quiet || git commit -m "Formation: $WHICH"
           git pull --rebase -X theirs origin main || true
           git push

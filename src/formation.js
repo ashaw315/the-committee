@@ -34,7 +34,13 @@ async function say(system, user, max = 2500, model = cfg.models.default) {
 }
 function file(name, text) {
   const f = path.join(OUT, name);
-  if (fs.existsSync(f)) throw new Error(`${name} already filed; formation is never revised.`);
+  if (fs.existsSync(f)) {
+    // Once the run starts, formation is never revised. Before it, FORMATION_REPLACE=yes supersedes a paper, keeping the old one.
+    if (process.env.FORMATION_REPLACE !== "yes") throw new Error(`${name} already filed; formation is never revised.`);
+    const old = path.join(OUT, "superseded", `${new Date().toISOString().slice(0, 10)}-${name}`);
+    fs.mkdirSync(path.dirname(old), { recursive: true }); fs.renameSync(f, old);
+    console.log(`  superseded ${name} (kept at ${path.relative(OUT, old)})`);
+  }
   fs.writeFileSync(f, text);
   console.log("filed", f);
 }
@@ -42,7 +48,7 @@ function file(name, text) {
 async function batches(items, size, system, render) {
   const notes = [];
   for (let i = 0; i < items.length; i += size) {
-    notes.push(await say(system, render(items.slice(i, i + size)), 1200));
+    notes.push(await say(system, render(items.slice(i, i + size)), 3000));
     console.log(`  batch ${i / size + 1}/${Math.ceil(items.length / size)}`);
   }
   return notes;
@@ -75,11 +81,11 @@ if (PAPERS[which]) {
   async function readText(t) {
     const ps = byTitle[t].sort((a, b) => a.page - b.page || Number(a.id) - Number(b.id));
     const chunks = [];
-    for (let i = 0; i < ps.length; i += 60) chunks.push(await say(P.notes, ps.slice(i, i + 60).map(d => `${d.title} p.${d.page}: ${d.text}`).join("\n\n"), 1200));
+    for (let i = 0; i < ps.length; i += 60) chunks.push(await say(P.notes, ps.slice(i, i + 60).map(d => `${d.title} p.${d.page}: ${d.text}`).join("\n\n"), 3000));
     // Condense a long book's notes so every text weighs the same in the final paper, whatever its length.
-    const note = chunks.length > 2 ? await say(`${P.notes}\nCondense these notes on one text into one page: its argument, what you take, what you reject, and the disputes it belongs to. Keep page references.`, `TEXT: ${t}\n\n${chunks.join("\n\n")}`, 1500) : chunks.join("\n\n");
+    const note = chunks.length > 2 ? await say(`${P.notes}\nCondense these notes on one text into one page: its argument, what you take, what you reject, and the disputes it belongs to. Keep page references.`, `TEXT: ${t}\n\n${chunks.join("\n\n")}`, 3000) : chunks.join("\n\n");
     const book = fromTexts(ps.map(d => d.text));
-    const clean = await ownWords(note, () => book, P.notes, 2000);
+    const clean = await ownWords(note, () => book, P.notes, 3500);
     fs.writeFileSync(path.join(dir, slug(t) + ".md"), `# ${t}\n\n${clean.text}\n`);
     console.log(`  ${++done}/${todo.length} ${t}`);
   }
