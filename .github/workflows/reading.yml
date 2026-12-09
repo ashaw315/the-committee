@@ -51,8 +51,14 @@ jobs:
       - name: Read the PDFs into text and an index
         if: inputs.which != 'museum' && inputs.which != 'inventory'
         run: |
-          sudo apt-get update -qq && sudo apt-get install -y -qq poppler-utils
+          sudo apt-get update -qq && sudo apt-get install -y -qq poppler-utils ocrmypdf tesseract-ocr-eng
           node src/lib/r2.js pull-dir "$WHICH/pdfs/" "$WHICH/pdfs"
+          # Scans with no text layer get text recognition first, so no text is silently skipped.
+          find "$WHICH/pdfs" -iname '*.pdf' -print0 | while IFS= read -r -d '' f; do
+            if [ "$(pdftotext -q "$f" - 2>/dev/null | wc -w)" -lt 50 ]; then
+              echo "OCR: $(basename "$f")"; ocrmypdf -q --force-ocr --output-type pdf "$f" "$f.ocr.pdf" 2>/dev/null && mv "$f.ocr.pdf" "$f" || echo "OCR failed: $f"
+            fi
+          done
           mkdir -p "$WHICH/corpus"
           find "$WHICH/pdfs" -iname '*.pdf' -print0 | while IFS= read -r -d '' f; do
             out="$WHICH/corpus/$(basename "${f%.*}").txt"
