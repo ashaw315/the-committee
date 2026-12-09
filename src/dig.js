@@ -174,7 +174,7 @@ export async function session({ client, root, cfg, state, roll, day, extras, med
   let nudges = 0; state.out_of_turns = false;
   for (let turn = 0; turn < maxTurns; turn++) {
     if (turn >= maxTurns - 3) state.out_of_turns = true;
-    { const t = trimContext(messages, B.context_trim_tokens || 300000); if (t) log(`  trimmed ${t} old pages from this day context`); }
+    if (clearDesk(messages, B.context_trim_tokens || 300000, briefing(state, roll, extras) + `\n\nDay ${day}, continued. The registrar cleared your desk to keep the day within limits: the pages you opened earlier today are put away, but everything you pinned, strung and noted is on the wall above. Carry on from your open leads: name your next move, search, fetch, pin.`)) log("  cleared the desk: the day continues from a fresh briefing");
     const msg = await client.create({ model: cfg.models.dig || cfg.models.default, max_tokens: B.max_tokens, system, tools, messages, betas: cfg.tools.web_fetch.beta ? [cfg.tools.web_fetch.beta] : undefined });
     track(state, msg, "artist: dig");
     recordServerBlocks(state, day, msg.content);
@@ -202,31 +202,13 @@ export async function session({ client, root, cfg, state, roll, day, extras, med
   return state;
 }
 
-// Bug fix (proof run 2): one huge page pushed a day past the model's context limit. Each fetch is capped in config;
-// as a backstop, once the conversation passes a size, the full text of older fetched pages is replaced by a note.
-// The pages are already fingerprinted and their facts are on cards, so nothing the work needs is lost.
-export function trimContext(messages, limit) {
-  const size = () => JSON.stringify(messages).length / 4;
-  if (size() < limit) return 0;
-  let trimmed = 0, last = -1;
-  for (let i = 0; i < messages.length - 4 && size() >= limit * 0.6; i++) {
-    const m = messages[i];
-    if (m.role !== "assistant" || !Array.isArray(m.content)) continue;
-    for (const b of m.content) {
-      const src = b.type === "web_fetch_tool_result" ? b.content?.content?.source : null;
-      if (src && src.type === "text" && typeof src.data === "string" && src.data.length > 400) { src.data = src.data.slice(0, 300) + " [rest trimmed by the registrar to keep the day within limits; this page is fingerprinted and its facts are on your cards]"; trimmed++; }
-      if (src && src.type === "base64" && typeof src.data === "string" && src.data.length > 400) { b.content = { type: "web_fetch_tool_error", error_code: "unavailable" }; trimmed++; }
-    }
-    if (trimmed) last = i;
-  }
-  // Bug fix (proof run 2, third failure): editing earlier turns invalidates the model's signed reasoning blocks in them.
-  // The API asks for those blocks to be removed, so drop reasoning from every assistant turn up to the last one trimmed.
-  for (let i = 0; i <= last; i++) {
-    const m = messages[i];
-    if (m.role === "assistant" && Array.isArray(m.content)) {
-      const kept = m.content.filter(b => b.type !== "thinking" && b.type !== "redacted_thinking");
-      m.content = kept.length ? kept : [{ type: "text", text: "(reasoning removed by the registrar)" }];
-    }
-  }
-  return trimmed;
+// Bug fix (proof run 2): a day's conversation can outgrow the model's context. Each fetch is capped in config;
+// as a backstop, once the conversation passes a size, the registrar clears the desk: the day carries on in a fresh
+// conversation that starts from a new briefing (the wall, open leads, recent moves). Earlier turns are never edited,
+// because editing them broke the model's signed reasoning (third failure of proof run 2).
+// Pages already opened are fingerprinted and their facts are on cards, so nothing the work needs is lost.
+export function clearDesk(messages, limit, fresh) {
+  if (JSON.stringify(messages).length / 4 < limit) return false;
+  messages.splice(0, messages.length, { role: "user", content: fresh });
+  return true;
 }

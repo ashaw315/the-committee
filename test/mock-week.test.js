@@ -110,16 +110,14 @@ console.log("media: all checks passed");
 }
 console.log("no plagiarism: all checks passed");
 
-// Bug fix: trimming old fetched pages keeps a day within the context limit
+// Bug fix: a day that outgrows the context continues from a fresh briefing, without editing earlier turns
 {
-  const { trimContext } = await import("../src/dig.js");
+  const { clearDesk } = await import("../src/dig.js");
   const big = "x".repeat(400000);
   const msgs = [{ role: "user", content: "go" }];
-  for (let i = 0; i < 6; i++) msgs.push({ role: "assistant", content: [{ type: "thinking", thinking: "t", signature: "s" }, { type: "web_fetch_tool_result", tool_use_id: "t" + i, content: { type: "web_fetch_result", url: "u", content: { type: "document", source: { type: "text", media_type: "text/plain", data: big } } } }] }, { role: "user", content: "next" });
-  const n = trimContext(msgs, 300000);
-  assert.ok(n > 0 && JSON.stringify(msgs).length / 4 < 300000, "old pages trimmed below the limit");
-  assert.equal(msgs.at(-2).content[1].content.content.source.data.length, 400000, "the latest page is left whole");
-  assert.ok(!msgs[1].content.some(b => b.type === "thinking"), "reasoning is dropped from trimmed turns");
-  assert.ok(msgs.at(-2).content.some(b => b.type === "thinking"), "reasoning in untouched recent turns is kept");
+  for (let i = 0; i < 6; i++) msgs.push({ role: "assistant", content: [{ type: "thinking", thinking: "t", signature: "s" }, { type: "text", text: big }] }, { role: "user", content: "next" });
+  assert.equal(clearDesk(msgs.slice(0, 3), 300000, "fresh"), false, "a small day is left alone");
+  assert.equal(clearDesk(msgs, 300000, "fresh briefing"), true, "a large day is cleared");
+  assert.equal(msgs.length, 1); assert.equal(msgs[0].role, "user"); assert.equal(msgs[0].content, "fresh briefing");
 }
 console.log("context trim: all checks passed");
