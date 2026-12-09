@@ -1,0 +1,217 @@
+{
+ "first_notice": "Of everything in the Royal Journey record, I fix on the route. The article lists the places the film shows, in the order a traveller would meet them: Quebec City, Ottawa, Trenton, Winnipeg, Regina, Calgary, Edmonton, Vancouver, Victoria, then the United States, then back north through Montreal, Fredericton, Halifax, Charlottetown, Sydney and Portugal Cove. The constraint says walk the route, so I walk it in that order.",
+ "richness": {
+  "score": 7.2,
+  "of": 10,
+  "kind": "rich",
+  "stub": false,
+  "first_move": "name everyone",
+  "counts": {
+   "names": 121,
+   "years": 38,
+   "numbers": 107,
+   "record_ids": 0,
+   "raw_fields": 3,
+   "words": 1189
+  },
+  "sample_names": [
+   "Royal Journey",
+   "National Film Board of Canada",
+   "The Princess Elizabeth",
+   "The Duke of Edinburgh",
+   "United States",
+   "Elwood Glover",
+   "Duke of Edinburgh",
+   "Louis Applebaum",
+   "Osmond Borradaile",
+   "Ronald Dick",
+   "Victor Jobin",
+   "Betty Brunke"
+  ]
+ },
+ "web": {
+  "cards": 158,
+  "connected": 115,
+  "connected_share": 0.73,
+  "reach": 6,
+  "branching": 22,
+  "cross_strings": 62,
+  "threads": 15,
+  "threads_touching": 14,
+  "loose_leads": 13,
+  "isolated": 33,
+  "far": [
+   "K146 Made: the film names its places more than its people (6 hops)",
+   "K132 Kapuskasing 1951: the inn and 20,000 people (5 hops)",
+   "K129 First death at the camp, June 1915 (5 hops)"
+  ]
+ },
+ "cards": 158,
+ "strings": 111,
+ "by_mark": {
+  "documented": 118,
+  "coincidence": 7,
+  "made": 12,
+  "absence": 21
+ },
+ "moves": 17,
+ "move_counts": {
+  "catalogue first": 4,
+  "good neighbour": 2,
+  "jump": 4,
+  "hinge date": 2,
+  "name everyone": 1,
+  "go deeper": 1,
+  "find the person": 2,
+  "side lead": 1
+ },
+ "searches": 21,
+ "fetches": 27,
+ "sources_used": 58,
+ "pages_opened_not_used": 92,
+ "hypotheses": 5,
+ "broken": 1,
+ "stopped": {
+  "day": 5,
+  "why": "The floor is met: 158 cards, 14 threads, 4 jumps, a furthest chain of 6 hops, and more than eight strings between threads. The loop that the season set out to close has closed. The question was which places and people the 1951 tour record names along its route, and which it leaves out. The answer: the film's named people are the royal couple, a narrator and, in a user-maintained cast list, three officials, including a sitting mayor who had been interned in 1940. The internee is missing from every record I opened. H1 and H3 are struck; H5 is the claim held for next season, with its breaker pinned."
+ },
+ "susceptibility": 0.3,
+ "tokens": {
+  "input": 218,
+  "output": 222521
+ },
+ "cost": {
+  "rows": [
+   {
+    "role": "artist: dig",
+    "model": "claude-haiku-5-5",
+    "input": 176,
+    "output": 146827,
+    "cache_read": 6726008,
+    "cache_write": 552976,
+    "calls": 74,
+    "usd": 0.21
+   },
+   {
+    "role": "curator",
+    "model": "claude-sonnet-5-5",
+    "input": 4,
+    "output": 1663,
+    "cache_read": 0,
+    "cache_write": 12434,
+    "calls": 1,
+    "usd": 0.048
+   },
+   {
+    "role": "artist: statement",
+    "model": "claude-opus-5-5",
+    "input": 4,
+    "output": 4865,
+    "cache_read": 0,
+    "cache_write": 31041,
+    "calls": 1,
+    "usd": 0.253
+   },
+   {
+    "role": "artist: claim check",
+    "model": "claude-opus-5-5",
+    "input": 4,
+    "output": 8882,
+    "cache_read": 2890,
+    "cache_write": 30077,
+    "calls": 1,
+    "usd": 0.329
+   },
+   {
+    "role": "artist: build",
+    "model": "claude-opus-5-5",
+    "input": 14,
+    "output": 48461,
+    "cache_read": 148690,
+    "cache_write": 59750,
+    "calls": 6,
+    "usd": 1.298
+   },
+   {
+    "role": "gallerist",
+    "model": "claude-sonnet-5-5",
+    "input": 4,
+    "output": 4967,
+    "cache_read": 0,
+    "cache_write": 14509,
+    "calls": 1,
+    "usd": 0.086
+   },
+   {
+    "role": "critic",
+    "model": "claude-opus-5-5",
+    "input": 4,
+    "output": 3995,
+    "cache_read": 0,
+    "cache_write": 44597,
+    "calls": 1,
+    "usd": 0.303
+   },
+   {
+    "role": "critic: originality",
+    "model": "claude-opus-5-5",
+    "input": 4,
+    "output": 2006,
+    "cache_read": 6953,
+    "cache_write": 1912,
+    "calls": 1,
+    "usd": 0.051
+   },
+   {
+    "role": "institution",
+    "model": "claude-sonnet-5-5",
+    "input": 4,
+    "output": 855,
+    "cache_read": 0,
+    "cache_write": 8105,
+    "calls": 1,
+    "usd": 0.029
+   }
+  ],
+  "total_usd": 2.61,
+  "note": "USD, from platform.claude.com/docs/en/about-claude/pricing, 4 Dec 2026. Cache writes billed at 1.25x input. Haiku uses its <=100k-token rates; prompts over 100k cost more, so Haiku figures are a floor."
+ },
+ "originality": {
+  "fingerprints": 45172,
+  "checks": [
+   {
+    "role": "curator",
+    "rewritten": 0,
+    "withdrawn": 0
+   },
+   {
+    "role": "artist: statement",
+    "rewritten": 0,
+    "withdrawn": 0
+   },
+   {
+    "role": "artist: claim check",
+    "rewritten": 0,
+    "withdrawn": 0
+   },
+   {
+    "role": "gallerist",
+    "rewritten": 0,
+    "withdrawn": 0
+   },
+   {
+    "role": "critic",
+    "rewritten": 1,
+    "withdrawn": 0
+   },
+   {
+    "role": "institution",
+    "rewritten": 0,
+    "withdrawn": 0
+   }
+  ],
+  "rewritten": 1,
+  "withdrawn": 0
+ },
+ "next_susceptibility": 0.36
+}

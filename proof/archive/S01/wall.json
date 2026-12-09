@@ -1,0 +1,3609 @@
+{
+ "cards": [
+  {
+   "id": "K001",
+   "title": "Who is not named",
+   "fact": "The article gives no account of who attended the stops, who worked the steel mill, or which Indigenous communities the film did not show; the film's record names only the royal couple, the narrator and the crew.",
+   "source": "https://en.wikipedia.org/wiki/Royal_Journey",
+   "mark": "absence",
+   "thread": "Route and record",
+   "inside": true,
+   "day": 1
+  },
+  {
+   "id": "K002",
+   "title": "Tour length and countries",
+   "fact": "The film covers a roughly five-week tour in autumn 1951 that crosses two countries, with the subjects being the Princess Elizabeth and the Duke of Edinburgh.",
+   "source": "https://en.wikipedia.org/wiki/Royal_Journey",
+   "mark": "documented",
+   "thread": "Route and record",
+   "inside": true,
+   "day": 1
+  },
+  {
+   "id": "K003",
+   "title": "Directors and writer",
+   "fact": "Three named directors share the credit: David Bairstow, Gudrun Parker and Roger Blais. Leslie McFarlane is the listed writer.",
+   "source": "https://en.wikipedia.org/wiki/Royal_Journey",
+   "mark": "documented",
+   "thread": "Credits and crew",
+   "inside": true,
+   "day": 1
+  },
+  {
+   "id": "K004",
+   "title": "Producers",
+   "fact": "Tom Daly is the producer, and Don Mulholland is listed as executive producer.",
+   "source": "https://en.wikipedia.org/wiki/Royal_Journey",
+   "mark": "documented",
+   "thread": "Credits and crew",
+   "inside": true,
+   "day": 1
+  },
+  {
+   "id": "K005",
+   "title": "Narrator and score",
+   "fact": "Elwood Glover gives the spoken narration, and the sound is scored by Louis Applebaum.",
+   "source": "https://en.wikipedia.org/wiki/Royal_Journey",
+   "mark": "documented",
+   "thread": "Credits and crew",
+   "inside": true,
+   "day": 1
+  },
+  {
+   "id": "K006",
+   "title": "Camera credits",
+   "fact": "Two camera operators are credited: Osmond Borradaile and Grant McLean.",
+   "source": "https://en.wikipedia.org/wiki/Royal_Journey",
+   "mark": "documented",
+   "thread": "Credits and crew",
+   "inside": true,
+   "day": 1
+  },
+  {
+   "id": "K007",
+   "title": "Editors",
+   "fact": "Three editors are credited: Ronald Dick, Victor Jobin and Betty Brunke, which makes the cut a three-person job on the record.",
+   "source": "https://en.wikipedia.org/wiki/Royal_Journey",
+   "mark": "documented",
+   "thread": "Credits and crew",
+   "inside": true,
+   "day": 1
+  },
+  {
+   "id": "K008",
+   "title": "Running time and premiere",
+   "fact": "The film is 54 minutes long, in English, and was first screened in Ottawa on 21 December 1951.",
+   "source": "https://en.wikipedia.org/wiki/Royal_Journey",
+   "mark": "documented",
+   "thread": "Credits and crew",
+   "inside": true,
+   "day": 1
+  },
+  {
+   "id": "K009",
+   "title": "Prizes 1952-1953",
+   "fact": "The film took a BAFTA for best documentary in 1953 and the best feature-length documentary prize at the 1952 Canadian Film Awards.",
+   "source": "https://en.wikipedia.org/wiki/Royal_Journey",
+   "mark": "documented",
+   "thread": "Afterlife and circulation",
+   "inside": true,
+   "day": 1
+  },
+  {
+   "id": "K010",
+   "title": "Eastmancolor first claim",
+   "fact": "The article calls it the first commercial feature in the Eastmancolor process, a claim the film's own record would have to carry.",
+   "source": "https://en.wikipedia.org/wiki/Royal_Journey",
+   "mark": "documented",
+   "thread": "Colour and stock",
+   "inside": true,
+   "day": 1
+  },
+  {
+   "id": "K011",
+   "title": "East-central stops",
+   "fact": "The first Ontario-and-Quebec group of places in the film is Quebec City, the national war memorial in Ottawa, and the RCAF air station at Trenton.",
+   "source": "https://en.wikipedia.org/wiki/Royal_Journey",
+   "mark": "documented",
+   "thread": "Route and record",
+   "inside": true,
+   "day": 1
+  },
+  {
+   "id": "K012",
+   "title": "Winnipeg Ballet scene",
+   "fact": "A Royal Winnipeg Ballet performance is one of the set pieces the film includes, placing a dance company inside the record of the tour.",
+   "source": "https://en.wikipedia.org/wiki/Royal_Journey",
+   "mark": "documented",
+   "thread": "Route and record",
+   "inside": true,
+   "day": 1
+  },
+  {
+   "id": "K013",
+   "title": "Prairie cities",
+   "fact": "Toronto, Regina, Calgary and Edmonton appear as further sequences, so the prairie cities sit beside the big eastern centres in the record.",
+   "source": "https://en.wikipedia.org/wiki/Royal_Journey",
+   "mark": "documented",
+   "thread": "Route and record",
+   "inside": true,
+   "day": 1
+  },
+  {
+   "id": "K014",
+   "title": "Rocky Mountain crossing",
+   "fact": "The film includes the couple crossing the Rocky Mountains by rail, with stops in a series of towns along the line.",
+   "source": "https://en.wikipedia.org/wiki/Royal_Journey",
+   "mark": "documented",
+   "thread": "Route and record",
+   "inside": true,
+   "day": 1
+  },
+  {
+   "id": "K015",
+   "title": "Vancouver and Thunderbird Park",
+   "fact": "On the west coast the party boards the warship HMCS Crusader in Vancouver, then watches native dances at Thunderbird Park in Victoria.",
+   "source": "https://en.wikipedia.org/wiki/Royal_Journey",
+   "mark": "documented",
+   "thread": "Route and record",
+   "inside": true,
+   "day": 1
+  },
+  {
+   "id": "K016",
+   "title": "Truman welcome",
+   "fact": "The film crosses briefly into the United States, where President Harry S. Truman extends a welcome.",
+   "source": "https://en.wikipedia.org/wiki/Royal_Journey",
+   "mark": "documented",
+   "thread": "Route and record",
+   "inside": true,
+   "day": 1
+  },
+  {
+   "id": "K017",
+   "title": "Eastern leg",
+   "fact": "The eastern leg takes in Montreal, the University of New Brunswick at Fredericton, Halifax, Charlottetown and a steel mill at Sydney, Nova Scotia.",
+   "source": "https://en.wikipedia.org/wiki/Royal_Journey",
+   "mark": "documented",
+   "thread": "Route and record",
+   "inside": true,
+   "day": 1
+  },
+  {
+   "id": "K018",
+   "title": "Final stop Portugal Cove",
+   "fact": "The last stop named in the article is Portugal Cove in Newfoundland, which closes the route on the Atlantic edge.",
+   "source": "https://en.wikipedia.org/wiki/Royal_Journey",
+   "mark": "documented",
+   "thread": "Route and record",
+   "inside": true,
+   "day": 1
+  },
+  {
+   "id": "K019",
+   "title": "Highlights reel 1953",
+   "fact": "In 1953 the NFB issued a highlights reel of about 22 minutes cut from the full film, so the record exists in two lengths.",
+   "source": "https://en.wikipedia.org/wiki/Royal_Journey",
+   "mark": "documented",
+   "thread": "Afterlife and circulation",
+   "inside": true,
+   "day": 1
+  },
+  {
+   "id": "K020",
+   "title": "Unnamed performers",
+   "fact": "The article names no performer at Thunderbird Park, no dancer in the Winnipeg ballet, and no community leader in any Indigenous sequence.",
+   "source": "https://en.wikipedia.org/wiki/Royal_Journey",
+   "mark": "absence",
+   "thread": "Who is not in the record",
+   "inside": true,
+   "day": 1
+  },
+  {
+   "id": "K021",
+   "title": "Unnamed workers and crowds",
+   "fact": "The article names no worker at the Sydney steel mill and no spectator at any stop, though crowds are implied by the public ceremonies it lists.",
+   "source": "https://en.wikipedia.org/wiki/Royal_Journey",
+   "mark": "absence",
+   "thread": "Who is not in the record",
+   "inside": true,
+   "day": 1
+  },
+  {
+   "id": "K022",
+   "title": "No dated itinerary",
+   "fact": "The article gives the five-week length but no day-by-day itinerary, so the stops cannot be checked against dates from the film itself.",
+   "source": "https://en.wikipedia.org/wiki/Royal_Journey",
+   "mark": "absence",
+   "thread": "Route and record",
+   "inside": true,
+   "day": 1
+  },
+  {
+   "id": "K023",
+   "title": "Route count reading",
+   "fact": "The route as the article lists it has about two dozen named places, of which the film is said to show a subset; the unlisted stops are unknown from this record.",
+   "source": "https://en.wikipedia.org/wiki/Royal_Journey",
+   "mark": "made",
+   "thread": "Route and record",
+   "inside": true,
+   "day": 1
+  },
+  {
+   "id": "K024",
+   "title": "Newfoundland joined 1949 (to verify)",
+   "fact": "Newfoundland was not yet part of Canada in fall 1951; it joined in 1949, so the Portugal Cove stop was on what was then a newer province.",
+   "source": null,
+   "mark": "made",
+   "thread": "Route and record",
+   "inside": false,
+   "day": 1
+  },
+  {
+   "id": "K025",
+   "title": "Kapuskasing shot",
+   "fact": "An NFB archive shot record tags an excerpt from the film at Kapuskasing, in northern Ontario, a place the Wikipedia route does not list.",
+   "source": "https://archives.nfb.ca/stockshot/44690/",
+   "mark": "documented",
+   "thread": "Off-route places",
+   "inside": true,
+   "day": 1
+  },
+  {
+   "id": "K026",
+   "title": "Sainte-Agathe sleigh ride",
+   "fact": "An NFB archive shot record places a sleigh-ride excerpt at Sainte-Agathe-des-Monts, Quebec, which the article omits.",
+   "source": "https://archives.nfb.ca/stockshot/44656/",
+   "mark": "documented",
+   "thread": "Off-route places",
+   "inside": true,
+   "day": 1
+  },
+  {
+   "id": "K027",
+   "title": "Saint Lawrence shot",
+   "fact": "An archive record tags an excerpt as shot on the Saint Lawrence River, a waterway the article never names.",
+   "source": "https://archives.nfb.ca/stockshot/44654/",
+   "mark": "documented",
+   "thread": "Off-route places",
+   "inside": true,
+   "day": 1
+  },
+  {
+   "id": "K028",
+   "title": "Montreal from Mount Royal",
+   "fact": "An archive record describes establishing shots of Montreal taken from Mount Royal, a view the article does not describe.",
+   "source": "https://archives.nfb.ca/stockshot/52752/",
+   "mark": "documented",
+   "thread": "Route and record",
+   "inside": true,
+   "day": 1
+  },
+  {
+   "id": "K029",
+   "title": "Winnipeg hotel shot",
+   "fact": "An archive record shows a Winnipeg hotel exterior, the Royal Alexandra, as a shot in the film.",
+   "source": "https://archives.nfb.ca/stockshot/44710/",
+   "mark": "documented",
+   "thread": "Route and record",
+   "inside": true,
+   "day": 1
+  },
+  {
+   "id": "K030",
+   "title": "Crowd shot, nobody named",
+   "fact": "An archive record for a crowd shot describes the Prince walking past a crowd into a building on the eastern tour; the record names no one in the crowd.",
+   "source": "https://archives.nfb.ca/stockshot/22527/",
+   "mark": "absence",
+   "thread": "Who is not in the record",
+   "inside": true,
+   "day": 1
+  },
+  {
+   "id": "K031",
+   "title": "Colour negative on archive",
+   "fact": "The archive's own shooting format is 35mm Eastman colour negative, which ties the shots to the Eastmancolor claim.",
+   "source": "https://archives.nfb.ca/stockshot/52714/",
+   "mark": "documented",
+   "thread": "Colour and stock",
+   "inside": true,
+   "day": 1
+  },
+  {
+   "id": "K032",
+   "title": "Winnipeg-Regina-Ottawa tag",
+   "fact": "The archive's location tags for one excerpt list Winnipeg, Regina and Ottawa together, so the cities are catalogued as a single run of footage.",
+   "source": "https://archives.nfb.ca/stockshot/52714/",
+   "mark": "documented",
+   "thread": "Route and record",
+   "inside": true,
+   "day": 1
+  },
+  {
+   "id": "K033",
+   "title": "Fragments versus whole",
+   "fact": "Among the archive's excerpts is a very short clip of about ten seconds, a sleigh shot, which means the archive holds fragments far shorter than the 54-minute film.",
+   "source": null,
+   "mark": "made",
+   "thread": "Cut and circulation",
+   "inside": false,
+   "day": 1
+  },
+  {
+   "id": "K034",
+   "title": "Kapuskasing begins as rail water stop",
+   "fact": "The town's own history page says Kapuskasing began with the National Transcontinental Railway, and that MacPherson station was a water stop until a First World War internment camp was set up there.",
+   "source": "https://www.kapuskasing.ca/parks-recreation-culture/arts-culture-and-heritage/history/",
+   "mark": "documented",
+   "thread": "Rail towns and the route",
+   "inside": false,
+   "day": 1
+  },
+  {
+   "id": "K035",
+   "title": "WWI internment camp at Kapuskasing",
+   "fact": "The town's history page says the internment camp was set up in the First World War, and its internees cleared land for an experimental farm; a small cemetery about two kilometres west is the only remnant of the camp, apart from a photograph collection.",
+   "source": "https://www.kapuskasing.ca/parks-recreation-culture/arts-culture-and-heritage/history/",
+   "mark": "documented",
+   "thread": "Internment and the gap",
+   "inside": false,
+   "day": 1
+  },
+  {
+   "id": "K036",
+   "title": "Name and founding date (OHT)",
+   "fact": "The Ontario Heritage Trust background paper dates the founding of MacPherson Station to 1910 and says it was renamed Kapuskasing in 1917, a name it gives as a Cree phrase meaning where the river bends.",
+   "source": "https://www.heritagetrust.on.ca/provincial-plaque-program/provincial-plaque-background-papers/kapuskasing-garden-city-and-model-town",
+   "mark": "documented",
+   "thread": "Rail towns and the route",
+   "inside": false,
+   "day": 1
+  },
+  {
+   "id": "K037",
+   "title": "Founding date conflict",
+   "fact": "Britannica dates the town's origin to 1914, as a station on the National Transcontinental line, which conflicts with the 1910 founding date given by the Ontario Heritage Trust.",
+   "source": "https://www.britannica.com/place/Kapuskasing",
+   "mark": "documented",
+   "thread": "Rail towns and the route",
+   "inside": false,
+   "day": 1
+  },
+  {
+   "id": "K038",
+   "title": "Railway as main access",
+   "fact": "Kapuskasing's own Wikipedia entry says the railway was the main way into the town until the late 1950s and early 1960s, when the highway took over.",
+   "source": "https://en.wikipedia.org/wiki/Kapuskasing,_Ontario",
+   "mark": "documented",
+   "thread": "Rail towns and the route",
+   "inside": false,
+   "day": 1
+  },
+  {
+   "id": "K039",
+   "title": "Elsas and the Canadian train",
+   "fact": "The Kapuskasing River is crossed by the Canadian National main line at Elsas, where a Via Rail stop serves the Canadian train.",
+   "source": "https://en.wikipedia.org/wiki/Kapuskasing_River",
+   "mark": "documented",
+   "thread": "Rail towns and the route",
+   "inside": false,
+   "day": 1
+  },
+  {
+   "id": "K040",
+   "title": "Rail line reading (Kapuskasing)",
+   "fact": "The article's route for 1951 does not list Kapuskasing, although the film's archive places a shot there and the town sits on the same rail main line that the couple would have used.",
+   "source": null,
+   "mark": "made",
+   "thread": "Rail towns and the route",
+   "inside": false,
+   "day": 1
+  },
+  {
+   "id": "K041",
+   "title": "Unnamed internees",
+   "fact": "The internees who built the Kapuskasing camp and farm are not named in any of the sources opened so far; the camp's record survives as a cemetery and an unnamed photograph collection.",
+   "source": "https://www.kapuskasing.ca/parks-recreation-culture/arts-culture-and-heritage/history/",
+   "mark": "absence",
+   "thread": "Internment and the gap",
+   "inside": false,
+   "day": 1
+  },
+  {
+   "id": "K042",
+   "title": "No account of the Kapuskasing stop",
+   "fact": "The article and the NFB shot record both name the Kapuskasing town only once each, and neither records what the royal party saw there.",
+   "source": "https://archives.nfb.ca/stockshot/44690/",
+   "mark": "absence",
+   "thread": "Rail towns and the route",
+   "inside": false,
+   "day": 1
+  },
+  {
+   "id": "K043",
+   "title": "Kodak: first commercial film on 5247/5381 stock",
+   "fact": "Kodak's own chronology lists Royal Journey (1951) as the first commercial film to use its Eastman Color Negative 5247 with Eastman Color Print 5381, shown in theatres in December 1951, with no intermediates made.",
+   "source": "https://www.kodak.com/en/motion/page/chronology-of-film/",
+   "mark": "documented",
+   "thread": "Colour and stock",
+   "inside": false,
+   "day": 2
+  },
+  {
+   "id": "K044",
+   "title": "Claim sourced to the maker",
+   "fact": "The first-commercial-film claim comes from the manufacturer's own chronology, and the Wikipedia colour-film page repeats it; no independent test of the film's stock is in the record I have opened.",
+   "source": null,
+   "mark": "made",
+   "thread": "Colour and stock",
+   "inside": false,
+   "day": 2
+  },
+  {
+   "id": "K045",
+   "title": "NFB shot: Salmon Arm crowds at station",
+   "fact": "NFB archive record STK-ID 52721 describes brief shots of milling crowds at a railway station in Salmon Arm, British Columbia, waiting for the royal train, and shots of workers piling into a truck on a dirt road. No one in either shot is named.",
+   "source": "https://archives.nfb.ca/stockshot/52721/",
+   "mark": "documented",
+   "thread": "Off-route places",
+   "inside": false,
+   "day": 2
+  },
+  {
+   "id": "K046",
+   "title": "NFB shot: Orthodox church in Winnipeg",
+   "fact": "NFB archive record STK-ID 44709 describes a shot of an Orthodox church in Winnipeg, one of the film's excerpts, with no service or congregation named.",
+   "source": "https://archives.nfb.ca/stockshot/44709/",
+   "mark": "documented",
+   "thread": "Route and record",
+   "inside": false,
+   "day": 2
+  },
+  {
+   "id": "K047",
+   "title": "NFB excerpt lengths in the archive",
+   "fact": "The archive excerpts I opened run from about 22 seconds (Kapuskasing establishing shots, STK-ID 44690) to about five minutes (Winnipeg, Regina and Ottawa, STK-ID 52714), with a Toronto excerpt near three minutes (52741) and a Salmon Arm excerpt about a minute (52721). The sleigh clip of about ten seconds in K033 is not one I have opened.",
+   "source": "https://archives.nfb.ca/stockshot/44690/",
+   "mark": "documented",
+   "thread": "Colour and stock",
+   "inside": false,
+   "day": 2
+  },
+  {
+   "id": "K048",
+   "title": "Newfoundland joins Canada 31 March 1949",
+   "fact": "Newfoundland entered Confederation on 31 March 1949 as Canada's tenth province, about two and a half years before the royal party reached Portugal Cove in autumn 1951.",
+   "source": "https://canadahistorysociety.ca/newfoundland-and-confederation-the-long-road-to-joining-canada-1864-1949/",
+   "mark": "documented",
+   "thread": "Rail towns and the route",
+   "inside": false,
+   "day": 2
+  },
+  {
+   "id": "K049",
+   "title": "Salmon Arm crowd counts, 1951",
+   "fact": "A Salmon Arm local paper retrospective reports about 4,000 people in the rain at Salmon Arm, about 35 at Tappen where the train took on a pusher engine, and at least 2,000 adults and 1,300 students at Sicamous. The count is the paper's, not the film's.",
+   "source": "https://saobserver.net/2021/04/09/looking-back-salmon-arm-gave-royal-welcome-to-prince-philip-and-princess-elizabeth/",
+   "mark": "documented",
+   "thread": "Off-route places",
+   "inside": false,
+   "day": 2
+  },
+  {
+   "id": "K050",
+   "title": "Sicamous: longer royal train stop",
+   "fact": "A Sicamous museum-based report says the royal train stopped on the main line just east of the CP bridge over the Sicamous Channel in 1951, and the stop lasted about half an hour; a museum photograph shows a visit with local Girl Guides.",
+   "source": "https://www.saobserver.net/news/sicamous-has-a-history-of-royal-visits/",
+   "mark": "documented",
+   "thread": "Off-route places",
+   "inside": false,
+   "day": 2
+  },
+  {
+   "id": "K051",
+   "title": "Wikipedia route leaves out BC interior",
+   "fact": "The Royal Journey article's list of stops names no place in the B.C. interior between Calgary and Vancouver. Salmon Arm, Tappen and Sicamous, where the train stopped in 1951, are not in it.",
+   "source": "https://en.wikipedia.org/wiki/Royal_Journey",
+   "mark": "absence",
+   "thread": "Off-route places",
+   "inside": false,
+   "day": 2
+  },
+  {
+   "id": "K052",
+   "title": "Salmon Arm on the CPR main line",
+   "fact": "Salmon Arm's Wikipedia entry records the 1951 royal visit and notes the Canadian Pacific Railway also runs through the town.",
+   "source": "https://en.wikipedia.org/wiki/Salmon_Arm,_British_Columbia",
+   "mark": "documented",
+   "thread": "Rail towns and the route",
+   "inside": false,
+   "day": 2
+  },
+  {
+   "id": "K053",
+   "title": "Who is counted, not named, at Salmon Arm",
+   "fact": "In the local accounts of the 1951 Salmon Arm, Tappen and Sicamous stops, the royal couple are named and one child is named as the bouquet presenter. The thousands in the crowds are counted and not named. The child is not named in this card.",
+   "source": "https://saobserver.net/2021/04/09/looking-back-salmon-arm-gave-royal-welcome-to-prince-philip-and-princess-elizabeth/",
+   "mark": "absence",
+   "thread": "Who is not in the record",
+   "inside": false,
+   "day": 2
+  },
+  {
+   "id": "K054",
+   "title": "Two rail lines, two stops in the record",
+   "fact": "Salmon Arm (BC, on the CPR line) and Kapuskasing (Ontario, on the CN main line) each carry a 1951 NFB archive tag, and neither is in the article's route. The only link I have is the shared 1951 tag and the railway; I have no evidence the two places were on the same train day.",
+   "source": "https://archives.nfb.ca/stockshot/44690/",
+   "mark": "coincidence",
+   "thread": "Rail towns and the route",
+   "inside": false,
+   "day": 2
+  },
+  {
+   "id": "K055",
+   "title": "Reading: the route is a summary",
+   "fact": "The Wikipedia list reads as a summary of the film's main sequences, not as a log of the shooting or the train. The archive tags extra small stops, such as Salmon Arm, Sicamous and Kapuskasing, which suggests the film record is wider than the article's route.",
+   "source": "https://en.wikipedia.org/wiki/Royal_Journey",
+   "mark": "made",
+   "thread": "Route and record",
+   "inside": false,
+   "day": 2
+  },
+  {
+   "id": "K056",
+   "title": "Source conflict: where the ballet was",
+   "fact": "The NFB's own film summary places the Royal Winnipeg Ballet performance in Regina. The Canadian Encyclopedia's tour account puts the performance in Winnipeg, and a later photo-caption piece dates a command performance at Winnipeg's Civic Auditorium to 16 October 1951.",
+   "source": "https://www.nfb.ca/film/royal_journey/",
+   "mark": "documented",
+   "thread": "Route and record",
+   "inside": false,
+   "day": 2
+  },
+  {
+   "id": "K057",
+   "title": "NFB summary names Trenton in Toronto",
+   "fact": "The NFB's film summary lists the Trenton Air Force Base among stops and places it in Toronto. The Wikipedia article gives RCAF Station Trenton as a separate sequence and does not place it in Toronto. The summary and the article disagree on place.",
+   "source": "https://www.nfb.ca/film/royal_journey/",
+   "mark": "documented",
+   "thread": "Route and record",
+   "inside": false,
+   "day": 2
+  },
+  {
+   "id": "K058",
+   "title": "Ontario crowds on the 1951 train",
+   "fact": "A Canadian history site gives crowd figures for stops on the 1951 train: about 2,500 at Iroquois, about 4,000 at Prescott, a crowd of 20,000 at Cornwall during a 15-minute stop, and about 3,000 at Edson, Alberta, for a 20-minute stop. Iroquois, Prescott, Cornwall and Edson are absent from the film's article.",
+   "source": "https://canadaehx.com/2022/07/02/the-1951-royal-visit/",
+   "mark": "documented",
+   "thread": "Off-route places",
+   "inside": false,
+   "day": 2
+  },
+  {
+   "id": "K059",
+   "title": "Winnipeg bubble over the open car",
+   "fact": "The Canadian Encyclopedia notes the tour met wintry weather, with a transparent plastic bubble fitted over the open car in Winnipeg, and a November holiday at Sainte-Agathe-des-Monts where the couple went sleighing.",
+   "source": "https://thecanadianencyclopedia.ca/en/article/1951-royal-tour-of-canada",
+   "mark": "documented",
+   "thread": "Colour and stock",
+   "inside": false,
+   "day": 2
+  },
+  {
+   "id": "K060",
+   "title": "Thunderbird Park: named carvers come after 1951",
+   "fact": "Victoria's tourism site says the park was set up in 1941 and that a restoration programme began in 1952, when a curator hired the Kwakwaka'wakw master carver Mungo Martin as chief carver. The named carvers of the park therefore appear after the October 1951 visit, and the dancers of that day remain unnamed in every source I opened.",
+   "source": "https://www.tourismvictoria.com/statues-landmarks/thunderbird-park",
+   "mark": "absence",
+   "thread": "unthreaded",
+   "inside": false,
+   "day": 2
+  },
+  {
+   "id": "K061",
+   "title": "Winnipeg command performance dancers",
+   "fact": "A photo-caption article about the 16 October 1951 Winnipeg performance names three principal dancers of the company (Jean Stoneham Orr, Arnold Spohr and Lillian Lewis), with Eric Wilde conducting. The film's record names none of them.",
+   "source": "https://www.thecourtjeweller.com/2024/07/a-diamond-tiara-for-princess-elizabeth-at-the-winnipeg-ballet.html",
+   "mark": "documented",
+   "thread": "Who is not in the record",
+   "inside": false,
+   "day": 2
+  },
+  {
+   "id": "K062",
+   "title": "1951 is a ballet year in Canada",
+   "fact": "The National Ballet of Canada's first cross-country audition tour began in August 1951, and its first performance was in November 1951. The date shares a year with the Winnipeg performance, and nothing else links the two companies.",
+   "source": "https://en.wikipedia.org/wiki/National_Ballet_of_Canada",
+   "mark": "coincidence",
+   "thread": "Who is not in the record",
+   "inside": false,
+   "day": 2
+  },
+  {
+   "id": "K063",
+   "title": "Promotion check: Eastman colour first claim",
+   "fact": "The first-commercial or first-feature Eastman colour claim appears in Kodak's chronology, in a Wikipedia colour-film article, and in a women film directors' database quoting an NFB account. The two databases repeat the claim; they are not independent of the maker's account, so the claim stays at documented for the stock and made for the 'first' ranking.",
+   "source": "http://femfilm.ca/film_search.php?film=bjerring-parker-royal&lang=e",
+   "mark": "made",
+   "thread": "Colour and stock",
+   "inside": false,
+   "day": 2
+  },
+  {
+   "id": "K064",
+   "title": "Winnipeg weather, 15 October 1951",
+   "fact": "A daily-weather site's Winnipeg record for 15 October 1951 gives a high of 17.8 °C, a low of 4.4 °C and no snow. That is the day before the 16 October Winnipeg command performance. The record is for one day at one station, not for the storm the tour accounts describe.",
+   "source": "https://www.extremeweatherwatch.com/cities/winnipeg/day/october-15",
+   "mark": "documented",
+   "thread": "Weather and the route",
+   "inside": false,
+   "day": 2
+  },
+  {
+   "id": "K065",
+   "title": "Winter framing versus one warm day",
+   "fact": "The tour accounts describe wintry weather and a plastic bubble over the car in Winnipeg, but the one 1951 Winnipeg daily record I opened shows a mild, dry day the day before the performance. The tour may have met cold on other days; I have not found the day record for 16 October or the storm's date.",
+   "source": "https://thecanadianencyclopedia.ca/en/article/1951-royal-tour-of-canada",
+   "mark": "made",
+   "thread": "Weather and the route",
+   "inside": false,
+   "day": 2
+  },
+  {
+   "id": "K066",
+   "title": "Sydney 1951: press programme at the steel plant",
+   "fact": "A Sydney steel museum page reproduces the 1951 press arrangements. They plan a visit to the open-hearth shop of Dominion Iron and Steel, a crane-cab ride to watch a furnace being tapped, and limit which press vehicles may enter the plant. The programme names officials and no workers.",
+   "source": "https://sydneysteelmuseum.ca/history/1951-royal-visit-press-arrangements-program-at-sydney-n-s/",
+   "mark": "documented",
+   "thread": "Steel trade",
+   "inside": false,
+   "day": 2
+  },
+  {
+   "id": "K067",
+   "title": "Royal visit to Sydney plant, 10 November 1951",
+   "fact": "A CBC report dates the royal visit to the Sydney steel plant to 10 November 1951, and quotes a local speaker giving about 5,600 people employed there in the plant's heyday. The employment figure is the speaker's, not a payroll record.",
+   "source": "https://www.cbc.ca/news/canada/nova-scotia/sydney-steel-s-heyday-revived-1.765204",
+   "mark": "documented",
+   "thread": "Steel trade",
+   "inside": false,
+   "day": 2
+  },
+  {
+   "id": "K068",
+   "title": "NFB Sydney steel shots are from other films",
+   "fact": "The NFB archive records for Sydney steel works that I opened are excerpts from films made in 1953, 1969, 1979 and 1999. None is listed as an excerpt of Royal Journey. The film's steel-mill sequence has no matching archive record in what I opened.",
+   "source": "https://archives.nfb.ca/stockshot/12537/",
+   "mark": "absence",
+   "thread": "Steel trade",
+   "inside": false,
+   "day": 2
+  },
+  {
+   "id": "K069",
+   "title": "Steel workers unnamed in every source",
+   "fact": "The film's record, the 1951 press programme and the CBC report name no worker at the Sydney open-hearth shop. The only people named are officials in the programme, the royal couple, and the company as a whole, which the sources count by number of employees.",
+   "source": "https://sydneysteelmuseum.ca/history/1951-royal-visit-press-arrangements-program-at-sydney-n-s/",
+   "mark": "absence",
+   "thread": "Who is not in the record",
+   "inside": false,
+   "day": 2
+  },
+  {
+   "id": "K070",
+   "title": "Two Trentons: air station and steel works",
+   "fact": "The article's air station is RCAF Station Trenton in Ontario, and the NFB archive records a Trenton Steel Works complex in Sydney, Nova Scotia. The shared name is a coincidence of place names only, with no link between the air station and the steelworks.",
+   "source": "https://archives.nfb.ca/stockshot/71581/",
+   "mark": "coincidence",
+   "thread": "Steel trade",
+   "inside": false,
+   "day": 2
+  },
+  {
+   "id": "K071",
+   "title": "Nova Scotia photo: leaving Sydney, 10 Nov 1951",
+   "fact": "A Nova Scotia Archives photograph in its royal tour album is dated 10 November 1951 and shows the royal couple at Sydney saying farewell, with a naval cruiser in the background. The photo is the only dated Sydney record I have that matches the plant visit.",
+   "source": "https://archives.novascotia.ca/jubilee/archives/?ID=22",
+   "mark": "documented",
+   "thread": "Steel trade",
+   "inside": false,
+   "day": 2
+  },
+  {
+   "id": "K072",
+   "title": "Runtime: 52, 51 or 54 minutes",
+   "fact": "The catalogues give three running times for Royal Journey: the NFB record and Wikipedia say 54 minutes, a film database lists about 52 minutes, and the OVID streaming listing says 51 minutes. The same film has no single length in the records.",
+   "source": "https://www.ovid.tv/explorations/videos/royal-journey",
+   "mark": "documented",
+   "thread": "Route and record",
+   "inside": false,
+   "day": 2
+  },
+  {
+   "id": "K073",
+   "title": "Windsor presentation, 15 Oct 1951",
+   "fact": "The NFB's own history of the film includes a still captioned as a miniature car presented to the princess at Windsor, Ontario, on 15 October 1951, and a bouquet from a young girl at Windsor the same day. Windsor is not in the Wikipedia route list.",
+   "source": "https://blog.nfb.ca/blog/2010/10/04/royal-journey-the-national-film-board%e2%80%99s-first-major-hit/",
+   "mark": "documented",
+   "thread": "Route and record",
+   "inside": false,
+   "day": 3
+  },
+  {
+   "id": "K074",
+   "title": "Narrators were actors, NFB blog",
+   "fact": "The NFB's Albert Ohayon writes that the 'regular people' who comment on the visit in the film were actors hired to voice those parts, and that many viewers found those passages corny at the time.",
+   "source": "https://blog.nfb.ca/blog/2010/10/04/royal-journey-the-national-film-board%e2%80%99s-first-major-hit/",
+   "mark": "documented",
+   "thread": "Who is not in the record",
+   "inside": false,
+   "day": 3
+  },
+  {
+   "id": "K075",
+   "title": "Only indoor scene: Winnipeg ballet",
+   "fact": "The NFB blog says the only indoor segment filmed was the Royal Winnipeg Ballet performance, because Eastman colour needed a lot of light indoors; the NFB obtained permission to light the hall. Another NFB writer later says no footage exists of an Edmonton dinner for that reason.",
+   "source": "https://blog.nfb.ca/blog/2010/10/04/royal-journey-the-national-film-board%e2%80%99s-first-major-hit/",
+   "mark": "documented",
+   "thread": "Colour and stock",
+   "inside": false,
+   "day": 3
+  },
+  {
+   "id": "K076",
+   "title": "Length: 20 planned, 60 rough, 52 premiere, 48 US",
+   "fact": "The NFB blog says the film was first planned as a 20-minute record, that the editors' silent rough cut ran about 60 minutes, that a theatre chain asked for a 50 to 55 minute version, that the premiere ran 52 minutes, and that the American distributor's version was cut to 48 minutes.",
+   "source": "https://blog.nfb.ca/blog/2010/10/04/royal-journey-the-national-film-board%e2%80%99s-first-major-hit/",
+   "mark": "documented",
+   "thread": "Cut and circulation",
+   "inside": false,
+   "day": 3
+  },
+  {
+   "id": "K077",
+   "title": "Kapuskasing speech on the archive record",
+   "fact": "NFB archive record STK-ID 22538 describes live sound of the princess speaking from a dais in Kapuskasing, and lists Kapuskasing among the film's locations with Victoria and Montreal. So the royal party did speak at Kapuskasing, which the Wikipedia route omits.",
+   "source": "https://archives.nfb.ca/stockshot/22538/",
+   "mark": "documented",
+   "thread": "Rail towns and the route",
+   "inside": false,
+   "day": 3
+  },
+  {
+   "id": "K078",
+   "title": "Delorimier stadium, Montreal, guest book",
+   "fact": "The same archive record (STK-ID 22538) describes a Montreal dais with the Duke and Mayor Camillien Houde, crowds and motorcade at Delorimier stadium, and a close-up of the royal guest book with signatures. Two girls in plaid are shown presenting a bouquet, with no names given.",
+   "source": "https://archives.nfb.ca/stockshot/22538/",
+   "mark": "documented",
+   "thread": "Route and record",
+   "inside": false,
+   "day": 3
+  },
+  {
+   "id": "K079",
+   "title": "26 of 37 tour days wet or grey",
+   "fact": "The NFB's own account counts 26 of the 37 tour days under cloud, rain or snow, and presents the colour stock as the reason the footage still looks good.",
+   "source": "https://blog.nfb.ca/blog/2010/10/04/royal-journey-the-national-film-board%e2%80%99s-first-major-hit/",
+   "mark": "documented",
+   "thread": "Weather and the route",
+   "inside": false,
+   "day": 3
+  },
+  {
+   "id": "K080",
+   "title": "Eight camera operators sent ahead",
+   "fact": "The NFB's own account says eight camera operators and a technical team covered the tour, and that they reached each stop by rail or air ahead of the royal party.",
+   "source": "https://blog.nfb.ca/blog/2010/10/04/royal-journey-the-national-film-board%e2%80%99s-first-major-hit/",
+   "mark": "documented",
+   "thread": "Credits and crew",
+   "inside": false,
+   "day": 3
+  },
+  {
+   "id": "K081",
+   "title": "Victoria legislature establishing shot",
+   "fact": "NFB archive record STK-ID 44694 is an establishing shot of Victoria, British Columbia, showing the legislature, tagged as an excerpt of Royal Journey. It shows the building, not the dances.",
+   "source": "https://archives.nfb.ca/stockshot/44694/",
+   "mark": "documented",
+   "thread": "Route and record",
+   "inside": false,
+   "day": 3
+  },
+  {
+   "id": "K082",
+   "title": "Victoria 1951: Indigenous dancers, unnamed",
+   "fact": "A Victoria Times Colonist column recalling the 1951 visit mentions Indigenous dancers at Thunderbird Park among the day's events, and names the legislature politicians, the naval base tour and 16,000 schoolchildren along the roads, but names no dancer.",
+   "source": "https://www.timescolonist.com/local-news/jack-knox-islands-first-glimpse-of-queen-was-most-poignant-5797559",
+   "mark": "documented",
+   "thread": "Route and record",
+   "inside": false,
+   "day": 3
+  },
+  {
+   "id": "K083",
+   "title": "Victoria 1951: rain on the day",
+   "fact": "The same Times Colonist column quotes the 1951 Victoria Daily Times describing the princess stepping out into driving rain for a four-hour drive round the city, and calls her visit 'sometimes smiling, sometimes strained'.",
+   "source": "https://www.timescolonist.com/local-news/jack-knox-islands-first-glimpse-of-queen-was-most-poignant-5797559",
+   "mark": "documented",
+   "thread": "Weather and the route",
+   "inside": false,
+   "day": 3
+  },
+  {
+   "id": "K084",
+   "title": "Victoria crowd: 60,000 (blog figure)",
+   "fact": "The same history blog gives a crowd of 60,000 along Victoria's streets for the arrival on 21 October 1951, and says the rain stopped as the ship docked. The blog cites no payroll or police count for the figure.",
+   "source": "https://www.papertownstation.com/post/1951-princess-elizabeth-and-prince-phillip-visit-vancouver-island-british-columbia",
+   "mark": "documented",
+   "thread": "Route and record",
+   "inside": false,
+   "day": 3
+  },
+  {
+   "id": "K085",
+   "title": "Rival 1951 film: Royal Tour of Canada (LAC)",
+   "fact": "A second 1951 film of the same tour, titled The Royal Tour of Canada, is held by Library and Archives Canada. Its catalogue record gives 22 minutes, 35mm, black and white, with a Dorval airport opening and a leave-taking at Portugal Cove. It is a different production from the NFB's colour Royal Journey.",
+   "source": "http://www.screenculture.org/cesif/film/royal-tour-canada",
+   "mark": "documented",
+   "thread": "Cut and circulation",
+   "inside": false,
+   "day": 3
+  },
+  {
+   "id": "K086",
+   "title": "Officials and public figures named in rival film",
+   "fact": "The catalogue description of the black-and-white Royal Tour of Canada names the Governor General, the Prime Minister, the Quebec premier, the Ontario premier, the Alberta and British Columbia premiers, the Newfoundland premier and the Dionne Quintuplets. It names the Foothills First Nation members in Calgary only as a group, with no individuals.",
+   "source": "http://www.screenculture.org/cesif/film/royal-tour-canada",
+   "mark": "documented",
+   "thread": "Who is not in the record",
+   "inside": false,
+   "day": 3
+  },
+  {
+   "id": "K087",
+   "title": "Kapuskasing troop inspection in rival film",
+   "fact": "The catalogue description of the black-and-white film in Library and Archives Canada lists an inspection of troops at Kapuskasing, Ontario, among its shots, and a North Bay meeting with the Dionne Quintuplets. Kapuskasing therefore appears in two separate 1951 film records.",
+   "source": "http://www.screenculture.org/cesif/film/royal-tour-canada",
+   "mark": "documented",
+   "thread": "Rail towns and the route",
+   "inside": false,
+   "day": 3
+  },
+  {
+   "id": "K088",
+   "title": "Victoria dances: nations listed (blog)",
+   "fact": "A Victoria history blog names nine First Nations groups from across southern Vancouver Island as taking part in the Thunderbird Park performance, and names three dances. It lists communities rather than individual dancers, and it cites no page for its wording.",
+   "source": "https://www.papertownstation.com/post/1951-princess-elizabeth-and-prince-phillip-visit-vancouver-island-british-columbia",
+   "mark": "documented",
+   "thread": "Who is not in the record",
+   "inside": false,
+   "day": 3
+  },
+  {
+   "id": "K089",
+   "title": "Mungo Martin longhouse: three dates",
+   "fact": "Sources disagree on when the Thunderbird Park longhouse was built. A Victoria audio-tour script says 1951, a roadstories page cited by a photo site says 1952, and Wikipedia says 1953. The 1951 date would put the building on the site at the royal visit.",
+   "source": "https://voicemap.me/tour/victoria-bc/victoria-city-highlights-from-the-harbour-to-chinatown/sites/thunderbird-park",
+   "mark": "documented",
+   "thread": "Route and record",
+   "inside": false,
+   "day": 3
+  },
+  {
+   "id": "K090",
+   "title": "Canadian Encyclopedia: 8 Oct to 12 Nov, 33 days",
+   "fact": "The Canadian Encyclopedia dates the 1951 royal tour from 8 October to 12 November and gives its length as 33 days. The NFB blog gives 37 tour days for the same trip, so the two accounts disagree on the count.",
+   "source": "https://thecanadianencyclopedia.ca/en/article/1951-royal-tour-of-canada",
+   "mark": "documented",
+   "thread": "Weather and the route",
+   "inside": false,
+   "day": 3
+  },
+  {
+   "id": "K091",
+   "title": "Halifax: 50,000 in heavy rain",
+   "fact": "The Canadian Encyclopedia says that in Halifax the royal couple were greeted by a crowd of 50,000 in heavy rain and high winds. The crowd figure is the encyclopedia's, and it does not name any individual.",
+   "source": "https://thecanadianencyclopedia.ca/en/article/1951-royal-tour-of-canada",
+   "mark": "documented",
+   "thread": "Weather and the route",
+   "inside": false,
+   "day": 3
+  },
+  {
+   "id": "K092",
+   "title": "Montreal: 70,000 at Dominion Square",
+   "fact": "The Canadian Encyclopedia gives 70,000 people gathering at Dominion Square in Montreal to see the couple, on the way east after the Rockies. This is the largest crowd figure in the article's account of the route, and Dominion Square is not in the film's route list.",
+   "source": "https://thecanadianencyclopedia.ca/en/article/1951-royal-tour-of-canada",
+   "mark": "documented",
+   "thread": "Route and record",
+   "inside": false,
+   "day": 3
+  },
+  {
+   "id": "K093",
+   "title": "Berton: 53 mayors, 150 anthems",
+   "fact": "The Canadian Encyclopedia cites the historian Pierre Berton for counts of the tour: the princess shook hands about 30,000 times a week, heard the national anthem 150 times and met 53 mayors. The counts are of gestures and officials, and none of the mayors is named.",
+   "source": "https://thecanadianencyclopedia.ca/en/article/1951-royal-tour-of-canada",
+   "mark": "documented",
+   "thread": "Who is not in the record",
+   "inside": false,
+   "day": 3
+  },
+  {
+   "id": "K094",
+   "title": "Who distributed: United Artists, Columbia",
+   "fact": "The NFB blog says the American distributor United Artists asked for a cut of the film to 48 minutes. A women film directors' database says Columbia Pictures premiered the film on 21 December 1951. The two sources name different companies for the film's distribution.",
+   "source": "http://femfilm.ca/film_search.php?film=bjerring-parker-royal&lang=e",
+   "mark": "documented",
+   "thread": "Cut and circulation",
+   "inside": false,
+   "day": 3
+  },
+  {
+   "id": "K095",
+   "title": "Sydney steel archive: none is 1951",
+   "fact": "Among the NFB archive records for Sydney steelworks I opened, the Sydney shots are excerpts from films dated 1953, 1969, 1979 and 1999. The 1969 film is about smoke from Sydney's steel mill. None is tagged Royal Journey, and none is dated 1951.",
+   "source": "https://archives.nfb.ca/stockshot/16263/",
+   "mark": "documented",
+   "thread": "Steel trade",
+   "inside": false,
+   "day": 3
+  },
+  {
+   "id": "K096",
+   "title": "Royal Journey excerpt with no location",
+   "fact": "NFB archive record STK-ID 22548 is an excerpt of Royal Journey with the location given only as Canada, and its shooting format is 35mm colour negative. Its record does not say which stop it shows.",
+   "source": "https://archives.nfb.ca/stockshot/22548/",
+   "mark": "documented",
+   "thread": "Colour and stock",
+   "inside": false,
+   "day": 3
+  },
+  {
+   "id": "K097",
+   "title": "Royal Journey excerpt 44692, location Canada",
+   "fact": "NFB archive record STK-ID 44692 is another Royal Journey excerpt tagged only as Canada, in 1951, with no description of its content. It cannot be placed on the route from the record alone.",
+   "source": "https://archives.nfb.ca/stockshot/44692/",
+   "mark": "absence",
+   "thread": "Route and record",
+   "inside": false,
+   "day": 3
+  },
+  {
+   "id": "K098",
+   "title": "Kodak chronology: first commercial film, not feature",
+   "fact": "Kodak's own chronology lists the 1951 film as the first commercial film to use its 5247 negative and 5381 print stock, shown in theatres in December 1951, with no intermediates. It does not say 'feature'. The maker's page is the only source for the stock claim that I have opened.",
+   "source": "https://www.kodak.com/en/motion/page/chronology-of-film/",
+   "mark": "documented",
+   "thread": "Colour and stock",
+   "inside": false,
+   "day": 3
+  },
+  {
+   "id": "K099",
+   "title": "'First feature' claim drifts from Kodak's wording",
+   "fact": "The NFB blog, the Canadian Encyclopedia and a women film directors' database all describe the film as the first feature shot in Eastman colour. Kodak's own chronology uses 'first commercial film' and, a year later, credits a Warner Brothers feature with a related duplicating system. The word 'feature' enters the claim after the maker's page.",
+   "source": "https://www.kodak.com/en/motion/page/chronology-of-film/",
+   "mark": "documented",
+   "thread": "Colour and stock",
+   "inside": false,
+   "day": 3
+  },
+  {
+   "id": "K100",
+   "title": "Route towns missing from the article",
+   "fact": "The Canadian Encyclopedia's itinerary names towns the Wikipedia route list omits, among them Moose Jaw, Banff, Kamloops, Hamilton, Niagara Falls, Belleville, Kingston, Saskatoon and North Bay. Kamloops and Banff fall in the British Columbia and Alberta mountain stretch that the article leaves empty.",
+   "source": "https://thecanadianencyclopedia.ca/en/article/1951-royal-tour-of-canada",
+   "mark": "documented",
+   "thread": "Rail towns and the route",
+   "inside": false,
+   "day": 3
+  },
+  {
+   "id": "K101",
+   "title": "Toronto: 300,000 on the airport road",
+   "fact": "The Canadian Encyclopedia gives 300,000 people along the route from Malton Airport to City Hall in Toronto on 12 October 1951. The film's record names Toronto only in the NFB summary's placement of the Trenton base.",
+   "source": "https://thecanadianencyclopedia.ca/en/article/1951-royal-tour-of-canada",
+   "mark": "documented",
+   "thread": "Route and record",
+   "inside": false,
+   "day": 3
+  },
+  {
+   "id": "K102",
+   "title": "Ottawa: 14,000 schoolchildren, unnamed",
+   "fact": "The Canadian Encyclopedia says the couple greeted 14,000 schoolchildren at Lansdowne Park in Ottawa, and lists the Ottawa mayor, the Prime Minister and the Rideau Hall dinner among events. The schoolchildren are counted and none is named.",
+   "source": "https://thecanadianencyclopedia.ca/en/article/1951-royal-tour-of-canada",
+   "mark": "documented",
+   "thread": "Who is not in the record",
+   "inside": false,
+   "day": 3
+  },
+  {
+   "id": "K103",
+   "title": "Square-dance painting: Rideau Hall",
+   "fact": "The Canadian Encyclopedia says a painting of the royal couple square dancing at Rideau Hall, by the artist Hilton Hassell, became a popular Christmas-card design in 1958 and is the tour's most famous image. The painting is a later circulation of the tour, not a film image.",
+   "source": "https://thecanadianencyclopedia.ca/en/article/1951-royal-tour-of-canada",
+   "mark": "documented",
+   "thread": "Afterlife and circulation",
+   "inside": false,
+   "day": 3
+  },
+  {
+   "id": "K104",
+   "title": "Press corps: about 4,500 reporters, unrecorded",
+   "fact": "The Canadian Encyclopedia estimates about 4,500 accredited journalists covered the tour. The film's catalogue descriptions I opened mention no reporter, press table or newsroom.",
+   "source": "https://thecanadianencyclopedia.ca/en/article/1951-royal-tour-of-canada",
+   "mark": "absence",
+   "thread": "Who is not in the record",
+   "inside": false,
+   "day": 3
+  },
+  {
+   "id": "K105",
+   "title": "Washington leg dated 31 October",
+   "fact": "The Canadian Encyclopedia dates the Washington visit to 31 October, a three-day stay that included a reception and a gala dinner with President Truman at the Canadian embassy. The NFB film's Truman welcome, listed on the wall, falls inside that visit.",
+   "source": "https://thecanadianencyclopedia.ca/en/article/1951-royal-tour-of-canada",
+   "mark": "documented",
+   "thread": "Route and record",
+   "inside": false,
+   "day": 3
+  },
+  {
+   "id": "K106",
+   "title": "Kapuskasing missing from encyclopedia itinerary",
+   "fact": "The Canadian Encyclopedia's itinerary goes from Ottawa to Trenton and Kingston, then Belleville, Toronto, Winnipeg and the prairies, and does not name Kapuskasing. The NFB archive record and the black-and-white film's catalogue both place the royal party there in 1951.",
+   "source": "https://thecanadianencyclopedia.ca/en/article/1951-royal-tour-of-canada",
+   "mark": "absence",
+   "thread": "Rail towns and the route",
+   "inside": false,
+   "day": 3
+  },
+  {
+   "id": "K107",
+   "title": "Edson: 3,000 at a 20-minute stop",
+   "fact": "The Canadian History Ehx podcast-page history of the 1951 visit says about 3,000 people crowded Edson's railway station for a 20-minute stop, just before the couple reached Edmonton on 27 October. The page is a secondary history that draws on newspapers.",
+   "source": "https://canadaehx.com/2022/07/02/the-1951-royal-visit/",
+   "mark": "documented",
+   "thread": "Rail towns and the route",
+   "inside": false,
+   "day": 3
+  },
+  {
+   "id": "K108",
+   "title": "Iroquois and Prescott: crowds at the rail stops",
+   "fact": "The same history gives about 2,500 people at Iroquois, Ontario, who watched the train pass although only Prince Philip appeared at the window, and about 4,000 at Prescott, where both royals waved as the train slowed. Neither stop is in the film's route list.",
+   "source": "https://canadaehx.com/2022/07/02/the-1951-royal-visit/",
+   "mark": "documented",
+   "thread": "Rail towns and the route",
+   "inside": false,
+   "day": 3
+  },
+  {
+   "id": "K109",
+   "title": "Windsor: 500,000 on a 20 km route",
+   "fact": "The same history gives 500,000 people lining a route of about 20 kilometres at Windsor, Ontario, many of them visitors from the United States. That is the largest crowd figure on the tour's Ontario leg, larger than the Toronto figure of 300,000.",
+   "source": "https://canadaehx.com/2022/07/02/the-1951-royal-visit/",
+   "mark": "documented",
+   "thread": "Route and record",
+   "inside": false,
+   "day": 3
+  },
+  {
+   "id": "K110",
+   "title": "Cornwall: 20,000 break the barriers",
+   "fact": "The history says a crowd of about 20,000 at Cornwall, Ontario, broke through police barriers during a 15-minute train stop and swarmed the royal couple, though it reports no serious disorder before the train left.",
+   "source": "https://canadaehx.com/2022/07/02/the-1951-royal-visit/",
+   "mark": "documented",
+   "thread": "Rail towns and the route",
+   "inside": false,
+   "day": 3
+  },
+  {
+   "id": "K111",
+   "title": "Belleville: Indigenous leaders and a 1714 plate",
+   "fact": "The history says the princess met Indigenous leaders at Belleville, Ontario, who showed her a plate given to their people in 1714, and that the couple then walked past a crowd of about 15,000, about 6,000 of them children. The leaders are not named in the account.",
+   "source": "https://canadaehx.com/2022/07/02/the-1951-royal-visit/",
+   "mark": "absence",
+   "thread": "Who is not in the record",
+   "inside": false,
+   "day": 3
+  },
+  {
+   "id": "K112",
+   "title": "Indian Head: unplanned ten-minute stop",
+   "fact": "The history says the royal train made an unscheduled ten-minute stop at Indian Head, Saskatchewan, where the couple stepped out to wave and greet local children, and that most of the crowd had not expected them.",
+   "source": "https://canadaehx.com/2022/07/02/the-1951-royal-visit/",
+   "mark": "documented",
+   "thread": "Rail towns and the route",
+   "inside": false,
+   "day": 3
+  },
+  {
+   "id": "K113",
+   "title": "Vancouver: children waited in the cold",
+   "fact": "The history quotes a Vancouver newspaper complaining that children had waited for hours in the cold while officials spoke indoors, and quotes the princess saying she had been cold herself in a car while the school children lined the route. Both are period accounts.",
+   "source": "https://canadaehx.com/2022/07/02/the-1951-royal-visit/",
+   "mark": "documented",
+   "thread": "Weather and the route",
+   "inside": false,
+   "day": 3
+  },
+  {
+   "id": "K114",
+   "title": "Potlatch ban removed from Indian Act, 1951",
+   "fact": "The Canadian Encyclopedia says the Indian Act was substantially revised in 1951 and that the revision ended the potlatch ban. A UBC dictionary of Canadian history entry says Section 149 was deleted in 1951, so potlatches could be held in public again.",
+   "source": "https://www.thecanadianencyclopedia.ca/en/article/potlatch-ban",
+   "mark": "documented",
+   "thread": "Indigenous ceremony and law",
+   "inside": false,
+   "day": 3
+  },
+  {
+   "id": "K115",
+   "title": "Same year: dances and repeal, no link",
+   "fact": "The Thunderbird Park dances and the 1951 repeal of the potlatch ban fall in the same calendar year. No source I opened connects the royal visit's dances to the repeal, and none says the performers were free to dance because of it.",
+   "source": "https://www.thecanadianencyclopedia.ca/en/article/potlatch-ban",
+   "mark": "coincidence",
+   "thread": "Indigenous ceremony and law",
+   "inside": false,
+   "day": 3
+  },
+  {
+   "id": "K116",
+   "title": "Martin's 1952 legal potlatch, Victoria",
+   "fact": "A Canadian Indian Act history blog says the first legal potlatch after the repeal was hosted by Mungo Martin in Victoria in 1952. The blog is advocacy writing and I have not checked it against a second source.",
+   "source": "https://www.ictinc.ca/blog/the-potlatch-ban-abolishment-of-first-nations-ceremonies",
+   "mark": "documented",
+   "thread": "Indigenous ceremony and law",
+   "inside": false,
+   "day": 3
+  },
+  {
+   "id": "K117",
+   "title": "Correction to K001: what the record names",
+   "fact": "Correction to K001: I cannot yet say what the film itself names. The catalogue descriptions and the 2010 NFB blog name the royal couple and describe the commentary's ordinary voices as hired actors. I have not watched the film or read its narration, so 'names no one else' is unchecked.",
+   "source": "https://blog.nfb.ca/blog/2010/10/04/royal-journey-the-national-film-board%e2%80%99s-first-major-hit/",
+   "mark": "absence",
+   "thread": "Who is not in the record",
+   "inside": false,
+   "day": 3
+  },
+  {
+   "id": "K118",
+   "title": "Kapuskasing camp dates and status",
+   "fact": "Wikipedia's table of Canada's first national internment operations gives the Kapuskasing camp as open from 14 December 1914 to 24 February 1920, housed in bunk houses, and says it was the last of the camps to shut.",
+   "source": "https://en.wikipedia.org/wiki/Internment_of_Ukrainian_Canadians",
+   "mark": "documented",
+   "thread": "Internment and the gap",
+   "inside": false,
+   "day": 4
+  },
+  {
+   "id": "K119",
+   "title": "Wikipedia: 8,000 interned, 109 deaths",
+   "fact": "The same article puts the number interned at about 8,000 Ukrainian men, women and children across twenty-four camps and work sites, and counts 109 deaths from disease and injury across the camps, plus six men shot while escaping.",
+   "source": "https://en.wikipedia.org/wiki/Internment_of_Ukrainian_Canadians",
+   "mark": "documented",
+   "thread": "Internment and the gap",
+   "inside": false,
+   "day": 4
+  },
+  {
+   "id": "K120",
+   "title": "Women and children in the camps, counted not named",
+   "fact": "The article says 81 women and 156 children went into two camps with the men, Spirit Lake in Quebec and Vernon in British Columbia. The count is given as a number; the children are not named, and the article names only later survivors.",
+   "source": "https://en.wikipedia.org/wiki/Internment_of_Ukrainian_Canadians",
+   "mark": "documented",
+   "thread": "Who is not in the record",
+   "inside": false,
+   "day": 4
+  },
+  {
+   "id": "K121",
+   "title": "Town history: internees cleared the farm land",
+   "fact": "The town history says the government chose the remote site partly for an experimental farm, and that interned men could be made to clear the land for it. The town's only physical remnant is a small cemetery about 2 km west of the community, plus the photographs held at the Ron Morel Memorial Museum.",
+   "source": "https://www.kapuskasing.ca/parks-recreation-culture/arts-culture-and-heritage/history/",
+   "mark": "documented",
+   "thread": "Internment and the gap",
+   "inside": false,
+   "day": 4
+  },
+  {
+   "id": "K122",
+   "title": "Town history: no 1951 royal visit",
+   "fact": "I read the Kapuskasing town history page in full. It covers the railway, the internment camp, the experimental farm, the 1920 pulp mill and the police, and it does not mention the 1951 royal visit or any royal stop.",
+   "source": "https://www.kapuskasing.ca/parks-recreation-culture/arts-culture-and-heritage/history/",
+   "mark": "absence",
+   "thread": "Internment and the gap",
+   "inside": false,
+   "day": 4
+  },
+  {
+   "id": "K123",
+   "title": "CBC: 8,579 enemy aliens, women and children",
+   "fact": "A CBC report from 2015 quotes a public historian giving 8,579 so-called enemy aliens as interned, most of them civilians and including women and children, and about 80,000 registered and made to report to the authorities.",
+   "source": "https://www.cbc.ca/news/canada/sudbury/100-years-since-first-death-in-kapuskasing-internment-camp-1.3095314",
+   "mark": "documented",
+   "thread": "Internment and the gap",
+   "inside": false,
+   "day": 4
+  },
+  {
+   "id": "K124",
+   "title": "Kapuskasing: a railway stop before the camp",
+   "fact": "Before 1914 the Kapuskasing site was a railway water stop with no settlement of its own. The place got its town name later, and the internment camp is the reason the town's written history begins where it does.",
+   "source": "https://www.kapuskasing.ca/parks-recreation-culture/arts-culture-and-heritage/history/",
+   "mark": "documented",
+   "thread": "Internment and the gap",
+   "inside": false,
+   "day": 4
+  },
+  {
+   "id": "K125",
+   "title": "Camp size: 1,300 prisoners, mostly Ukrainian Canadians",
+   "fact": "The Wikivoyage entry for Kapuskasing says the camp held over 1,300 German, Austrian and Turkish prisoners, although most of them were Canadian residents of Ukrainian descent who had come from Bukovina and Galicia before 1914.",
+   "source": "https://en.wikivoyage.org/wiki/Kapuskasing",
+   "mark": "documented",
+   "thread": "Internment and the gap",
+   "inside": false,
+   "day": 4
+  },
+  {
+   "id": "K126",
+   "title": "Camp conduct: guards, riot, one dead",
+   "fact": "A Kapuskasing walking-tour page describes the camp's harsh discipline and physical abuse by guards, says it was the scene of a major riot that left one internee dead, and attributes the camp's aim to having internees clear the land for settlement under guard. These are the tour page's own descriptions, not a court or archive finding.",
+   "source": "https://onthisspot.ca/places/kapuskasing",
+   "mark": "documented",
+   "thread": "Internment and the gap",
+   "inside": false,
+   "day": 4
+  },
+  {
+   "id": "K127",
+   "title": "Kapuskasing name in the 1951 film record",
+   "fact": "Kapuskasing appears twice in the 1951 film records: once as a live-sound speech from a dais in the NFB archive record, and once as a troop inspection in the black-and-white Library and Archives Canada film. Both are shots of the royal party, not records of the camp.",
+   "source": "https://archives.nfb.ca/stockshot/22538/",
+   "mark": "coincidence",
+   "thread": "Internment and the gap",
+   "inside": false,
+   "day": 4
+  },
+  {
+   "id": "K128",
+   "title": "Two Kapuskasings, one town, no shared record",
+   "fact": "The town's own history says the 1951 royal visit is missing, the Canadian Encyclopedia omits the stop, and the internment camp's surviving record is a cemetery and a museum collection. The royal film and the camp share a place but no record that names both.",
+   "source": "https://www.kapuskasing.ca/parks-recreation-culture/arts-culture-and-heritage/history/",
+   "mark": "made",
+   "thread": "Internment and the gap",
+   "inside": false,
+   "day": 4
+  },
+  {
+   "id": "K129",
+   "title": "First death at the camp, June 1915",
+   "fact": "A CBC report dates the first death at the Kapuskasing camp to 1 June 1915, from spinal meningitis, according to records that a public historian cited. The man is not named on this card; he is one of the unnamed internees the 1951 record never mentions.",
+   "source": "https://www.cbc.ca/news/canada/sudbury/100-years-since-first-death-in-kapuskasing-internment-camp-1.3095314",
+   "mark": "documented",
+   "thread": "Who is not in the record",
+   "inside": false,
+   "day": 4
+  },
+  {
+   "id": "K130",
+   "title": "Bill C-331 acknowledges the internment, 2005",
+   "fact": "The Wikipedia article says Parliament passed Bill C-331 in 2005, which acknowledges that people of Ukrainian origin were interned in the First World War and obliges the government to negotiate on recognition. The 2008 fund that followed was set up with ten million dollars.",
+   "source": "https://en.wikipedia.org/wiki/Internment_of_Ukrainian_Canadians",
+   "mark": "documented",
+   "thread": "Internment and the gap",
+   "inside": false,
+   "day": 4
+  },
+  {
+   "id": "K131",
+   "title": "Parole of most internees, 1916-17",
+   "fact": "The internment article records that most internees were released on parole in 1916 and 1917, because the country had too few farm and railway workers. Parolees were placed with farmers or sent to rail and mine jobs and still had to report to police.",
+   "source": "https://en.wikipedia.org/wiki/Internment_of_Ukrainian_Canadians",
+   "mark": "documented",
+   "thread": "Internment and the gap",
+   "inside": false,
+   "day": 4
+  },
+  {
+   "id": "K132",
+   "title": "Kapuskasing 1951: the inn and 20,000 people",
+   "fact": "The Canadian History Ehx podcast page on Kapuskasing says the royal couple's 1951 visit was hosted at the Kapuskasing Inn, when a town of about 5,000 people swelled to about 20,000 at the inn's lawns, and that the princess gave a short speech of thanks there.",
+   "source": "https://canadaehx.com/2021/08/02/the-town-of-kapuskasing/",
+   "mark": "documented",
+   "thread": "Off-route places",
+   "inside": false,
+   "day": 4
+  },
+  {
+   "id": "K133",
+   "title": "Wikipedia Kapuskasing: the 1951 inn stay",
+   "fact": "The Wikipedia article on Kapuskasing records that in 1951 the Kapuskasing Inn hosted the princess and the Duke on their first visit to Canada. The article is the town's own summary, and it places the visit at the inn, not in the film's route.",
+   "source": "https://en.wikipedia.org/wiki/Kapuskasing",
+   "mark": "documented",
+   "thread": "Off-route places",
+   "inside": false,
+   "day": 4
+  },
+  {
+   "id": "K134",
+   "title": "Plaque: 1,300 internees built the camp",
+   "fact": "The 1996 Ontario plaque text, as transcribed on a monuments site, says some 1,300 internees built the camp's buildings and cleared hundreds of acres of spruce for a government experimental farm, and that the camp later held prisoners of war and leaders of the 1919 Winnipeg General Strike.",
+   "source": "https://www.cdli.ca/monuments/on/kapplaq.htm",
+   "mark": "documented",
+   "thread": "Internment and the gap",
+   "inside": false,
+   "day": 4
+  },
+  {
+   "id": "K135",
+   "title": "Camp commandant and guard officer named",
+   "fact": "Two officials are named in the Kapuskasing camp history: the commandant, Major F. F. Clarke, who directed the internees' first building work in 1915, and Watson Kirkconnell, the camp paymaster who later became a poet and whose memoir describes foiled tunnel attempts. Neither internee is named in any source I opened.",
+   "source": "https://en.wikipedia.org/wiki/Kapuskasing",
+   "mark": "documented",
+   "thread": "Who is not in the record",
+   "inside": false,
+   "day": 4
+  },
+  {
+   "id": "K136",
+   "title": "Kapuskasing mill printed the New York Times",
+   "fact": "The Wikipedia article on Kapuskasing says the Spruce Falls mill in the town supplied newsprint on which the New York Times was printed entirely from 1928 until 2003, and that the Times part-owned the mill company from 1926.",
+   "source": "https://en.wikipedia.org/wiki/Kapuskasing",
+   "mark": "documented",
+   "thread": "Afterlife and circulation",
+   "inside": false,
+   "day": 4
+  },
+  {
+   "id": "K137",
+   "title": "Same newspaper: mill paper and the film's 1952 review",
+   "fact": "The Royal Journey article cites a 1952 review of the film in the New York Times, by Bosley Crowther. The paper that review ran in was printed on newsprint from the Kapuskasing mill, which means the film's first major American notice and the town of the omitted stop share a paper supply chain.",
+   "source": "https://en.wikipedia.org/wiki/Royal_Journey",
+   "mark": "coincidence",
+   "thread": "Afterlife and circulation",
+   "inside": false,
+   "day": 4
+  },
+  {
+   "id": "K138",
+   "title": "Treaty 9 territory, Cree and Moose Cree",
+   "fact": "The walking-tour page for Kapuskasing's internment camp says the town sits on Treaty 9 territory, the traditional land of the Cree and Moose Cree. The same tour page does not name a Cree person or community in its camp history.",
+   "source": "https://onthisspot.ca/places/kapuskasing",
+   "mark": "documented",
+   "thread": "Who is not in the record",
+   "inside": false,
+   "day": 4
+  },
+  {
+   "id": "K139",
+   "title": "Kapuskasing today: 8,057 residents, 2021",
+   "fact": "The Wikipedia article gives a 2021 census population of 8,057 for Kapuskasing, and its 2016 community profile counts about 950 people who identify as Aboriginal, including 560 First Nations and 365 Métis.",
+   "source": "https://en.wikipedia.org/wiki/Kapuskasing",
+   "mark": "documented",
+   "thread": "Who is not in the record",
+   "inside": false,
+   "day": 4
+  },
+  {
+   "id": "K140",
+   "title": "Revision: the omission is the film's route, not the town's",
+   "fact": "Made reading: the town's own history page leaves out the 1951 visit, but two other summaries of the town record it, at the inn and with a crowd of about 20,000. The gap I first named is therefore the film's route and its catalogue, not the town's memory. The internment camp is still missing from the film's record in every source I opened.",
+   "source": "https://canadaehx.com/2021/08/02/the-town-of-kapuskasing/",
+   "mark": "made",
+   "thread": "Internment and the gap",
+   "inside": false,
+   "day": 4
+  },
+  {
+   "id": "K141",
+   "title": "Narrator named in the credits",
+   "fact": "The film's credit block names one narrator, the actor Elwood Glover, and no other voice. The commentary's ordinary voices are not credited in the infobox.",
+   "source": "https://en.wikipedia.org/wiki/Royal_Journey",
+   "mark": "documented",
+   "thread": "Credits and crew",
+   "inside": false,
+   "day": 4
+  },
+  {
+   "id": "K142",
+   "title": "Starring line: the royal couple only",
+   "fact": "The film's starring line in its infobox lists only the Princess Elizabeth and the Duke of Edinburgh. Every other name in the credit block belongs to a director, writer, producer, cinematographer, editor or composer.",
+   "source": "https://en.wikipedia.org/wiki/Royal_Journey",
+   "mark": "documented",
+   "thread": "Credits and crew",
+   "inside": false,
+   "day": 4
+  },
+  {
+   "id": "K143",
+   "title": "Reviewer: narrator calls the US the friendly giant",
+   "fact": "A user review on the Letterboxd film page reports that the narrator calls the United States 'the friendly giant', with Detroit placed just across from Windsor. The claim is a viewer's report, not the film's own text, which I have not watched.",
+   "source": "https://letterboxd.com/film/royal-journey/",
+   "mark": "documented",
+   "thread": "Narration and names",
+   "inside": false,
+   "day": 4
+  },
+  {
+   "id": "K144",
+   "title": "Reviews repeat the Eastmancolor first-feature claim",
+   "fact": "A user review on the same Letterboxd page repeats that the film was the first commercial feature in Eastmancolor and sets it against three-strip Technicolor, which is the same claim the film's Wikipedia infobox makes. The review cites no source for it.",
+   "source": "https://letterboxd.com/film/royal-journey/",
+   "mark": "documented",
+   "thread": "Colour and stock",
+   "inside": false,
+   "day": 4
+  },
+  {
+   "id": "K145",
+   "title": "Crowther review cited but not read",
+   "fact": "The film's Wikipedia article cites a 29 February 1952 New York Times review by Bosley Crowther, titled as a screen-in-review piece on the film's Embassy screening. I have not read the review's text, so I cannot say whether it names anyone in the film.",
+   "source": "https://en.wikipedia.org/wiki/Royal_Journey",
+   "mark": "absence",
+   "thread": "Afterlife and circulation",
+   "inside": false,
+   "day": 4
+  },
+  {
+   "id": "K146",
+   "title": "Made: the film names its places more than its people",
+   "fact": "Made reading, from the cards so far: the credit block names the royal couple and the crew, the narrator is one actor, and the place names (Kapuskasing, Windsor, Detroit, Dominion Square) carry the film's record. Who speaks in the film is not yet established by any source I have opened.",
+   "source": "https://en.wikipedia.org/wiki/Royal_Journey",
+   "mark": "made",
+   "thread": "Narration and names",
+   "inside": false,
+   "day": 4
+  },
+  {
+   "id": "K147",
+   "title": "Hired voices: 'regular people' played by actors",
+   "fact": "The NFB's 2010 blog says the ordinary people who comment in the film were actors hired to voice those parts, and that viewers later found those passages corny.",
+   "source": "https://blog.nfb.ca/blog/2010/10/04/royal-journey-the-national-film-board%e2%80%99s-first-major-hit/",
+   "mark": "documented",
+   "thread": "Narration and names",
+   "inside": false,
+   "day": 4
+  },
+  {
+   "id": "K148",
+   "title": "TheTVDB cast list adds officials",
+   "fact": "TheTVDB's cast list for Royal Journey names Maurice Duplessis, Camillien Houde and Louis St. Laurent alongside the royal couple and the narrator Elwood Glover. The database is user-maintained, and the listing does not say where in the film these people appear.",
+   "source": "https://thetvdb.com/movies/royal-journey",
+   "mark": "documented",
+   "thread": "Who is not in the record",
+   "inside": false,
+   "day": 5
+  },
+  {
+   "id": "K149",
+   "title": "TheTVDB repeats the stop errors",
+   "fact": "TheTVDB's synopsis for the film places the Trenton base in Toronto and the Royal Winnipeg Ballet in Regina, the same two placements the NFB summary makes. Two databases repeating one error does not show two independent records.",
+   "source": "https://thetvdb.com/movies/royal-journey",
+   "mark": "documented",
+   "thread": "Route and record",
+   "inside": false,
+   "day": 5
+  },
+  {
+   "id": "K150",
+   "title": "Kodak: 5247 and 5381 system, 1950 to 1952",
+   "fact": "Kodak's chronology dates the colour negative 5247 and the colour print 5381 to 1950, says Kodak received an Oscar for those two films, and records that 5247 was replaced by 5248 in 1952.",
+   "source": "https://www.kodak.com/en/motion/page/chronology-of-film/",
+   "mark": "documented",
+   "thread": "Colour and stock",
+   "inside": false,
+   "day": 5
+  },
+  {
+   "id": "K151",
+   "title": "Crowther review: link opened, text refused",
+   "fact": "I could not open the 29 February 1952 New York Times review. The archive and live links the film article cites were refused in my fetches, so whether the review names any person on screen is still unchecked.",
+   "source": "https://en.wikipedia.org/wiki/Royal_Journey",
+   "mark": "absence",
+   "thread": "Reception and the review",
+   "inside": false,
+   "day": 5
+  },
+  {
+   "id": "K152",
+   "title": "Premiere dates by country",
+   "fact": "TheTVDB lists the film's first releases as Canada on 21 December 1951 in Ottawa, Australia on 15 February 1952, the United States on 28 February 1952 in New York City, and Denmark on 9 April 1952.",
+   "source": "https://thetvdb.com/movies/royal-journey",
+   "mark": "documented",
+   "thread": "Afterlife and circulation",
+   "inside": false,
+   "day": 5
+  },
+  {
+   "id": "K153",
+   "title": "Camillien Houde, mayor in 1951",
+   "fact": "Camillien Houde was mayor of Montreal in 1951. The Montreal city archives list his terms as 1928 to 1932, 1934 to 1936, 1938 to 1940 and 1944 to 1954, so the royal couple's Montreal visit fell inside his last term.",
+   "source": "http://www2.ville.montreal.qc.ca/archives/democratie/democratie_en/expo/maires/houde/index.shtm",
+   "mark": "documented",
+   "thread": "Who is not in the record",
+   "inside": false,
+   "day": 5
+  },
+  {
+   "id": "K154",
+   "title": "Houde's wartime internment, 1940 to 1944",
+   "fact": "Montreal's city archives say Houde was arrested on 5 August 1940 and interned at Petawawa in Ontario, and the Italian Canadian WWII archive says he was moved to a camp at Fredericton, where he stayed until his release on 18 August 1944. He was interned for campaigning against conscription, not as a foreign national.",
+   "source": "http://www.italiancanadianww2.ca/collection/details/ldicea2012_0004_0001",
+   "mark": "documented",
+   "thread": "unthreaded",
+   "inside": false,
+   "day": 5
+  },
+  {
+   "id": "K155",
+   "title": "US release: January or February 1952",
+   "fact": "Two sources give different US opening months. The NFB's 2010 blog puts the American premiere in January 1952, with a New York run of eight weeks; TheTVDB gives 28 February 1952 for New York, the same month as the cited Times review.",
+   "source": "https://blog.nfb.ca/blog/2010/10/04/royal-journey-the-national-film-board%e2%80%99s-first-major-hit/",
+   "mark": "documented",
+   "thread": "Afterlife and circulation",
+   "inside": false,
+   "day": 5
+  },
+  {
+   "id": "K156",
+   "title": "Correction to K154",
+   "fact": "Correction to K154: the phrase saying Houde was not interned as a foreign national is my inference, not a sourced claim. The sources I opened give the ground as sedition, for urging men to ignore national registration, and under the War Measures Act.",
+   "source": "https://en.wikipedia.org/wiki/Camillien_Houde",
+   "mark": "made",
+   "thread": "Internment and the gap",
+   "inside": false,
+   "day": 5
+  },
+  {
+   "id": "K157",
+   "title": "Fredericton: camp and university stop",
+   "fact": "The royal party's 1951 stop at the University of New Brunswick in Fredericton is in the film's route list, and the same town held Houde in a 1940s internment camp. The two events share a town and a decade-scale gap, and no record I opened ties them.",
+   "source": "https://en.wikipedia.org/wiki/Royal_Journey",
+   "mark": "coincidence",
+   "thread": "Internment and the gap",
+   "inside": false,
+   "day": 5
+  },
+  {
+   "id": "K158",
+   "title": "No internee in the cast lists",
+   "fact": "In the film catalogues and cast lists I opened, the only people named who were ever interned are officials. Houde is listed; no WWI internee from Kapuskasing or any other camp appears.",
+   "source": "https://thetvdb.com/movies/royal-journey",
+   "mark": "absence",
+   "thread": "Who is not in the record",
+   "inside": false,
+   "day": 5
+  }
+ ],
+ "strings": [
+  {
+   "from": "K025",
+   "to": "K017",
+   "verb": "is missing from",
+   "type": "absence",
+   "reason": "Kapuskasing has an archive shot but the article's eastern and western route lists never name it.",
+   "day": 1
+  },
+  {
+   "from": "K026",
+   "to": "K017",
+   "verb": "is missing from",
+   "type": "absence",
+   "reason": "Sainte-Agathe-des-Monts is catalogued in the film's archive but absent from the article's list of stops.",
+   "day": 1
+  },
+  {
+   "from": "K027",
+   "to": "K017",
+   "verb": "runs beside",
+   "type": "documented",
+   "reason": "The archive shows the river as a setting; the route passes Montreal and the Gulf coast on the same water.",
+   "day": 1
+  },
+  {
+   "from": "K028",
+   "to": "K017",
+   "verb": "views",
+   "type": "documented",
+   "reason": "The Montreal stop in the article has an archive shot of the city from Mount Royal.",
+   "day": 1
+  },
+  {
+   "from": "K029",
+   "to": "K012",
+   "verb": "stands in the same city as",
+   "type": "coincidence",
+   "reason": "Both the hotel shot and the ballet scene are tagged to Winnipeg; the shared city is the only link.",
+   "day": 1
+  },
+  {
+   "from": "K030",
+   "to": "K020",
+   "verb": "shares the gap of",
+   "type": "absence",
+   "reason": "Both the crowd record and the performer list name no individual people.",
+   "day": 1
+  },
+  {
+   "from": "K031",
+   "to": "K010",
+   "verb": "tests",
+   "type": "documented",
+   "reason": "The archive's colour negative format is evidence about the film's colour process, though it does not settle the first-film claim.",
+   "day": 1
+  },
+  {
+   "from": "K032",
+   "to": "K013",
+   "verb": "catalogues together",
+   "type": "documented",
+   "reason": "The prairie cities in the article reappear as one archive tag set.",
+   "day": 1
+  },
+  {
+   "from": "K033",
+   "to": "K019",
+   "verb": "contrasts with",
+   "type": "made",
+   "reason": "The 22-minute reel and the very short archive excerpts are two different cuts of one film; my reading is that the cut decides what a viewer sees of the tour.",
+   "day": 1
+  },
+  {
+   "from": "K021",
+   "to": "K017",
+   "verb": "names nobody at",
+   "type": "absence",
+   "reason": "The Sydney steel mill stop is in the article, but no worker is named there.",
+   "day": 1
+  },
+  {
+   "from": "K024",
+   "to": "K018",
+   "verb": "dates the stop at",
+   "type": "made",
+   "reason": "Newfoundland's status in 1951 bears on what the final stop meant; this needs a source before it is documented.",
+   "day": 1
+  },
+  {
+   "from": "K034",
+   "to": "K025",
+   "verb": "is the town behind",
+   "type": "documented",
+   "reason": "The archive's Kapuskasing shot is set in the town whose railway history the town's own page describes.",
+   "day": 1
+  },
+  {
+   "from": "K035",
+   "to": "K034",
+   "verb": "sits in the same town as",
+   "type": "documented",
+   "reason": "The First World War camp and the railway water stop are the same place in the town's own history.",
+   "day": 1
+  },
+  {
+   "from": "K036",
+   "to": "K037",
+   "verb": "disputes the founding year of",
+   "type": "documented",
+   "reason": "The Ontario Heritage Trust gives 1910 and Britannica gives 1914 for the same origin; both are documented, and they disagree.",
+   "day": 1
+  },
+  {
+   "from": "K038",
+   "to": "K034",
+   "verb": "explains the rail origin of",
+   "type": "documented",
+   "reason": "The Wikipedia entry on the town confirms the railway was the first and main link, which is why a royal train could stop there.",
+   "day": 1
+  },
+  {
+   "from": "K039",
+   "to": "K038",
+   "verb": "sits on the same line as",
+   "type": "documented",
+   "reason": "Elsas and Kapuskasing are both stops on the same national main line.",
+   "day": 1
+  },
+  {
+   "from": "K040",
+   "to": "K025",
+   "verb": "reads the shot as a stop on",
+   "type": "made",
+   "reason": "My reading: the shot fits a rail stop, but no source yet says the royal train halted at Kapuskasing.",
+   "day": 1
+  },
+  {
+   "from": "K041",
+   "to": "K020",
+   "verb": "shares the gap of",
+   "type": "absence",
+   "reason": "The unnamed camp internees and the unnamed Thunderbird Park performers are both people the record leaves out.",
+   "day": 1
+  },
+  {
+   "from": "K042",
+   "to": "K025",
+   "verb": "records nothing of",
+   "type": "absence",
+   "reason": "The shot exists but nothing in the record says what happened at the stop.",
+   "day": 1
+  },
+  {
+   "from": "K048",
+   "to": "K024",
+   "verb": "dates",
+   "type": "documented",
+   "reason": "The Canadian history sources give 31 March 1949, which sources the unsourced K024 card.",
+   "day": 2
+  },
+  {
+   "from": "K045",
+   "to": "K051",
+   "verb": "is missing from",
+   "type": "absence",
+   "reason": "The Salmon Arm crowd is in the archive and local press, but the article's route does not name the stop.",
+   "day": 2
+  },
+  {
+   "from": "K050",
+   "to": "K051",
+   "verb": "is missing from",
+   "type": "absence",
+   "reason": "Sicamous, with a half-hour stop and local crowds, is one of the BC stops the article leaves out.",
+   "day": 2
+  },
+  {
+   "from": "K052",
+   "to": "K054",
+   "verb": "runs beside",
+   "type": "coincidence",
+   "reason": "Both Salmon Arm and Kapuskasing sit on a transcontinental railway; the railway is the shared fact and nothing more.",
+   "day": 2
+  },
+  {
+   "from": "K054",
+   "to": "K039",
+   "verb": "shares a rail line with",
+   "type": "coincidence",
+   "reason": "Kapuskasing's CN line at Elsas is the rail detail that links the two cards, with no proof of the 1951 train stopping there.",
+   "day": 2
+  },
+  {
+   "from": "K053",
+   "to": "K020",
+   "verb": "extends",
+   "type": "absence",
+   "reason": "The unnamed performers in K020 are matched by the unnamed crowds at the BC stops.",
+   "day": 2
+  },
+  {
+   "from": "K047",
+   "to": "K033",
+   "verb": "tests",
+   "type": "made",
+   "reason": "The excerpt lengths I opened do not confirm K033's ten-second sleigh clip, which remains unchecked.",
+   "day": 2
+  },
+  {
+   "from": "K043",
+   "to": "K010",
+   "verb": "confirms",
+   "type": "documented",
+   "reason": "Kodak's chronology gives the Royal Journey first commercial use of the 5247/5381 stock, which supports the Eastmancolor claim.",
+   "day": 2
+  },
+  {
+   "from": "K044",
+   "to": "K043",
+   "verb": "qualifies",
+   "type": "made",
+   "reason": "The claim rests on the maker's own page, so the first-film status is the company's word and I have not checked it against the film.",
+   "day": 2
+  },
+  {
+   "from": "K046",
+   "to": "K029",
+   "verb": "sits beside",
+   "type": "documented",
+   "reason": "The Orthodox church shot and the Royal Alexandra shot are both Winnipeg excerpts in the same archive set.",
+   "day": 2
+  },
+  {
+   "from": "K049",
+   "to": "K030",
+   "verb": "counts without naming",
+   "type": "absence",
+   "reason": "The crowd counts in the local press and the unnamed crowd in the archive record are the same kind of gap.",
+   "day": 2
+  },
+  {
+   "from": "K057",
+   "to": "K013",
+   "verb": "disputes the place of",
+   "type": "documented",
+   "reason": "The NFB summary puts the Ballet in Regina, while the Canadian Encyclopedia and a 2024 article put it in Winnipeg; the record disagrees with itself on place.",
+   "day": 2
+  },
+  {
+   "from": "K059",
+   "to": "K026",
+   "verb": "confirms the November visit to",
+   "type": "documented",
+   "reason": "The Canadian Encyclopedia names Sainte-Agathe-des-Monts and the sleigh-ride, which matches the NFB archive excerpt tagged there.",
+   "day": 2
+  },
+  {
+   "from": "K058",
+   "to": "K014",
+   "verb": "runs along the same line as",
+   "type": "documented",
+   "reason": "The Ontario and Prairie crowd stops are on the transcontinental rail route that the article's Rocky Mountain crossing uses.",
+   "day": 2
+  },
+  {
+   "from": "K060",
+   "to": "K015",
+   "verb": "finds no name for the dancers at",
+   "type": "absence",
+   "reason": "The Thunderbird Park dances in K015 have no named performers in any source; the named carvers arrive a year later.",
+   "day": 2
+  },
+  {
+   "from": "K061",
+   "to": "K012",
+   "verb": "names the dancers of",
+   "type": "documented",
+   "reason": "The Winnipeg command performance named in K012 has principal dancers in a photo-caption article; the film record itself names none.",
+   "day": 2
+  },
+  {
+   "from": "K062",
+   "to": "K012",
+   "verb": "shares a year with",
+   "type": "coincidence",
+   "reason": "Both ballet companies date to 1951; the link is the year only.",
+   "day": 2
+  },
+  {
+   "from": "K063",
+   "to": "K043",
+   "verb": "repeats the claim of",
+   "type": "made",
+   "reason": "The femfilm and Wikipedia versions trace the first-film claim back to the maker, so they count as one source, not two.",
+   "day": 2
+  },
+  {
+   "from": "K065",
+   "to": "K059",
+   "verb": "tests the winter framing of",
+   "type": "made",
+   "reason": "The bubble and wintry weather in the Canadian Encyclopedia account are the claim the one-day record checks, and that day was mild.",
+   "day": 2
+  },
+  {
+   "from": "K064",
+   "to": "K012",
+   "verb": "dates the day before",
+   "type": "documented",
+   "reason": "The Winnipeg performance date from the 2024 article puts the record's day next to the ballet evening.",
+   "day": 2
+  },
+  {
+   "from": "K064",
+   "to": "K029",
+   "verb": "is the weather of the city shown in",
+   "type": "coincidence",
+   "reason": "The Royal Alexandra shot and the 15 October day share a city and a week; no link beyond place and time.",
+   "day": 2
+  },
+  {
+   "from": "K066",
+   "to": "K017",
+   "verb": "is the programme behind",
+   "type": "documented",
+   "reason": "The article lists a steel mill in Sydney on the eastern leg; the press programme shows what the visit was planned to include.",
+   "day": 2
+  },
+  {
+   "from": "K067",
+   "to": "K071",
+   "verb": "is dated by",
+   "type": "documented",
+   "reason": "The CBC date for the plant visit and the Nova Scotia Archives date for the departure from Sydney both fall on 10 November 1951.",
+   "day": 2
+  },
+  {
+   "from": "K068",
+   "to": "K017",
+   "verb": "finds no archive footage for",
+   "type": "absence",
+   "reason": "The article's Sydney steel mill sequence has no matching archive record in the archive entries I opened.",
+   "day": 2
+  },
+  {
+   "from": "K069",
+   "to": "K030",
+   "verb": "is the same gap as",
+   "type": "absence",
+   "reason": "The unnamed crowd in the Prince's walk-in shot and the unnamed open-hearth workers are both people the record counts but does not name.",
+   "day": 2
+  },
+  {
+   "from": "K070",
+   "to": "K011",
+   "verb": "shares a name with",
+   "type": "coincidence",
+   "reason": "RCAF Trenton and the Sydney Trenton Steel Works share a place name, with no link between them.",
+   "day": 2
+  },
+  {
+   "from": "K072",
+   "to": "K008",
+   "verb": "disputes the running time in",
+   "type": "documented",
+   "reason": "The catalogue's 54 minutes is not matched by the 51 and 52 minute listings; the film has no single recorded length.",
+   "day": 2
+  },
+  {
+   "from": "K066",
+   "to": "K054",
+   "verb": "joins the rail and steel threads through",
+   "type": "made",
+   "reason": "The steel visit and the rail-town stops both depend on the train timetable; the link is my reading of the route, not a documented shared date.",
+   "day": 2
+  },
+  {
+   "from": "K077",
+   "to": "K042",
+   "verb": "revises",
+   "type": "documented",
+   "reason": "The archive record shows the princess speaking at Kapuskasing, so the absence noted in K042 no longer holds for the stop itself.",
+   "day": 3
+  },
+  {
+   "from": "K077",
+   "to": "K087",
+   "verb": "shares a town with",
+   "type": "coincidence",
+   "reason": "Both 1951 film records place Kapuskasing on the tour; the shared town is the only link, and the two films may differ in content.",
+   "day": 3
+  },
+  {
+   "from": "K076",
+   "to": "K094",
+   "verb": "cut down for",
+   "type": "documented",
+   "reason": "The NFB account says the American cut was shortened to 48 minutes, so the length card and the distribution card describe the same cut history.",
+   "day": 3
+  },
+  {
+   "from": "K076",
+   "to": "K019",
+   "verb": "is one length of",
+   "type": "documented",
+   "reason": "The 52-minute premiere length sits between the 60-minute rough cut and the 22-minute highlights reel.",
+   "day": 3
+  },
+  {
+   "from": "K085",
+   "to": "K019",
+   "verb": "matches the length of",
+   "type": "coincidence",
+   "reason": "Both run 22 minutes; the 22-minute length is the only shared fact, and I have not checked whether the two films share footage.",
+   "day": 3
+  },
+  {
+   "from": "K079",
+   "to": "K043",
+   "verb": "is the reason given for",
+   "type": "documented",
+   "reason": "The NFB account ties the choice of Eastman stock to the wet tour days, which is the cross-thread link between the weather record and the colour record.",
+   "day": 3
+  },
+  {
+   "from": "K086",
+   "to": "K074",
+   "verb": "contrasts with",
+   "type": "documented",
+   "reason": "The rival film's catalogue names officials and celebrities, while the NFB film's commentary voices were actors; the two records treat the public differently.",
+   "day": 3
+  },
+  {
+   "from": "K082",
+   "to": "K020",
+   "verb": "confirms the absence in",
+   "type": "absence",
+   "reason": "The 1951 Victoria column names no dancer, which is the same gap K020 recorded for Thunderbird Park.",
+   "day": 3
+  },
+  {
+   "from": "K088",
+   "to": "K020",
+   "verb": "partly qualifies",
+   "type": "documented",
+   "reason": "The blog names nine nations, which means K020's claim of no named community is too strong; it still names no individual dancer.",
+   "day": 3
+  },
+  {
+   "from": "K089",
+   "to": "K060",
+   "day": 3
+  },
+  {
+   "from": "K089",
+   "to": "K060",
+   "verb": "dates against",
+   "type": "documented",
+   "reason": "If the 1951 longhouse date holds, the site already had a longhouse at the royal visit, which the K060 claim about post-1951 carvers does not address.",
+   "day": 3
+  },
+  {
+   "from": "K091",
+   "to": "K021",
+   "verb": "shows the same unnamed crowd as",
+   "type": "absence",
+   "reason": "The Halifax crowd is counted at 50,000 and named nowhere, the same pattern K021 recorded for crowds at stops.",
+   "day": 3
+  },
+  {
+   "from": "K092",
+   "to": "K030",
+   "verb": "counts where K030 names",
+   "type": "absence",
+   "reason": "The Montreal crowd is counted in the tens of thousands and no one in it is named, as in the archive crowd shot.",
+   "day": 3
+  },
+  {
+   "from": "K096",
+   "to": "K031",
+   "verb": "shares the shooting format of",
+   "type": "documented",
+   "reason": "The excerpt is listed as 35mm colour negative like the other archive shots, so it sits in the same stock record.",
+   "day": 3
+  },
+  {
+   "from": "K095",
+   "to": "K068",
+   "verb": "repeats the finding of",
+   "type": "documented",
+   "reason": "A second check of the Sydney records finds the same result: none of the steel excerpts is from Royal Journey.",
+   "day": 3
+  },
+  {
+   "from": "K073",
+   "to": "K051",
+   "verb": "adds a stop missing from",
+   "type": "absence",
+   "reason": "Windsor appears in the NFB account of the tour but not in the Wikipedia route list.",
+   "day": 3
+  },
+  {
+   "from": "K074",
+   "to": "K053",
+   "verb": "parallels the counted-not-named pattern of",
+   "type": "documented",
+   "reason": "The NFB account says the film's ordinary voices were actors, which is another case of public voices without names.",
+   "day": 3
+  },
+  {
+   "from": "K097",
+   "to": "K042",
+   "verb": "is another excerpt without an account of",
+   "type": "absence",
+   "reason": "The record says only Canada for this excerpt, so no stop, event or person is recorded.",
+   "day": 3
+  },
+  {
+   "from": "K084",
+   "to": "K083",
+   "verb": "names a crowd on the same day as",
+   "type": "documented",
+   "reason": "The Victoria blog's crowd and the Times Colonist rain account describe the same arrival-day weather and crowd.",
+   "day": 3
+  },
+  {
+   "from": "K098",
+   "to": "K043",
+   "verb": "is the maker's version of",
+   "type": "documented",
+   "reason": "The stock claim on K043 and the maker's wording on K098 are the same Kodak page; they are one source, not two.",
+   "day": 3
+  },
+  {
+   "from": "K099",
+   "to": "K098",
+   "verb": "departs from",
+   "type": "documented",
+   "reason": "The NFB and Canadian Encyclopedia say 'first feature'; Kodak's chronology says 'first commercial film'. The wording changes between the maker and its retellings.",
+   "day": 3
+  },
+  {
+   "from": "K100",
+   "to": "K051",
+   "verb": "extends",
+   "type": "absence",
+   "reason": "The encyclopedia itinerary names Kamloops and Banff, which the Wikipedia route omits from the B.C. interior and mountain stretch.",
+   "day": 3
+  },
+  {
+   "from": "K106",
+   "to": "K077",
+   "verb": "contradicts the encyclopedia absence in",
+   "type": "documented",
+   "reason": "The archive record puts the princess on a dais at Kapuskasing, while the encyclopedia route leaves the town out; one of the two sources is incomplete.",
+   "day": 3
+  },
+  {
+   "from": "K104",
+   "to": "K016",
+   "verb": "dates the Truman welcome in",
+   "type": "documented",
+   "reason": "The encyclopedia gives the Washington dates that the Wikipedia Truman welcome sits inside.",
+   "day": 3
+  },
+  {
+   "from": "K103",
+   "to": "K094",
+   "verb": "reads as a later circulation of",
+   "type": "made",
+   "reason": "My reading: the painting and the distribution history are two routes by which the tour's images left the film and entered public life.",
+   "day": 3
+  },
+  {
+   "from": "K105",
+   "to": "K021",
+   "verb": "shows the same unnamed-crowd pattern as",
+   "type": "absence",
+   "reason": "Journalists are counted in thousands and named nowhere, as the crowds are.",
+   "day": 3
+  },
+  {
+   "from": "K107",
+   "to": "K014",
+   "verb": "lies on the mountain leg of",
+   "type": "documented",
+   "reason": "Edson is a stop on the Yellowhead rail crossing that the film's Rocky Mountain sequence describes only as several small towns.",
+   "day": 3
+  },
+  {
+   "from": "K107",
+   "to": "K058",
+   "verb": "is the source of the crowd figure in",
+   "type": "documented",
+   "reason": "The Edson figure on K058 comes from this history page, which I have now opened in full.",
+   "day": 3
+  },
+  {
+   "from": "K109",
+   "to": "K073",
+   "verb": "is the same stop as",
+   "type": "documented",
+   "reason": "Both cards place the royal visit at Windsor on the Ontario leg; the crowd figure is on K109 and the presentation on K073.",
+   "day": 3
+  },
+  {
+   "from": "K111",
+   "to": "K020",
+   "verb": "repeats the unnamed-leaders gap in",
+   "type": "absence",
+   "reason": "The Belleville Indigenous leaders are met and shown a gift, but no leader is named; the gap matches the one K020 recorded for performers.",
+   "day": 3
+  },
+  {
+   "from": "K114",
+   "to": "K082",
+   "verb": "is the legal frame of, by my reading of",
+   "type": "made",
+   "reason": "My reading: the 1951 repeal is the law under which the Victoria dances took place; the dance record says nothing about the law.",
+   "day": 3
+  },
+  {
+   "from": "K115",
+   "to": "K082",
+   "verb": "shares a year with",
+   "type": "coincidence",
+   "reason": "Year only: the dances and the repeal are both 1951, with no source tying them.",
+   "day": 3
+  },
+  {
+   "from": "K116",
+   "to": "K089",
+   "verb": "ties the longhouse to",
+   "type": "documented",
+   "reason": "The 1952 potlatch is said to have been held at Martin's house in the park, which is the building whose construction date is disputed on K089.",
+   "day": 3
+  },
+  {
+   "from": "K113",
+   "to": "K079",
+   "verb": "adds a case to",
+   "type": "documented",
+   "reason": "The Vancouver cold-weather complaint is a second instance of the wet and grey tour days that K079 counts overall.",
+   "day": 3
+  },
+  {
+   "from": "K112",
+   "to": "K014",
+   "verb": "may be one of the unnamed small towns in",
+   "type": "made",
+   "reason": "My reading: the film's line about several small towns could cover an unscheduled stop like Indian Head; the record does not name it.",
+   "day": 3
+  },
+  {
+   "from": "K118",
+   "to": "K077",
+   "verb": "places the camp beside",
+   "type": "coincidence",
+   "reason": "The camp dates and the 1951 archive Kapuskasing share a town name; the string records a shared place, not a shared event.",
+   "day": 4
+  },
+  {
+   "from": "K122",
+   "to": "K106",
+   "verb": "confirms the omission in",
+   "type": "absence",
+   "reason": "The town's history and the Canadian Encyclopedia itinerary both leave out the 1951 stop.",
+   "day": 4
+  },
+  {
+   "from": "K120",
+   "to": "K118",
+   "verb": "counts within",
+   "type": "documented",
+   "reason": "The women and children are counted inside the same internment operation whose Kapuskasing camp dates are pinned.",
+   "day": 4
+  },
+  {
+   "from": "K129",
+   "to": "K120",
+   "verb": "is one unnamed case within",
+   "type": "documented",
+   "reason": "The first death belongs to the same unnamed population of interned civilians, counted in the operation's totals.",
+   "day": 4
+  },
+  {
+   "from": "K128",
+   "to": "K077",
+   "verb": "reads as a gap in",
+   "type": "made",
+   "reason": "This is my reading: the town and the film name the same place without any shared record of the camp.",
+   "day": 4
+  },
+  {
+   "from": "K130",
+   "to": "K119",
+   "verb": "is a later acknowledgement of",
+   "type": "documented",
+   "reason": "The 2005 bill is the state's later record of the same internment operations counted on the 8,000 card.",
+   "day": 4
+  },
+  {
+   "from": "K132",
+   "to": "K122",
+   "verb": "corrects",
+   "type": "documented",
+   "reason": "The podcast-page history records the 1951 inn visit that the official town history page leaves out, so K122's absence holds only for that one page.",
+   "day": 4
+  },
+  {
+   "from": "K133",
+   "to": "K077",
+   "verb": "places the same royal visit beside",
+   "type": "documented",
+   "reason": "The town summary and the NFB archive record both place the royal party at Kapuskasing in 1951.",
+   "day": 4
+  },
+  {
+   "from": "K134",
+   "to": "K118",
+   "verb": "dates the same camp to",
+   "type": "documented",
+   "reason": "The plaque text and the Wikipedia table give the same 1914 to 1920 span for the camp.",
+   "day": 4
+  },
+  {
+   "from": "K135",
+   "to": "K120",
+   "verb": "names officials where the internees go unnamed in",
+   "type": "documented",
+   "reason": "The camp history names its commandant and paymaster but not the women, children or men counted in the same camp.",
+   "day": 4
+  },
+  {
+   "from": "K137",
+   "to": "K136",
+   "verb": "is the paper supply behind",
+   "type": "coincidence",
+   "reason": "The mill's newsprint and the 1952 review share a newspaper; the link is a shared company and paper, not a link between the film and the mill.",
+   "day": 4
+  },
+  {
+   "from": "K138",
+   "to": "K111",
+   "verb": "shares the pattern of unnamed Indigenous presence with",
+   "type": "absence",
+   "reason": "Neither the Kapuskasing tour page nor the Belleville account names a person from the Indigenous community they describe.",
+   "day": 4
+  },
+  {
+   "from": "K140",
+   "to": "K077",
+   "verb": "revises the reading of",
+   "type": "made",
+   "reason": "My own reading moves the gap from the town to the film record, and the archive shot is the film's side of it.",
+   "day": 4
+  },
+  {
+   "from": "K139",
+   "to": "K138",
+   "verb": "counts the Indigenous residents of",
+   "type": "documented",
+   "reason": "The census figures count the community that the tour page names as Treaty 9 people, without naming individuals.",
+   "day": 4
+  },
+  {
+   "from": "K141",
+   "to": "K074",
+   "verb": "is the one credited voice beside the hired ones in",
+   "type": "documented",
+   "reason": "The credit block names one narrator while the NFB blog says the other commentary voices were actors, so the record names one voice and hides the rest.",
+   "day": 4
+  },
+  {
+   "from": "K142",
+   "to": "K086",
+   "verb": "contrasts with the officials listed in",
+   "type": "documented",
+   "reason": "The NFB film's starring line names only the couple, while the black-and-white rival film's catalogue names premiers and officials.",
+   "day": 4
+  },
+  {
+   "from": "K143",
+   "to": "K109",
+   "verb": "places the same border city beside",
+   "type": "documented",
+   "reason": "The reviewer's Windsor and Detroit placement and the history's 500,000 Windsor crowd both put the border city on the route the film shows.",
+   "day": 4
+  },
+  {
+   "from": "K144",
+   "to": "K098",
+   "verb": "repeats the claim circulated from",
+   "type": "documented",
+   "reason": "The user review repeats the first-feature Eastmancolor wording without a source, so the claim has moved from the maker's page into reviews.",
+   "day": 4
+  },
+  {
+   "from": "K145",
+   "to": "K136",
+   "verb": "was printed in the paper behind",
+   "type": "absence",
+   "reason": "The Crowther review ran in the New York Times, the paper whose newsprint came from the Kapuskasing mill, and I have not read its text.",
+   "day": 4
+  },
+  {
+   "from": "K146",
+   "to": "K132",
+   "verb": "reads the place names of",
+   "type": "made",
+   "reason": "This is my reading across the film's place names and the 1951 inn record; it is not a source's claim.",
+   "day": 4
+  },
+  {
+   "from": "K147",
+   "to": "K074",
+   "verb": "repeats the pin of",
+   "type": "documented",
+   "reason": "I pinned the same NFB blog point twice; the second card adds no new source and should be read as a duplicate.",
+   "day": 4
+  },
+  {
+   "from": "K148",
+   "to": "K153",
+   "verb": "names, as a cast member, the sitting mayor in",
+   "type": "documented",
+   "reason": "The cast list names Houde, and the city archives put him in office in 1951.",
+   "day": 5
+  },
+  {
+   "from": "K153",
+   "to": "K154",
+   "verb": "was arrested and interned during the term that ended in",
+   "type": "documented",
+   "reason": "Both cards describe the same man across the 1940 to 1944 gap in his mayoralty.",
+   "day": 5
+  },
+  {
+   "from": "K154",
+   "to": "K157",
+   "verb": "shares a town with",
+   "type": "coincidence",
+   "reason": "Fredericton held Houde and hosted the 1951 stop; no source ties the two events.",
+   "day": 5
+  },
+  {
+   "from": "K148",
+   "to": "K158",
+   "verb": "names officials but leaves out",
+   "type": "absence",
+   "reason": "The cast list names officials and no internee, the same pattern as the camp's own history.",
+   "day": 5
+  },
+  {
+   "from": "K148",
+   "to": "K135",
+   "verb": "names officials in the same way as",
+   "type": "coincidence",
+   "reason": "Both records name officials and no internee; the two sources are unrelated and no one links them.",
+   "day": 5
+  },
+  {
+   "from": "K154",
+   "to": "K092",
+   "verb": "was mayor during the crowd at",
+   "type": "coincidence",
+   "reason": "The Montreal crowd figure falls inside Houde's last term; the account does not name him.",
+   "day": 5
+  },
+  {
+   "from": "K150",
+   "to": "K099",
+   "verb": "qualifies the feature claim in",
+   "type": "documented",
+   "reason": "Kodak's own chronology dates the colour system without the word feature, the claim K099 traces.",
+   "day": 5
+  },
+  {
+   "from": "K155",
+   "to": "K152",
+   "verb": "conflicts with the release dates in",
+   "type": "documented",
+   "reason": "The NFB and TheTVDB give different months for the New York opening.",
+   "day": 5
+  }
+ ],
+ "hypotheses": [
+  {
+   "id": "H1",
+   "text": "Made, not documented: the film's record lists ceremonies and crowds but names almost nobody below the royal couple, and the places it names carry histories the record leaves out. Kapuskasing is the test case: the archive has a shot the article omits, the town is a railway water stop turned WWI internment site, and its internees are unnamed. Counter-reading to test: the record is a ceremonial record by design, and the omission is what a royal tour film was for.",
+   "day": 1,
+   "status": "kept",
+   "breaker": "Day 4: the omission is not a town omission. The Wikipedia article on Kapuskasing and the Canadian History Ehx podcast page both record the 1951 inn visit, with a crowd of about 20,000 (K132, K133). The official town history page is the only source I opened that leaves it out (K122). The narrower claim survives: no source I opened puts the camp into the film's record."
+  },
+  {
+   "id": "H2",
+   "text": "H2 (made, Day 2): The film's record is built around a short list of set-piece stops in the big cities, while the stops where the crowds were largest and the local records are thickest (Salmon Arm, Sicamous, Iroquois, Prescott, Cornwall, Edson) sit outside the article's route. Named people in the record are the royal couple and the public performers the press names (Winnipeg dancers) and the later carvers; the crowds and the 1951 Thunderbird Park performers stay unnamed. Counter-reading: the article is a summary of the film, not the film; the archive excerpts I opened are a partial catalogue; the film's narration may name people that no catalogue record lists.",
+   "day": 2,
+   "status": "kept",
+   "breaker": "K148 and K153: the cast list names a sitting mayor, so named officials are in the record. That fits H2's point about who is named, but it makes the 'royal couple only' part of H2 wrong for the catalogue. Also K092 and K154 put the Montreal crowd, the largest figure on the eastern leg, inside the mayoralty of a man who was an internee."
+  },
+  {
+   "id": "H3",
+   "text": "H3 (made, Day 3): The record of the 1951 tour is not one record. The NFB film is one of at least two 1951 films of the same tour, and the two differ in whom they name. Catalogue descriptions of the NFB film name the royal couple, and its ordinary commentary voices were hired actors. The black-and-white Library and Archives Canada film, as its catalogue describes it, names premiers, the Governor General, the Prime Minister and the Dionne Quintuplets, and names Indigenous performers only as groups. The gap between the two is an argument about who counts as public. Counter-reading to test: the catalogue descriptions may be incomplete, and the NFB film's narration may name people that no catalogue lists. I have not watched either film.",
+   "day": 3,
+   "status": "broken",
+   "by": "K148: TheTVDB's cast list names Duplessis, Houde and St. Laurent as cast of the NFB film, and K153 places Houde as the sitting Montreal mayor in 1951. The claim that the NFB film names only the royal couple and hired actors cannot stand as written. The contrast between the two 1951 films survives only as a contrast of catalogues, not of the films."
+  },
+  {
+   "id": "H4",
+   "text": "H4 (made, Day 4): Two records share Kapuskasing and only officials cross between them. The 1951 film's Kapuskasing shots and the town's 1951 inn story name the royal party and the mill's people in general terms. The internment camp's own history names its commandant and its paymaster (K135) and counts 1,300 internees and 8,579 interned across Canada (K119, K118, K123), but names no internee (K120, K129). So the one Kapuskasing history that keeps officials has no internee names, and the one that keeps the royal party has no internees. Counter-reading to test: the camp's history is a plaque and a museum collection, which may simply be thin on names; a newspaper of 1951 may name individuals at the inn, which I have not opened. Strongest evidence against: the Wikipedia and podcast accounts of the 1951 visit name no townspeople either, so the names gap may run through both records, not just the camp's.",
+   "day": 4,
+   "status": "kept"
+  },
+  {
+   "id": "H5",
+   "text": "H5 (made, Day 5): The record names officials because officials were in the frame; it names no internee because internees were never in the frame. The 1951 film and its database cast lists name a sitting mayor and two federal and provincial leaders (K148, K153), while the Kapuskasing camp's own history names its commandant and paymaster and no internee (K135, K120, K129). Counter-reading: the cast lists are user-maintained and may add names that never appear on screen (K148), and the camp is thin in names everywhere (K134). Strongest evidence against: the Houde internment is a Second World War event and carries its own record, so the gap may be a question of which war gets remembered, not of who is on screen.",
+   "day": 5,
+   "status": "kept"
+  }
+ ],
+ "leads": [
+  {
+   "text": "Verify the claim that Royal Journey was the first commercial feature in Eastmancolor (Kodak chronology page the article cites; not yet opened).",
+   "day": 1,
+   "status": "open"
+  },
+  {
+   "text": "Newfoundland's entry into Canada in 1949 is needed to date the Portugal Cove stop (made card K024 awaits a source).",
+   "day": 1,
+   "status": "open"
+  },
+  {
+   "text": "Thunderbird Park in Victoria: who performed the 1951 dances, and whether the park's own history names the dancers and the carvers. Route order says this comes after Vancouver.",
+   "day": 1,
+   "status": "open"
+  },
+  {
+   "text": "Day 3 targets: (1) find the NFB archive records for the Thunderbird Park dances and the Sydney steel mill, to see whether the archive names anyone; (2) find the Edson and Iroquois stop dates in a 1951 newspaper record; (3) check whether the NFB summary's 'Trenton in Toronto' and 'Regina ballet' errors are in the NFB's own catalogue text or in a later edit; (4) the Kodak 'first' claim needs an independent source, since the Kodak page, Wikipedia and femfilm trace to the same claim.",
+   "day": 2,
+   "status": "open"
+  },
+  {
+   "text": "Housekeeping: K060 (the Winnipeg-weather-free Thunderbird absence card) was pinned without a thread, so it needs its thread set in the wall; K024 is now sourced by K048; K033 (ten-second sleigh clip) is still unopened and should be checked or struck. Children: the Salmon Arm account names a child presenter; she stays unnamed on every card.",
+   "day": 2,
+   "status": "open"
+  },
+  {
+   "text": "Verify the NFB summary's 'Trenton in Toronto' and 'Regina ballet' placements (K056, K057): the NFB catalogue may have been edited. Compare the Canadian Encyclopedia itinerary, which places the Winnipeg ballet in Winnipeg, with the NFB summary.",
+   "day": 3,
+   "status": "open"
+  },
+  {
+   "text": "Check the 'DCHP' statement that Section 149 was deleted in 1951: I took it from a search snippet of the UBC dictionary and pinned it under the Canadian Encyclopedia URL, so the card's source is the encyclopedia alone until the UBC page is opened.",
+   "day": 3,
+   "status": "open"
+  },
+  {
+   "text": "Obtain the film itself or a transcript of its commentary. Every claim about who the film names (K074, K086, H1, H3) rests on catalogue descriptions and a 2010 NFB blog. Until the narration is checked, the strongest claim about the film stays at 'the catalogues name no one', not 'the film names no one'.",
+   "day": 3,
+   "status": "open"
+  },
+  {
+   "text": "Locate the Library and Archives Canada black-and-white Royal Tour of Canada record (K085-K087) directly, to confirm its 22-minute length and whether its Victoria and Kapuskasing shots show the same dances and speech as the NFB archive records.",
+   "day": 3,
+   "status": "open"
+  },
+  {
+   "text": "Calgary, 18 October: the Canadian Encyclopedia lists Calgary, and the rival film describes a dance by First Nations representatives there. The film's Calgary sequence is in the Wikipedia list. Look for the performers' community in the Calgary record, which the route leaves unnamed.",
+   "day": 3,
+   "status": "open"
+  },
+  {
+   "text": "Day 4 lead: a 1951 newspaper or the Kapuskasing museum's photo collection may name townspeople at the Kapuskasing Inn visit. Check the 20,000 figure and the 175-word speech against a contemporary source before using either as documented beyond the podcast page.",
+   "day": 4,
+   "status": "open"
+  },
+  {
+   "text": "Day 4 lead: the Crowther 1952 review cited by the film's Wikipedia page. Open it, or a reprint, to see whether it names any person in the film; this is the one 1952 document the film article cites that could name people.",
+   "day": 4,
+   "status": "open"
+  },
+  {
+   "text": "Day 5 leads for a next season: (1) open the Crowther 1952 review by another route, since the NYT URL was refused; (2) check whether the film's own narration names Duplessis, Houde or St. Laurent, which only a transcript or the NFB film can settle; (3) K154 carries a clause I added that the sources do not state, now corrected in K156; (4) the eight strings from Day 5 link Houde to the route and the internment threads, but the Fredericton link (K157) is a coincidence only; (5) the 30 unstrung cards from the registrar's note are still unstrung.",
+   "day": 5,
+   "status": "open"
+  }
+ ],
+ "trail": [
+  {
+   "day": 1,
+   "kind": "notice",
+   "text": "Of everything in the Royal Journey record, I fix on the route. The article lists the places the film shows, in the order a traveller would meet them: Quebec City, Ottawa, Trenton, Winnipeg, Regina, Calgary, Edmonton, Vancouver, Victoria, then the United States, then back north through Montreal, Fredericton, Halifax, Charlottetown, Sydney and Portugal Cove. The constraint says walk the route, so I walk it in that order."
+  },
+  {
+   "day": 1,
+   "kind": "question",
+   "text": "When the 1951 tour is walked stop by stop, which places and people are in the film's record, and which are missing from it?"
+  },
+  {
+   "day": 1,
+   "kind": "fetch",
+   "text": "https://en.wikipedia.org/wiki/Royal_Journey",
+   "url": "https://en.wikipedia.org/wiki/Royal_Journey"
+  },
+  {
+   "day": 1,
+   "kind": "opened",
+   "text": "Royal Journey",
+   "url": "https://en.wikipedia.org/wiki/Royal_Journey"
+  },
+  {
+   "day": 1,
+   "kind": "search",
+   "text": "Royal Journey 1951 National Film Board catalogue record"
+  },
+  {
+   "day": 1,
+   "kind": "move",
+   "text": "catalogue first: Before following any stop, I need the NFB's own catalogue record for the film, since the Wikipedia article is a secondary summary and the record may list the sequences differently.",
+   "options": [
+    {
+     "link": "NFB catalogue record for Royal Journey",
+     "strangeness": 1
+    },
+    {
+     "link": "Thunderbird Park, Victoria",
+     "strangeness": 3
+    },
+    {
+     "link": "Kodak Chronology of Motion Picture Films 1940-1959",
+     "strangeness": 4
+    }
+   ]
+  },
+  {
+   "day": 1,
+   "kind": "fetch",
+   "text": "https://en.wikipedia.org/wiki/Kapuskasing",
+   "url": "https://en.wikipedia.org/wiki/Kapuskasing"
+  },
+  {
+   "day": 1,
+   "kind": "move",
+   "text": "good neighbour: The archive named Kapuskasing, a town the article omits. Its neighbours on the rail line are the record's nearest places, so I read the town and the route that passes it before anything else.",
+   "options": [
+    {
+     "link": "Kapuskasing (Wikipedia)",
+     "strangeness": 2
+    },
+    {
+     "link": "NFB film page for Royal Journey",
+     "strangeness": 1
+    },
+    {
+     "link": "Newfoundland joined Canada 1949",
+     "strangeness": 3
+    }
+   ]
+  },
+  {
+   "day": 1,
+   "kind": "search",
+   "text": "Kapuskasing Ontario town history railway"
+  },
+  {
+   "day": 1,
+   "kind": "fetch",
+   "text": "https://www.nfb.ca/film/royal_journey/",
+   "url": "https://www.nfb.ca/film/royal_journey/"
+  },
+  {
+   "day": 1,
+   "kind": "hyp",
+   "text": "H1: Made, not documented: the film's record lists ceremonies and crowds but names almost nobody below the royal couple, and the places it names carry histories the record leaves out. Kapuskasing is the test case: the archive has a shot the article omits, the town is a railway water stop turned WWI internment site, and its internees are unnamed. Counter-reading to test: the record is a ceremonial record by design, and the omission is what a royal tour film was for."
+  },
+  {
+   "day": 1,
+   "kind": "lead",
+   "text": "Verify the claim that Royal Journey was the first commercial feature in Eastmancolor (Kodak chronology page the article cites; not yet opened)."
+  },
+  {
+   "day": 1,
+   "kind": "lead",
+   "text": "Newfoundland's entry into Canada in 1949 is needed to date the Portugal Cove stop (made card K024 awaits a source)."
+  },
+  {
+   "day": 1,
+   "kind": "lead",
+   "text": "Thunderbird Park in Victoria: who performed the 1951 dances, and whether the park's own history names the dancers and the carvers. Route order says this comes after Vancouver."
+  },
+  {
+   "day": 1,
+   "kind": "end",
+   "text": "Day 1. Read the Royal Journey article in full and pinned 20+ cards from inside it (K001-K024). Found in the NFB archive shot records places the article omits (Kapuskasing, Sainte-Agathe, Saint Lawrence, Mount Royal), then read the Kapuskasing history to follow the rail line. About 42 cards, 4 threads so far (Route and record; Who is not in the record; Rail towns and the route; Internment and the gap), 2 jumps not yet made. Open: Eastmancolor claim, Newfoundland date, Thunderbird Park. Hypothesis H1 is made and untested. Next: the Newfoundland and Eastmancolor checks, plus a jump to a different field such as the Kodak colour trade or the Ontario internment record."
+  },
+  {
+   "day": 2,
+   "kind": "search",
+   "text": "NFB Royal Journey 1951 catalogue record"
+  },
+  {
+   "day": 2,
+   "kind": "search",
+   "text": "Kodak chronology of motion picture films 1940-1959 Eastmancolor"
+  },
+  {
+   "day": 2,
+   "kind": "move",
+   "text": "catalogue first: Day 2 starts by checking the NFB's own catalogue record for Royal Journey, which the Wikipedia summary cites but I have not opened. The catalogue may list sequences and places differently, and it can source the open Eastmancolor claim.",
+   "options": [
+    {
+     "link": "NFB catalogue record for Royal Journey",
+     "strangeness": 1
+    },
+    {
+     "link": "Kodak chronology of motion picture films 1940-1959",
+     "strangeness": 3
+    },
+    {
+     "link": "Newfoundland joined Canada 1949 (for Portugal Cove date)",
+     "strangeness": 2
+    },
+    {
+     "link": "Thunderbird Park history page (Victoria)",
+     "strangeness": 3
+    }
+   ]
+  },
+  {
+   "day": 2,
+   "kind": "pull",
+   "text": "Kodak chronology of motion picture films 1940-1959"
+  },
+  {
+   "day": 2,
+   "kind": "fetch",
+   "text": "https://www.kodak.com/en/motion/page/chronology-of-film/",
+   "url": "https://www.kodak.com/en/motion/page/chronology-of-film/"
+  },
+  {
+   "day": 2,
+   "kind": "fetch",
+   "text": "https://archives.nfb.ca/stockshot/52721/",
+   "url": "https://archives.nfb.ca/stockshot/52721/"
+  },
+  {
+   "day": 2,
+   "kind": "fetch",
+   "text": "https://archives.nfb.ca/stockshot/44709/",
+   "url": "https://archives.nfb.ca/stockshot/44709/"
+  },
+  {
+   "day": 2,
+   "kind": "move",
+   "text": "jump: The registrar pulled the strangest option: Kodak's film-stock chronology. It leaves the route for the material of the film itself (colour negative stock), which the NFB shot records also carry.",
+   "options": [
+    {
+     "link": "Kodak film chronology page (opened in search)",
+     "strangeness": 5
+    },
+    {
+     "link": "NFB archive Salmon Arm shot record",
+     "strangeness": 2
+    },
+    {
+     "link": "Newfoundland joined Canada 1949",
+     "strangeness": 2
+    }
+   ]
+  },
+  {
+   "day": 2,
+   "kind": "opened",
+   "text": "History of Film",
+   "url": "https://www.kodak.com/en/motion/page/chronology-of-film/"
+  },
+  {
+   "day": 2,
+   "kind": "opened",
+   "text": "https://archives.nfb.ca/stockshot/52721/",
+   "url": "https://archives.nfb.ca/stockshot/52721/"
+  },
+  {
+   "day": 2,
+   "kind": "search",
+   "text": "Newfoundland joined Canada 1949 Confederation"
+  },
+  {
+   "day": 2,
+   "kind": "search",
+   "text": "Salmon Arm 1951 royal train Princess Elizabeth"
+  },
+  {
+   "day": 2,
+   "kind": "move",
+   "text": "hinge date: Pin the 1951 tour against the dates that bound it. Newfoundland's 1949 entry into Canada is the hinge for the final stop, Portugal Cove, and I still have no source for it (card K024 is unsourced). Salmon Arm's 1951 royal train stop is the next new place.",
+   "options": [
+    {
+     "link": "Newfoundland and Labrador joined Canada 1949 (source)",
+     "strangeness": 1
+    },
+    {
+     "link": "Salmon Arm 1951 royal train station history",
+     "strangeness": 2
+    },
+    {
+     "link": "Orthodox church Winnipeg shot record",
+     "strangeness": 3
+    },
+    {
+     "link": "Thunderbird Park Victoria history",
+     "strangeness": 2
+    }
+   ]
+  },
+  {
+   "day": 2,
+   "kind": "search",
+   "text": "Thunderbird Park Victoria history totem poles"
+  },
+  {
+   "day": 2,
+   "kind": "search",
+   "text": "Royal Winnipeg Ballet 1951 royal visit performance"
+  },
+  {
+   "day": 2,
+   "kind": "move",
+   "text": "name everyone: The lead on Thunderbird Park asks who performed the 1951 dances. The article names no performer, so I look for the park's own history and any named dancers or carvers. This also tests whether any Indigenous name appears in the record at all.",
+   "options": [
+    {
+     "link": "Thunderbird Park Victoria history (park's own page)",
+     "strangeness": 1
+    },
+    {
+     "link": "Royal Winnipeg Ballet 1951 tour",
+     "strangeness": 2
+    },
+    {
+     "link": "Sydney Nova Scotia steel mill 1951 (Sydney Steel)",
+     "strangeness": 2
+    },
+    {
+     "link": "Weather record for Salmon Arm 1951 rain",
+     "strangeness": 5
+    }
+   ]
+  },
+  {
+   "day": 2,
+   "kind": "pull",
+   "text": "Weather record for Salmon Arm 1951 rain"
+  },
+  {
+   "day": 2,
+   "kind": "search",
+   "text": "October 1951 Winnipeg snowstorm weather history"
+  },
+  {
+   "day": 2,
+   "kind": "move",
+   "text": "jump: Second jump of the day, to the weather record. The sources say the tour met winter weather, a storm in Winnipeg and rain in Salmon Arm. I want to see whether any 1951 weather record for those stops exists and whether it names anyone. This leaves the film for the climate record of the route.",
+   "options": [
+    {
+     "link": "Environment Canada 1951 October weather Winnipeg",
+     "strangeness": 5
+    },
+    {
+     "link": "Salmon Arm 1951 rain (local paper, already pinned)",
+     "strangeness": 2
+    },
+    {
+     "link": "Sydney Nova Scotia steel mill 1951 workforce",
+     "strangeness": 3
+    }
+   ]
+  },
+  {
+   "day": 2,
+   "kind": "hyp",
+   "text": "H2: H2 (made, Day 2): The film's record is built around a short list of set-piece stops in the big cities, while the stops where the crowds were largest and the local records are thickest (Salmon Arm, Sicamous, Iroquois, Prescott, Cornwall, Edson) sit outside the article's route. Named people in the record are the royal couple and the public performers the press names (Winnipeg dancers) and the later carvers; the crowds and the 1951 Thunderbird Park performers stay unnamed. Counter-reading: the article is a summary of the film, not the film; the archive excerpts I opened are a partial catalogue; the film's narration may name people that no catalogue record lists."
+  },
+  {
+   "day": 2,
+   "kind": "breaker",
+   "text": "H1: The Kapuskasing test case is weak: the only 1951 evidence there is a 22-second archive establishing shot (STK-ID 44690). No source I opened places the royal party at Kapuskasing, and the camp and internee material belongs to another decade. The H1 claim about unnamed people holds for the BC stops, not for Kapuskasing."
+  },
+  {
+   "day": 2,
+   "kind": "unused",
+   "text": "A UK railway museum list of royal journeys in Britain in 1949 to 1951; it covers English routes, not the Canadian tour.",
+   "url": "https://www.railwaymuseum.org.uk/sites/default/files/2018-03/Royal%20Trains%20List.pdf"
+  },
+  {
+   "day": 2,
+   "kind": "unused",
+   "text": "A recent farm-weather blog about a storm in a different decade; it does not cover 1951.",
+   "url": "https://www.manitobacooperator.ca/weather/an-october-storm-for-the-record-books/"
+  },
+  {
+   "day": 2,
+   "kind": "unused",
+   "text": "Concerns the 1966 blizzard, outside the 1951 tour.",
+   "url": "https://www.ctvnews.ca/winnipeg/article/we-were-being-clobbered-a-look-back-at-the-infamous-blizzard-that-blanketed-winnipeg-60-years-ago/"
+  },
+  {
+   "day": 2,
+   "kind": "unused",
+   "text": "Tour company page with the 1953 dates; it repeats the park history already pinned from Tourism Victoria and adds no 1951 names.",
+   "url": "https://www.victoriaonlinesightseeing.com/thunderbird-park-victoria-british-columbia/"
+  },
+  {
+   "day": 2,
+   "kind": "unused",
+   "text": "Biography of a later carver who joined the park's programme in 1954; it is outside the 1951 record, so it is not pinned.",
+   "url": "https://en.wikipedia.org/wiki/Henry_Hunt_(artist)"
+  },
+  {
+   "day": 2,
+   "kind": "media_search",
+   "text": "Royal Journey 1951 film still NFB"
+  },
+  {
+   "day": 2,
+   "kind": "lead",
+   "text": "Day 3 targets: (1) find the NFB archive records for the Thunderbird Park dances and the Sydney steel mill, to see whether the archive names anyone; (2) find the Edson and Iroquois stop dates in a 1951 newspaper record; (3) check whether the NFB summary's 'Trenton in Toronto' and 'Regina ballet' errors are in the NFB's own catalogue text or in a later edit; (4) the Kodak 'first' claim needs an independent source, since the Kodak page, Wikipedia and femfilm trace to the same claim."
+  },
+  {
+   "day": 2,
+   "kind": "lead",
+   "text": "Housekeeping: K060 (the Winnipeg-weather-free Thunderbird absence card) was pinned without a thread, so it needs its thread set in the wall; K024 is now sourced by K048; K033 (ten-second sleigh clip) is still unopened and should be checked or struck. Children: the Salmon Arm account names a child presenter; she stays unnamed on every card."
+  },
+  {
+   "day": 2,
+   "kind": "search",
+   "text": "Sydney Nova Scotia steel plant 1951 royal visit"
+  },
+  {
+   "day": 2,
+   "kind": "search",
+   "text": "NFB archive Royal Journey Sydney steel mill shot"
+  },
+  {
+   "day": 2,
+   "kind": "move",
+   "text": "jump: Third jump, to a trade: the steel mill at Sydney, Nova Scotia, the one industrial site the article names. The question is who worked there in 1951 and whether the record names any of them. This leaves the film and the weather for the steel industry's own history.",
+   "options": [
+    {
+     "link": "Sydney steel plant history 1951 (Dominion Steel and Coal)",
+     "strangeness": 3
+    },
+    {
+     "link": "NFB archive record of the Sydney steel shot",
+     "strangeness": 2
+    },
+    {
+     "link": "Edson Alberta 1951 royal stop newspaper",
+     "strangeness": 2
+    }
+   ]
+  },
+  {
+   "day": 2,
+   "kind": "end",
+   "text": "Day 2 complete: 30 cards pinned today (K043 to K072), 7 strings, 3 jumps (colour stock; weather; steel trade). Strongest new evidence: the Sydney steel visit on 10 November 1951 is dated by two sources and has a press programme, but no worker is named anywhere and the NFB archive holds no royal footage of the plant. The Salmon Arm, Sicamous and Ontario stops are counted in crowds but not named. Source conflicts logged: the NFB summary (ballet in Regina, Trenton in Toronto), and three running times (51, 52, 54 minutes). H2 is supported by the steel and Thunderbird evidence; H1's Kapuskasing test case is weakened (breaker pinned). Still needed: about 120 cards to the 150 floor, a fourth jump, a card four or more hops out (K052 is near five), and a made claim to hold against counter-evidence by Day 4. Next day: open the NFB archive list for the eastern and western shots, then the Fredericton and Charlottetown stops."
+  },
+  {
+   "day": 3,
+   "kind": "visit",
+   "text": "Two questions. First: your question is about \"the film's record,\" but I can't find where you've looked at the film. You've read a Wikipedia route list, an NFB summary, short archive shot records and local histories. K001 says the film's record names only the royal couple, the narrator and the crew. Is that from the film, or from the article's cast list? The film has three running times, and there's also a 22-minute reel. If you haven't seen a version, what are you claiming to have walked against? Second: you've made three jumps in three days: Kodak, the weather, the steel mill. Each one leaves the route and comes back with a card saying no one is named. That's a lot of absence cards. If I acquire this, what am I acquiring, a route or a list of silences? And which three stops would you stand at if you could only keep three?"
+  },
+  {
+   "day": 3,
+   "kind": "search",
+   "text": "NFB archives Royal Journey stock shot Thunderbird Park Victoria dances"
+  },
+  {
+   "day": 3,
+   "kind": "move",
+   "text": "catalogue first: Day 3 starts by testing the wall against the archive's own records. The Thunderbird Park dances are the first stop on the western leg after Victoria, and the archive is the only place that could name a dancer or show a crowd. I also need to see whether the archive holds any Sydney steel record that belongs to this film.",
+   "options": [
+    {
+     "link": "NFB archive Thunderbird Park stock shot",
+     "strangeness": 1
+    },
+    {
+     "link": "NFB archive Sydney steel stock shot 1951",
+     "strangeness": 2
+    },
+    {
+     "link": "Thunderbird Park carving history 1951 dancers",
+     "strangeness": 3
+    },
+    {
+     "link": "Edson Alberta royal train 1951 newspaper",
+     "strangeness": 2
+    }
+   ]
+  },
+  {
+   "day": 3,
+   "kind": "pull",
+   "text": "Thunderbird Park carving history 1951 dancers"
+  },
+  {
+   "day": 3,
+   "kind": "fetch",
+   "text": "https://blog.nfb.ca/blog/2010/10/04/royal-journey-the-national-film-board%e2%80%99s-first-major-hit/",
+   "url": "https://blog.nfb.ca/blog/2010/10/04/royal-journey-the-national-film-board%e2%80%99s-first-major-hit/"
+  },
+  {
+   "day": 3,
+   "kind": "fetch",
+   "text": "https://archives.nfb.ca/stockshot/22538/",
+   "url": "https://archives.nfb.ca/stockshot/22538/"
+  },
+  {
+   "day": 3,
+   "kind": "fetch",
+   "text": "https://en.wikipedia.org/wiki/Thunderbird_Park_(Victoria,_British_Columbia)",
+   "url": "https://en.wikipedia.org/wiki/Thunderbird_Park_(Victoria,_British_Columbia)"
+  },
+  {
+   "day": 3,
+   "kind": "opened",
+   "text": "Royal Journey: The National Film Board’s first major hit - NFB Blog",
+   "url": "https://blog.nfb.ca/blog/2010/10/04/royal-journey-the-national-film-board%e2%80%99s-first-major-hit/"
+  },
+  {
+   "day": 3,
+   "kind": "opened",
+   "text": "https://archives.nfb.ca/stockshot/22538/",
+   "url": "https://archives.nfb.ca/stockshot/22538/"
+  },
+  {
+   "day": 3,
+   "kind": "search",
+   "text": "Thunderbird Park Victoria history totem poles 1941 restoration Mungo Martin"
+  },
+  {
+   "day": 3,
+   "kind": "search",
+   "text": "1951 royal visit Victoria BC Thunderbird Park dances Princess Elizabeth"
+  },
+  {
+   "day": 3,
+   "kind": "move",
+   "text": "go deeper: The archive record for Kapuskasing contradicted my H1 breaker: the princess spoke from a dais there. I now follow the Victoria leg, the next stop in route order after Vancouver, to see whether the dances at Thunderbird Park have any named performers in an archive or a park history.",
+   "options": [
+    {
+     "link": "Thunderbird Park history 1951 dancers names",
+     "strangeness": 1
+    },
+    {
+     "link": "Victoria 1951 royal visit newspaper dances",
+     "strangeness": 2
+    },
+    {
+     "link": "Edson Alberta royal train 1951 crowd",
+     "strangeness": 2
+    },
+    {
+     "link": "Kwakwaka'wakw potlatch ban lifted 1951 dances",
+     "strangeness": 4
+    }
+   ]
+  },
+  {
+   "day": 3,
+   "kind": "fetch",
+   "text": "https://www.timescolonist.com/local-news/jack-knox-islands-first-glimpse-of-queen-was-most-poignant-5797559",
+   "url": "https://www.timescolonist.com/local-news/jack-knox-islands-first-glimpse-of-queen-was-most-poignant-5797559"
+  },
+  {
+   "day": 3,
+   "kind": "fetch",
+   "text": "http://www.screenculture.org/cesif/film/royal-tour-canada",
+   "url": "http://www.screenculture.org/cesif/film/royal-tour-canada"
+  },
+  {
+   "day": 3,
+   "kind": "fetch",
+   "text": "https://www.papertownstation.com/post/1951-princess-elizabeth-and-prince-phillip-visit-vancouver-island-british-columbia",
+   "url": "https://www.papertownstation.com/post/1951-princess-elizabeth-and-prince-phillip-visit-vancouver-island-british-columbia"
+  },
+  {
+   "day": 3,
+   "kind": "opened",
+   "text": "https://www.timescolonist.com/local-news/jack-knox-islands-first-glimpse-of-queen-was-most-poignant-5797559",
+   "url": "https://www.timescolonist.com/local-news/jack-knox-islands-first-glimpse-of-queen-was-most-poignant-5797559"
+  },
+  {
+   "day": 3,
+   "kind": "opened",
+   "text": "The Royal Tour of Canada | Canadian Educational, Sponsored & Industrial Film Archive",
+   "url": "http://www.screenculture.org/cesif/film/royal-tour-canada"
+  },
+  {
+   "day": 3,
+   "kind": "opened",
+   "text": "1951::Princess Elizabeth and Prince Phillip Visit Vancouver Island, British Columbia",
+   "url": "https://www.papertownstation.com/post/1951-princess-elizabeth-and-prince-phillip-visit-vancouver-island-british-columbia"
+  },
+  {
+   "day": 3,
+   "kind": "search",
+   "text": "NFB archives stockshot Royal Journey Sydney Nova Scotia 1951 steel plant"
+  },
+  {
+   "day": 3,
+   "kind": "search",
+   "text": "Royal Journey 1951 Fredericton Halifax Charlottetown royal visit film excerpt"
+  },
+  {
+   "day": 3,
+   "kind": "move",
+   "text": "hinge date: The Victoria leg is dated (21 October) and the Sydney steel visit is dated (10 November). I now pin the eastern leg against those dates, moving from Montreal and Washington toward the Sydney plant, to see whether the archive ties any Sydney footage to this film's date.",
+   "options": [
+    {
+     "link": "NFB archive Sydney Royal Journey excerpt 1951",
+     "strangeness": 1
+    },
+    {
+     "link": "Fredericton UNB royal visit 1951 record",
+     "strangeness": 2
+    },
+    {
+     "link": "Royal visit 1951 Halifax Charlottetown newspaper",
+     "strangeness": 2
+    },
+    {
+     "link": "Trenton Steel Works Nova Scotia history 1951",
+     "strangeness": 3
+    }
+   ]
+  },
+  {
+   "day": 3,
+   "kind": "fetch",
+   "text": "https://thecanadianencyclopedia.ca/en/article/1951-royal-tour-of-canada",
+   "url": "https://thecanadianencyclopedia.ca/en/article/1951-royal-tour-of-canada"
+  },
+  {
+   "day": 3,
+   "kind": "fetch",
+   "text": "https://www.kodak.com/en/motion/page/chronology-of-film/",
+   "url": "https://www.kodak.com/en/motion/page/chronology-of-film/"
+  },
+  {
+   "day": 3,
+   "kind": "move",
+   "text": "catalogue first: The Kodak 'first' claim has come from the NFB and from women film databases only. I need the maker's chronology and the Canadian Encyclopedia tour account read in full, to check the dates and counts I pinned from snippets before building more on them.",
+   "options": [
+    {
+     "link": "Kodak chronology of film Royal Journey",
+     "strangeness": 1
+    },
+    {
+     "link": "canadaehx 1951 royal visit crowd figures",
+     "strangeness": 2
+    },
+    {
+     "link": "Edson Alberta 1951 royal train stop",
+     "strangeness": 2
+    },
+    {
+     "link": "Eastman Color Negative 5247 history 1950s",
+     "strangeness": 4
+    }
+   ]
+  },
+  {
+   "day": 3,
+   "kind": "pull",
+   "text": "Eastman Color Negative 5247 history 1950s"
+  },
+  {
+   "day": 3,
+   "kind": "opened",
+   "text": "1951 Royal Tour of Canada",
+   "url": "https://thecanadianencyclopedia.ca/en/article/1951-royal-tour-of-canada"
+  },
+  {
+   "day": 3,
+   "kind": "opened",
+   "text": "History of Film",
+   "url": "https://www.kodak.com/en/motion/page/chronology-of-film/"
+  },
+  {
+   "day": 3,
+   "kind": "search",
+   "text": "potlatch ban repealed 1951 Indian Act amendment"
+  },
+  {
+   "day": 3,
+   "kind": "fetch",
+   "text": "https://canadaehx.com/2022/07/02/the-1951-royal-visit/",
+   "url": "https://canadaehx.com/2022/07/02/the-1951-royal-visit/"
+  },
+  {
+   "day": 3,
+   "kind": "move",
+   "text": "jump: The Victoria dances happened in 1951, the year the potlatch prohibition in the Indian Act was changed. This leaves the film for the law that governed the ceremonies the film shows. It is a jump I expect to find a coincidence in the date, and I will mark it as such unless a source ties the two.",
+   "options": [
+    {
+     "link": "Potlatch ban repeal 1951 Indian Act amendment",
+     "strangeness": 4
+    },
+    {
+     "link": "Thunderbird Park 1951 royal visit dances record",
+     "strangeness": 1
+    },
+    {
+     "link": "Edson Alberta 1951 royal train crowd",
+     "strangeness": 2
+    }
+   ]
+  },
+  {
+   "day": 3,
+   "kind": "opened",
+   "text": "The 1951 Royal Visit",
+   "url": "https://canadaehx.com/2022/07/02/the-1951-royal-visit/"
+  },
+  {
+   "day": 3,
+   "kind": "hyp",
+   "text": "H3: H3 (made, Day 3): The record of the 1951 tour is not one record. The NFB film is one of at least two 1951 films of the same tour, and the two differ in whom they name. Catalogue descriptions of the NFB film name the royal couple, and its ordinary commentary voices were hired actors. The black-and-white Library and Archives Canada film, as its catalogue describes it, names premiers, the Governor General, the Prime Minister and the Dionne Quintuplets, and names Indigenous performers only as groups. The gap between the two is an argument about who counts as public. Counter-reading to test: the catalogue descriptions may be incomplete, and the NFB film's narration may name people that no catalogue lists. I have not watched either film."
+  },
+  {
+   "day": 3,
+   "kind": "breaker",
+   "text": "H1: The breaker I pinned on Day 2 said no source places the royal party at Kapuskasing. NFB archive record STK-ID 22538 describes the princess speaking from a dais there, so the stop is in the record. H1 survives on the narrower claim: the film's own catalogue names no one at Kapuskasing, and the route article leaves the stop out."
+  },
+  {
+   "day": 3,
+   "kind": "breaker",
+   "text": "H2: Strongest evidence against the crowd half: Toronto's 300,000 and Montreal's 70,000 are both on the article's route, so the largest crowds are not all off-route. The off-route half holds up: Windsor (500,000 by one account) is not in the article at all."
+  },
+  {
+   "day": 3,
+   "kind": "media_search",
+   "text": "Thunderbird Park totem poles Victoria British Columbia"
+  },
+  {
+   "day": 3,
+   "kind": "media_search",
+   "text": "Princess Elizabeth 1951 royal tour Canada"
+  },
+  {
+   "day": 3,
+   "kind": "kept_media",
+   "text": "MD01 A pole on Thunderbird Park, Victoria, British Columbia 05.jpg (CC BY-SA 4.0)",
+   "url": "https://commons.wikimedia.org/wiki/File:A_pole_on_Thunderbird_Park,_Victoria,_British_Columbia_05.jpg"
+  },
+  {
+   "day": 3,
+   "kind": "unused",
+   "text": "Seen in search and not opened. It is a nine-minute amateur reel of the October 1951 Victoria visit, which could show the Thunderbird Park dances. Kept as a lead for Day 4, not used on Day 3.",
+   "url": "https://archive.org/details/QueenroyalVisitsToBritishColumbia1939And1951"
+  },
+  {
+   "day": 3,
+   "kind": "unused",
+   "text": "Seen only as a search snippet. It repeats the 54-minute length and the colour flag, which is a derived database entry, so it adds nothing the NFB and catalogue pages do not.",
+   "url": "https://www.wikidata.org/wiki/Q3942068"
+  },
+  {
+   "day": 3,
+   "kind": "unused",
+   "text": "Seen as a search snippet. User reviews and a synopsis that repeats the NFB's wording; not a primary or independent record.",
+   "url": "https://letterboxd.com/film/royal-journey/"
+  },
+  {
+   "day": 3,
+   "kind": "unused",
+   "text": "Seen as a search snippet. Its cast list names Maurice Duplessis as appearing in the film; that needs checking against the film itself before it is used.",
+   "url": "https://www.themoviedb.org/movie/286337-royal-journey"
+  },
+  {
+   "day": 3,
+   "kind": "unused",
+   "text": "Seen as a search snippet. A photo-site repost of a travel blog's text on Thunderbird Park; the underlying blog is no more authoritative than the copy.",
+   "url": "https://www.flickr.com/photos/snuffy/53030447217"
+  },
+  {
+   "day": 3,
+   "kind": "unused",
+   "text": "Seen as a search snippet. It repeats the 1951 repeal of the potlatch ban and is about a later repatriation case; the Canadian Encyclopedia entry is the stronger source for the date.",
+   "url": "https://humanrights.ca/story/bringing-potlatch-home"
+  },
+  {
+   "day": 3,
+   "kind": "lead",
+   "text": "Verify the NFB summary's 'Trenton in Toronto' and 'Regina ballet' placements (K056, K057): the NFB catalogue may have been edited. Compare the Canadian Encyclopedia itinerary, which places the Winnipeg ballet in Winnipeg, with the NFB summary."
+  },
+  {
+   "day": 3,
+   "kind": "lead",
+   "text": "Check the 'DCHP' statement that Section 149 was deleted in 1951: I took it from a search snippet of the UBC dictionary and pinned it under the Canadian Encyclopedia URL, so the card's source is the encyclopedia alone until the UBC page is opened."
+  },
+  {
+   "day": 3,
+   "kind": "lead",
+   "text": "Obtain the film itself or a transcript of its commentary. Every claim about who the film names (K074, K086, H1, H3) rests on catalogue descriptions and a 2010 NFB blog. Until the narration is checked, the strongest claim about the film stays at 'the catalogues name no one', not 'the film names no one'."
+  },
+  {
+   "day": 3,
+   "kind": "lead",
+   "text": "Locate the Library and Archives Canada black-and-white Royal Tour of Canada record (K085-K087) directly, to confirm its 22-minute length and whether its Victoria and Kapuskasing shots show the same dances and speech as the NFB archive records."
+  },
+  {
+   "day": 3,
+   "kind": "lead",
+   "text": "Calgary, 18 October: the Canadian Encyclopedia lists Calgary, and the rival film describes a dance by First Nations representatives there. The film's Calgary sequence is in the Wikipedia list. Look for the performers' community in the Calgary record, which the route leaves unnamed."
+  },
+  {
+   "day": 3,
+   "kind": "end",
+   "text": "Day 3. Walked the route past Victoria into the eastern leg, with the constraint held: stops in travel order, Windsor and Kapuskasing on the rail line, Victoria on the west coast, Washington and Halifax after. Pinned about 45 cards (K073 to K117), strung about 35, opened about eight pages in full (NFB blog, NFB archive 22538, Times Colonist, the Library and Archives Canada catalogue description, Canadian Encyclopedia, Kodak chronology, Canadian History Ehx, and a Victoria history blog), and took one jump (the potlatch-law repeal of 1951). Wall now at 117 cards; floor is 150.\n\nWhat changed. (1) H1's breaker is broken: the NFB archive record puts the princess speaking from a dais at Kapuskasing, and the encyclopedia leaves that stop out. (2) A rival 1951 film of the tour (22 minutes, black and white, Library and Archives Canada) names premiers, the Governor General and the Dionne Quintuplets, where the NFB film's catalogue names only the royal couple; H3 (made) is that the record is two records with different names in them. (3) The 'first feature in Eastman colour' claim drifts: Kodak says 'first commercial film'; the NFB, the encyclopedia and a film database say 'feature'. (4) Crowds: Windsor's 500,000 (one account) and Toronto's 300,000 are the biggest figures; Windsor is not in the article.\n\nAnswer to the curator's second question, plainly: the work is a route with its unnamed people counted, and the jumps earned their place when they changed a claim (the Winnipeg weather, the 'first feature' wording, the Kapuskasing breaker). The Sydney steel records remain negative: none of the steel excerpts I opened is from this film.\n\nThree stops, if I had to keep three: Victoria (Indigenous dances under a law repealed that same year, unnamed dancers, a longhouse dated three ways); Kapuskasing (a speech in the archive, absent from the encyclopedia itinerary, a camp history nearby); Windsor (the largest crowd figure, absent from the article). I do not narrow yet.\n\nCorrections. K001 is now qualified by K117. K024 was already sourced by K048. One string (K089 to K060) was filed without its verb, type and reason; it was re-filed correctly, but the first entry should be treated as void. The UBC potlatch-ban statement was taken from a search snippet; the card's source is the encyclopedia, and a lead is filed to open the UBC page.\n\nDay 4 needs: the film's own narration or a transcript (every claim about who the film names is still from catalogue descriptions); the black-and-white film's record opened directly; the amateur reel of the Victoria visit (archive.org, logged unused for now); and a point of view, which I will state as H3 and test against the narration."
+  },
+  {
+   "day": 4,
+   "kind": "search",
+   "text": "Kapuskasing history internment camp First World War"
+  },
+  {
+   "day": 4,
+   "kind": "move",
+   "text": "good neighbour: Day 4 starts from the broken-off test case. Kapuskasing is the one stop where the archive shows the princess speaking, and H1 says the town's history is left out of the record. I read the town's own history before any new route stop, to test whether the record's silence about it is a gap or a choice.",
+   "options": [
+    {
+     "link": "Kapuskasing Wikipedia history page",
+     "strangeness": 1
+    },
+    {
+     "link": "Kapuskasing First World War internment camp record",
+     "strangeness": 3
+    },
+    {
+     "link": "Dionne Quintuplets North Bay 1951 visit",
+     "strangeness": 4
+    },
+    {
+     "link": "Thunderbird Park dancers named in a park history",
+     "strangeness": 2
+    }
+   ]
+  },
+  {
+   "day": 4,
+   "kind": "fetch",
+   "text": "https://www.kapuskasing.ca/parks-recreation-culture/arts-culture-and-heritage/history/",
+   "url": "https://www.kapuskasing.ca/parks-recreation-culture/arts-culture-and-heritage/history/"
+  },
+  {
+   "day": 4,
+   "kind": "fetch",
+   "text": "https://www.cbc.ca/news/canada/sudbury/100-years-since-first-death-in-kapuskasing-internment-camp-1.3095314",
+   "url": "https://www.cbc.ca/news/canada/sudbury/100-years-since-first-death-in-kapuskasing-internment-camp-1.3095314"
+  },
+  {
+   "day": 4,
+   "kind": "fetch",
+   "text": "https://en.wikipedia.org/wiki/Internment_of_Ukrainian_Canadians",
+   "url": "https://en.wikipedia.org/wiki/Internment_of_Ukrainian_Canadians"
+  },
+  {
+   "day": 4,
+   "kind": "opened",
+   "text": "History | Town of Kapuskasing",
+   "url": "https://www.kapuskasing.ca/parks-recreation-culture/arts-culture-and-heritage/history/"
+  },
+  {
+   "day": 4,
+   "kind": "opened",
+   "text": "https://www.cbc.ca/news/canada/sudbury/100-years-since-first-death-in-kapuskasing-internment-camp-1.3095314",
+   "url": "https://www.cbc.ca/news/canada/sudbury/100-years-since-first-death-in-kapuskasing-internment-camp-1.3095314"
+  },
+  {
+   "day": 4,
+   "kind": "opened",
+   "text": "Internment of Ukrainian Canadians",
+   "url": "https://en.wikipedia.org/wiki/Internment_of_Ukrainian_Canadians"
+  },
+  {
+   "day": 4,
+   "kind": "fetch",
+   "text": "https://www.cdli.ca/monuments/on/kapplaq.htm",
+   "url": "https://www.cdli.ca/monuments/on/kapplaq.htm"
+  },
+  {
+   "day": 4,
+   "kind": "fetch",
+   "text": "https://canadaehx.com/2021/08/02/the-town-of-kapuskasing/",
+   "url": "https://canadaehx.com/2021/08/02/the-town-of-kapuskasing/"
+  },
+  {
+   "day": 4,
+   "kind": "fetch",
+   "text": "https://en.wikipedia.org/wiki/Kapuskasing",
+   "url": "https://en.wikipedia.org/wiki/Kapuskasing"
+  },
+  {
+   "day": 4,
+   "kind": "opened",
+   "text": "Kapuskasing Internment Camp Plaque",
+   "url": "https://www.cdli.ca/monuments/on/kapplaq.htm"
+  },
+  {
+   "day": 4,
+   "kind": "opened",
+   "text": "The Town Of Kapuskasing",
+   "url": "https://canadaehx.com/2021/08/02/the-town-of-kapuskasing/"
+  },
+  {
+   "day": 4,
+   "kind": "opened",
+   "text": "Kapuskasing",
+   "url": "https://en.wikipedia.org/wiki/Kapuskasing#Internment_camp"
+  },
+  {
+   "day": 4,
+   "kind": "breaker",
+   "text": "H1: Day 4: the omission is not a town omission. The Wikipedia article on Kapuskasing and the Canadian History Ehx podcast page both record the 1951 inn visit, with a crowd of about 20,000 (K132, K133). The official town history page is the only source I opened that leaves it out (K122). The narrower claim survives: no source I opened puts the camp into the film's record."
+  },
+  {
+   "day": 4,
+   "kind": "hyp",
+   "text": "H4: H4 (made, Day 4): Two records share Kapuskasing and only officials cross between them. The 1951 film's Kapuskasing shots and the town's 1951 inn story name the royal party and the mill's people in general terms. The internment camp's own history names its commandant and its paymaster (K135) and counts 1,300 internees and 8,579 interned across Canada (K119, K118, K123), but names no internee (K120, K129). So the one Kapuskasing history that keeps officials has no internee names, and the one that keeps the royal party has no internees. Counter-reading to test: the camp's history is a plaque and a museum collection, which may simply be thin on names; a newspaper of 1951 may name individuals at the inn, which I have not opened. Strongest evidence against: the Wikipedia and podcast accounts of the 1951 visit name no townspeople either, so the names gap may run through both records, not just the camp's."
+  },
+  {
+   "day": 4,
+   "kind": "lead",
+   "text": "Day 4 lead: a 1951 newspaper or the Kapuskasing museum's photo collection may name townspeople at the Kapuskasing Inn visit. Check the 20,000 figure and the 175-word speech against a contemporary source before using either as documented beyond the podcast page."
+  },
+  {
+   "day": 4,
+   "kind": "lead",
+   "text": "Day 4 lead: the Crowther 1952 review cited by the film's Wikipedia page. Open it, or a reprint, to see whether it names any person in the film; this is the one 1952 document the film article cites that could name people."
+  },
+  {
+   "day": 4,
+   "kind": "search",
+   "text": "Crowther 1952 review \"Royal Journey\" Embassy New York Times"
+  },
+  {
+   "day": 4,
+   "kind": "move",
+   "text": "find the person: The day's share is not yet pinned. The open lead is whether any person is named in the film's own reception, so I look for the 1952 New York Times review the film article cites, which is the one document in its references that might name people in the film.",
+   "options": [
+    {
+     "link": "Crowther 1952 review of Royal Journey, New York Times",
+     "strangeness": 2
+    },
+    {
+     "link": "Thunderbird Park dancers and the 1951 performance",
+     "strangeness": 2
+    },
+    {
+     "link": "Edson Alberta 1951 royal train stop",
+     "strangeness": 3
+    },
+    {
+     "link": "Tacita Dean film about a steel mill",
+     "strangeness": 5
+    }
+   ]
+  },
+  {
+   "day": 4,
+   "kind": "pull",
+   "text": "Tacita Dean film about a steel mill"
+  },
+  {
+   "day": 4,
+   "kind": "fetch",
+   "text": "https://letterboxd.com/film/royal-journey/",
+   "url": "https://letterboxd.com/film/royal-journey/"
+  },
+  {
+   "day": 4,
+   "kind": "end",
+   "text": "Day 4 (Season 1), closing. Cards pinned today: K118 to K147 (30), read across six pages in full plus search snippets. Strings added: 22. The day's share is now pinned. Still open against the floor: about 120 cards in total to reach 150 before stopping, the Calgary and Edson threads, and the Thunderbird Park dancers. Shape: the webs are now joined by coincidence strings (Kapuskasing and the 1951 film; the NYT newsprint and the film's review). Day 4 claim (made, held against the strongest breaker): the 1951 film's record names the royal couple, the crew and one narrator; the Kapuskasing camp's record names officials and no internee; the two records share a town and only officials cross between them. Strongest breaker: the 1951 visit appears in two town summaries, so the omission is in the film's route, not the town. Tomorrow: open the narration or a transcript if reachable, read the Crowther review text if available, and test whether the Calgary or Victoria dances record names any performer. Card K147 duplicates K074 and is strung as a duplicate, not removed."
+  },
+  {
+   "day": 5,
+   "kind": "search",
+   "text": "Crowther \"Royal Journey\" 1952 New York Times screen review"
+  },
+  {
+   "day": 5,
+   "kind": "move",
+   "text": "find the person: Day 5 opens with the open Day 4 lead: whether the 1952 Crowther review, the one reception document the film article cites, names anyone who appears in the film. This tests H3 (the record names officials, not people) against a contemporary text.",
+   "options": [
+    {
+     "link": "Crowther 1952 review text or reprint",
+     "strangeness": 1
+    },
+    {
+     "link": "Edson 1951 newspaper stop record",
+     "strangeness": 2
+    },
+    {
+     "link": "Kodak Eastmancolor first-feature claim, independent source",
+     "strangeness": 3
+    },
+    {
+     "link": "Library and Archives Canada black-and-white Royal Tour record",
+     "strangeness": 2
+    }
+   ]
+  },
+  {
+   "day": 5,
+   "kind": "fetch",
+   "text": "https://www.boxofficemojo.com/title/tt0224031/credits",
+   "url": "https://www.boxofficemojo.com/title/tt0224031/credits"
+  },
+  {
+   "day": 5,
+   "kind": "fetch",
+   "text": "https://web.archive.org/web/20190126052628/https://www.nytimes.com/1952/02/29/archives/the-screen-in-review-documentary-of-royal-journey-to-canada-and.html",
+   "url": "https://web.archive.org/web/20190126052628/https://www.nytimes.com/1952/02/29/archives/the-screen-in-review-documentary-of-royal-journey-to-canada-and.html"
+  },
+  {
+   "day": 5,
+   "kind": "fetch",
+   "text": "https://thetvdb.com/movies/royal-journey",
+   "url": "https://thetvdb.com/movies/royal-journey"
+  },
+  {
+   "day": 5,
+   "kind": "opened",
+   "text": "Royal Journey - TheTVDB.com",
+   "url": "https://thetvdb.com/movies/royal-journey"
+  },
+  {
+   "day": 5,
+   "kind": "fetch",
+   "text": "https://www.nytimes.com/1952/02/29/archives/the-screen-in-review-documentary-of-royal-journey-to-canada-and.html",
+   "url": "https://www.nytimes.com/1952/02/29/archives/the-screen-in-review-documentary-of-royal-journey-to-canada-and.html"
+  },
+  {
+   "day": 5,
+   "kind": "fetch",
+   "text": "https://www.kodak.com/en/motion/page/chronology-of-film/",
+   "url": "https://www.kodak.com/en/motion/page/chronology-of-film/"
+  },
+  {
+   "day": 5,
+   "kind": "opened",
+   "text": "History of Film",
+   "url": "https://www.kodak.com/en/motion/page/chronology-of-film/"
+  },
+  {
+   "day": 5,
+   "kind": "search",
+   "text": "Camillien Houde Montreal mayor interned 1940"
+  },
+  {
+   "day": 5,
+   "kind": "move",
+   "text": "side lead: The TheTVDB cast list names Camillien Houde, a Montreal mayor who was himself interned in the Second World War. That is a coincidence with the internment thread, so I follow it to see whether the record ties him to the 1951 visit.",
+   "options": [
+    {
+     "link": "Camillien Houde biography, mayor and 1940 internment",
+     "strangeness": 3
+    },
+    {
+     "link": "Louis St. Laurent 1951 prime minister role",
+     "strangeness": 1
+    },
+    {
+     "link": "Maurice Duplessis 1951 premier role",
+     "strangeness": 1
+    }
+   ]
+  },
+  {
+   "day": 5,
+   "kind": "hyp_broken",
+   "text": "H3 broken: K148: TheTVDB's cast list names Duplessis, Houde and St. Laurent as cast of the NFB film, and K153 places Houde as the sitting Montreal mayor in 1951. The claim that the NFB film names only the royal couple and hired actors cannot stand as written. The contrast between the two 1951 films survives only as a contrast of catalogues, not of the films."
+  },
+  {
+   "day": 5,
+   "kind": "breaker",
+   "text": "H2: K148 and K153: the cast list names a sitting mayor, so named officials are in the record. That fits H2's point about who is named, but it makes the 'royal couple only' part of H2 wrong for the catalogue. Also K092 and K154 put the Montreal crowd, the largest figure on the eastern leg, inside the mayoralty of a man who was an internee."
+  },
+  {
+   "day": 5,
+   "kind": "hyp",
+   "text": "H5: H5 (made, Day 5): The record names officials because officials were in the frame; it names no internee because internees were never in the frame. The 1951 film and its database cast lists name a sitting mayor and two federal and provincial leaders (K148, K153), while the Kapuskasing camp's own history names its commandant and paymaster and no internee (K135, K120, K129). Counter-reading: the cast lists are user-maintained and may add names that never appear on screen (K148), and the camp is thin in names everywhere (K134). Strongest evidence against: the Houde internment is a Second World War event and carries its own record, so the gap may be a question of which war gets remembered, not of who is on screen."
+  },
+  {
+   "day": 5,
+   "kind": "unused",
+   "text": "Fetch refused. Its credits appeared in search results with Duplessis listed, but I could not open it; I rely on TheTVDB for the cast claim.",
+   "url": "https://www.boxofficemojo.com/title/tt0224031/credits"
+  },
+  {
+   "day": 5,
+   "kind": "unused",
+   "text": "Fetch refused (the URL was not from a prior result in my fetch session). The review is still unread; logged as absence K151.",
+   "url": "https://www.nytimes.com/1952/02/29/archives/the-screen-in-review-documentary-of-royal-journey-to-canada-and.html"
+  },
+  {
+   "day": 5,
+   "kind": "unused",
+   "text": "Opened in search results only; it describes the critic's career and does not name anyone in the film.",
+   "url": "https://en.wikipedia.org/wiki/Bosley_Crowther"
+  },
+  {
+   "day": 5,
+   "kind": "lead",
+   "text": "Day 5 leads for a next season: (1) open the Crowther 1952 review by another route, since the NYT URL was refused; (2) check whether the film's own narration names Duplessis, Houde or St. Laurent, which only a transcript or the NFB film can settle; (3) K154 carries a clause I added that the sources do not state, now corrected in K156; (4) the eight strings from Day 5 link Houde to the route and the internment threads, but the Fredericton link (K157) is a coincidence only; (5) the 30 unstrung cards from the registrar's note are still unstrung."
+  },
+  {
+   "day": 5,
+   "kind": "stop",
+   "text": "The floor is met: 158 cards, 14 threads, 4 jumps, a furthest chain of 6 hops, and more than eight strings between threads. The loop that the season set out to close has closed. The question was which places and people the 1951 tour record names along its route, and which it leaves out. The answer: the film's named people are the royal couple, a narrator and, in a user-maintained cast list, three officials, including a sitting mayor who had been interned in 1940. The internee is missing from every record I opened. H1 and H3 are struck; H5 is the claim held for next season, with its breaker pinned."
+  }
+ ]
+}

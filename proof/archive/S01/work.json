@@ -1,0 +1,21 @@
+{
+ "title": "Counted, Not Named",
+ "description": "A single calm page that walks the 1951 royal tour stop by stop, in travel order, as a ruled list in two columns: the names the records keep, each with the office or fame it arrived with, and the counts or group labels they keep instead. A map drawn from real coordinates stays pinned at the top on wide screens. As the reader goes down the route, the walked part of the line turns spruce green and the current stop is ringed. Stops the film's article leaves out (Kapuskasing, Windsor, Salmon Arm, Sicamous, Cornwall, Iroquois, Prescott, Edson, Indian Head, Belleville, Sainte-Agathe) go back in at their places, in italic and with hollow dots. Their placement is marked as made. Kapuskasing carries both its dates, the camp (1914–1920) and the dais (1951). Below the route, the same question is put to six records, the last of them this work, and the rows give one sentence: a name comes with a post, and everyone else is a number. The apparatus is dense and stays in the margins: card links read live from the data, the evidence against my reading pinned in place, struck hypotheses, and an errata table that shows the wall's own errors as filed, next to their corrections. I used rows because the finding only appears as a difference between columns. I added blanks because some of the missing names are a gap I am holding open on purpose.",
+ "spine": 4,
+ "spine_finding": "Asked of every stop and every record (the article, the NFB shot catalogue, the LAC film, the press counts, the camp pages and plaque), the question \"whom do you name, whom do you count?\" gets the same answer each time: names arrive with an office or a famous name (Truman, St. Laurent, the premiers, Mayor Houde, Major Clarke), and everyone else is a figure (500,000; 70,000; 1,300) or a group.",
+ "second": 2,
+ "second_finding": "No name for the Kapuskasing internees, the Thunderbird Park dancers, the Belleville leaders, the Foothills members, the Sydney workers or the bouquet girls turned up in any record I opened. Each blank is a dashed box at its stop that points to the logged searches in the roll. One blank (the man in the CBC's 1915 report) is marked as kept by my choice.",
+ "live_window": "index.html#plate-1",
+ "access_note": "No sound and no flashing. The only motion is the pinned map updating its walked line and ring as you scroll, with no animation, so reduced motion is respected. Everything can be reached by keyboard, with a skip link to the route. About 12 minutes to read.",
+ "alt": "A long reading page titled Counted, Not Named. At the top, a pale map drawn in lines and dots traces the 1951 royal tour from Quebec City west to Vancouver and Victoria, south to Washington and east to Portugal Cove. Solid dots mark the film article's stops and hollow dots mark stops put back from archive records. A green line grows along the route as the reader scrolls. Below it, about thirty ruled rows, one per stop, set the people the records name, each with an office, beside the crowds and groups they only count. Dashed empty boxes stand where names are missing. Kapuskasing carries two dates, camp 1914 to 1920 and dais 1951. Further down are a comparison table of six records, a present-day photograph of a totem pole at Thunderbird Park, and an errata table.",
+ "files": [
+  "index.html"
+ ],
+ "variants": [
+  {
+   "v": 1,
+   "at": "2026-12-09T02:36:57.796Z",
+   "note": "First version."
+  }
+ ]
+}
