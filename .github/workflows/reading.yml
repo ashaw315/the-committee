@@ -69,6 +69,9 @@ jobs:
           echo "PDFs: $(find "$WHICH/pdfs" -iname '*.pdf' | wc -l), $(du -sh "$WHICH/pdfs" | cut -f1); text: $(du -sh "$WHICH/corpus" | cut -f1), $(cat "$WHICH"/corpus/*.txt 2>/dev/null | wc -w) words"
           node critic/build-index.js "$WHICH/corpus" "$WHICH/index.json"
           node src/lib/r2.js put-private "$WHICH/index.json" "$WHICH/index.json"
+      - name: The critics' shelf, for the artist
+        if: inputs.which == 'artist'
+        run: node src/lib/r2.js get-private critic/index.json critic/index.json
       - name: Resume from notes already taken
         if: inputs.which != 'museum' && inputs.which != 'inventory'
         run: if [ "$FRESH" != "yes" ]; then node src/lib/r2.js pull-dir "$WHICH/private/" "$WHICH/private" || true; fi

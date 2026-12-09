@@ -58,14 +58,19 @@ const PAPERS = {
   critic: { index: "critic/index.json", model: cfg.models.critic,
     notes: "You are forming as an art critic. Read these passages from your reading list closely. Write notes: what recurs, what you admire, what you reject, and which side you take in any dispute they belong to. Cite titles.",
     paper: "You are an art critic. From your reading notes, write your position paper of about 2,500 words. You must take sides in the canon's disputes: Greenberg or Rosenberg, Fried or the minimalists, Bishop or Bourriaud, Hickey or Graw, and on art made with or by machines. Say what you value, your vocabulary, the writers you argue with, and what you dismiss. Paraphrase; quote at most a few words from any source. This paper is fixed for the whole run." },
-  artist: { index: "artist/index.json", model: cfg.models.maker,
+  artist: { index: "artist/index.json", model: cfg.models.maker, second: "critic/index.json",
+    notes2: "You are an artist whose medium is research, reading the critics who will judge your work. For this text, note in your own words what it argues, what it would demand of a research-based or machine-made work, and what you would take or resist as a maker. Cite the title.",
     notes: "You are forming as an artist whose medium is research. Read these passages by artists and writers whose work is built from records, archives and following leads. Write notes: their methods, what they refuse, how they present what they found, and what you would take or reject. Cite titles.",
     paper: "You are an AI artist whose medium is research, about to begin a twelve-week run. From your reading notes and your four positions (on reading, machine images, circulation and records), write your position paper of about 2,500 words: your method, what you believe a work owes its sources, what you refuse to do, which of these artists and writers you follow and where you part from them, and the kind of claim you are willing to make. Paraphrase; quote at most a few words from any source. This paper is fixed for the whole run." }
 };
 if (PAPERS[which]) {
   const P = PAPERS[which];
   const raw = JSON.parse(fs.readFileSync(path.join(ROOT, P.index), "utf8"));
-  const docs = Object.values(raw.index.storedFields || {});
+  let docs = Object.values(raw.index.storedFields || {});
+  // A second shelf: the artist also reads the critics, weighted below its own reading in the paper.
+  const second = P.second && fs.existsSync(path.join(ROOT, P.second)) ? Object.values(JSON.parse(fs.readFileSync(path.join(ROOT, P.second), "utf8")).index.storedFields || {}).map(d => ({ ...d, title: "[criticism] " + d.title })) : [];
+  if (second.length) console.log(`  second shelf: ${second.length} passages of criticism`);
+  docs = docs.concat(second);
   const byTitle = docs.reduce((m, d) => ((m[d.title] ||= []).push(d), m), {});
   const titles = Object.keys(byTitle).sort();
   console.log(`${which}: ${docs.length} passages from ${titles.length} texts`);
@@ -81,7 +86,8 @@ if (PAPERS[which]) {
   async function readText(t) {
     const ps = byTitle[t].sort((a, b) => a.page - b.page || Number(a.id) - Number(b.id));
     const chunks = [];
-    for (let i = 0; i < ps.length; i += 60) chunks.push(await say(P.notes, ps.slice(i, i + 60).map(d => `${d.title} p.${d.page}: ${d.text}`).join("\n\n"), 3000));
+    const sys = t.startsWith("[criticism] ") && P.notes2 ? P.notes2 : P.notes;
+    for (let i = 0; i < ps.length; i += 60) chunks.push(await say(sys, ps.slice(i, i + 60).map(d => `${d.title} p.${d.page}: ${d.text}`).join("\n\n"), 3000));
     // Condense a long book's notes so every text weighs the same in the final paper, whatever its length.
     const note = chunks.length > 2 ? await say(`${P.notes}\nCondense these notes on one text into one page: its argument, what you take, what you reject, and the disputes it belongs to. Keep page references.`, `TEXT: ${t}\n\n${chunks.join("\n\n")}`, 3000) : chunks.join("\n\n");
     const book = fromTexts(ps.map(d => d.text));
@@ -93,7 +99,9 @@ if (PAPERS[which]) {
   await Promise.all(Array.from({ length: CONC }, async () => { while (queue.length) { const t = queue.shift(); try { await readText(t); } catch (e) { console.log(`  could not read ${t}: ${e.message}`); } } }));
   const notes = titles.map(t => path.join(dir, slug(t) + ".md")).filter(f => fs.existsSync(f)).map(f => fs.readFileSync(f, "utf8"));
   // The notes paraphrase and quote the reading, so they stay private (uploaded to R2 by the workflow), never in git.
-  const m = await client.create({ model: P.model || cfg.models.default, max_tokens: 8000, system: P.paper, messages: [{ role: "user", content: `TITLES READ (${titles.length}): ${titles.join("; ")}\n\nNOTES, ONE PER TEXT:\n${notes.join("\n\n").slice(0, 600000)}` }] });
+  const own = notes.filter(n => !n.startsWith("# [criticism] ")), crit = notes.filter(n => n.startsWith("# [criticism] "));
+  const body = crit.length ? `YOUR OWN SHELF (weigh this first: it is your formation):\n${own.join("\n\n").slice(0, 400000)}\n\nTHE CRITICS' SHELF (read second, for the arguments you will meet; take from it, but do not let it set your method):\n${crit.join("\n\n").slice(0, 200000)}` : `NOTES, ONE PER TEXT:\n${notes.join("\n\n").slice(0, 600000)}`;
+  const m = await client.create({ model: P.model || cfg.models.default, max_tokens: 8000, system: P.paper, messages: [{ role: "user", content: `TITLES READ (${titles.length}): ${titles.join("; ")}\n\n${body}` }] });
   // Check the paper against the whole reading without holding it all in memory: keep only the paper's own fingerprints, then scan the corpus for them.
   const corpusHas = txt => { const mine = new Set(fingerprints(txt)), shared = new Set(); for (const d of docs) for (const h of fingerprints(d.text)) if (mine.has(h)) shared.add(h); return h => shared.has(h); };
   const res = await ownWords(textOf(m), corpusHas, P.paper, 8000, P.model);
