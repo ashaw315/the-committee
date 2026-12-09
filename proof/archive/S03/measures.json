@@ -1,0 +1,204 @@
+{
+ "first_notice": "The article's own table of Kull stories, and its note that titles such as \"Exile of Atlantis\", \"Delcardes' Cat\" and \"The Black City\" were created or edited by Lin Carter in 1967 and 1978, not by Howard. Also the line that the word \"Thuria\" never appears in any Kull story.",
+ "richness": {
+  "score": 7.9,
+  "of": 10,
+  "kind": "rich",
+  "stub": false,
+  "first_move": "name everyone",
+  "counts": {
+   "names": 104,
+   "years": 14,
+   "numbers": 46,
+   "record_ids": 0,
+   "raw_fields": 3,
+   "words": 2044
+  },
+  "sample_names": [
+   "Kull of Atlantis",
+   "Kull the Conqueror",
+   "Conan the Barbarian",
+   "Kull of Atlantis Fictional",
+   "King Kull",
+   "Thulsa Doom",
+   "Kull of Atlantis Illustration",
+   "The Shadow Kingdom",
+   "Weird Tales",
+   "Howard Portrayed",
+   "Kevin Sorbo In-universe",
+   "Species Human Gender Male Occupation Current"
+  ]
+ },
+ "web": {
+  "cards": 197,
+  "connected": 139,
+  "connected_share": 0.71,
+  "reach": 7,
+  "branching": 26,
+  "cross_strings": 67,
+  "threads": 23,
+  "threads_touching": 21,
+  "loose_leads": 17,
+  "isolated": 50,
+  "far": [
+   "K152 Kings of the Night Bran Mak Morn (7 hops)",
+   "K184 Essay as the Thurian Age frame (7 hops)",
+   "K130 Kings of the Night: Kull's dream frame (6 hops)"
+  ]
+ },
+ "cards": 197,
+ "strings": 142,
+ "by_mark": {
+  "documented": 167,
+  "coincidence": 9,
+  "made": 6,
+  "absence": 15
+ },
+ "moves": 19,
+ "move_counts": {
+  "catalogue first": 2,
+  "go deeper": 5,
+  "jump": 3,
+  "hinge date": 2,
+  "absence": 1,
+  "side lead": 2,
+  "find the person": 2,
+  "good neighbour": 2
+ },
+ "searches": 19,
+ "fetches": 26,
+ "sources_used": 75,
+ "pages_opened_not_used": 107,
+ "hypotheses": 7,
+ "broken": 2,
+ "stopped": null,
+ "susceptibility": 0.42,
+ "tokens": {
+  "input": 268,
+  "output": 252953
+ },
+ "cost": {
+  "rows": [
+   {
+    "role": "artist: dig",
+    "model": "claude-haiku-5-5",
+    "input": 232,
+    "output": 191125,
+    "cache_read": 13696259,
+    "cache_write": 814358,
+    "calls": 93,
+    "usd": 0.334
+   },
+   {
+    "role": "curator",
+    "model": "claude-sonnet-5-5",
+    "input": 4,
+    "output": 1737,
+    "cache_read": 0,
+    "cache_write": 13478,
+    "calls": 1,
+    "usd": 0.051
+   },
+   {
+    "role": "artist: statement",
+    "model": "claude-opus-5-5",
+    "input": 4,
+    "output": 5093,
+    "cache_read": 0,
+    "cache_write": 45922,
+    "calls": 1,
+    "usd": 0.331
+   },
+   {
+    "role": "artist: claim check",
+    "model": "claude-opus-5-5",
+    "input": 4,
+    "output": 8927,
+    "cache_read": 8536,
+    "cache_write": 42055,
+    "calls": 1,
+    "usd": 0.391
+   },
+   {
+    "role": "artist: build",
+    "model": "claude-opus-5-5",
+    "input": 12,
+    "output": 32748,
+    "cache_read": 137727,
+    "cache_write": 58860,
+    "calls": 5,
+    "usd": 0.977
+   },
+   {
+    "role": "gallerist",
+    "model": "claude-sonnet-5-5",
+    "input": 4,
+    "output": 6067,
+    "cache_read": 0,
+    "cache_write": 16540,
+    "calls": 1,
+    "usd": 0.102
+   },
+   {
+    "role": "critic",
+    "model": "claude-opus-5-5",
+    "input": 4,
+    "output": 6415,
+    "cache_read": 0,
+    "cache_write": 49667,
+    "calls": 1,
+    "usd": 0.377
+   },
+   {
+    "role": "institution",
+    "model": "claude-sonnet-5-5",
+    "input": 4,
+    "output": 841,
+    "cache_read": 0,
+    "cache_write": 8066,
+    "calls": 1,
+    "usd": 0.029
+   }
+  ],
+  "total_usd": 2.59,
+  "note": "USD, from platform.claude.com/docs/en/about-claude/pricing, 4 Dec 2026. Cache writes billed at 1.25x input. Haiku uses its <=100k-token rates; prompts over 100k cost more, so Haiku figures are a floor."
+ },
+ "originality": {
+  "fingerprints": 101888,
+  "checks": [
+   {
+    "role": "curator",
+    "rewritten": 0,
+    "withdrawn": 0
+   },
+   {
+    "role": "artist: statement",
+    "rewritten": 0,
+    "withdrawn": 0
+   },
+   {
+    "role": "artist: claim check",
+    "rewritten": 0,
+    "withdrawn": 0
+   },
+   {
+    "role": "gallerist",
+    "rewritten": 0,
+    "withdrawn": 0
+   },
+   {
+    "role": "critic",
+    "rewritten": 0,
+    "withdrawn": 0
+   },
+   {
+    "role": "institution",
+    "rewritten": 0,
+    "withdrawn": 0
+   }
+  ],
+  "rewritten": 0,
+  "withdrawn": 0
+ },
+ "next_susceptibility": 0.48
+}

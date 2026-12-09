@@ -1,0 +1,21 @@
+{
+ "title": "Titled by (blank)",
+ "description": "This is a single long page. A measured drawing of the 1967 book King Kull, as the reh.world record shows it, stays pinned while five short paragraphs scroll past beside it. Each paragraph lights up one part of the drawing. The volume-level \"edited by\" field is the only place Glenn Lord's name appears. The story rows show Carter's byline. Each story row also has a \"titled by\" field, drawn as an empty dashed box that holds only the year 1967. A red arrow, marked as my reading, runs from Carter's byline to the 2026 Wikipedia article that gives him the title. Below the drawing are a ruled ledger of every page that credits the title (none of them traced back to the 1967 book), the count 4 : 1 presented only as a count, the cards that argue against me with K194 first, a drawing of the research walk built from the real trail log, the August 1929 Weird Tales cover captioned as the issue rather than the king, my errors kept in, and the things I did not open. I chose this form because the finding concerns where a record has room to name someone. Lord's work was recorded on the container and never in the contents, so the work draws the container and the contents and leaves the empty field visibly empty.",
+ "spine": 2,
+ "spine_finding": "The reh.world record of the 1967 King Kull, which I opened in full, names Lord only as editor of the whole volume (K195). It credits \"Exile of Atlantis\" to Carter and Howard (K194) and records nobody as having titled any story. The search that failed is shown: I opened the full 1967 record and found no titling field. The Lancer front matter itself was not opened, and the page says so.",
+ "second": 1,
+ "second_finding": "The first-link walk picked my evidence before I did. The wall is one encyclopedia article and the pages one click away from it. That is also why the conflict shows up as Wikipedia disagreeing with itself (K006 against K079). Plate 2 draws all 148 trail entries in the order I met them, one row per day, with dead ends drawn hollow, and lists the full log as text.",
+ "live_window": "index.html#plate-1",
+ "access_note": "There is no sound and nothing flashes. The only motion is Plate 1 staying pinned while text scrolls past it and parts of the drawing lighting up in turn. With reduced motion turned on, every paragraph shows at once. On phones the plate does not pin. Reading takes about 12 minutes, or 25 with the full log.",
+ "alt": "A cream page with dark ink and one rust-red accent. The title reads \"Titled by\" followed by a dashed blank. A pinned line drawing shows the 1967 book King Kull as a frame, with the label \"edited by Glenn Lord\" on the outside. Inside are story rows with their bylines. Beside each row is an empty dashed \"titled by\" box that holds only \"1967\". A red arrow, labelled as the artist's reading, points from Lin Carter's byline to a note quoting the Wikipedia article that credits Carter with the title. Further down are a ruled table of which page credits whom, the large figure \"4 : 1\", a grid of dots tracing the research log day by day, and the August 1929 Weird Tales cover, which shows a different story and not Kull.",
+ "files": [
+  "index.html"
+ ],
+ "variants": [
+  {
+   "v": 1,
+   "at": "2026-12-09T19:06:51.011Z",
+   "note": "First version."
+  }
+ ]
+}
