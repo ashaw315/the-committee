@@ -9,6 +9,9 @@ export function scorecard(out, n, cfg) {
   const st = L("state.json"), m = L("measures.json"), s = L("statement.json"), w = L("work.json"), c = L("committee.json");
   const web = m.web || {}, d = cfg.dig || {}, wt = d.web || {}, ori = m.originality || {};
   const inside = (st.cards || []).filter(x => x.inside).length;
+  const roll = L("roll.json"), prevSt = n > 1 ? (Archive.load(out, n - 1, "statement.json") || {}) : {};
+  // Count distinct texts, not passages: two pages of the same essay are one text.
+  const texts = new Set((c.critic?.leaned_on || []).map(x => String(x.title || "").split(/,\s*(?:part\s|p\.)/)[0].trim()).filter(Boolean));
   const rows = [
     ["Dig size", `${(st.cards || []).length} cards`, (st.cards || []).length >= (d.min_cards ?? 150)],
     ["Inside the material", `${inside} cards`, inside >= (d.min_inside ?? 20)],
@@ -17,12 +20,14 @@ export function scorecard(out, n, cfg) {
     ["Web connected", `${Math.round((web.connected_share ?? 0) * 100)}%`, (web.connected_share ?? 0) >= (wt.min_connected_share ?? 0.7)],
     ["Strings between threads", `${web.cross_strings ?? "?"}`, (web.cross_strings ?? 0) >= (wt.min_cross_strings ?? 8)],
     ["Media kept", `${(st.media || []).filter(x => x.kind !== "data").length} pictures or videos, ${(st.media || []).filter(x => x.kind === "data").length} data files`, (st.media || []).length > 0],
+    ["Door", `${roll.door || "?"}${roll.fault ? " (after a fallback)" : ""}`, null],
+    ["Position", `${s.position ?? "?"} against ${s.against_position ?? "?"}${prevSt.position != null ? `; last season ${prevSt.position}` : ""}`, prevSt.position != null && s.position != null ? s.position !== prevSt.position : null],
     ["Claim check ran", s.check ? "yes" : "no", !!s.check],
     ["Claim changed by the check", s.draft_claim && s.claim !== s.draft_claim ? "narrowed" : "kept", null],
     ["Studio visits", `${(st.trail || []).filter(t => t.kind === "studio").length}`, cfg.features?.studio_loop === false ? null : (st.trail || []).some(t => t.kind === "studio")],
     ["Spine", w.spine ? `strategy ${w.spine}` : "none", !!w.spine],
     ["Plagiarism", `${ori.rewritten ?? 0} passages rewritten, ${ori.withdrawn ?? 0} withdrawn; ${ori.fingerprints ?? 0} fingerprints`, (ori.withdrawn ?? 0) === 0 && (ori.fingerprints ?? 0) > 0],
-    ["Critic leaned on its reading", `${(c.critic?.leaned_on || []).length} texts`, (c.critic?.leaned_on || []).length > 0],
+    ["Critic leaned on its reading", `${texts.size} distinct texts`, texts.size > 0],
     ["Critic's verdict", c.critic?.verdict || "?", null],
     ["Institution", c.institution?.decision || "?", null],
     ["Cost", m.cost ? `$${m.cost.total_usd}` : "?", m.cost ? m.cost.total_usd < 15 : null]

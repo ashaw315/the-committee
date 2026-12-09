@@ -43,6 +43,7 @@ function today() {
 function previousSeasons(season) {
   return Archive.seasons(OUT).filter(n => n < season).map(n => ({
     season: n,
+    door: Archive.load(OUT, n, "roll.json")?.door,
     constraint: Archive.load(OUT, n, "roll.json")?.constraint,
     presentation: Archive.load(OUT, n, "roll.json")?.presentation,
     work: Archive.load(OUT, n, "work.json"),
@@ -57,7 +58,7 @@ function previousSeasons(season) {
 function extrasFor(prev) {
   const last = prev.at(-1);
   const reception = last ? `Critic: ${last.critic?.title || ""}. ${(last.critic?.review || [])[0] || ""}\nInstitution: ${last.institution?.decision || ""}. ${last.institution?.reasons || ""}` : "";
-  const earlier = prev.map(p => `Season ${p.season}: ${p.work?.title || "?"}: ${p.statement?.title || ""}`).join("\n");
+  const earlier = prev.map(p => `Season ${p.season}: ${p.work?.title || "?"}: argued from position ${p.statement?.position ?? "?"}. Claim: ${p.statement?.claim || p.statement?.title || ""}`).join("\n");
   return { reception, earlier };
 }
 
@@ -94,7 +95,7 @@ async function step(client, season, n) {
     if (!state.stopped) await session({ client, root: ROOT, cfg, state, roll: state.roll, day, extras: { ...extras, visit: day === 3 ? state.visit.exchanges.map(e => `${e.speaker}: ${e.text}`).join("\n") : "" }, mediaDir: siteDir, log });
     else log(`  dig already stopped on Day ${state.stopped.day}: ${state.stopped.why}`);
   } else if (n === 5) {
-    const st = await statement({ client, root: ROOT, cfg, state, roll: state.roll });
+    const st = await statement({ client, root: ROOT, cfg, state, roll: state.roll, previous: prev, log });
     A.file_once("statement.json", st);
     const payload = { season, dates, roll: state.roll, first_notice: state.first_notice, question: state.question, cards: state.cards, strings: state.strings, trail: state.trail, hypotheses: state.hypotheses, jumps: state.jumps || [], media: state.media || [], statement: st, visit: state.visit };
     writeData(siteDir, payload);

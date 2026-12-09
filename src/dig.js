@@ -143,7 +143,7 @@ export function briefing(state, roll, extras) {
     `CONSTRAINT CARD: ${roll.constraint.name}. ${roll.constraint.rule}`,
     `SUSCEPTIBILITY: ${state.susceptibility.toFixed(2)}`,
     extras.reception ? `LAST SEASON'S RECEPTION:\n${extras.reception}` : "",
-    extras.earlier ? `EARLIER SEASONS (for bridges; never your subject):\n${extras.earlier}` : "",
+    extras.earlier ? `EARLIER SEASONS (for bridges; never your subject). These are arguments you have already made: don't set out to make them again; test, extend or argue against them if this material leads there:\n${extras.earlier}` : "",
     state.first_notice ? `YOUR FIRST NOTICE: ${state.first_notice}\nYOUR QUESTION: ${state.question}` : "",
     `WALL SO FAR (${state.cards.length} cards, ${state.strings.length} strings; most recent shown):\n${recent || "(empty)"}`,
     hyps ? `HYPOTHESES:\n${hyps}` : "",

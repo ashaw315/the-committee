@@ -7,7 +7,8 @@ import { richness } from "./richness.js";
 const DOORS = ["wikipedia_random", "museum_object", "gov_dataset", "todays_news"];
 
 async function getJSON(url, ua) {
-  const r = await fetch(url, { headers: { "User-Agent": ua, "Accept": "application/json" } });
+  // The Art Institute asks callers to identify themselves in AIC-User-Agent; without it, requests from shared hosts can be refused.
+  const r = await fetch(url, { headers: { "User-Agent": ua, "AIC-User-Agent": ua, "Accept": "application/json" }, signal: AbortSignal.timeout(30000) });
   if (!r.ok) throw new Error(`${r.status} from ${url}`);
   return r.json();
 }
@@ -19,6 +20,17 @@ export const doors = {
     return { title: j.title, url: j.content_urls?.desktop?.page, summary: j.extract, raw: { pageid: j.pageid, description: j.description, timestamp: j.timestamp } };
   },
   async museum_object(R, ua) {
+    try { return await doors.aic_object(R, ua); }
+    catch (e) { const m = await doors.met_object(R, ua); m.raw.aic_fault = e.message; return m; }
+  },
+  async met_object(R, ua) {
+    // The Met's open-access API: public-domain objects with images.
+    const ids = (await getJSON("https://collectionapi.metmuseum.org/public/collection/v1/search?isPublicDomain=true&hasImages=true&q=*", ua)).objectIDs || [];
+    if (!ids.length) throw new Error("The Met returned no objects");
+    const a = await getJSON(`https://collectionapi.metmuseum.org/public/collection/v1/objects/${R.pick(ids)}`, ua);
+    return { title: a.title, url: a.objectURL, summary: [a.artistDisplayName, a.objectDate, a.medium, a.culture].filter(Boolean).join(". "), raw: { source: "met", objectID: a.objectID, department: a.department, creditLine: a.creditLine, accessionNumber: a.accessionNumber, classification: a.classification } };
+  },
+  async aic_object(R, ua) {
     // Art Institute of Chicago: public, no key. Pick a random page of public-domain works with images.
     const first = await getJSON("https://api.artic.edu/api/v1/artworks/search?query[term][is_public_domain]=true&limit=1&fields=id", ua);
     const total = Math.min(first.pagination.total, 10000); // the search API caps deep paging
@@ -65,6 +77,11 @@ export async function primarySample(door, item, ua, chars = 12000) {
     const { text, type } = await readSome(res.url, ua, chars);
     return { what: `data file "${res.name || res.url}" (${res.format || type})`, url: res.url, text: (/html/.test(type) ? strip(text) : text).slice(0, chars) };
   }
+  if (door === "museum_object" && item.raw?.source === "met") {
+    const j = await getJSON(`https://collectionapi.metmuseum.org/public/collection/v1/objects/${item.raw.objectID}`, ua);
+    const { primaryImage, primaryImageSmall, additionalImages, constituents, ...rest } = j;
+    return { what: "full museum record (The Met)", url: item.url, text: JSON.stringify({ ...rest, constituents }, null, 1).slice(0, chars) };
+  }
   if (door === "museum_object") {
     const id = item.raw?.id; if (!id) return null;
     const j = await getJSON(`https://api.artic.edu/api/v1/artworks/${id}?fields=title,artist_display,date_display,medium_display,dimensions,inscriptions,provenance_text,exhibition_history,publication_history,credit_line,description,subject_titles,material_titles,technique_titles,place_of_origin`, ua);
@@ -74,6 +91,22 @@ export async function primarySample(door, item, ua, chars = 12000) {
   if (!title) return null;
   const { text } = await readSome(`https://en.wikipedia.org/api/rest_v1/page/html/${encodeURIComponent(title.replace(/ /g, "_"))}`, ua, chars * 3);
   return { what: "full article text", url: `https://en.wikipedia.org/wiki/${encodeURIComponent(title.replace(/ /g, "_"))}`, text: strip(text).slice(0, chars) };
+}
+
+// The doors rotate rather than being rolled fresh: across a run each door comes up about equally, never twice in a row.
+// (All six seasons before this change rolled or fell back to Wikipedia, and the work kept finding the same kind of gap.)
+// The least-used doors are eligible; the dice choose among them.
+export function doorOrder(previous, R) {
+  const used = Object.fromEntries(DOORS.map(d => [d, 0]));
+  for (const p of previous) if (p?.door in used) used[p.door]++;
+  const last = previous.at(-1)?.door;
+  const min = Math.min(...DOORS.map(d => used[d]));
+  let pool = DOORS.filter(d => used[d] === min && d !== last);
+  if (!pool.length) pool = DOORS.filter(d => d !== last);
+  const first = R.pick(pool);
+  // If a door fails, try the other doors (least-used first) before anything else.
+  const rest = DOORS.filter(d => d !== first).sort((a, b) => used[a] - used[b] || (a === last) - (b === last));
+  return [first, ...rest];
 }
 
 export async function roll({ root, season, cfg, archive, mock, previous }) {
@@ -86,14 +119,18 @@ export async function roll({ root, season, cfg, archive, mock, previous }) {
   const card = R.pick(cardPool.length ? cardPool : constraints);
   // Presentation is no longer dealt: on Day 6 the artist picks its spine from the ten strategies, each usable twice a run.
   void strategies;
-  const door = R.pick(DOORS);
-  let item, fault = null;
+  const order = doorOrder(previous || [], R);
+  let item, fault = null, finalDoor = order[0];
   if (mock) item = { title: "College Scorecard", url: "https://catalog.data.gov/dataset/college-scorecard", summary: "Mock item for offline tests.", raw: { maintainer: "n/a" } };
   else {
-    try { item = await doors[door](R, cfg.user_agent); }
-    catch (e) { fault = `${door} failed (${e.message}); fell back to wikipedia_random`; item = await doors.wikipedia_random(R, cfg.user_agent); }
+    const faults = [];
+    for (const d of order) {
+      try { item = await doors[d](R, cfg.user_agent); finalDoor = d; break; }
+      catch (e) { faults.push(`${d} failed (${e.message})`); }
+    }
+    if (!item) throw new Error(`every door failed: ${faults.join("; ")}`);
+    if (faults.length) fault = `${faults.join("; ")}; used ${finalDoor}`;
   }
-  const finalDoor = fault ? "wikipedia_random" : door;
   let primary = null;
   if (!mock && cfg.features?.primary_material !== false) { try { primary = await primarySample(finalDoor, item, cfg.user_agent, cfg.dig?.primary_sample_chars || 12000); } catch (e) { primary = { what: "unavailable", url: item.url, text: `Could not read the primary material automatically (${e.message}). Fetch it yourself first.` }; } }
   const out = {

@@ -1,6 +1,6 @@
 You are the artist, on Day 6. Before the committee sees anything, write your statement: what your findings mean.
 
-Name the position you argue from (1 to 4, from your positions) and the opposing position you let cut against you.
+Name the position you argue from (1 to 6, from your positions) and the opposing position you let cut against you. It must not be the position you argued from last season, and your claim must not restate an earlier season's claim with new material. If this season bears on an earlier claim, say in part 4 whether it confirms, extends or breaks it.
 
 Four parts, each paragraph marked:
 1. What I found (documented): the findings, with sources. Lead with what you found inside the material itself, then the strangest thing you found by jumping.

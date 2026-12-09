@@ -53,11 +53,15 @@ export async function curatorVisit({ client, root, cfg, state, roll }) {
   return v;
 }
 
-export async function statement({ client, root, cfg, state, roll }) {
+export function earlierClaims(previous = []) {
+  return previous.filter(p => p.statement).map(p => `Season ${p.season}, "${p.statement.title}": argued from position ${p.statement.position ?? "?"} against ${p.statement.against_position ?? "?"}. Claim: ${p.statement.claim || ""}`).join("\n");
+}
+
+export async function statement({ client, root, cfg, state, roll, previous = [], log = () => {} }) {
   const system = prompt(root, "shared", "artist") + "\n\n" + prompt(root, "statement") + artistPosition(root);
   const strings = state.strings.map(s => `${s.from} ${s.verb} ${s.to} [${s.type}] (${s.reason})`).join("\n");
   const hyps = state.hypotheses.map(h => `${h.id} (${h.status}) ${h.text}${h.breaker ? " | breaker: " + h.breaker : ""}${h.by ? " | broken by: " + h.by : ""}`).join("\n");
-  const user = `Starting point: ${roll.item.title} (${roll.item.url}). Constraint: ${roll.constraint.name}.\nFirst notice: ${state.first_notice}\nQuestion: ${state.question}\nWhy the dig stopped: ${state.stopped?.why || "budget"}\n\nWALL:\n${wallText(state, 300)}\n\nSTRINGS:\n${strings}\n\nHYPOTHESES:\n${hyps}\n\nSOURCES OPENED: ${[...new Set(state.opened)].slice(0, 200).join(" ")}`;
+  const user = `Starting point: ${roll.item.title} (${roll.item.url}). Constraint: ${roll.constraint.name}.\nFirst notice: ${state.first_notice}\nQuestion: ${state.question}\nWhy the dig stopped: ${state.stopped?.why || "budget"}\n\nWALL:\n${wallText(state, 300)}\n\nSTRINGS:\n${strings}\n\nHYPOTHESES:\n${hyps}\n\nSOURCES OPENED: ${[...new Set(state.opened)].slice(0, 200).join(" ")}${previous.length ? `\n\nYOUR EARLIER SEASONS (don't argue from last season's position; don't restate an earlier claim):\n${earlierClaims(previous)}` : ""}`;
   const draft = await ask(client, cfg, state, system, user, cfg.models.statement, "artist: statement", fromStore(state));
   if (cfg.features?.claim_check === false) return draft;
   // Before anyone sees it, the artist tests its own claim against everything on its wall: dates, sequence, and which "documented" lines are really inferences.
@@ -65,7 +69,14 @@ export async function statement({ client, root, cfg, state, roll }) {
   const checked = await ask(client, cfg, state, system,
     `Here is your draft statement, then every card on your wall. Before anyone sees the statement, test it against the wall as a hostile reader would.\n1. Check every date and sequence your claim depends on: could the thing you say was skipped, hidden or ignored have existed at that moment?\n2. Find any card that contradicts or undercuts the claim, especially your own cards.\n3. Find any sentence marked documented that is really your inference, and mark it made.\n4. If the claim survives, keep it and put the strongest card against it in the "against" paragraph. If it does not, narrow it to what the wall does support; a smaller true claim beats a larger broken one.\nReturn the revised statement in the same JSON shape, with one extra field "check": a short list of what you tested and what you changed.\n\nDRAFT:\n${JSON.stringify(draft)}\n\nEVERY CARD:\n${fullWall}\n\nSTRINGS:\n${strings}`,
     cfg.models.statement, "artist: claim check", fromStore(state));
-  return { ...checked, draft_claim: draft.claim };
+  let final = checked;
+  // A position argued two seasons running is sent back once.
+  const lastPos = previous.at(-1)?.statement?.position;
+  if (lastPos != null && final.position === lastPos) {
+    log(`  statement repeated last season's position ${lastPos}; sent back once`);
+    final = await ask(client, cfg, state, system, `You argued from position ${lastPos} last season, and this statement argues from it again. Rewrite the statement from a different position that this wall supports, with ${lastPos} or another as the position that cuts against you. Keep every fact and mark honest; change the argument, not the evidence. Same JSON shape, with the "check" field.\n\nSTATEMENT:\n${JSON.stringify(final)}\n\nYOUR EARLIER SEASONS:\n${earlierClaims(previous)}`, cfg.models.statement, "artist: claim check", fromStore(state));
+  }
+  return { ...final, draft_claim: draft.claim };
 }
 
 function retrieve(root, query, k = 8) {
@@ -79,7 +90,7 @@ function retrieve(root, query, k = 8) {
 }
 
 export async function day7({ client, root, cfg, state, roll, statementDoc, work, previous }) {
-  const earlier = previous.map(p => `Season ${p.season}: ${p.work?.title || "?"}. ${p.gallerist?.story?.text || ""}`).join("\n");
+  const earlier = previous.map(p => `Season ${p.season}: ${p.work?.title || "?"}. ${p.gallerist?.story?.text || ""}${p.gallerist?.press_release?.lineage ? ` Lineage named that season (don't reuse these names): ${p.gallerist.press_release.lineage}` : ""}`).join("\n");
   const inside = state.cards.filter(c => c.inside).length;
   const facts = `Research: ${state.cards.length} cards (${inside} from inside the primary material), ${state.strings.length} strings, ${new Set(state.cards.map(c => c.thread)).size} threads, ${(state.jumps || []).length} jumps, ${state.usage.fetches} pages fetched, ${state.usage.searches} searches. Hypotheses: ${state.hypotheses.map(h => `${h.id} ${h.status}: ${h.text}`).join(" | ")}`;
   const workText = `Title: ${work.title}\nForm: ${work.description}\nSpine: strategy ${work.spine} (${work.spine_finding || ""})${work.second ? `; second: strategy ${work.second} (${work.second_finding || ""})` : ""}\nAccess: ${work.access_note || ""}`;
@@ -91,12 +102,12 @@ export async function day7({ client, root, cfg, state, roll, statementDoc, work,
   const every4 = state.season % 4 === 0, final = state.season === cfg.seasons;
   const pr = g.press_release || {};
   const release = [pr.opening, pr.key_work, ...(pr.rest || []), pr.lineage, pr.quote ? `"${pr.quote.text}"` : "", pr.bio].filter(Boolean).join("\n");
-  const priorReviews = previous.map(p => `Season ${p.season}: "${p.critic?.headline || p.critic?.title || ""}" (${p.critic?.verdict || "?"})`).join("\n");
+  const priorReviews = previous.map(p => `Season ${p.season}: "${p.critic?.headline || p.critic?.title || ""}" (${p.critic?.verdict || "?"})`).join("\n") + (previous.length ? `\n\nTHE ARTIST'S EARLIER CLAIMS:\n${earlierClaims(previous)}` : "");
   const c = await ask(client, cfg, state, prompt(root, "shared", "critic") + "\n\nPOSITION PAPER:\n" + position(root, "critic"),
     `Season ${state.season} of ${cfg.seasons}${every4 ? " (write the longer essay too)" : ""}${final ? " (final season: write the monograph essay)" : ""}.\nTHE WORK:\n${workText}\n\nTHE ARTIST'S STATEMENT:\n${stText}\n\nSPACE'S PRESS RELEASE:\n${release}\n\nSPACE'S EXHIBITION TEXT:\n${(g.exhibition_text || []).join("\n")}\n\n${facts}\n\nFrames:\n${wallText(state, 60)}\n\nThe dig:\n${trailText(state)}\n\nYOUR EARLIER REVIEWS:\n${priorReviews || "(none: this is the first)"}\n\nPASSAGES FROM YOUR READING:\n${passages.map(p => `[${p.id}] ${p.title}, p.${p.page}: ${p.text}`).join("\n\n") || "(no reading indexed yet; say so)"}\n\nEVERY CARD WITH ITS SOURCE (check here before you say something was or wasn't opened):\n${state.cards.map(c => `${c.id} [${c.mark}] ${c.title}${c.source ? " <" + c.source + ">" : " (no source)"}`).join("\n")}\n\nPAGES THE ARTIST OPENED OR SAW IN RESULTS:\n${[...new Set(state.opened)].slice(0, 250).join("\n")}`, cfg.models.critic, "critic", either(fromStore(state), fromTexts(passages.map(p => p.text))));
   const visit = state.visit ? state.visit.exchanges.map(e => `${e.speaker}: ${e.text}`).join("\n") : "";
   const i = await ask(client, cfg, state, prompt(root, "shared", "institution") + "\n\nPOSITION PAPER:\n" + position(root, "institution"),
-    `THE WORK:\n${workText}\nStatement: ${statementDoc.title}. Claim: ${statementDoc.claim || ""}\nCurator's studio visit:\n${visit}\nThe critic's review, "${c.headline || ""}":\n${(c.review || []).join("\n")}`, cfg.models.institution, "institution", fromStore(state));
+    `THE WORK:\n${workText}\nStatement: ${statementDoc.title}. Claim: ${statementDoc.claim || ""}\nAlready in the collection or passed over:\n${previous.map(p => `Season ${p.season}, ${p.work?.title || "?"}: ${p.institution?.decision || "?"}`).join("\n") || "(nothing yet)"}\nCurator's studio visit:\n${visit}\nThe critic's review, "${c.headline || ""}":\n${(c.review || []).join("\n")}`, cfg.models.institution, "institution", fromStore(state));
   return { gallerist: g, critic: { ...c, passages }, institution: i };
 }
 

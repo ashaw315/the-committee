@@ -121,3 +121,19 @@ console.log("no plagiarism: all checks passed");
   assert.equal(msgs.length, 1); assert.equal(msgs[0].role, "user"); assert.equal(msgs[0].content, "fresh briefing");
 }
 console.log("context trim: all checks passed");
+
+// Doors rotate: the least-used doors come first, never the same door twice running
+{
+  const { doorOrder } = await import("../src/roll.js");
+  const { rng } = await import("../src/lib/rng.js");
+  const wiki3 = [{ door: "wikipedia_random" }, { door: "wikipedia_random" }, { door: "wikipedia_random" }];
+  for (let k = 0; k < 20; k++) {
+    const o = doorOrder(wiki3, rng(1000 + k));
+    assert.notEqual(o[0], "wikipedia_random", "a door used three times waits");
+    assert.equal(new Set(o).size, 4, "every door is in the fallback order");
+  }
+  const counts = {}; let prev = [];
+  for (let s = 0; s < 12; s++) { const d = doorOrder(prev, rng(77 + s))[0]; if (prev.length) assert.notEqual(d, prev.at(-1).door, "no door twice running"); prev.push({ door: d }); counts[d] = (counts[d] || 0) + 1; }
+  assert.deepEqual(Object.values(counts), [3, 3, 3, 3], "twelve seasons cover each door three times");
+}
+console.log("door rotation: all checks passed");
