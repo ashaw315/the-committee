@@ -29,6 +29,7 @@ const client = await makeClient({ mock: process.argv.includes("--mock"), cfg });
 
 async function say(system, user, max = 2500, model = cfg.models.default) {
   const m = await client.create({ model, max_tokens: max, system, messages: [{ role: "user", content: user }] });
+  if (m.stop_reason === "max_tokens") console.log(`  warning: a reply was cut off at ${max} tokens`);
   return textOf(m);
 }
 function file(name, text) {
@@ -104,14 +105,14 @@ if (PAPERS[which]) {
   const facts = { shows: shows.length, by_decade: shows.reduce((o, r) => { const d = (r.ExhibitionBeginDate || "").slice(-4).slice(0, 3) + "0s"; o[d] = (o[d] || 0) + 1; return o; }, {}) };
   const sysG = "You are forming as a gallerist. Read these exhibition records. Note what kinds of shows get made, how they are titled, who curates, what recurs.";
   const notesG = await batches(shows, 150, sysG, b => b.map(r => `${r.ExhibitionTitle} (${r.ExhibitionBeginDate}) curated by ${r.curators.join(", ") || "n/a"}`).join("\n"));
-  file("gallerist.md", await say("You are a gallerist. From your notes and the fact sheet, write your position paper (about 2,000 words): what a programme looks like, how shows are titled and framed, how an artist's story is built. Fixed for the run.", `FACT SHEET: ${JSON.stringify(facts)}\n\nNOTES:\n${notesG.join("\n\n").slice(0, 150000)}`, 4000));
+  file("gallerist.md", await say("You are the gallerist of space, a fictional gallery in The Committee. You have studied one real museum's published exhibition record (MoMA, 1929 to 1989) as a reference; you are not that museum and never speak as it. From your notes and the fact sheet, write your position paper (about 2,000 words): what a programme looks like, how shows are titled and framed, how an artist's story is built. Refer to the museum by name, in the third person. Fixed for the run.", `FACT SHEET: ${JSON.stringify(facts)}\n\nNOTES:\n${notesG.join("\n\n").slice(0, 150000)}`, 8000, cfg.models.gallerist || cfg.models.default));
   const col = csv(await get(`${base}/collection/main/Artworks.csv`));
   const by = (k, f) => col.reduce((o, r) => { const v = f(r[k]); if (v) o[v] = (o[v] || 0) + 1; return o; }, {});
   const top = o => Object.entries(o).sort((a, b) => b[1] - a[1]).slice(0, 40);
   const factsI = { works: col.length, acquired_by_decade: by("DateAcquired", v => v && v.slice(0, 3) + "0s"), top_artists: top(by("Artist", v => v)), top_classifications: top(by("Classification", v => v)), credit_kinds: top(by("CreditLine", v => v && v.split(/[,.]/)[0])) };
   const sample = col.filter((_, i) => i % 40 === 0);
   const notesI = await batches(sample, 300, "You are forming as a museum's acquisitions committee. Read these records. Note what gets acquired, when, how it arrives (gift, purchase, fund) and what is absent.", b => b.map(r => `${r.Title} | ${r.Artist} | ${r.Date} | ${r.Classification} | acquired ${r.DateAcquired} | ${r.CreditLine}`).join("\n"));
-  file("institution.md", await say("You are a museum institution. From your notes and the counted fact sheet, write your collecting policy as a position paper (about 2,000 words): what lasts, what you keep, what you pass on, and why. Fixed for the run.", `FACT SHEET (counted by code): ${JSON.stringify(factsI)}\n\nNOTES:\n${notesI.join("\n\n").slice(0, 150000)}`, 4000));
+  file("institution.md", await say("You are the institution in The Committee: a fictional museum that decides each season whether to acquire the artist's work. You have studied one real museum's published collection data (MoMA's, counted below) as a reference for how a serious collection is shaped; it is not your collection, and you never speak as MoMA or claim its holdings. Refer to it by name, in the third person, as evidence. From your notes and the fact sheet, write your collecting policy as a position paper (about 2,000 words): what lasts, what you keep, what you pass on, and why, including how you judge works made by an AI, online, from research. Fixed for the run.", `FACT SHEET (counted by code): ${JSON.stringify(factsI)}\n\nNOTES:\n${notesI.join("\n\n").slice(0, 150000)}`, 8000, cfg.models.institution || cfg.models.default));
 } else {
   console.log("usage: node src/formation.js critic|artist|museum");
 }
