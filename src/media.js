@@ -1,6 +1,6 @@
 // Pictures, moving images and data kept during the dig.
 // The artist can only keep what an open-licence source vouches for in its own data: Wikimedia Commons, the Art Institute
-// of Chicago and the Met (public domain). The registrar checks the licence, downloads the file, and files its credit.
+// of Chicago and the Cleveland Museum of Art (public domain). The registrar checks the licence, downloads the file, and files its credit.
 // Anything else is linked and described, never copied.
 import fs from "node:fs";
 import path from "node:path";
@@ -18,7 +18,7 @@ async function getJSON(url, ua) {
 }
 
 export const MEDIA_TOOLS = [
-  { name: "find_media", description: "Search openly licensed pictures and moving images (Wikimedia Commons, the Art Institute of Chicago, the Met) for something on your wall: a place, an object, a document, a map, a person who chose public life, footage. Returns candidates with their licence and credit. Only these can be kept.", input_schema: { type: "object", properties: { query: { type: "string" }, kind: { type: "string", enum: ["image", "video", "any"] } }, required: ["query"] } },
+  { name: "find_media", description: "Search openly licensed pictures and moving images (Wikimedia Commons, the Art Institute of Chicago, the Cleveland Museum of Art) for something on your wall: a place, an object, a document, a map, a person who chose public life, footage. Returns candidates with their licence and credit. Only these can be kept.", input_schema: { type: "object", properties: { query: { type: "string" }, kind: { type: "string", enum: ["image", "video", "any"] } }, required: ["query"] } },
   { name: "keep_media", description: "Keep one candidate from find_media. The registrar checks its licence, downloads it into the work's media folder and files its credit. Say which card it is evidence for and why the work might show it.", input_schema: { type: "object", properties: { id: { type: "string" }, card: { type: "string" }, why: { type: "string" } }, required: ["id", "why"] } },
   { name: "keep_data", description: "Keep a data file you have opened or that the roll lists (CSV, JSON, TSV, XML or text, up to 5 MB) so the work can read the real numbers.", input_schema: { type: "object", properties: { url: { type: "string" }, why: { type: "string" } }, required: ["url", "why"] } }
 ];
@@ -37,22 +37,17 @@ async function commons(q, kind, ua) {
   }).filter(c => /^(image|video)\//.test(c.mime || ""));
 }
 async function artic(q, ua) {
-  const j = await getJSON(`https://api.artic.edu/api/v1/artworks/search?q=${encodeURIComponent(q)}&query[term][is_public_domain]=true&limit=6&fields=id,title,artist_display,date_display,image_id,credit_line`, ua);
-  return (j.data || []).filter(a => a.image_id).map(a => ({ source: "Art Institute of Chicago", title: `${a.title}, ${a.date_display || ""}`, kind: "image", mime: "image/jpeg",
+  // Bug fix: the public-domain query term is refused from GitHub's runners (403), so filter on the field instead.
+  const j = await getJSON(`https://api.artic.edu/api/v1/artworks/search?q=${encodeURIComponent(q)}&limit=12&fields=id,title,artist_display,date_display,image_id,credit_line,is_public_domain`, ua);
+  return (j.data || []).filter(a => a.image_id && a.is_public_domain).slice(0, 6).map(a => ({ source: "Art Institute of Chicago", title: `${a.title}, ${a.date_display || ""}`, kind: "image", mime: "image/jpeg",
     file: `https://www.artic.edu/iiif/2/${a.image_id}/full/1686,/0/default.jpg`, page: `https://www.artic.edu/artworks/${a.id}`, licence: "Public domain (CC0)",
     credit: `${strip(a.artist_display)}. ${a.credit_line || "Art Institute of Chicago"}`, description: "", open: true }));
 }
-async function met(q, ua) {
-  const s = await getJSON(`https://collectionapi.metmuseum.org/public/collection/v1/search?hasImages=true&q=${encodeURIComponent(q)}`, ua);
-  const out = [];
-  for (const id of (s.objectIDs || []).slice(0, 6)) {
-    try {
-      const o = await getJSON(`https://collectionapi.metmuseum.org/public/collection/v1/objects/${id}`, ua);
-      if (o.isPublicDomain && o.primaryImage) out.push({ source: "The Metropolitan Museum of Art", title: `${o.title}${o.objectDate ? ", " + o.objectDate : ""}`, kind: "image", mime: "image/jpeg",
-        file: o.primaryImageSmall || o.primaryImage, page: o.objectURL, licence: "Public domain (CC0)", credit: `${o.artistDisplayName || "Unknown"}. ${o.creditLine || "The Met"}`, description: "", open: true });
-    } catch { /* skip one object */ }
-  }
-  return out;
+// Bug fix: the Met's search endpoint is gone (410); the Cleveland Museum of Art's open-access search replaces it.
+async function cleveland(q, ua) {
+  const j = await getJSON(`https://openaccess-api.clevelandart.org/api/artworks/?q=${encodeURIComponent(q)}&cc0=1&has_image=1&limit=6`, ua);
+  return (j.data || []).filter(a => a.images?.web?.url).map(a => ({ source: "Cleveland Museum of Art", title: `${a.title}${a.creation_date ? ", " + a.creation_date : ""}`, kind: "image", mime: "image/jpeg",
+    file: a.images.web.url, page: a.url, licence: "Public domain (CC0)", credit: `${a.creators?.[0]?.description || "Unknown"}. ${a.creditline || "Cleveland Museum of Art"}`, description: "", open: true }));
 }
 
 const ext = (mime, url) => ({ "image/jpeg": ".jpg", "image/png": ".png", "image/gif": ".gif", "image/webp": ".webp", "image/svg+xml": ".svg", "video/webm": ".webm", "video/ogg": ".ogv", "video/mp4": ".mp4" }[mime] || path.extname(new URL(url).pathname).slice(0, 6) || ".bin");
@@ -82,7 +77,7 @@ export async function mediaTool(state, day, name, input, { mediaDir, ua }) {
   try {
     if (name === "find_media") {
       const kind = input.kind || "any";
-      const lists = await Promise.allSettled([commons(input.query, kind, ua), ...(kind === "video" ? [] : [artic(input.query, ua), met(input.query, ua)])]);
+      const lists = await Promise.allSettled([commons(input.query, kind, ua), ...(kind === "video" ? [] : [artic(input.query, ua), cleveland(input.query, ua)])]);
       const found = lists.flatMap(l => l.status === "fulfilled" ? l.value : []).filter(c => kind === "any" || c.kind === kind).slice(0, 12);
       state.trail.push({ day, kind: "media_search", text: input.query });
       if (!found.length) return "Nothing openly licensed found. Try other words, or link the image and describe it on a card instead.";

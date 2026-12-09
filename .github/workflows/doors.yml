@@ -8,5 +8,4 @@ jobs:
       - uses: actions/setup-node@v4
         with: { node-version: 22 }
       - run: npm ci
-      - run: node src/probe-doors.js
       - run: node src/check-doors.js

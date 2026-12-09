@@ -20,32 +20,47 @@ export const doors = {
     return { title: j.title, url: j.content_urls?.desktop?.page, summary: j.extract, raw: { pageid: j.pageid, description: j.description, timestamp: j.timestamp } };
   },
   async museum_object(R, ua) {
-    try { return await doors.aic_object(R, ua); }
-    catch (e) { const m = await doors.met_object(R, ua); m.raw.aic_fault = e.message; return m; }
+    // Bug fix: from GitHub's runners the Art Institute refused deep random paging and the Met's search is gone,
+    // so every museum roll had silently fallen back to Wikipedia. Three open collections now, tried in random order.
+    const order = ["met_object", "cleveland_object", "aic_object"];
+    for (let i = order.length - 1; i > 0; i--) { const j = R.int(i + 1); [order[i], order[j]] = [order[j], order[i]]; }
+    const faults = [];
+    for (const d of order) { try { const it = await doors[d](R, ua); if (faults.length) it.raw.museum_faults = faults; return it; } catch (e) { faults.push(`${d}: ${e.message}`); } }
+    throw new Error(faults.join("; "));
   },
   async met_object(R, ua) {
-    // The Met's open-access API: public-domain objects with images.
-    const ids = (await getJSON("https://collectionapi.metmuseum.org/public/collection/v1/search?isPublicDomain=true&hasImages=true&q=*", ua)).objectIDs || [];
-    if (!ids.length) throw new Error("The Met returned no objects");
-    const a = await getJSON(`https://collectionapi.metmuseum.org/public/collection/v1/objects/${R.pick(ids)}`, ua);
-    return { title: a.title, url: a.objectURL, summary: [a.artistDisplayName, a.objectDate, a.medium, a.culture].filter(Boolean).join(". "), raw: { source: "met", objectID: a.objectID, department: a.department, creditLine: a.creditLine, accessionNumber: a.accessionNumber, classification: a.classification } };
+    // The Met: the full object list (about 500,000 ids) works; many ids are empty, so try a few.
+    const ids = (await getJSON("https://collectionapi.metmuseum.org/public/collection/v1/objects", ua)).objectIDs || [];
+    for (let k = 0; k < 6; k++) {
+      try {
+        const a = await getJSON(`https://collectionapi.metmuseum.org/public/collection/v1/objects/${R.pick(ids)}`, ua);
+        if (!a.title) continue;
+        return { title: a.title, url: a.objectURL, summary: [a.artistDisplayName, a.objectDate, a.medium, a.culture].filter(Boolean).join(". "), raw: { source: "met", objectID: a.objectID, department: a.department, creditLine: a.creditLine, accessionNumber: a.accessionNumber, classification: a.classification } };
+      } catch { /* an empty id; try another */ }
+    }
+    throw new Error("no Met object found in six tries");
+  },
+  async cleveland_object(R, ua) {
+    const total = (await getJSON("https://openaccess-api.clevelandart.org/api/artworks/?limit=1&fields=id", ua)).info?.total || 60000;
+    const j = await getJSON(`https://openaccess-api.clevelandart.org/api/artworks/?limit=1&skip=${R.int(total)}`, ua);
+    const a = j.data?.[0]; if (!a) throw new Error("Cleveland returned no object");
+    return { title: a.title, url: a.url, summary: [a.creators?.[0]?.description, a.creation_date, a.technique, a.culture?.[0]].filter(Boolean).join(". "), raw: { source: "cleveland", id: a.id, accession_number: a.accession_number, department: a.department, type: a.type, credit_line: a.creditline } };
   },
   async aic_object(R, ua) {
-    // Art Institute of Chicago: public, no key. Pick a random page of public-domain works with images.
-    const first = await getJSON("https://api.artic.edu/api/v1/artworks/search?query[term][is_public_domain]=true&limit=1&fields=id", ua);
-    const total = Math.min(first.pagination.total, 10000); // the search API caps deep paging
-    const n = R.int(total);
-    const j = await getJSON(`https://api.artic.edu/api/v1/artworks/search?query[term][is_public_domain]=true&limit=1&from=${n}&fields=id,title,artist_display,date_display,medium_display,credit_line,place_of_origin,department_title,main_reference_number`, ua);
-    const a = j.data[0];
-    return { title: a.title, url: `https://www.artic.edu/artworks/${a.id}`, summary: [a.artist_display, a.date_display, a.medium_display].filter(Boolean).join(". "), raw: a };
+    // Art Institute of Chicago: plain listing, within the first 10,000 records the API will page to.
+    const j = await getJSON(`https://api.artic.edu/api/v1/artworks?limit=1&page=${1 + R.int(10000)}&fields=id,title,artist_display,date_display,medium_display,credit_line,place_of_origin,department_title,main_reference_number`, ua);
+    const a = j.data?.[0]; if (!a) throw new Error("AIC returned no object");
+    return { title: a.title, url: `https://www.artic.edu/artworks/${a.id}`, summary: [a.artist_display, a.date_display, a.medium_display].filter(Boolean).join(". "), raw: { source: "aic", ...a } };
   },
   async gov_dataset(R, ua) {
-    // data.gov's catalogue API. The dry run's fault: the website ignored the page offset; the API does not.
-    const first = await getJSON("https://catalog.data.gov/api/3/action/package_search?rows=0", ua);
-    const n = R.int(first.result.count);
-    const j = await getJSON(`https://catalog.data.gov/api/3/action/package_search?rows=1&start=${n}`, ua);
-    const d = j.result.results[0];
-    return { title: d.title, url: `https://catalog.data.gov/dataset/${d.name}`, summary: (d.notes || "").slice(0, 800), raw: { organization: d.organization?.title, maintainer: d.maintainer || "n/a", metadata_created: d.metadata_created, metadata_modified: d.metadata_modified, resources: (d.resources || []).slice(0, 8).map(x => ({ name: x.name, url: x.url, format: x.format })), offset: n, of: first.result.count } };
+    // Bug fix: data.gov's catalogue API is gone (404). The Socrata discovery API indexes the open-data portals of
+    // many governments and cities, with no key; each dataset's rows can be read directly.
+    const first = await getJSON("https://api.us.socrata.com/api/catalog/v1?only=dataset&limit=1", ua);
+    const n = R.int(Math.min(first.resultSetSize || 10000, 10000));
+    const j = await getJSON(`https://api.us.socrata.com/api/catalog/v1?only=dataset&limit=1&offset=${n}`, ua);
+    const d = j.results?.[0]; if (!d) throw new Error("Socrata returned no dataset");
+    const r = d.resource || {}, dom = d.metadata?.domain;
+    return { title: r.name, url: d.permalink || d.link, summary: (r.description || "").slice(0, 800), raw: { domain: dom, attribution: r.attribution || "n/a", updatedAt: r.updatedAt, createdAt: r.createdAt, columns: (r.columns_name || []).slice(0, 40), category: d.classification?.domain_category, resources: dom && r.id ? [{ name: `${r.name} (first rows)`, url: `https://${dom}/resource/${r.id}.json?$limit=40`, format: "JSON" }, { name: `${r.name} (CSV)`, url: `https://${dom}/api/views/${r.id}/rows.csv?accessType=DOWNLOAD`, format: "CSV" }] : [], offset: n, of: first.resultSetSize } };
   },
   async todays_news(R, ua) {
     // Wikipedia's "In the news" for today: no key, no paywall.
@@ -76,6 +91,11 @@ export async function primarySample(door, item, ua, chars = 12000) {
     if (!res?.url) return null;
     const { text, type } = await readSome(res.url, ua, chars);
     return { what: `data file "${res.name || res.url}" (${res.format || type})`, url: res.url, text: (/html/.test(type) ? strip(text) : text).slice(0, chars) };
+  }
+  if (door === "museum_object" && item.raw?.source === "cleveland") {
+    const j = await getJSON(`https://openaccess-api.clevelandart.org/api/artworks/${item.raw.id}`, ua);
+    const { images, alternate_images, ...rest } = j.data || {};
+    return { what: "full museum record (Cleveland Museum of Art)", url: item.url, text: JSON.stringify(rest, null, 1).slice(0, chars) };
   }
   if (door === "museum_object" && item.raw?.source === "met") {
     const j = await getJSON(`https://collectionapi.metmuseum.org/public/collection/v1/objects/${item.raw.objectID}`, ua);

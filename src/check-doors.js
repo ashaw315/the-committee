@@ -4,7 +4,7 @@ import { doors, primarySample } from "./roll.js";
 import { rng, newSeed } from "./lib/rng.js";
 const cfg = JSON.parse(fs.readFileSync(new URL("../config/run.json", import.meta.url)));
 let bad = 0;
-for (const d of ["wikipedia_random", "aic_object", "met_object", "museum_object", "gov_dataset", "todays_news"]) {
+for (const d of ["wikipedia_random", "aic_object", "met_object", "cleveland_object", "museum_object", "gov_dataset", "todays_news"]) {
   try {
     const item = await doors[d](rng(newSeed()), cfg.user_agent);
     const door = /object/.test(d) ? "museum_object" : d;
