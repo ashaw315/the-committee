@@ -1,0 +1,60 @@
+{
+ "season": 2,
+ "seed": 2442009429,
+ "door": "wikipedia_random",
+ "item": {
+  "title": "Edgar Bright Wilson (politician)",
+  "url": "https://en.wikipedia.org/wiki/Edgar_Bright_Wilson_(politician)",
+  "summary": "Edgar Bright Wilson (1874–1953) was an American lawyer and politician. He served as the Speaker of the Tennessee House of Representatives from 1901 to 1903.",
+  "raw": {
+   "pageid": 51763473,
+   "description": "American politician (1874–1953)",
+   "timestamp": "2026-12-05T07:59:57Z"
+  }
+ },
+ "fault": null,
+ "primary": {
+  "what": "full article text",
+  "url": "https://en.wikipedia.org/wiki/Edgar_Bright_Wilson_(politician)",
+  "text": "Edgar Bright Wilson (politician) American politician (1874–1953) Mary Graves\"},\"relatives\":{\"wt\":\"[[Samuel Franklin Wilson]] &lt;small>(paternal uncle)&lt;/small>\"}},\"i\":0}}]}' id=\"mwCA\"> Edgar Bright Wilson Born ( 1874-07-27 ) July 27, 1874 Chapel Hill, Tennessee , U.S. Died February 5, 1953 (1953-02-05) (aged 78) Washington, D.C. , U.S. Education Chapel Hill Academy Cumberland University Occupations Lawyer, politician Political party Democratic Party Spouse Anna Lackey ​ ( married&lt;/span>\"}]]}'>m. 1902 ) ​ Children Edgar Bright Wilson Jr. Parent(s) James A. Wilson Mary Graves Relatives Samuel Franklin Wilson (paternal uncle) Edgar Bright Wilson (1874–1953) was an American lawyer and politician. He served as the Speaker of the Tennessee House of Representatives from 1901 to 1903. Early life Edgar Brighton Wilson was born in Chapel Hill, Tennessee on July 27, 1874. [ 1 ] His father, James A. Wilson, was a veteran of the Confederate States Army during the American Civil War . [ 1 ] His mother was Mary Graves. [ 1 ] His paternal uncle, Samuel Franklin Wilson , was a Confederate veteran and a judge. [ 1 ] Wilson was educated at the Chapel Hill Academy. [ 1 ] He graduated from Cumberland University in 1893. [ 1 ] He studied the law under his uncle, and he was admitted to the bar in 1894. [ 1 ] Career Wilson practiced the law in Gallatin, Tennessee from 1894 to 1901. [ 1 ] He was a lawyer in Nashville, Tennessee from 1901 onward. [ 1 ] Wilson served as a member of the Tennessee House of Representatives from 1898 to 1903, representing Sumner County . [ 1 ] He also served as the Speaker of the House from 1901 to 1903. [ 1 ] In 1908, Wilson moved to New York and began practicing law there. In 1929 he was barred from practicing in the United States District Court for the Southern District of New York by Judge Thomas D. Thacher , who found that Wilson had gifted a car that was the property of a company he was the receiver of to the stepson of Francis A. Winslow , who was under investigation following allegations of impropriety in the selection of court-appointed receivers. [ 2 ] Wilson resigned from the New York State Bar on December 30, 1929. [ 3 ] Personal life and death Wilson married Anna Lackey in 1902. [ 1 ] He was a Freemason and a member of the Knights of Pythias . [ 1 ] He was a Presbyterian. [ 1 ] He died at his home in Washington, D.C. on February 5, 1953. [ 4 ] References 1 2 3 4 5 6 7 8 9 10 11 12 13 14 Allison, John (1905). Notable Men of Tennessee: Personal and Genealogical, with portraits . Atlanta, Georgia: Southern historical Association. pp. 110– 111. OCLC 2561350 . Retrieved September 19, 2025 – via Internet Archive . ↑ \"Wilson Disbarred by Federal Court\" . The New York Times . March 16, 1929. pp. 1, 10 . Retrieved September 19, 2025 – via Internet Archive. ↑ \"Wilson and Eaton Quit State Bar\" . The New York Times . December 31, 1929. p. 10 . Retrieved September 19, 2025 – via Internet Archive. ↑ \"Bright Wilson, Former Times Official, Dies\" . The Asheville Times . February 9, 1953. p. 11 . Retrieved September 19, 2025 – via Newspapers.com. This Tennessee politician–related article is a stub . You can help Wikipedia by adding missing information . v t e"
+ },
+ "constraint": {
+  "n": 12,
+  "name": "What vanished",
+  "rule": "The work must be about something that is no longer there.",
+  "after": "Leonard"
+ },
+ "presentation": {
+  "chaos_dial": 3
+ },
+ "rolled_at": "2026-12-09T15:32:30.947Z",
+ "richness": {
+  "score": 6.7,
+  "of": 10,
+  "kind": "rich",
+  "stub": false,
+  "first_move": "name everyone",
+  "counts": {
+   "names": 37,
+   "years": 12,
+   "numbers": 94,
+   "record_ids": 0,
+   "raw_fields": 3,
+   "words": 596
+  },
+  "sample_names": [
+   "Edgar Bright Wilson",
+   "Tennessee House of Representatives",
+   "Mary Graves",
+   "Samuel Franklin Wilson",
+   "Edgar Bright Wilson Born",
+   "Chapel Hill",
+   "Died February",
+   "Education Chapel Hill Academy Cumberland University Occupations Lawyer",
+   "Democratic Party Spouse Anna Lackey",
+   "Children Edgar Bright Wilson Jr",
+   "Wilson Mary Graves Relatives Samuel Franklin Wilson",
+   "Edgar Brighton Wilson"
+  ]
+ }
+}
