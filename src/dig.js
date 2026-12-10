@@ -16,7 +16,8 @@ export const WALL_TOOLS = [
   { name: "set_question", description: "Day 1 only: record your first notice (what you fixed on in the starting point) and your question.", input_schema: { type: "object", properties: { first_notice: { type: "string" }, question: { type: "string" } }, required: ["first_notice", "question"] } },
   { name: "reject_roll", description: "Day 1 only, once a season: reject the starting point, with a reason. The registrar re-rolls tomorrow.", input_schema: { type: "object", properties: { reason: { type: "string" } }, required: ["reason"] } },
   { name: "log_move", description: "Name the move you are about to make, with a reason. Call before each research step. List the 2 to 4 links you could follow next, each scored for strangeness from 1 (the obvious next step) to 5 (a different field entirely); the registrar sometimes makes you take the strangest. A jump (move \"jump\") leaves the current field for another: give from_field and to_field.", input_schema: { type: "object", properties: { move: { type: "string" }, reason: { type: "string" }, options: { type: "array", items: { type: "object", properties: { link: { type: "string" }, strangeness: { type: "integer", minimum: 1, maximum: 5 } }, required: ["link", "strangeness"] } }, from_field: { type: "string" }, to_field: { type: "string" } }, required: ["move", "reason"] } },
-  { name: "pin_card", description: "Pin one fact to the wall. Documented and coincidence cards need a source URL you opened or saw in search results this season.", input_schema: { type: "object", properties: { fact: { type: "string" }, source: { type: "string" }, mark: { type: "string", enum: MARKS }, title: { type: "string", description: "Short name for the card, e.g. a person, place, document or date." }, thread: { type: "string", description: "The thread this card belongs to, in two to five words. Keep names stable; a new name starts a new thread." }, inside: { type: "boolean", description: "True if the fact comes from inside the primary material itself (the data, the object, the full text), not from writing about it." } }, required: ["fact", "mark", "title", "thread"] } },
+  { name: "no_pictures", description: "If the work should show no pictures or footage (for example, the subject is recent deaths and the only pictures are of victims), say why, once. Otherwise keep media as usual.", input_schema: { type: "object", properties: { why: { type: "string" } }, required: ["why"] } },
+  { name: "pin_card", description: "Pin one fact to the wall. A documented card needs a source page you actually opened (fetched), or the primary material; a search snippet is not enough: file it as a lead or fetch the page. A coincidence card needs a source you opened or saw in results.", input_schema: { type: "object", properties: { fact: { type: "string" }, source: { type: "string" }, mark: { type: "string", enum: MARKS }, title: { type: "string", description: "Short name for the card, e.g. a person, place, document or date." }, thread: { type: "string", description: "The thread this card belongs to, in two to five words. Keep names stable; a new name starts a new thread." }, inside: { type: "boolean", description: "True if the fact comes from inside the primary material itself (the data, the object, the full text), not from writing about it." } }, required: ["fact", "mark", "title", "thread"] } },
   { name: "add_string", description: "Connect two cards by id with a verb, a type and a one-line reason.", input_schema: { type: "object", properties: { from: { type: "string" }, to: { type: "string" }, verb: { type: "string" }, type: { type: "string", enum: MARKS }, reason: { type: "string" } }, required: ["from", "to", "verb", "type", "reason"] } },
   { name: "add_lead", description: "File a loose end to follow later.", input_schema: { type: "object", properties: { text: { type: "string" } }, required: ["text"] } },
   { name: "note_hypothesis", description: "Write down what you think the connections mean, so far.", input_schema: { type: "object", properties: { text: { type: "string" } }, required: ["text"] } },
@@ -81,6 +82,9 @@ export function applyWallTool(state, day, name, input) {
         const h = host(input.source);
         if (!state.opened.some(u => u === input.source || host(u) === h)) return `Refused: ${input.source} isn't among the pages you opened or saw in results this season. Fetch it first.`;
       }
+      // Before the lock (proof run 4): eleven cards built from search snippets were marked documented, two of them from a page
+      // the artist had recorded as blocked. Documented now means a page you actually opened (or the primary material itself).
+      if (input.mark === "documented" && !wasFetched(state, input.source)) return `Refused: you haven't opened ${input.source}; you've only seen it in search results, or the fetch failed. Documented means a page you opened. Fetch it and pin again, or file what the snippet says as a lead (add_lead).`;
       const id = "K" + String(state.cards.length + 1).padStart(3, "0");
       state.cards.push({ id, title: input.title, fact: input.fact, source: input.source || null, mark: input.mark, thread: input.thread || "unthreaded", inside: !!input.inside, day });
       return `Pinned ${id}.`;
@@ -96,6 +100,7 @@ export function applyWallTool(state, day, name, input) {
     case "break_hypothesis": { const h = state.hypotheses.find(x => x.id === input.id); if (!h) return "No such hypothesis."; h.status = "broken"; h.by = input.by; T.push({ day, kind: "hyp_broken", text: `${h.id} broken: ${input.by}` }); return "Struck, and kept."; }
     case "pin_breaker": { const h = state.hypotheses.find(x => x.id === input.id); if (!h) return "No such hypothesis."; h.breaker = input.breaker; T.push({ day, kind: "breaker", text: `${h.id}: ${input.breaker}` }); return "Pinned."; }
     case "log_unused": T.push({ day, kind: "unused", text: input.why, url: input.url }); return "Logged.";
+    case "no_pictures": state.no_pictures = { why: input.why, day }; T.push({ day, kind: "no_pictures", text: input.why }); return "Filed.";
     case "keep_promise": { state.promise = { done: input.done, what: input.what, day }; T.push({ day, kind: "promise", text: `${input.done ? "kept" : "not kept"}: ${input.what}` }); return "Filed."; }
     case "last_look": { (state.last_look ||= []).push({ ...input, day }); T.push({ day, kind: "last_look", text: `${input.result}: ${input.url} (${input.why}) ${input.finding}`, url: input.url }); return `Filed (${state.last_look.length}).`; }
     case "end_session": {
@@ -115,6 +120,14 @@ export function applyWallTool(state, day, name, input) {
   return "Unknown tool.";
 }
 
+const norm = u => String(u || "").replace(/^https?:\/\/(www\.)?/i, "").replace(/#.*$/, "").replace(/\/+$/, "").toLowerCase();
+export function wasFetched(state, url) {
+  const urls = String(url || "").match(/https?:\/\/[^\s;,]+/g) || [];
+  if (!urls.length) return false;
+  const pages = new Set([...(state.fetched || []), ...state.trail.filter(t => t.kind === "opened").map(t => t.url), state.roll?.item?.url, state.roll?.primary?.url].filter(Boolean).map(norm));
+  return urls.some(u => pages.has(norm(u)));
+}
+
 // Record what the server-side tools did, from the content blocks they return.
 function recordServerBlocks(state, day, content) {
   for (const b of content) {
@@ -122,7 +135,8 @@ function recordServerBlocks(state, day, content) {
     if (b.type === "server_tool_use" && b.name === "web_fetch") state.trail.push({ day, kind: "fetch", text: b.input?.url, url: b.input?.url });
     if (b.type === "web_search_tool_result" && Array.isArray(b.content)) for (const r of b.content) if (r.url) state.opened.push(r.url);
     if (b.type === "web_fetch_tool_result") {
-      const u = b.content?.url || b.content?.content?.source?.url; if (u) { state.opened.push(u); state.trail.push({ day, kind: "opened", text: b.content?.content?.title || u, url: u }); }
+      const u = b.content?.url || b.content?.content?.source?.url, failed = b.content?.type === "web_fetch_tool_error";
+      if (u) { state.opened.push(u); if (!failed) { state.trail.push({ day, kind: "opened", text: b.content?.content?.title || u, url: u }); (state.fetched ||= []).push(u); } }
       const src = b.content?.content?.source;
       if (src && src.type === "text" && typeof src.data === "string") remember(state, src.data);
     }

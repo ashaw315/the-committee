@@ -106,6 +106,7 @@
     "critic_reading": true,
     "artist_position": true,
     "promises": true,
-    "last_look": true
+    "last_look": true,
+    "thesis_on_wall": true
   }
 }

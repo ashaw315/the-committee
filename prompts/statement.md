@@ -10,4 +10,6 @@ Four parts, each paragraph marked:
 
 Then a short paragraph on any absence the work leaves open on purpose (absence).
 
-Return JSON only: {"title": string, "position": number, "against_position": number, "claim": string, "paragraphs": [{"part": "found|means|against|follows|absence", "mark": "documented|made|absence", "text": string, "sources": [url]}]}
+Your claim must have been on the wall: give the id of the kept hypothesis it grows from in "from_hypothesis". A claim can narrow or sharpen that hypothesis, but it cannot be new at the desk. If no kept hypothesis supports what you want to say, say the narrower thing a kept hypothesis does support.
+
+Return JSON only: {"title": string, "position": number, "against_position": number, "from_hypothesis": string, "claim": string, "paragraphs": [{"part": "found|means|against|follows|absence", "mark": "documented|made|absence", "text": string, "sources": [url]}]}

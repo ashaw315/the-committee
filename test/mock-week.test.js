@@ -36,6 +36,8 @@ assert.match(rel, /Press enquiries: n\/a/);
 const st = freshState(1, { susceptibility_start: 0.3 });
 assert.match(applyWallTool(st, 1, "pin_card", { title: "x", fact: "y", mark: "documented", source: "https://nowhere.example/a" }), /Refused/, "no unopened sources");
 st.opened.push("https://ok.example/a");
+assert.match(applyWallTool(st, 1, "pin_card", { title: "x", fact: "y", mark: "documented", source: "https://ok.example/a" }), /Refused: you haven't opened/, "seen in results is not documented");
+(st.fetched ||= []).push("https://ok.example/a");
 assert.match(applyWallTool(st, 1, "pin_card", { title: "x", fact: "y", mark: "documented", source: "https://ok.example/a" }), /Pinned K001/);
 applyWallTool(st, 1, "pin_card", { title: "z", fact: "w", mark: "made" });
 assert.match(applyWallTool(st, 1, "add_string", { from: "K001", to: "K002", verb: "linked to", type: "made", reason: "r" }), /real verb/, "strings need verbs");
@@ -145,3 +147,15 @@ console.log("door rotation: all checks passed");
   assert.ok(checkPage("index.html", "")[0].includes("content"), "missing content is refused");
 }
 console.log("cut-off pages: all checks passed");
+
+// Before the lock: documented means opened
+{
+  const { wasFetched } = await import("../src/dig.js");
+  const st = { fetched: ["https://example.org/a"], trail: [{ kind: "opened", url: "https://www.example.org/b/" }], roll: { item: { url: "https://en.wikipedia.org/wiki/X" } } };
+  assert.ok(wasFetched(st, "http://example.org/a#x"), "a fetched page counts");
+  assert.ok(wasFetched(st, "https://example.org/b"), "an opened page counts");
+  assert.ok(wasFetched(st, "https://en.wikipedia.org/wiki/X"), "the starting point counts");
+  assert.ok(wasFetched(st, "https://seen.example/c; https://example.org/a"), "one opened source among several counts");
+  assert.ok(!wasFetched(st, "https://example.org/c"), "a page only seen in results does not count");
+}
+console.log("documented means opened: all checks passed");

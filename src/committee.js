@@ -1,7 +1,7 @@
 // The curator's studio visit (Day 3) and the committee's responses (Day 7).
 import fs from "node:fs";
 import path from "node:path";
-import { artistPosition } from "./dig.js";
+import { artistPosition, wasFetched } from "./dig.js";
 import { check, strings, setAt, withdraw, report, fromStore, fromTexts, either, QUOTE_MAX } from "./originality.js";
 import { prompt, jsonOf, track } from "./lib/claude.js";
 
@@ -70,6 +70,12 @@ export async function statement({ client, root, cfg, state, roll, previous = [],
     `Here is your draft statement, then every card on your wall. Before anyone sees the statement, test it against the wall as a hostile reader would.\n1. Check every date and sequence your claim depends on: could the thing you say was skipped, hidden or ignored have existed at that moment?\n2. Find any card that contradicts or undercuts the claim, especially your own cards.\n3. Find any sentence marked documented that is really your inference, and mark it made.\n4. If the claim survives, keep it and put the strongest card against it in the "against" paragraph. If it does not, narrow it to what the wall does support; a smaller true claim beats a larger broken one.\nReturn the revised statement in the same JSON shape, with one extra field "check": a short list of what you tested and what you changed.\n\nDRAFT:\n${JSON.stringify(draft)}\n\nEVERY CARD:\n${fullWall}\n\nSTRINGS:\n${strings}`,
     cfg.models.statement, "artist: claim check", fromStore(state));
   let final = checked;
+  // Before the lock (proof runs 2 and 4): the thesis arrived at the desk, in none of the logged hypotheses. It must come from the wall.
+  const kept = new Set(state.hypotheses.filter(h => h.status !== "broken").map(h => h.id));
+  if (cfg.features?.thesis_on_wall !== false && kept.size && !kept.has(final.from_hypothesis)) {
+    log(`  statement's claim cites ${final.from_hypothesis || "no hypothesis"}; sent back to ground it on the wall`);
+    final = await ask(client, cfg, state, system, `Your claim must grow from a kept hypothesis on the wall, and "from_hypothesis" ${final.from_hypothesis ? `names ${final.from_hypothesis}, which is not a kept hypothesis` : "is empty"}. The kept hypotheses are:\n${state.hypotheses.filter(h => h.status !== "broken").map(h => `${h.id}: ${h.text}`).join("\n")}\nRewrite the claim (and the statement where it depends on it) so it narrows or sharpens one of these, and name it. Keep every fact and mark honest. Same JSON shape, with the "check" field.\n\nSTATEMENT:\n${JSON.stringify(final)}`, cfg.models.statement, "artist: claim check", fromStore(state));
+  }
   // A position argued two seasons running is sent back once.
   const lastPos = previous.at(-1)?.statement?.position;
   if (lastPos != null && final.position === lastPos) {
@@ -85,7 +91,15 @@ function retrieve(root, query, k = 8) {
   return import("minisearch").then(({ default: MiniSearch }) => {
     const raw = JSON.parse(fs.readFileSync(p, "utf8"));
     const ms = MiniSearch.loadJS(raw.index, { fields: ["text", "title"], storeFields: ["title", "text", "page"] });
-    return ms.search(query, { prefix: true, fuzzy: 0.1 }).slice(0, k).map(r => ({ id: r.id, title: r.title, page: r.page, text: r.text }));
+    // Before the lock: the critic kept leaning on one essay because its passages always ranked first.
+    // At most two passages from any one text, so a second and third voice reach the critic.
+    const base = t => String(t || "").split(/,\s*(?:part\s|p\.)/)[0].trim();
+    const per = {}, out = [];
+    for (const r of ms.search(query, { prefix: true, fuzzy: 0.1 }).slice(0, 200)) {
+      const b = base(r.title); if ((per[b] = (per[b] || 0) + 1) > 2) continue;
+      out.push({ id: r.id, title: r.title, page: r.page, text: r.text }); if (out.length >= k) break;
+    }
+    return out;
   });
 }
 
@@ -104,7 +118,7 @@ export async function day7({ client, root, cfg, state, roll, statementDoc, work,
   const release = [pr.opening, pr.key_work, ...(pr.rest || []), pr.lineage, pr.quote ? `"${pr.quote.text}"` : "", pr.bio].filter(Boolean).join("\n");
   const priorReviews = previous.map(p => `Season ${p.season}: "${p.critic?.headline || p.critic?.title || ""}" (${p.critic?.verdict || "?"})`).join("\n") + (previous.length ? `\n\nTHE ARTIST'S EARLIER CLAIMS:\n${earlierClaims(previous)}` : "");
   const c = await ask(client, cfg, state, prompt(root, "shared", "critic") + "\n\nPOSITION PAPER:\n" + position(root, "critic"),
-    `Season ${state.season} of ${cfg.seasons}${every4 ? " (write the longer essay too)" : ""}${final ? " (final season: write the monograph essay)" : ""}.\nTHE WORK:\n${workText}\n\nTHE ARTIST'S STATEMENT:\n${stText}\n\nSPACE'S PRESS RELEASE:\n${release}\n\nSPACE'S EXHIBITION TEXT:\n${(g.exhibition_text || []).join("\n")}\n\n${facts}\n\nFrames:\n${wallText(state, 60)}\n\nThe dig:\n${trailText(state)}\n\nYOUR EARLIER REVIEWS:\n${priorReviews || "(none: this is the first)"}\n\nPASSAGES FROM YOUR READING:\n${passages.map(p => `[${p.id}] ${p.title}, p.${p.page}: ${p.text}`).join("\n\n") || "(no reading indexed yet; say so)"}\n\nEVERY CARD WITH ITS SOURCE (check here before you say something was or wasn't opened):\n${state.cards.map(c => `${c.id} [${c.mark}] ${c.title}${c.source ? " <" + c.source + ">" : " (no source)"}`).join("\n")}\n\nPAGES THE ARTIST OPENED OR SAW IN RESULTS:\n${[...new Set(state.opened)].slice(0, 250).join("\n")}`, cfg.models.critic, "critic", either(fromStore(state), fromTexts(passages.map(p => p.text))));
+    `Season ${state.season} of ${cfg.seasons}${every4 ? " (write the longer essay too)" : ""}${final ? " (final season: write the monograph essay)" : ""}.\nTHE WORK:\n${workText}\n\nTHE ARTIST'S STATEMENT:\n${stText}\n\nSPACE'S PRESS RELEASE:\n${release}\n\nSPACE'S EXHIBITION TEXT:\n${(g.exhibition_text || []).join("\n")}\n\n${facts}\n\nFrames:\n${wallText(state, 60)}\n\nThe dig:\n${trailText(state)}\n\nYOUR EARLIER REVIEWS:\n${priorReviews || "(none: this is the first)"}\n\nPASSAGES FROM YOUR READING:\n${passages.map(p => `[${p.id}] ${p.title}, p.${p.page}: ${p.text}`).join("\n\n") || "(no reading indexed yet; say so)"}\n\nEVERY CARD WITH ITS SOURCE (check here before you say something was or wasn't opened):\n${state.cards.map(c => `${c.id} [${c.mark}] ${c.title}${c.source ? " <" + c.source + ">" : " (no source)"}`).join("\n")}\n\nPAGES THE ARTIST ACTUALLY OPENED:\n${[...new Set(state.fetched || state.trail.filter(t => t.kind === "opened").map(t => t.url))].slice(0, 200).join("\n")}\n\nPAGES IT ONLY SAW IN SEARCH RESULTS (or failed to open):\n${[...new Set(state.opened)].filter(u => !wasFetched(state, u)).slice(0, 150).join("\n")}`, cfg.models.critic, "critic", either(fromStore(state), fromTexts(passages.map(p => p.text))));
   const visit = state.visit ? state.visit.exchanges.map(e => `${e.speaker}: ${e.text}`).join("\n") : "";
   const i = await ask(client, cfg, state, prompt(root, "shared", "institution") + "\n\nPOSITION PAPER:\n" + position(root, "institution"),
     `THE WORK:\n${workText}\nStatement: ${statementDoc.title}. Claim: ${statementDoc.claim || ""}\n${facts}\nAlready in the collection or passed over:\n${previous.map(p => `Season ${p.season}, ${p.work?.title || "?"}: ${p.institution?.decision || "?"}`).join("\n") || "(nothing yet)"}\nCurator's studio visit:\n${visit}\nThe critic's review, "${c.headline || ""}":\n${(c.review || []).join("\n")}`, cfg.models.institution, "institution", fromStore(state));
