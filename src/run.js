@@ -95,8 +95,10 @@ async function step(client, season, n) {
     if (!state.stopped) await session({ client, root: ROOT, cfg, state, roll: state.roll, day, extras: { ...extras, day, visit: day === 3 ? state.visit.exchanges.map(e => `${e.speaker}: ${e.text}`).join("\n") + (state.visit.taken_on_board ? `\nYou said you would take on board: ${state.visit.taken_on_board}` : "") : "" }, mediaDir: siteDir, log });
     else log(`  dig already stopped on Day ${state.stopped.day}: ${state.stopped.why}`);
   } else if (n === 5) {
-    const st = await statement({ client, root: ROOT, cfg, state, roll: state.roll, previous: prev, log });
-    A.file_once("statement.json", st);
+    // Bug fix (proof run 4): a build that failed after the statement was filed must resume from the filed statement.
+    let st = Archive.load(OUT, season, "statement.json");
+    if (st) log("  resumed from the filed statement");
+    else { st = await statement({ client, root: ROOT, cfg, state, roll: state.roll, previous: prev, log }); A.file_once("statement.json", st); }
     const payload = { season, dates, roll: state.roll, first_notice: state.first_notice, question: state.question, cards: state.cards, strings: state.strings, trail: state.trail, hypotheses: state.hypotheses, jumps: state.jumps || [], media: state.media || [], statement: st, visit: state.visit };
     writeData(siteDir, payload);
     const work = await make({ client, root: ROOT, cfg, state, roll: state.roll, statementDoc: st, outDir: siteDir, previous: prev, mock, log });
