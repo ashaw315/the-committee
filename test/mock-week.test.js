@@ -137,3 +137,11 @@ console.log("context trim: all checks passed");
   assert.deepEqual(Object.values(counts), [3, 3, 3, 3], "twelve seasons cover each door three times");
 }
 console.log("door rotation: all checks passed");
+
+// Bug fix: a cut-off write_page (no path or content) is refused, not a crash
+{
+  const { checkPage } = await import("../src/make.js");
+  assert.ok(checkPage(undefined, undefined)[0].includes("path"), "missing path is refused");
+  assert.ok(checkPage("index.html", "")[0].includes("content"), "missing content is refused");
+}
+console.log("cut-off pages: all checks passed");

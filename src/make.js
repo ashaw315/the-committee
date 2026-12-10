@@ -22,6 +22,8 @@ const TOOLS = [
 // The ceiling, checked by code: whatever the artist writes, these hold or the page is refused.
 export function checkPage(rel, content) {
   const problems = [];
+  // Bug fix (proof run 4): a reply cut off at the token limit arrives as a write_page with no path or content.
+  if (typeof rel !== "string" || !rel || typeof content !== "string" || !content) return ["write_page needs both a path and the file's content. If the page is long, split it: put the CSS and the script in their own files and write each with its own write_page"];
   if (!/^[a-z0-9][a-z0-9\-_/]*\.(html|css|js)$/i.test(rel) || rel.includes("..")) problems.push("path must be a plain .html, .css or .js file inside the season folder");
   if (rel === "roll.html" || rel === "data.js") problems.push(`${rel} is written by the registrar`);
   if (content.length > 400_000) problems.push("file over 400 KB");
@@ -69,7 +71,8 @@ export async function make({ client, root, cfg, state, roll, statementDoc, outDi
     const results = [];
     for (const u of uses) {
       if (u.name === "write_page") {
-        const probs = checkPage(u.input.path, u.input.content || "");
+        const probs = checkPage(u.input?.path, u.input?.content);
+        if (probs.length && msg.stop_reason === "max_tokens") probs.push("your reply was cut off at the length limit, so this file arrived incomplete; write it again in smaller files");
         if (probs.length) { results.push({ type: "tool_result", tool_use_id: u.id, is_error: true, content: "Refused: " + probs.join("; ") }); continue; }
         const f = path.join(outDir, u.input.path);
         fs.mkdirSync(path.dirname(f), { recursive: true });
