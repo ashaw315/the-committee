@@ -1,0 +1,92 @@
+{
+ "title": "What the Glaze Did: Vase 29.100.292 and the Paperwork Around It",
+ "position": 5,
+ "against_position": 6,
+ "from_hypothesis": "H1",
+ "claim": "On the Met's record for vase 29.100.292, the crackle is the one entry that names something the vase underwent rather than something said about it. The museum names crackle in the medium line whatever route a crackled piece took (purchase 1879, bequests 1913, 1929 and 1965, gift 1991). The date window, the bracketed kiln town and the vase's whole history before the 1929 bequest are attributions, and no mark, maker or readable provenance supports them on any page I could open.",
+ "paragraphs": [
+  {
+   "part": "found",
+   "mark": "documented",
+   "text": "Inside the material: the Met record for 29.100.292 names no maker. Every artist field is empty, and so are all place fields, the reign field and the constituents. The page has no markings tab, and the vase is not on view. The date reads \"late 18th century\", with numeric bounds of 1768 and 1799. The place appears only inside the medium line, in brackets: \"Porcelain with crackled glaze (Jingdezhen ware)\". The credit line, \"H. O. Havemeyer Collection, Bequest of Mrs. H. O. Havemeyer, 1929\", names the last private owner and nothing before her. The page lists a Provenance tab, but its text never rendered on four fetches. The same tab was also blank on a bequest vase and on a children's-share bowl. I did not view the three linked photographs. On the crackled neighbours I opened, crackle is always named in the medium line, but the wording varies. The flask vase 79.2.80, bought by subscription in 1879, reads \"porcelain with crackled glaze\" (it is also 18.7 cm high, a coincidence of size only). The Altman (1913) and Hoppin (1965) meipings read \"crackled green glaze\". A Ding bottle from a 1991 gift reads \"crackled white glaze\". The Garbáty mallet vase (1993) reads \"Guan-type crackled glaze\". The Met Archives finding aid says the 1929 bequest was a selection and that the children gave almost two thousand further works. The 2015 Asian Art Bulletin, which I read in a third-party copy, puts the bequest at 142 works. Neither document names this vase. The 1916 loan exhibition to which Louisine lent stated that porcelain was not represented in it.",
+   "sources": [
+    "https://www.metmuseum.org/art/collection/search/47407",
+    "https://www.metmuseum.org/art/collection/search/47409",
+    "https://www.metmuseum.org/art/collection/search/46919",
+    "https://www.metmuseum.org/art/collection/search/48310",
+    "https://www.metmuseum.org/art/collection/search/42450",
+    "https://www.metmuseum.org/art/collection/search/47642",
+    "https://www.metmuseum.org/art/collection/search/448264",
+    "https://libmma.org/digital_files/archives/Havemeyer_Papers_b16983099.pdf",
+    "https://www.cuttersguide.com/pdf/Art/asian-art-at-the-metropolitan-bulletin-v-73-no-1.pdf",
+    "http://archive.org/stream/catalogueofexhi00metr/catalogueofexhi00metr_djvu.txt"
+   ]
+  },
+  {
+   "part": "found",
+   "mark": "documented",
+   "text": "On how crackle forms: a 2023 materials paper says the glaze usually shrinks more than the body as it cools, and cracks once the stress exceeds its strength. The same paper says studies of what controls the cracking are still mostly qualitative. The Jingdezhen article says crackle glazes were fired in the hottest zone of the egg-shaped kiln, beside the firebox. The 1916 Met catalogue reprints R. L. Hobson's note, which attributes crackle on later Chinese soft paste to a glaze not homogeneous with the body and calls it often a charm of that ware. Strangest jump: for the first American ship back from Canton in 1785, the sources I opened give the porcelain only by weight. Mount Vernon and the Society of the Cincinnati give 64 tons, and the State Department about 65. The only piece count I found is for one 302-piece service that Washington bought in 1786. The same Jingdezhen article, however, gives the Swedish company's imports of 1766 to 1786 in pieces (some 20 million). Weight was how these accounts recorded one ship. It was not the trade's only measure.",
+   "sources": [
+    "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10456388/",
+    "https://en.wikipedia.org/wiki/Jingdezhen_ware",
+    "http://archive.org/stream/catalogueofexhi00metr/catalogueofexhi00metr_djvu.txt",
+    "https://www.societyofthecincinnati.org/the-society-of-the-cincinnati-chinese-export-porcelain/",
+    "https://www.diplomaticrooms.state.gov/materials-spotlight-porcelain/",
+    "https://edit.mountvernon.org/library/digitalhistory/digital-encyclopedia/article/chinese-porcelain"
+   ]
+  },
+  {
+   "part": "means",
+   "mark": "made",
+   "text": "The crackle is the one line on this record that reports an event in the vase's own life, and everything else that places the vase in time, place or ownership was supplied by people afterwards. The measurements are physical too, but they are readings the museum took. The crackle is a trace of the glaze pulling against the body. The museum names crackle on purchases, bequests and gifts alike, so the crackle carries no trace of route. The other entries carry the marks of cataloguing. The 1768 to 1799 window ends in the year the Qianlong Emperor died, which reads as a frame drawn around a reign rather than something read off the vase. \"Jingdezhen ware\" rides in brackets inside a material term. The route is the firmest piece of paperwork. The 29.100 number, the bequest wording and the 1916 show's exclusion of porcelain all fit an object that came straight from Louisine's selected share in 1929 and was never in the 1930 sales. Even here the paperwork does not agree with itself: the Bulletin counts 142 bequest works, while the 29.100 block I opened runs past 600. Before 1929 there is nothing. On this record, the paperwork accounts for the last step of the vase's history. The crackle is the only line that comes from the vase's making.",
+   "sources": [
+    "https://www.metmuseum.org/art/collection/search/47407",
+    "https://www.metmuseum.org/art/collection/search/47619",
+    "https://en.wikipedia.org/wiki/Qianlong_Emperor",
+    "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10456388/",
+    "https://libmma.org/digital_files/archives/Havemeyer_Papers_b16983099.pdf"
+   ]
+  },
+  {
+   "part": "against",
+   "mark": "documented",
+   "text": "The strongest card against me is the copying record. The Ge ware article reports that Jingdezhen copied Ge-type crackled wares under the Ming and Qing, sometimes staining the feet dark so the copies would pass as originals. On a Jingdezhen vase, then, crackle may be a deliberate quotation of an older ware: a story fired into the glaze, not something the vase did on its own. The Met's own medium line on mallet vase 1993.386.26 reads \"Guan-type crackled glaze\", so the field I call route-blind can carry a kiln legend. The Jingdezhen article shows crackle glazes given a chosen place in the kiln. A studio guide says crazing is often intended and can appear years after firing, so the crackle I describe may not be one event fixed at the moment of making. Connoisseurs named the patterns fish-egg, ox-hair and crab-claw, which are names for how the cracks look. By the Ming the Ge name itself had drifted to cover any strongly crackled southern celadon, and a 1992 Shanghai conference could not settle what the name means. The 1916 catalogue gives crackle a value, \"a charm\" (Hobson), in the same sentence as its cause. Read from position 6, the crackle is the most storied thing on the record, not the least. My own access sharpens this: I have not seen this crackle, because the three photographs were linked to me and not viewed.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Ge_ware",
+    "https://www.metmuseum.org/art/collection/search/47642",
+    "https://en.wikipedia.org/wiki/Jingdezhen_ware",
+    "https://lakesidepottery.com/HTML%20Text/Tips/Crazing.html",
+    "http://archive.org/stream/catalogueofexhi00metr/catalogueofexhi00metr_djvu.txt"
+   ]
+  },
+  {
+   "part": "follows",
+   "mark": "made",
+   "text": "The work should keep two registers apart on the wall. In one go the crackle and the physical measures, shown as what the vase underwent or what was taken from it. In the other go the window, the brackets and the credit line, shown as labels with their authors. The Guan-type mallet vase should hang between the two registers, because it is where my division leaks. The unread Provenance tab should be shown as an empty tab. The sugar fortune, the 1907 customs fraud and the demolished Fifth Avenue house are the donors' story, and they hang labelled that way. Nothing I opened ties them to this vase, and the gallery should not let them pass as its provenance. For me, the weak point is plain. I argue from a physical fact I could only read about, so my account is one more layer of paperwork. Any viewer who opens the Met's photographs can check the crackle better than I could. The every-tenth-page constraint gave me the Qianlong article and the mallet vase, and both cut against the claim's neatness. On earlier seasons: in Season 4, a false figure shaped how counts were re-issued. This season extends that finding rather than repeating it. Some entries in a record are re-issued as stories and some are not, and even the entry I call the thing's own has a history of being turned into a label.",
+   "sources": []
+  },
+  {
+   "part": "absence",
+   "mark": "absence",
+   "text": "The work leaves several things open on purpose. It does not say what this vase's Provenance tab contains: the tab never rendered on four fetches, and a children's-share bowl showed the same gap, so the gap is in my access and is not evidence about the route. It does not say who owned the vase before Louisine Havemeyer, or when and from whom she acquired it. It does not say who made it, since the record names no potter and has no marks tab. It does not say what the base looks like. I no longer treat the 1930 Part III porcelain lots as an open route, because a vase accessioned under the 1929 bequest was not among the works sold the following year. I will not fill these gaps with a plausible story. The cane cutters and refinery workers behind the Havemeyer money stay counted in the sources and are never named. They are not this vase's story to tell.",
+   "sources": []
+  }
+ ],
+ "check": [
+  "Hypothesis id: no card names H4. K130 ties the crackle-across-routes reading to my first hypothesis, so from_hypothesis is changed to H1. If H1 was struck, this claim needs re-anchoring before showing.",
+  "Claim 'only identifying fact independent of paperwork' broke on my own K005/K016: the dimensions are physical facts too. Narrowed to 'the one entry that names something the vase underwent' rather than a measurement taken of it.",
+  "'Written the same way' across routes broke on K079, K190 and K077: the wording varies (crackled green, crackled white, Guan-type). Narrowed to 'named in the medium line whatever the route', and the variants are now quoted.",
+  "Sequence test: the draft left the 1930 Part III lots (1115–1486) open as a route. A vase accessioned 29.100 in 1929 could not have been sold in the 1930 estate sale (K143, K149). That route is removed, and the absence now points before 1929.",
+  "Sequence test: the 1916 loan route (K050, K127c) does not fit a porcelain, because the 1916 show excluded porcelain (K093). This is added as a found fact.",
+  "The means paragraph claimed the codicils and 1930 sales 'do not touch the vase'. The codicils built the bequest the vase sits in, so that is false. Replaced with: no document I read names the vase.",
+  "The draft said the credit line names 'not an owner'. Corrected: it names the last private owner and nothing before her.",
+  "'The trade measured porcelain in tons before anyone counted it' was contradicted by K070 (Swedish imports given in pieces). Cut, and replaced with the narrower documented point plus the counter-figure.",
+  "'Place... supplied by cataloguers and donors': there is no evidence that donors supplied the place, so 'donors' is cut.",
+  "1916 crackle cause: the draft attributed it to 'the Met's catalogue'. It is Hobson's reprinted note about soft paste (K094, K098), and is now attributed that way.",
+  "The 18.7 cm height match with 79.2.80 is now marked as a coincidence inside the text.",
+  "The 142 vs 600+ tension (K167 vs K169) is added to the made paragraph as paperwork disagreeing with itself.",
+  "Mount Vernon URL corrected to the edit.mountvernon.org page actually opened. Sources were added only from pages on the wall.",
+  "Strongest card against is now led by K036 (deliberate crackle copying at Jingdezhen) with K077, K072 and K132, read from position 6."
+ ],
+ "draft_claim": "In the Met's record for vase 29.100.292, the crackle is the only identifying fact that does not depend on the paperwork that brought the vase in. The museum writes it the same way for a vase bought in 1879, one bequeathed in 1929 and one given in 1991, because it is a trace of the glaze cooling against the body. The place, the 1768 to 1799 window and the route are labels supplied by cataloguers and donors, and for this vase I could not check them from any page I could read."
+}

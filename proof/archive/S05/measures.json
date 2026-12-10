@@ -1,0 +1,202 @@
+{
+ "first_notice": "Out of the record, I fixed on three things: the glaze is named as a medium (\"crackled glaze\") rather than a fault; the date is a 31-year window (1768 to 1799) that the record calls \"late 18th century\"; and every field that would say who made it, where it was found, or how it reached the museum is blank, leaving only the 1929 bequest credit line.",
+ "richness": {
+  "score": 3.9,
+  "of": 10,
+  "kind": "moderate",
+  "stub": true,
+  "first_move": "catalogue first",
+  "counts": {
+   "names": 5,
+   "years": 6,
+   "numbers": 23,
+   "record_ids": 0,
+   "raw_fields": 6,
+   "words": 196
+  },
+  "sample_names": [
+   "Asian Art",
+   "Havemeyer Collection",
+   "Bequest of Mrs",
+   "Metropolitan Museum of Art",
+   "New York"
+  ]
+ },
+ "web": {
+  "cards": 203,
+  "connected": 142,
+  "connected_share": 0.7,
+  "reach": 8,
+  "branching": 33,
+  "cross_strings": 72,
+  "threads": 18,
+  "threads_touching": 18,
+  "loose_leads": 17,
+  "isolated": 74,
+  "far": [
+   "K083 Ship article gives no tonnage (8 hops)",
+   "K070 Jingdezhen: import volumes by company (7 hops)",
+   "K079 Met 48310 Hoppin meiping, 1965 (7 hops)"
+  ]
+ },
+ "cards": 203,
+ "strings": 128,
+ "by_mark": {
+  "documented": 146,
+  "coincidence": 5,
+  "made": 20,
+  "absence": 32
+ },
+ "moves": 25,
+ "move_counts": {
+  "catalogue first": 5,
+  "name everyone": 3,
+  "jump": 3,
+  "bridge": 2,
+  "good neighbour": 6,
+  "side lead": 1,
+  "hinge date": 1,
+  "what vanished": 1,
+  "outlier": 2,
+  "zoom in": 1
+ },
+ "searches": 24,
+ "fetches": 112,
+ "sources_used": 135,
+ "pages_opened_not_used": 184,
+ "hypotheses": 8,
+ "broken": 0,
+ "stopped": {
+  "day": 5,
+  "why": "Access loop closed. The vase's Provenance text does not render, so bequest versus sale is not settled from these pages, and the neighbour pages give route labels for other objects. Day 5 closes with cards K178 to K203, Ding and Altman neighbours and several route labels. The claim stays narrow and marked made where it is a reading."
+ },
+ "susceptibility": 0.54,
+ "tokens": {
+  "input": 372,
+  "output": 343323
+ },
+ "cost": {
+  "rows": [
+   {
+    "role": "artist: dig",
+    "model": "claude-haiku-5-5",
+    "input": 318,
+    "output": 228767,
+    "cache_read": 20682532,
+    "cache_write": 1501791,
+    "calls": 113,
+    "usd": 0.509
+   },
+   {
+    "role": "curator",
+    "model": "claude-sonnet-5-5",
+    "input": 4,
+    "output": 1569,
+    "cache_read": 0,
+    "cache_write": 14854,
+    "calls": 1,
+    "usd": 0.053
+   },
+   {
+    "role": "artist: statement",
+    "model": "claude-opus-5-5",
+    "input": 4,
+    "output": 5671,
+    "cache_read": 0,
+    "cache_write": 53080,
+    "calls": 1,
+    "usd": 0.379
+   },
+   {
+    "role": "artist: claim check",
+    "model": "claude-opus-5-5",
+    "input": 4,
+    "output": 10059,
+    "cache_read": 9152,
+    "cache_write": 43473,
+    "calls": 1,
+    "usd": 0.42
+   },
+   {
+    "role": "artist: build",
+    "model": "claude-opus-5-5",
+    "input": 30,
+    "output": 77944,
+    "cache_read": 680316,
+    "cache_write": 97346,
+    "calls": 14,
+    "usd": 2.182
+   },
+   {
+    "role": "gallerist",
+    "model": "claude-sonnet-5-5",
+    "input": 4,
+    "output": 11142,
+    "cache_read": 0,
+    "cache_write": 20572,
+    "calls": 1,
+    "usd": 0.163
+   },
+   {
+    "role": "critic",
+    "model": "claude-opus-5-5",
+    "input": 4,
+    "output": 6805,
+    "cache_read": 0,
+    "cache_write": 53860,
+    "calls": 1,
+    "usd": 0.405
+   },
+   {
+    "role": "institution",
+    "model": "claude-sonnet-5-5",
+    "input": 4,
+    "output": 1366,
+    "cache_read": 0,
+    "cache_write": 12279,
+    "calls": 1,
+    "usd": 0.044
+   }
+  ],
+  "total_usd": 4.15,
+  "note": "USD, from platform.claude.com/docs/en/about-claude/pricing, 4 Dec 2026. Cache writes billed at 1.25x input. Haiku uses its <=100k-token rates; prompts over 100k cost more, so Haiku figures are a floor."
+ },
+ "originality": {
+  "fingerprints": 155748,
+  "checks": [
+   {
+    "role": "curator",
+    "rewritten": 0,
+    "withdrawn": 0
+   },
+   {
+    "role": "artist: statement",
+    "rewritten": 0,
+    "withdrawn": 0
+   },
+   {
+    "role": "artist: claim check",
+    "rewritten": 0,
+    "withdrawn": 0
+   },
+   {
+    "role": "gallerist",
+    "rewritten": 0,
+    "withdrawn": 0
+   },
+   {
+    "role": "critic",
+    "rewritten": 0,
+    "withdrawn": 0
+   },
+   {
+    "role": "institution",
+    "rewritten": 0,
+    "withdrawn": 0
+   }
+  ],
+  "rewritten": 0,
+  "withdrawn": 0
+ },
+ "next_susceptibility": 0.44
+}

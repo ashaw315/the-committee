@@ -1,0 +1,56 @@
+{
+ "season": 5,
+ "seed": 1156648421,
+ "door": "museum_object",
+ "item": {
+  "title": "Vase",
+  "url": "https://www.metmuseum.org/art/collection/search/47407",
+  "summary": "late 18th century. Porcelain with crackled glaze (Jingdezhen ware). China",
+  "raw": {
+   "source": "met",
+   "objectID": 47407,
+   "department": "Asian Art",
+   "creditLine": "H. O. Havemeyer Collection, Bequest of Mrs. H. O. Havemeyer, 1929",
+   "accessionNumber": "29.100.292",
+   "classification": "Ceramics"
+  }
+ },
+ "fault": null,
+ "primary": {
+  "what": "full museum record (The Met)",
+  "url": "https://www.metmuseum.org/art/collection/search/47407",
+  "text": "{\n \"objectID\": 47407,\n \"isHighlight\": false,\n \"accessionNumber\": \"29.100.292\",\n \"accessionYear\": \"1929\",\n \"isPublicDomain\": true,\n \"department\": \"Asian Art\",\n \"objectName\": \"Vase\",\n \"title\": \"Vase\",\n \"culture\": \"China\",\n \"period\": \"Qing dynasty (1644–1911)\",\n \"dynasty\": \"\",\n \"reign\": \"\",\n \"portfolio\": \"\",\n \"artistRole\": \"\",\n \"artistPrefix\": \"\",\n \"artistDisplayName\": \"\",\n \"artistDisplayBio\": \"\",\n \"artistSuffix\": \"\",\n \"artistAlphaSort\": \"\",\n \"artistNationality\": \"\",\n \"artistBeginDate\": \"\",\n \"artistEndDate\": \"\",\n \"artistGender\": \"\",\n \"artistWikidata_URL\": \"\",\n \"artistULAN_URL\": \"\",\n \"objectDate\": \"late 18th century\",\n \"objectBeginDate\": 1768,\n \"objectEndDate\": 1799,\n \"medium\": \"Porcelain with crackled glaze (Jingdezhen ware)\",\n \"dimensions\": \"H. 7 3/8 in. (18.7 cm); Diam. 4 in. (10.2 cm)\",\n \"measurements\": [\n  {\n   \"elementName\": \"Overall\",\n   \"elementDescription\": null,\n   \"elementMeasurements\": {\n    \"Diameter\": 10.16002,\n    \"Height\": 18.732538\n   }\n  },\n  {\n   \"elementName\": \"Diam. of foot\",\n   \"elementDescription\": null,\n   \"elementMeasurements\": {\n    \"Diameter\": 6.350013\n   }\n  },\n  {\n   \"elementName\": \"Diam. of rim\",\n   \"elementDescription\": null,\n   \"elementMeasurements\": {\n    \"Diameter\": 4.127508\n   }\n  }\n ],\n \"creditLine\": \"H. O. Havemeyer Collection, Bequest of Mrs. H. O. Havemeyer, 1929\",\n \"geographyType\": \"\",\n \"city\": \"\",\n \"state\": \"\",\n \"county\": \"\",\n \"country\": \"\",\n \"region\": \"\",\n \"subregion\": \"\",\n \"locale\": \"\",\n \"locus\": \"\",\n \"excavation\": \"\",\n \"river\": \"\",\n \"classification\": \"Ceramics\",\n \"rightsAndReproduction\": \"\",\n \"linkResource\": \"\",\n \"metadataDate\": \"2025-10-22T04:50:15.297Z\",\n \"repository\": \"Metropolitan Museum of Art, New York, NY\",\n \"objectURL\": \"https://www.metmuseum.org/art/collection/search/47407\",\n \"tags\": null,\n \"objectWikidata_URL\": \"\",\n \"isTimelineWork\": false,\n \"GalleryNumber\": \"\",\n \"constituents\": null\n}"
+ },
+ "constraint": {
+  "n": 4,
+  "name": "Every tenth page",
+  "rule": "Pin a card from every tenth page you read, whatever it holds.",
+  "after": "Harris"
+ },
+ "presentation": {
+  "chaos_dial": 5
+ },
+ "rolled_at": "2026-12-10T20:28:52.685Z",
+ "richness": {
+  "score": 3.9,
+  "of": 10,
+  "kind": "moderate",
+  "stub": true,
+  "first_move": "catalogue first",
+  "counts": {
+   "names": 5,
+   "years": 6,
+   "numbers": 23,
+   "record_ids": 0,
+   "raw_fields": 6,
+   "words": 196
+  },
+  "sample_names": [
+   "Asian Art",
+   "Havemeyer Collection",
+   "Bequest of Mrs",
+   "Metropolitan Museum of Art",
+   "New York"
+  ]
+ }
+}

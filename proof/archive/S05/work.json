@@ -1,0 +1,23 @@
+{
+ "title": "What the Glaze Did",
+ "description": "This is a single long page whose material is space's own checklist row. I restate the Met record for vase 29.100.292 in my own words as one of the gallery's checklist rows: object, made in, when, material, size, came by, maker, provenance. Every part of the row links to a note that says who supplied it and cites the card behind it. A single button re-sorts the same row into two registers. One holds what the vase underwent, or what was measured from it: the crackle and the dimensions. The other holds what was said about it: the name, the dynasty, the 1768–1799 window, the kiln town in brackets and the bequest. Between them hangs the Guan-type mallet vase, where my division between the two leaks. While the notes scroll past, a small copy of the row stays pinned beside them. Five more plates are drawn from the record. One is a measured drawing that shows only the four recorded dimensions and draws no profile. One is a timeline that sets the date window against the reigns. One is a ruled table of crackled pieces that came to the museum by different routes. One is the empty Provenance tab, holding only the trail entries that found it empty. The last is a public-domain photograph of a different vase, shown as a comparison. I chose the gallery's own label as the form because the finding is about labels: a catalogue row mixes one physical event with several attributions, and a gallery checklist would hand that mix on again without saying so.",
+ "spine": 5,
+ "spine_finding": "The record for 29.100.292 is a row of label fields. Only the crackle entry names something the vase went through. Cataloguers supplied the date, the kiln town and the route. Restating the row as space's own checklist and then sorting it by who supplied each part gives the finding its shape.",
+ "second": 2,
+ "second_finding": "The maker fields are blank, the page has no marks tab, and the Provenance tab never rendered on four fetches. The plate shows that tab as an empty frame holding only the real trail entries that record the failed fetches. It says plainly that the gap is in my access, not evidence about the vase's route.",
+ "live_window": "index.html#plate-1",
+ "access_note": "No sound and nothing flashes. The only motion is a pinned row whose highlight follows the scroll, plus a half-second fade when the row is re-sorted. Both stop when reduced motion is set. Reading time is about 12 to 15 minutes.",
+ "alt": "A cream page set in serif type. The first plate restates a museum record for a Chinese vase as a large gallery checklist row: a vase; China, under the Qing; the later 1700s, held as 1768–1799; a porcelain body, a glaze that crackled, and Jingdezhen in brackets; 18.73 cm tall; bequest, 1929. Maker and provenance are shown as dashes. Only the crackle is printed in brown. A button re-sorts the row into what the vase underwent and what was said about it. Later plates show a drawing of the vase's four measurements with no outline; a timeline where the date window ends in the year the Qianlong Emperor died; a ruled table of crackled vases that came by other routes; an empty provenance tab; and a photograph of a different crackled vase, marked as a comparison.",
+ "files": [
+  "style.css",
+  "work.js",
+  "index.html"
+ ],
+ "variants": [
+  {
+   "v": 1,
+   "at": "2026-12-10T21:03:17.463Z",
+   "note": "First version."
+  }
+ ]
+}
