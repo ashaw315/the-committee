@@ -104,6 +104,8 @@
     "claim_check": true,
     "studio_loop": true,
     "critic_reading": true,
-    "artist_position": true
+    "artist_position": true,
+    "promises": true,
+    "last_look": true
   }
 }

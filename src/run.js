@@ -92,7 +92,7 @@ async function step(client, season, n) {
   } else if (n >= 1 && n <= 4) {
     const day = n + 1;
     if (day === 3 && !state.visit) { state.visit = await curatorVisit({ client, root: ROOT, cfg, state, roll: state.roll }); log("  curator visited"); }
-    if (!state.stopped) await session({ client, root: ROOT, cfg, state, roll: state.roll, day, extras: { ...extras, visit: day === 3 ? state.visit.exchanges.map(e => `${e.speaker}: ${e.text}`).join("\n") : "" }, mediaDir: siteDir, log });
+    if (!state.stopped) await session({ client, root: ROOT, cfg, state, roll: state.roll, day, extras: { ...extras, day, visit: day === 3 ? state.visit.exchanges.map(e => `${e.speaker}: ${e.text}`).join("\n") + (state.visit.taken_on_board ? `\nYou said you would take on board: ${state.visit.taken_on_board}` : "") : "" }, mediaDir: siteDir, log });
     else log(`  dig already stopped on Day ${state.stopped.day}: ${state.stopped.why}`);
   } else if (n === 5) {
     const st = await statement({ client, root: ROOT, cfg, state, roll: state.roll, previous: prev, log });

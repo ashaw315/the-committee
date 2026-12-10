@@ -11,6 +11,8 @@ export const artistPosition = root => { const p = path.join(root, "archive", "fo
 const MARKS = ["documented", "coincidence", "made", "absence"];
 
 export const WALL_TOOLS = [
+  { name: "keep_promise", description: "After the curator's visit: record what you did about the part of the curator's question you said you would take on board, or why you didn't. Call it once you have acted; you can call it again to add to it.", input_schema: { type: "object", properties: { done: { type: "boolean" }, what: { type: "string", description: "What you did (cards, moves) or why not." } }, required: ["done", "what"] } },
+  { name: "last_look", description: "Day 5: before you finish, go back for the pages that would most test your emerging claim (the original document, the primary record, the edit history, the object's own catalogue entry, the dataset's own rows). Record each one: the page, why it is decisive, whether you opened it, and what it showed. Two at least.", input_schema: { type: "object", properties: { url: { type: "string" }, why: { type: "string" }, result: { type: "string", enum: ["opened", "unreachable", "not found"] }, finding: { type: "string", description: "What it showed, and whether it supports or cuts against your claim." } }, required: ["url", "why", "result", "finding"] } },
   { name: "set_question", description: "Day 1 only: record your first notice (what you fixed on in the starting point) and your question.", input_schema: { type: "object", properties: { first_notice: { type: "string" }, question: { type: "string" } }, required: ["first_notice", "question"] } },
   { name: "reject_roll", description: "Day 1 only, once a season: reject the starting point, with a reason. The registrar re-rolls tomorrow.", input_schema: { type: "object", properties: { reason: { type: "string" } }, required: ["reason"] } },
   { name: "log_move", description: "Name the move you are about to make, with a reason. Call before each research step. List the 2 to 4 links you could follow next, each scored for strangeness from 1 (the obvious next step) to 5 (a different field entirely); the registrar sometimes makes you take the strangest. A jump (move \"jump\") leaves the current field for another: give from_field and to_field.", input_schema: { type: "object", properties: { move: { type: "string" }, reason: { type: "string" }, options: { type: "array", items: { type: "object", properties: { link: { type: "string" }, strangeness: { type: "integer", minimum: 1, maximum: 5 } }, required: ["link", "strangeness"] } }, from_field: { type: "string" }, to_field: { type: "string" } }, required: ["move", "reason"] } },
@@ -94,8 +96,12 @@ export function applyWallTool(state, day, name, input) {
     case "break_hypothesis": { const h = state.hypotheses.find(x => x.id === input.id); if (!h) return "No such hypothesis."; h.status = "broken"; h.by = input.by; T.push({ day, kind: "hyp_broken", text: `${h.id} broken: ${input.by}` }); return "Struck, and kept."; }
     case "pin_breaker": { const h = state.hypotheses.find(x => x.id === input.id); if (!h) return "No such hypothesis."; h.breaker = input.breaker; T.push({ day, kind: "breaker", text: `${h.id}: ${input.breaker}` }); return "Pinned."; }
     case "log_unused": T.push({ day, kind: "unused", text: input.why, url: input.url }); return "Logged.";
+    case "keep_promise": { state.promise = { done: input.done, what: input.what, day }; T.push({ day, kind: "promise", text: `${input.done ? "kept" : "not kept"}: ${input.what}` }); return "Filed."; }
+    case "last_look": { (state.last_look ||= []).push({ ...input, day }); T.push({ day, kind: "last_look", text: `${input.result}: ${input.url} (${input.why}) ${input.finding}`, url: input.url }); return `Filed (${state.last_look.length}).`; }
     case "end_session": {
       const f = floorOf(state), today = state.cards.filter(c => c.day === day).length, share = Math.ceil((state.floor?.min_cards || 150) / 5);
+      if (day === 5 && state.features?.promises !== false && state.visit?.taken_on_board && !state.promise) return "Not yet: you told the curator you would take something on board. Do it, or say why not, with keep_promise.";
+      if (day === 5 && state.features?.last_look !== false && (state.last_look || []).length < 2 && !state.out_of_turns) return "Not yet: take the last look. Name and open the two or three pages that would most test your claim, and record each with last_look.";
       if (day < 5 && today < share && !state.out_of_turns) return `Not yet: you have pinned ${today} cards today; a day's share of the floor is ${share}. Follow an open lead, open more of the material, or jump.`;
       if (day === 5 && f.short.length) return `Not yet: today is the last day and the wall needs ${f.short.join(", ")} (now ${f.cards} cards, ${f.threads} threads, ${f.jumps} jumps). Keep digging.`;
       T.push({ day, kind: "end", text: input.note }); return "__END__";
@@ -149,12 +155,15 @@ export function briefing(state, roll, extras) {
     hyps ? `HYPOTHESES:\n${hyps}` : "",
     leads ? `OPEN LEADS:\n${leads}` : "",
     moves ? `RECENT MOVES:\n${moves}` : "",
-    extras.visit ? `TODAY THE CURATOR VISITED:\n${extras.visit}` : ""
+    extras.visit ? `TODAY THE CURATOR VISITED:\n${extras.visit}` : "",
+    state.visit?.taken_on_board && extras.day > 3 && state.features?.promises !== false ? `YOU TOLD THE CURATOR YOU WOULD TAKE THIS ON BOARD:\n${state.visit.taken_on_board}\n${state.promise ? `Recorded (Day ${state.promise.day}, ${state.promise.done ? "kept" : "not kept"}): ${state.promise.what}` : "Not yet done. Do it before Day 5 ends and record it with keep_promise; the institution will check."}` : "",
+    extras.day === 5 && state.features?.last_look !== false ? `TODAY: THE LAST LOOK. Before you finish, name the two or three pages that would most test the claim you are forming, the ones a hostile critic would open first, and open them. Record each with last_look, whatever it shows.${(state.last_look || []).length ? " Recorded so far: " + state.last_look.map(l => `${l.result} ${l.url}`).join("; ") : ""}` : ""
   ].filter(Boolean).join("\n\n");
 }
 
 export async function session({ client, root, cfg, state, roll, day, extras, mediaDir, log = () => {} }) {
   const B = cfg.budget;
+  state.features = cfg.features || {};
   const system = prompt(root, "shared", "artist") + (cfg.features?.artist_position === false ? "" : artistPosition(root));
   const tools = [
     { type: cfg.tools.web_search.type, name: cfg.tools.web_search.name, max_uses: B.searches_per_day },

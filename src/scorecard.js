@@ -22,6 +22,8 @@ export function scorecard(out, n, cfg) {
     ["Media kept", `${(st.media || []).filter(x => x.kind !== "data").length} pictures or videos, ${(st.media || []).filter(x => x.kind === "data").length} data files`, (st.media || []).length > 0],
     ["Door", `${roll.door || "?"}${roll.fault ? " (after a fallback)" : ""}`, null],
     ["Position", `${s.position ?? "?"} against ${s.against_position ?? "?"}${prevSt.position != null ? `; last season ${prevSt.position}` : ""}`, prevSt.position != null && s.position != null ? s.position !== prevSt.position : null],
+    ["Curator's note acted on", st.visit?.taken_on_board ? (st.promise ? `${st.promise.done ? "kept" : "not kept, with a reason"}` : "nothing recorded") : "nothing taken on board", st.visit?.taken_on_board ? !!st.promise : null],
+    ["Last look", `${(st.last_look || []).length} pages (${(st.last_look || []).filter(l => l.result === "opened").length} opened)`, cfg.features?.last_look === false ? null : (st.last_look || []).length >= 2],
     ["Claim check ran", s.check ? "yes" : "no", !!s.check],
     ["Claim changed by the check", s.draft_claim && s.claim !== s.draft_claim ? "narrowed" : "kept", null],
     ["Studio visits", `${(st.trail || []).filter(t => t.kind === "studio").length}`, cfg.features?.studio_loop === false ? null : (st.trail || []).some(t => t.kind === "studio")],
