@@ -3634,6 +3634,16 @@
    "day": 5,
    "kind": "stop",
    "text": "The loop I set out to close is the count loop, and the wall now holds 156 cards with the article's own counts (K143 starting point, K151, K152, K153, K154, K155, K156) hanging from the starting point. The claim I hold: the 62 is a stable total in the 4 December release; its town list sums correctly; its parts move (Wamena 36 to 39 in a day); and Komnas's 11 the day before is a different scope. The rumour's number was not fixed either (18 on posts, 12 on a WhatsApp chain). No source I opened gives a people figure for who saw or believed the 18 claim, so reach is unmeasured, and the blocked Tempo fact-check is where that would be tested. Stopping on the count loop."
+  },
+  {
+   "day": 6,
+   "kind": "studio",
+   "text": "studio visit 1"
+  },
+  {
+   "day": 6,
+   "kind": "studio",
+   "text": "studio visit 2"
   }
  ],
  "hypotheses": [
@@ -3967,8 +3977,8 @@
  "usage": {
   "searches": 21,
   "fetches": 29,
-  "input_tokens": 210,
-  "output_tokens": 179863,
+  "input_tokens": 242,
+  "output_tokens": 258923,
   "by": {
    "artist: dig|claude-haiku-5-5": {
     "input": 206,
@@ -3982,6 +3992,34 @@
     "output": 1540,
     "cache_read": 0,
     "cache_write": 12540,
+    "calls": 1
+   },
+   "artist: build|claude-opus-5-5": {
+    "input": 20,
+    "output": 57998,
+    "cache_read": 338800,
+    "cache_write": 78916,
+    "calls": 9
+   },
+   "gallerist|claude-sonnet-5-5": {
+    "input": 4,
+    "output": 6682,
+    "cache_read": 0,
+    "cache_write": 19868,
+    "calls": 1
+   },
+   "critic|claude-opus-5-5": {
+    "input": 4,
+    "output": 13592,
+    "cache_read": 0,
+    "cache_write": 58085,
+    "calls": 1
+   },
+   "institution|claude-sonnet-5-5": {
+    "input": 4,
+    "output": 788,
+    "cache_read": 0,
+    "cache_write": 11992,
     "calls": 1
    }
   }
@@ -4003,7 +4041,9 @@
   "1": "2026-12-10T17:39:13.383Z",
   "2": "2026-12-10T17:42:35.193Z",
   "3": "2026-12-10T17:45:52.504Z",
-  "4": "2026-12-10T17:49:16.359Z"
+  "4": "2026-12-10T17:49:16.359Z",
+  "5": "2026-12-10T19:11:47.469Z",
+  "6": "2026-12-10T19:20:19.868Z"
  },
  "floor": {
   "min_cards": 150,
@@ -31733,6 +31773,21 @@
  "originality": [
   {
    "role": "curator",
+   "rewritten": 0,
+   "withdrawn": 0
+  },
+  {
+   "role": "gallerist",
+   "rewritten": 0,
+   "withdrawn": 0
+  },
+  {
+   "role": "critic",
+   "rewritten": 0,
+   "withdrawn": 0
+  },
+  {
+   "role": "institution",
    "rewritten": 0,
    "withdrawn": 0
   }

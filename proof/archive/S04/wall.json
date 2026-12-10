@@ -1,0 +1,3694 @@
+{
+ "cards": [
+  {
+   "id": "K001",
+   "title": "Kendari dormitory: 17 wounded",
+   "fact": "The article's text says 17 Papuan students were wounded in the dormitory attack, and that the police confirmed two deaths in Kendari with 17 victims still under treatment.",
+   "source": "https://en.wikipedia.org/wiki/2026_Papua_riots",
+   "mark": "documented",
+   "thread": "Hoax of eighteen",
+   "inside": true,
+   "day": 1
+  },
+  {
+   "id": "K002",
+   "title": "Kendari: two student deaths",
+   "fact": "The article reports two Papuan students dead from the Kendari clash: one who died in the dormitory attack and a second, from Muna, who died of wounds the next day.",
+   "source": "https://en.wikipedia.org/wiki/2026_Papua_riots",
+   "mark": "documented",
+   "thread": "Hoax of eighteen",
+   "inside": true,
+   "day": 1
+  },
+  {
+   "id": "K003",
+   "title": "Rumour figure of eighteen",
+   "fact": "The rumour figure is 18: social media claimed 18 Papuan students had been killed, raped and burned. The article gives this number and no count behind it; police and a coordinating minister denied it.",
+   "source": "https://en.wikipedia.org/wiki/2026_Papua_riots",
+   "mark": "documented",
+   "thread": "Hoax of eighteen",
+   "inside": true,
+   "day": 1
+  },
+  {
+   "id": "K004",
+   "title": "Rumour listed as a cause",
+   "fact": "The article lists the 18-student rumour as one of two causes of the riots, next to the killing of Papuan students; the infobox field names both.",
+   "source": "https://en.wikipedia.org/wiki/2026_Papua_riots",
+   "mark": "documented",
+   "thread": "Hoax of eighteen",
+   "inside": true,
+   "day": 1
+  },
+  {
+   "id": "K005",
+   "title": "Two hoax arrests",
+   "fact": "Two people were arrested by the national police's criminal investigation agency for spreading the rumour, one holding a Threads account and one an X account.",
+   "source": "https://en.wikipedia.org/wiki/2026_Papua_riots",
+   "mark": "documented",
+   "thread": "Hoax of eighteen",
+   "inside": true,
+   "day": 1
+  },
+  {
+   "id": "K006",
+   "title": "Three accounts named as origin",
+   "fact": "The fetched article says police first named three social media accounts as the origin of the hoax, and that another account then amplified it. The number of accounts named as origins was three, not one.",
+   "source": "https://en.wikipedia.org/wiki/2026_Papua_riots",
+   "mark": "documented",
+   "thread": "Hoax of eighteen",
+   "inside": true,
+   "day": 1
+  },
+  {
+   "id": "K007",
+   "title": "Death toll changed between versions",
+   "fact": "The live article (fetched on Day 1) gives the Kendari student death toll as two in its infobox and cause field. The snapshot in my starting material gave one death. The count changed between versions.",
+   "source": "https://en.wikipedia.org/wiki/2026_Papua_riots",
+   "mark": "documented",
+   "thread": "Counted dead",
+   "inside": true,
+   "day": 1
+  },
+  {
+   "id": "K008",
+   "title": "Infobox total 62 civilians",
+   "fact": "The live article's infobox gives 62 civilians killed as the total, with separate boxes of 2 killed and 5 killed beside it. The boxes do not say which side each figure belongs to.",
+   "source": "https://en.wikipedia.org/wiki/2026_Papua_riots",
+   "mark": "documented",
+   "thread": "Counted dead",
+   "inside": false,
+   "day": 1
+  },
+  {
+   "id": "K009",
+   "title": "Nduga: four killed",
+   "fact": "Nduga: the article reports four people killed after rioters caught them on the road and attacked them with machetes.",
+   "source": "https://en.wikipedia.org/wiki/2026_Papua_riots",
+   "mark": "documented",
+   "thread": "Counted dead",
+   "inside": true,
+   "day": 1
+  },
+  {
+   "id": "K010",
+   "title": "Manokwari: two teachers killed",
+   "fact": "Manokwari: the article says two teachers were murdered on a road in the early hours of 2 December; the number of children in the vehicle is not given in the live text.",
+   "source": "https://en.wikipedia.org/wiki/2026_Papua_riots",
+   "mark": "documented",
+   "thread": "Counted dead",
+   "inside": true,
+   "day": 1
+  },
+  {
+   "id": "K011",
+   "title": "Wamena: 39 vs 36",
+   "fact": "Wamena: the article gives 39 deaths there, which it calls the single most affected municipality. Its own reference list gives a different Wamena figure, 36, in the title of one Indonesian source.",
+   "source": "https://en.wikipedia.org/wiki/2026_Papua_riots",
+   "mark": "documented",
+   "thread": "Counted dead",
+   "inside": true,
+   "day": 1
+  },
+  {
+   "id": "K012",
+   "title": "Four totals in reference titles",
+   "fact": "The reference titles in the article show the national death toll reported as 38, around 40, at least 47 and at least 62 by different outlets in the first days. The article uses 62.",
+   "source": "https://en.wikipedia.org/wiki/2026_Papua_riots",
+   "mark": "documented",
+   "thread": "Counted dead",
+   "inside": true,
+   "day": 1
+  },
+  {
+   "id": "K013",
+   "title": "Displaced 9,100 vs 11,000+",
+   "fact": "As of 4 December the article gives at least 62 killed and 69 injured, and says more than 9,100 were displaced and 11,000 evacuated. Its infobox gives 11,000 or more displaced, so the two displacement figures differ.",
+   "source": "https://en.wikipedia.org/wiki/2026_Papua_riots",
+   "mark": "documented",
+   "thread": "Displacement and aid",
+   "inside": true,
+   "day": 1
+  },
+  {
+   "id": "K014",
+   "title": "13,751 on standby",
+   "fact": "The army placed 13,751 personnel on standby across 16 regencies and cities; the government sent around 300 national police personnel and bused some non-Papuan residents out of the region.",
+   "source": "https://en.wikipedia.org/wiki/2026_Papua_riots",
+   "mark": "documented",
+   "thread": "Displacement and aid",
+   "inside": true,
+   "day": 1
+  },
+  {
+   "id": "K015",
+   "title": "Suspects: 6, 3, 2 of 21",
+   "fact": "Arrests after the riots: six people were named suspects and detained in Sorong, three in Kendari, and in Wamena police detained 21 people and named two as suspects.",
+   "source": "https://en.wikipedia.org/wiki/2026_Papua_riots",
+   "mark": "documented",
+   "thread": "Displacement and aid",
+   "inside": true,
+   "day": 1
+  },
+  {
+   "id": "K016",
+   "title": "Paniai: five, four civilians?",
+   "fact": "The article's background says Paniai troops killed five people on 30 November. The military called them separatist fighters; a rebel spokesperson said four were civilians and one was a fighter. A rights watchdog separately reported one civilian dead on 28 November.",
+   "source": "https://en.wikipedia.org/wiki/2026_Papua_riots",
+   "mark": "documented",
+   "thread": "Paniai dispute",
+   "inside": true,
+   "day": 1
+  },
+  {
+   "id": "K017",
+   "title": "1969 vote: 1,022 of 800,000",
+   "fact": "The 1969 Act of Free Choice is described in the article as involving 1,022 electors out of a population of 800,000, all voting for Indonesia.",
+   "source": "https://en.wikipedia.org/wiki/2026_Papua_riots",
+   "mark": "documented",
+   "thread": "Paniai dispute",
+   "inside": true,
+   "day": 1
+  },
+  {
+   "id": "K018",
+   "title": "Six provinces",
+   "fact": "The article's casualties box lists the riots as spread across six provinces of the Indonesian half of New Guinea, with rioting starting in many cities at once on 2 December.",
+   "source": "https://en.wikipedia.org/wiki/2026_Papua_riots",
+   "mark": "documented",
+   "thread": "Displacement and aid",
+   "inside": true,
+   "day": 1
+  },
+  {
+   "id": "K019",
+   "title": "Jayapura losses: 30 shops, 11 houses",
+   "fact": "The article says a police estimate counted 30 shops and 11 houses destroyed in the Jayapura riots, and an army provisional statement put the losses at Rp 3 billion, about US$163,000.",
+   "source": "https://en.wikipedia.org/wiki/2026_Papua_riots",
+   "mark": "documented",
+   "thread": "Displacement and aid",
+   "inside": true,
+   "day": 1
+  },
+  {
+   "id": "K020",
+   "title": "Wamena flight: 806, then 3,600",
+   "fact": "The article reports that 806 people were flown out of Wamena to Jayapura on military C-130 aircraft, and that by 8 December more than 3,600 civilians had left the city.",
+   "source": "https://en.wikipedia.org/wiki/2026_Papua_riots",
+   "mark": "documented",
+   "thread": "Displacement and aid",
+   "inside": true,
+   "day": 1
+  },
+  {
+   "id": "K021",
+   "title": "Manokwari: 172 buildings; 2 students",
+   "fact": "The article says 172 buildings were damaged in Manokwari, and that the riot there ended with two Papuan students killed by police gunfire on 3 December with 13 others injured.",
+   "source": "https://en.wikipedia.org/wiki/2026_Papua_riots",
+   "mark": "documented",
+   "thread": "Counted dead",
+   "inside": true,
+   "day": 1
+  },
+  {
+   "id": "K022",
+   "title": "Regional counts 4-3-4-1-1",
+   "fact": "The article says the 2 December riots killed people across several regions, with per-region counts of four in Nabire, three in Mimika, four in Manokwari, and one each in Sorong and South Sorong.",
+   "source": "https://en.wikipedia.org/wiki/2026_Papua_riots",
+   "mark": "documented",
+   "thread": "Counted dead",
+   "inside": true,
+   "day": 1
+  },
+  {
+   "id": "K023",
+   "title": "Disputed single deaths",
+   "fact": "The article gives the 1 December Kendari arrest of one person from Muna, one killed by police in Teminabuan, one 16-year-old allegedly shot in Sorong; the police dispute the Sorong account. The count of contested deaths is three.",
+   "source": "https://en.wikipedia.org/wiki/2026_Papua_riots",
+   "mark": "documented",
+   "thread": "Paniai dispute",
+   "inside": true,
+   "day": 1
+  },
+  {
+   "id": "K024",
+   "title": "Correction: K023 withdrawn",
+   "fact": "Correction to K023: that card wrongly described a Muna student as arrested. The article says the Muna student died of wounds the day after the dormitory attack. The card is withdrawn, not deleted.",
+   "source": "https://en.wikipedia.org/wiki/2026_Papua_riots",
+   "mark": "documented",
+   "thread": "Corrections log",
+   "inside": true,
+   "day": 1
+  },
+  {
+   "id": "K025",
+   "title": "Two versions of the article",
+   "fact": "Two versions of the article exist in my work: the snapshot in my starting material and the live text I fetched on Day 1. They differ in the Kendari death count (one in the snapshot, two live), in the Jayapura account, in the Nduga details, and in whether the Wamena and Manokwari figures appear at all.",
+   "source": "https://en.wikipedia.org/wiki/2026_Papua_riots",
+   "mark": "documented",
+   "thread": "Corrections log",
+   "inside": true,
+   "day": 1
+  },
+  {
+   "id": "K026",
+   "title": "AJ split adds to 69, not 62",
+   "fact": "Al Jazeera's 4 December report gives the national police spokesman's new toll as at least 62 killed and 69 injured, with more than 11,000 evacuated. It then splits the dead as 54 civilians, two military personnel and 13 police. Those three parts add to 69, the same number the report gives as injured.",
+   "source": "https://www.aljazeera.com/news/2026/12/4/indonesian-police-report-at-least-62-people-killed-in-papua-unrest",
+   "mark": "documented",
+   "thread": "Counted dead",
+   "inside": false,
+   "day": 1
+  },
+  {
+   "id": "K027",
+   "title": "Personnel: 1,900 vs 300",
+   "fact": "Al Jazeera's report says the police spokesman put the number of personnel deployed from outside Papua at about 1,900. The article gives about 300 national police and 13,751 army personnel on standby. The two accounts count different forces.",
+   "source": "https://www.aljazeera.com/news/2026/12/4/indonesian-police-report-at-least-62-people-killed-in-papua-unrest",
+   "mark": "documented",
+   "thread": "Displacement and aid",
+   "inside": false,
+   "day": 1
+  },
+  {
+   "id": "K028",
+   "title": "Amnesty: 38, then 53, eight children",
+   "fact": "Amnesty's 3 December statement quotes the Indonesian coordinating ministry: at least 38 dead by Wednesday evening, including one in Kendari; 80 injured; 9,172 sought refuge. Amnesty adds that local media put the toll at 53, with eight children among the dead.",
+   "source": "https://www.amnesty.org/en/latest/news/2026/12/indonesia-authorities-must-urgently-act-to-prevent-escalation-of-deadly-clashes-in-papua/",
+   "mark": "documented",
+   "thread": "Counted dead",
+   "inside": false,
+   "day": 1
+  },
+  {
+   "id": "K029",
+   "title": "Kendari: one dead (Amnesty)",
+   "fact": "Amnesty describes the Kendari dormitory incident as an arson attack by an unidentified group that killed one person. The article gives two student deaths from Kendari. The Kendari death count is one in the statement, two in the article.",
+   "source": "https://www.amnesty.org/en/latest/news/2026/12/indonesia-authorities-must-urgently-act-to-prevent-escalation-of-deadly-clashes-in-papua/",
+   "mark": "documented",
+   "thread": "Hoax of eighteen",
+   "inside": false,
+   "day": 1
+  },
+  {
+   "id": "K030",
+   "title": "AJ: one Kendari death, fire",
+   "fact": "Al Jazeera's account counts one death from the Kendari dormitory and calls the event a fire set at the building, not a mob beating. It is the second outlet, after Amnesty, to give one Kendari death where the article gives two.",
+   "source": "https://www.aljazeera.com/news/2026/12/4/indonesian-police-report-at-least-62-people-killed-in-papua-unrest",
+   "mark": "documented",
+   "thread": "Hoax of eighteen",
+   "inside": false,
+   "day": 1
+  },
+  {
+   "id": "K031",
+   "title": "Cascade needs one origin",
+   "fact": "The study defines a cascade as a rumour pattern with an unbroken retweet chain and one common origin. The 18 rumour has three named origin accounts in the article, so it does not fit that definition cleanly.",
+   "source": "https://mitsloan.mit.edu/ideas-made-to-matter/study-false-news-spreads-faster-truth",
+   "mark": "made",
+   "thread": "Rumour spread (jump)",
+   "inside": false,
+   "day": 1
+  },
+  {
+   "id": "K032",
+   "title": "Rumour content fits emotional profile",
+   "fact": "The MIT Sloan summary says the study found false rumours drew more replies expressing surprise and more fear and disgust than true news did. The 18 rumour was built on a killing, rape and burning, which fits that emotional profile.",
+   "source": "https://mitsloan.mit.edu/ideas-made-to-matter/study-false-news-spreads-faster-truth",
+   "mark": "made",
+   "thread": "Rumour spread (jump)",
+   "inside": false,
+   "day": 1
+  },
+  {
+   "id": "K033",
+   "title": "No Indonesian platform study found",
+   "fact": "The MIT Sloan summary says the study's data covers Twitter, and that the authors call for more research on how false news spreads on other platforms. The article names Threads, X, Instagram and Facebook as the accounts involved in the Papuan rumour. I found no study of the Indonesian platforms in the pages I opened.",
+   "source": "https://mitsloan.mit.edu/ideas-made-to-matter/study-false-news-spreads-faster-truth",
+   "mark": "absence",
+   "thread": "Rumour spread (jump)",
+   "inside": false,
+   "day": 1
+  },
+  {
+   "id": "K034",
+   "title": "Four platforms named",
+   "fact": "The article names Instagram, Facebook, X and Threads as the platforms where the 18-student rumour and its origin accounts appeared. Police identified three origin accounts on these platforms.",
+   "source": "https://en.wikipedia.org/wiki/2026_Papua_riots",
+   "mark": "documented",
+   "thread": "Hoax of eighteen",
+   "inside": true,
+   "day": 1
+  },
+  {
+   "id": "K035",
+   "title": "MIT Sloan: 126,000 cascades",
+   "fact": "MIT Sloan's summary of a 2018 Science paper says that, across about 126,000 Twitter cascades checked by six fact-checkers (2006 to 2017), false stories were about 70 percent more likely to be retweeted, and a false story's audience of 1,500 people was reached in a small fraction of the time a true story needed.",
+   "source": "https://mitsloan.mit.edu/ideas-made-to-matter/study-false-news-spreads-faster-truth",
+   "mark": "documented",
+   "thread": "Rumour spread (jump)",
+   "inside": false,
+   "day": 1
+  },
+  {
+   "id": "K036",
+   "title": "Police: eight hoax suspects",
+   "fact": "The national police press release of 8 December says eight people were named suspects for hoax and provocation, and two more were placed on a wanted list.",
+   "source": "https://inp.polri.go.id/artikel/eight-suspects-of-hoax-spreader-arrested-by-police-for-causing-unrest-in-papua",
+   "mark": "documented",
+   "thread": "Hoax of eighteen",
+   "inside": false,
+   "day": 2
+  },
+  {
+   "id": "K037",
+   "title": "Hoax suspects: five named by 8 Dec",
+   "fact": "On 8 December the national police chief said five people had been detained and named suspects; the Jakarta Post report of that day also says two of them were arrested on the Thursday before.",
+   "source": "https://asianews.network/indonesian-police-arrest-five-over-hoaxes-linked-to-unrest-in-papua",
+   "mark": "documented",
+   "thread": "Hoax of eighteen",
+   "inside": false,
+   "day": 2
+  },
+  {
+   "id": "K038",
+   "title": "Hoax suspect count: 2, 5, 8",
+   "fact": "Across the pages I opened, the number of people held over the hoax rose from two (the article) to five (Jakarta Post, 8 December) to eight (police, 8 December).",
+   "source": "https://en.wikipedia.org/wiki/2026_Papua_riots; https://asianews.network/indonesian-police-arrest-five-over-hoaxes-linked-to-unrest-in-papua; https://inp.polri.go.id/artikel/eight-suspects-of-hoax-spreader-arrested-by-police-for-causing-unrest-in-papua",
+   "mark": "made",
+   "thread": "Hoax of eighteen",
+   "inside": false,
+   "day": 2
+  },
+  {
+   "id": "K039",
+   "title": "Kendari: 28 injured, two dead (Time)",
+   "fact": "Police reported 28 injuries and two fatalities from the Kendari dormitory fire on the night of 1 December. The article gives 17 wounded for the same attack.",
+   "source": "https://time.news/papua-riots-kill-60-police-say-fake-whatsapp-audio-caused-chaos/",
+   "mark": "documented",
+   "thread": "Counted dead",
+   "inside": false,
+   "day": 2
+  },
+  {
+   "id": "K040",
+   "title": "Kendari: 39 victims (ministry)",
+   "fact": "The coordinating ministry for political and security affairs counted 39 victims from the Kendari clash, one of them dead; the other victims were under treatment at two Kendari hospitals.",
+   "source": "https://afu.id/hukum-kriminal/dari-hoaks-18-mahasiswa-papua-tewas-di-kendari-hingga-10-korban-jiwa-di-papua-begini-kronologinya",
+   "mark": "documented",
+   "thread": "Counted dead",
+   "inside": false,
+   "day": 2
+  },
+  {
+   "id": "K041",
+   "title": "Wamena 39 and Kendari 39",
+   "fact": "The article's Wamena death toll and the ministry's Kendari victim count are both 39. They measure different places and different things, and the match carries no claim beyond the number.",
+   "source": "https://en.wikipedia.org/wiki/2026_Papua_riots; https://afu.id/hukum-kriminal/dari-hoaks-18-mahasiswa-papua-tewas-di-kendari-hingga-10-korban-jiwa-di-papua-begini-kronologinya",
+   "mark": "coincidence",
+   "thread": "Counted dead",
+   "inside": false,
+   "day": 2
+  },
+  {
+   "id": "K042",
+   "title": "Jayapura: six dead (afu)",
+   "fact": "On 2 December six people died in the Jayapura riots: one police officer and five civilians, three of them killed when a food kiosk was set alight.",
+   "source": "https://afu.id/hukum-kriminal/dari-hoaks-18-mahasiswa-papua-tewas-di-kendari-hingga-10-korban-jiwa-di-papua-begini-kronologinya",
+   "mark": "documented",
+   "thread": "Counted dead",
+   "inside": false,
+   "day": 2
+  },
+  {
+   "id": "K043",
+   "title": "Nduga: four migrants killed after protest",
+   "fact": "On the morning of 2 December a crowd went to the Nduga police headquarters to protest the alleged killing of students in Kendari; soon after, armed men attacked migrants on the airport road and four were killed.",
+   "source": "https://afu.id/hukum-kriminal/dari-hoaks-18-mahasiswa-papua-tewas-di-kendari-hingga-10-korban-jiwa-di-papua-begini-kronologinya",
+   "mark": "documented",
+   "thread": "Hoax of eighteen",
+   "inside": false,
+   "day": 2
+  },
+  {
+   "id": "K044",
+   "title": "Nduga: police tie attack to 18 claim",
+   "fact": "A provincial police spokesman told the press that the Nduga attack was triggered by people being taken in by the claim of 18 student victims in Kendari. This is the police's account; the article does not make the link.",
+   "source": "https://afu.id/hukum-kriminal/dari-hoaks-18-mahasiswa-papua-tewas-di-kendari-hingga-10-korban-jiwa-di-papua-begini-kronologinya",
+   "mark": "documented",
+   "thread": "Hoax of eighteen",
+   "inside": false,
+   "day": 2
+  },
+  {
+   "id": "K045",
+   "title": "Kendari death: police say knife attack",
+   "fact": "The Kendari police chief says the one student who died had first attacked with a knife and was then beaten by residents. This is a police account of one death, against the article's account of a fall from an upper floor.",
+   "source": "https://afu.id/hukum-kriminal/dari-hoaks-18-mahasiswa-papua-tewas-di-kendari-hingga-10-korban-jiwa-di-papua-begini-kronologinya",
+   "mark": "documented",
+   "thread": "Counted dead",
+   "inside": false,
+   "day": 2
+  },
+  {
+   "id": "K046",
+   "title": "Wamena: 38 killed (ABC via Time)",
+   "fact": "ABC News, as cited by Time, puts the Wamena toll at at least 38 killed. The article says 39 for Wamena, and its own reference title gives 36.",
+   "source": "https://time.news/papua-riots-kill-60-police-say-fake-whatsapp-audio-caused-chaos/",
+   "mark": "documented",
+   "thread": "Counted dead",
+   "inside": false,
+   "day": 2
+  },
+  {
+   "id": "K047",
+   "title": "Toll rises 17 to 64 in five days",
+   "fact": "Official tolls across the region rose from 17 on 2 December to 64 by 7 December, according to a Yahoo News report cited by Time.",
+   "source": "https://time.news/papua-riots-kill-60-police-say-fake-whatsapp-audio-caused-chaos/",
+   "mark": "documented",
+   "thread": "Counted dead",
+   "inside": false,
+   "day": 2
+  },
+  {
+   "id": "K048",
+   "title": "Police link rumour to 62 deaths",
+   "fact": "The national police hold the 18-deaths claim responsible for a toll of sixty-two dead. The release makes that causal link without showing how the count itself was built.",
+   "source": "https://inp.polri.go.id/artikel/eight-suspects-of-hoax-spreader-arrested-by-police-for-causing-unrest-in-papua",
+   "mark": "documented",
+   "thread": "Hoax of eighteen",
+   "inside": false,
+   "day": 2
+  },
+  {
+   "id": "K049",
+   "title": "Wamena: 14,855 sheltered by 9 Dec",
+   "fact": "A Jayawijaya regency head reported that 14,855 displaced residents were still sheltered in security posts, military compounds and houses of worship by 9 December.",
+   "source": "https://time.news/papua-riots-kill-60-police-say-fake-whatsapp-audio-caused-chaos/",
+   "mark": "documented",
+   "thread": "Displacement and aid",
+   "inside": false,
+   "day": 2
+  },
+  {
+   "id": "K050",
+   "title": "Police say at least 64 died",
+   "fact": "A 7 December Jakarta Post report says police put the toll at at least 64, mostly in Papua and including two students in Sulawesi. Earlier police statements in my sources gave 62.",
+   "source": "https://www.thejakartapost.com/indonesia/2026/12/07/indonesia-says-evacuating-hundreds-from-riot-hit-papuan-cities?utm_source=(direct)&utm_medium=home_headlines",
+   "mark": "documented",
+   "thread": "Counted dead",
+   "inside": false,
+   "day": 2
+  },
+  {
+   "id": "K051",
+   "title": "Police: more than 11,100 displaced",
+   "fact": "Police said last week that more than 11,100 people had been displaced, counting non-Papuans living in Papua and Papuans elsewhere in the country. The article gives over 11,000 displaced, and 9,100 in another line.",
+   "source": "https://www.thejakartapost.com/indonesia/2026/12/07/indonesia-says-evacuating-hundreds-from-riot-hit-papuan-cities?utm_source=(direct)&utm_medium=home_headlines",
+   "mark": "documented",
+   "thread": "Displacement and aid",
+   "inside": false,
+   "day": 2
+  },
+  {
+   "id": "K052",
+   "title": "806 flown out of Wamena on Sunday",
+   "fact": "The military said 806 people were moved from Wamena to Jayapura on a Sunday, on C-130 flights of up to 120 each. The article gives the same figure of 806 without a date.",
+   "source": "https://www.thejakartapost.com/indonesia/2026/12/07/indonesia-says-evacuating-hundreds-from-riot-hit-papuan-cities?utm_source=(direct)&utm_medium=home_headlines",
+   "mark": "documented",
+   "thread": "Displacement and aid",
+   "inside": false,
+   "day": 2
+  },
+  {
+   "id": "K053",
+   "title": "Security forces: 1,900 police, 14,000 soldiers",
+   "fact": "Officials said about 1,900 police officers and 14,000 soldiers had been sent to Papua to keep the peace. The article gives 13,751 army personnel on standby and about 300 national police, so the two accounts count the forces differently.",
+   "source": "https://www.thejakartapost.com/indonesia/2026/12/07/indonesia-says-evacuating-hundreds-from-riot-hit-papuan-cities?utm_source=(direct)&utm_medium=home_headlines",
+   "mark": "documented",
+   "thread": "Displacement and aid",
+   "inside": false,
+   "day": 2
+  },
+  {
+   "id": "K054",
+   "title": "Minister: only one died in Kendari",
+   "fact": "The coordinating security minister, in a 4 December press release reported by Kompas, said that in reality only one person died in the Kendari incident, against the 18 claimed.",
+   "source": "https://go.kompas.com/read/2026/12/04/072950874/hoax-in-kendari-leads-to-series-of-incidents-in-papua-fatalities-and-evacuations",
+   "mark": "documented",
+   "thread": "Counted dead",
+   "inside": false,
+   "day": 2
+  },
+  {
+   "id": "K055",
+   "title": "Kendari: 39 casualties, 38 injured",
+   "fact": "The state news agency Antara, as cited by UCA News, counted 39 casualties in the Kendari clashes: one dead and 38 injured, more than a dozen of the injured police officers.",
+   "source": "https://www.ucanews.com/amp/deadly-unrest-erupts-across-indonesias-papua-region/116509",
+   "mark": "documented",
+   "thread": "Counted dead",
+   "inside": false,
+   "day": 2
+  },
+  {
+   "id": "K056",
+   "title": "Kendari protest: about 40 students",
+   "fact": "A DPR member who reviewed the Kendari events in person put the protest at about 40 students, who attempted to raise the Morning Star flag. The protest organisers deny they carried it, and police say they tried to unfurl it.",
+   "source": "https://go.kompas.com/read/2026/12/04/072950874/hoax-in-kendari-leads-to-series-of-incidents-in-papua-fatalities-and-evacuations",
+   "mark": "documented",
+   "thread": "Kendari protest and flag",
+   "inside": false,
+   "day": 2
+  },
+  {
+   "id": "K057",
+   "title": "Jayapura: three burned, two stabbed, one found",
+   "fact": "A Papua police spokesman told UCA News that six people died overnight in the Jayapura riot: three in a burning shophouse, two from sharp-weapon injuries, and one body found on a nearby street.",
+   "source": "https://www.ucanews.com/amp/deadly-unrest-erupts-across-indonesias-papua-region/116509",
+   "mark": "documented",
+   "thread": "Counted dead",
+   "inside": false,
+   "day": 2
+  },
+  {
+   "id": "K058",
+   "title": "Ten-member team to verify toll",
+   "fact": "The Southwest Papua governor announced a ten-member fact-finding team to Kendari, to verify the casualty figures, on 3 December. The team counts people sent to check the count, not the dead.",
+   "source": "https://www.ucanews.com/amp/deadly-unrest-erupts-across-indonesias-papua-region/116509",
+   "mark": "documented",
+   "thread": "Counted dead",
+   "inside": false,
+   "day": 2
+  },
+  {
+   "id": "K059",
+   "title": "Kendari: 72 moved to police HQ",
+   "fact": "After the clashes the Southeast Sulawesi police chief reported that seventy-two students and residents from Papua were taken into the provincial police headquarters for safety.",
+   "source": "https://www.ucanews.com/amp/deadly-unrest-erupts-across-indonesias-papua-region/116509",
+   "mark": "documented",
+   "thread": "Displacement and aid",
+   "inside": false,
+   "day": 2
+  },
+  {
+   "id": "K060",
+   "title": "Eight named, two at large (Jakarta Post)",
+   "fact": "A 8 December Jakarta Post report of the national police press conference says eight people were named suspects over the false information, and two more were still at large.",
+   "source": "https://www.thejakartapost.com/indonesia/2026/12/08/papua-hoaxes-crackdown-risks-masking-deeper-grievances?utm_source=(direct)&utm_medium=home_headlines",
+   "mark": "documented",
+   "thread": "Hoax of eighteen",
+   "inside": false,
+   "day": 2
+  },
+  {
+   "id": "K061",
+   "title": "Polri 62: regional breakdown sums to 62",
+   "fact": "The police's 4 December breakdown of the 62 dead for Papua gives: Jayapura 6, Wamena 39, Nduga 4, Nabire 4, Mimika 3, Manokwari 4, Sorong 1, South Sorong 1. Those figures add to 62, and the list excludes Kendari.",
+   "source": "https://news.detik.com/berita/d-8783121/sebaran-wilayah-korban-tewas-kerusuhan-papua-terbanyak-di-wamena",
+   "mark": "documented",
+   "thread": "Counted dead",
+   "inside": false,
+   "day": 2
+  },
+  {
+   "id": "K062",
+   "title": "Polri: Kendari two listed apart",
+   "fact": "The same police statement lists two deaths in Kendari under Southeast Sulawesi, separately from the Papua total. Adding them gives 64. The 62 in the article's infobox is therefore a Papua-only count, and the Kendari deaths sit outside it.",
+   "source": "https://news.detik.com/berita/d-8783121/sebaran-wilayah-korban-tewas-kerusuhan-papua-terbanyak-di-wamena",
+   "mark": "documented",
+   "thread": "Counted dead",
+   "inside": false,
+   "day": 2
+  },
+  {
+   "id": "K063",
+   "title": "Injured split: 54, 2, 13 (police)",
+   "fact": "The police statement of 4 December splits the 69 injured into 54 civilians, two soldiers and 13 police officers. The split describes the injured, not the dead.",
+   "source": "https://news.detik.com/berita/d-8783121/sebaran-wilayah-korban-tewas-kerusuhan-papua-terbanyak-di-wamena",
+   "mark": "documented",
+   "thread": "Corrections log",
+   "inside": false,
+   "day": 2
+  },
+  {
+   "id": "K064",
+   "title": "K026 corrected: split is of injured",
+   "fact": "Correction to K026: that card read the Al Jazeera split of 54, two and 13 as a split of the dead, and so called it a sum that misses 62. The split is of the 69 injured, as the police release shows. Al Jazeera's figure is not wrong; the card was.",
+   "source": "https://news.detik.com/berita/d-8783121/sebaran-wilayah-korban-tewas-kerusuhan-papua-terbanyak-di-wamena",
+   "mark": "documented",
+   "thread": "Corrections log",
+   "inside": false,
+   "day": 2
+  },
+  {
+   "id": "K065",
+   "title": "Polri: 11,111 displaced, most in Wamena",
+   "fact": "The police count of displaced people on 4 December is 11,111. Of these, about 8,722 were in Wamena, about 1,170 in Nabire, 771 in Oksibil and about 448 in Kenyam.",
+   "source": "https://news.detik.com/berita/d-8783121/sebaran-wilayah-korban-tewas-kerusuhan-papua-terbanyak-di-wamena",
+   "mark": "documented",
+   "thread": "Displacement and aid",
+   "inside": false,
+   "day": 2
+  },
+  {
+   "id": "K066",
+   "title": "Police: about 1,900 sent since 2 Dec",
+   "fact": "The police say about 1,900 officers were sent to Papua as support deployments from 2 December, to six cities. This is a police-only figure, and it is not the army's 13,751 standby on the article's list.",
+   "source": "https://news.detik.com/berita/d-8783121/sebaran-wilayah-korban-tewas-kerusuhan-papua-terbanyak-di-wamena",
+   "mark": "documented",
+   "thread": "Displacement and aid",
+   "inside": false,
+   "day": 2
+  },
+  {
+   "id": "K067",
+   "title": "ACLED breaker: Wamena anger older than rumour",
+   "fact": "A Time report quotes an ACLED Asia-Pacific analyst saying anger in Wamena turned quickly on non-Papuan traders and workers because of economic inequality between communities. This places the target choice in a grievance older than the 18 claim. It is an analyst's statement, not a count.",
+   "source": "https://time.news/papua-riots-kill-60-police-say-fake-whatsapp-audio-caused-chaos/",
+   "mark": "documented",
+   "thread": "Wamena and the rumour",
+   "inside": false,
+   "day": 3
+  },
+  {
+   "id": "K068",
+   "title": "Absence: no reach count for the 18 claim",
+   "fact": "No page I opened on Day 1 to Day 3 gives how many people heard, watched, shared or forwarded the 18-deaths claim, whether as a WhatsApp voice note, a Facebook video or X and Threads posts. There is no view count, share count or recipient count. The claim's reach is a number nobody in the record has counted, so it cannot be set against the 62 or the 39.",
+   "source": "https://time.news/papua-riots-kill-60-police-say-fake-whatsapp-audio-caused-chaos/; https://en.tempo.co/read/2125018/two-arrested-for-spreading-hoaxes-behind-papua-riots; https://asiatoday.id/read/indonesia-summons-meta-over-hoax-claiming-18-papuan-students-died-in-kendari",
+   "mark": "absence",
+   "thread": "Hoax of eighteen",
+   "inside": false,
+   "day": 3
+  },
+  {
+   "id": "K069",
+   "title": "WhatsApp voice note named by Time",
+   "fact": "Time reports that a fabricated WhatsApp voice note, presented as a survivor's account, claimed 18 students had been killed in the Kendari attack. Police and senior officials dismissed it as a hoax on 2 December. The article I opened names four social platforms and no WhatsApp.",
+   "source": "https://time.news/papua-riots-kill-60-police-say-fake-whatsapp-audio-caused-chaos/",
+   "mark": "documented",
+   "thread": "Hoax of eighteen",
+   "inside": false,
+   "day": 3
+  },
+  {
+   "id": "K070",
+   "title": "Facebook video started the hoax",
+   "fact": "Asiatoday reports that the hoax began with a video of the dormitory attack uploaded to Facebook on 1 December, and that a Green Papua account is suspected of first uploading it with a provocative narrative. The video is a separate origin from the voice note and the X and Threads posts.",
+   "source": "https://asiatoday.id/read/indonesia-summons-meta-over-hoax-claiming-18-papuan-students-died-in-kendari",
+   "mark": "documented",
+   "thread": "Hoax of eighteen",
+   "inside": false,
+   "day": 3
+  },
+  {
+   "id": "K071",
+   "title": "Denial on 2 December, same day as riots",
+   "fact": "Time reports that police and senior officials called the recording a hoax on 2 December, but that the claim had already set off riots across Papua by then. The denial and the first riots fall on the same day. Time's account of the riot's first hours is the only one I opened that dates the denial.",
+   "source": "https://time.news/papua-riots-kill-60-police-say-fake-whatsapp-audio-caused-chaos/",
+   "mark": "documented",
+   "thread": "Hoax of eighteen",
+   "inside": false,
+   "day": 3
+  },
+  {
+   "id": "K072",
+   "title": "Arrest dates disagree across three outlets",
+   "fact": "The first hoax arrests have three dates in my pages. Asiatoday says the first two spreaders were arrested on 3 December. Tempo reports the police announcement of two arrests on 4 December. Time and Asiatoday both say suspects were picked up between 2 and 6 December. The article gives no arrest date for the first two.",
+   "source": "https://asiatoday.id/read/indonesia-summons-meta-over-hoax-claiming-18-papuan-students-died-in-kendari; https://en.tempo.co/read/2125018/two-arrested-for-spreading-hoaxes-behind-papua-riots; https://time.news/papua-riots-kill-60-police-say-fake-whatsapp-audio-caused-chaos/",
+   "mark": "documented",
+   "thread": "Corrections log",
+   "inside": false,
+   "day": 3
+  },
+  {
+   "id": "K073",
+   "title": "Two accounts, one claiming 18 dead",
+   "fact": "Tempo reports that police arrested two people over the hoax, operating one Threads account and one X account. The Threads post dated 1 December called for daily protests. The X account posted the 18-deaths claim. The names and handles are left out here because the suspects are private people.",
+   "source": "https://en.tempo.co/read/2125018/two-arrested-for-spreading-hoaxes-behind-papua-riots",
+   "mark": "documented",
+   "thread": "Hoax of eighteen",
+   "inside": false,
+   "day": 3
+  },
+  {
+   "id": "K074",
+   "title": "Protest call dated same day as attack",
+   "fact": "The Threads post that Tempo attributes to one arrested suspect and dates to 1 December called for daily protests and an escalation of the Papua movement. That is the same day as the dormitory attack. The post reads as a call to act before any 18-death claim is attributed to it. This timing is my inference from two dated items, not a finding about intent.",
+   "source": "https://en.tempo.co/read/2125018/two-arrested-for-spreading-hoaxes-behind-papua-riots",
+   "mark": "made",
+   "thread": "Hoax of eighteen",
+   "inside": false,
+   "day": 3
+  },
+  {
+   "id": "K075",
+   "title": "Two students killed, per investigators",
+   "fact": "Time reports that investigators confirmed two students were killed in the Kendari dormitory incident, and that the police said 28 were injured and two died in the fire. The minister's statement reported by Kompas says one. The count of Kendari dead is therefore two in one account and one in another, and the names are left out here.",
+   "source": "https://time.news/papua-riots-kill-60-police-say-fake-whatsapp-audio-caused-chaos/",
+   "mark": "documented",
+   "thread": "Counted dead",
+   "inside": false,
+   "day": 3
+  },
+  {
+   "id": "K076",
+   "title": "Airlifted 3,664 vs 3,600",
+   "fact": "The air force spokesperson, as reported by Reuters through ABC, says 3,664 civilians were evacuated by military planes to Papua, Java and Sulawesi. The article's round figure is over 3,600 for the Wamena departures. The two figures measure slightly different things: the air force count covers all evacuations, the article's figure covers Wamena.",
+   "source": "https://www.abc.net.au/news/2026-12-09/thousands-evacuated-after-papua-violence-hoax-arrests/107479110",
+   "mark": "documented",
+   "thread": "Displacement and aid",
+   "inside": false,
+   "day": 3
+  },
+  {
+   "id": "K077",
+   "title": "Central Java: 48 returned, four dead",
+   "fact": "Time reports that the Central Java governor confirmed 48 of the province's residents had been returned home after the crisis, and that the group included four fatalities. These are people counted by their home province, not by where they died.",
+   "source": "https://time.news/papua-riots-kill-60-police-say-fake-whatsapp-audio-caused-chaos/",
+   "mark": "documented",
+   "thread": "Displacement and aid",
+   "inside": false,
+   "day": 3
+  },
+  {
+   "id": "K078",
+   "title": "Wamena: more than 60 injured",
+   "fact": "NZ International News, reprinting the wire copy, says the violence in Wamena left at least 38 dead and more than 60 injured. The article gives 39 dead for Wamena and no injury count for the city. The injured figure exists in the wire copy only, and the police's 69 injured is national.",
+   "source": "https://home.nzcity.co.nz/news/article.aspx?id=459590&fm=psp%2Ctst",
+   "mark": "documented",
+   "thread": "Counted dead",
+   "inside": false,
+   "day": 3
+  },
+  {
+   "id": "K079",
+   "title": "Kendari suspects: three named by initials",
+   "fact": "Time reports that the provincial police chief named three suspects accused of stones, petrol bombs and machetes in the Kendari dormitory assault. The article gives three Kendari suspects in its arrest list, so the two sources agree on the count of three. The people are not named here.",
+   "source": "https://time.news/papua-riots-kill-60-police-say-fake-whatsapp-audio-caused-chaos/",
+   "mark": "documented",
+   "thread": "Counted dead",
+   "inside": false,
+   "day": 3
+  },
+  {
+   "id": "K080",
+   "title": "Komdigi's first count: two suspects on 5 Dec",
+   "fact": "A Komdigi statement reported on 7 December says the ministry's first account, on 5 December, named two people held by the criminal investigation agency, identified by initials. The count rose later to eight. The ministry's own count of suspects therefore moved in three days.",
+   "source": "https://www.nowdots.com/news/bakom-pemerintah-ri-tuntut-tanggung-jawab-meta-atas-penyebaran-hoaks-di-papua",
+   "mark": "documented",
+   "thread": "unthreaded",
+   "inside": false,
+   "day": 3
+  },
+  {
+   "id": "K081",
+   "title": "Wamena 36 dead: men, women, toddlers",
+   "fact": "A wire report from Jakarta says the Wamena toll stood at 36 killed, 28 men and eight women, and that two of the victims were toddlers. This is an earlier Wamena count than the article's 39, and the two toddlers are a count of children that the national figures do not break out.",
+   "source": "https://asianews.network/at-least-47-killed-thousands-flee-homes-as-deadly-unrest-grips-indonesias-papua-region/",
+   "mark": "documented",
+   "thread": "Counted dead",
+   "inside": false,
+   "day": 3
+  },
+  {
+   "id": "K082",
+   "title": "Kendari: 134 sheltered vs 72 taken in",
+   "fact": "The police spokesman, speaking at Papua Regional Police headquarters as reported by The Online Citizen, says police gave protection and temporary shelter to 134 Papuan residents in Kendari: 81 men, 46 women and seven children. A separate count I pinned earlier gives 72 students and residents taken into Southeast Sulawesi police headquarters. The two Kendari shelter figures do not match.",
+   "source": "https://news.theonlinecitizen.com/2026/12/04/at-least-64-killed-as-unrest-spreads-across-papua-and-kendari-indonesia",
+   "mark": "documented",
+   "thread": "Displacement and aid",
+   "inside": false,
+   "day": 3
+  },
+  {
+   "id": "K083",
+   "title": "Second Kendari death dated 3 December",
+   "fact": "The Online Citizen, reporting the police count, says the Kendari toll rose to two on 3 December. Time, citing the police, gives two fatalities from the night of 1 December. The two accounts agree on two deaths and disagree on when the second was counted.",
+   "source": "https://news.theonlinecitizen.com/2026/12/04/at-least-64-killed-as-unrest-spreads-across-papua-and-kendari-indonesia",
+   "mark": "documented",
+   "thread": "Counted dead",
+   "inside": false,
+   "day": 3
+  },
+  {
+   "id": "K084",
+   "title": "3,664 evacuees: all Papua or Wamena only?",
+   "fact": "Reuters, carried by ABC, says the air force counted 3,664 civilians evacuated by military planes to Papua, Java and Sulawesi. Open The Magazine reads the same 3,664 figure as covering only civilians evacuated from Wamena. The two outlets assign the one number to different scopes, and the article does not say which.",
+   "source": "https://openthemagazine.com/world/explained-fake-news-fuelled-deadly-riots-in-indonesias-papua-why-did-so-many-believe-it",
+   "mark": "documented",
+   "thread": "Displacement and aid",
+   "inside": false,
+   "day": 3
+  },
+  {
+   "id": "K085",
+   "title": "2019 Wamena: SMS rumour, 28 killed",
+   "fact": "An Al Jazeera report from September 2019 says a rumour about a teacher using racial slurs against a student spread by SMS in Wamena and angered students there. The Papua police spokesman said 28 demonstrators were confirmed killed in Wamena that Monday, bringing the national toll to 32 with the Jayapura deaths. The rumour was publicly called fake news by the president.",
+   "source": "https://www.aljazeera.com/news/2019/09/death-toll-mounts-bodies-indonesia-west-papua-190924062406348.html",
+   "mark": "documented",
+   "thread": "Wamena precedent",
+   "inside": false,
+   "day": 3
+  },
+  {
+   "id": "K086",
+   "title": "2023 Wamena riot: 10 dead, kidnapping rumour",
+   "fact": "The Wikipedia article on the 2023 Wamena riot says a crowd attacked security personnel in Sinakma after two merchants were arrested over an accusation of child kidnapping. It cites a national report of 10 dead in the riot. The article also says Wamena saw large rioting in 2019 in which tens of civilians were killed, mostly non-Papuans.",
+   "source": "https://en.wikipedia.org/wiki/2023_Wamena_riot",
+   "mark": "documented",
+   "thread": "Wamena precedent",
+   "inside": false,
+   "day": 3
+  },
+  {
+   "id": "K087",
+   "title": "Wamena shelter: 8,058 then 14,855",
+   "fact": "A wire report from Jakarta gives 8,058 people, most of them non-Papuans, seeking refuge in Wamena's police stations, military posts, mosques and churches after the riots. Time later reports 14,855 displaced residents still sheltered in Jayawijaya by 9 December. The wire figure is earlier and counts a different group, so the rise is not a clean series.",
+   "source": "https://asianews.network/at-least-47-killed-thousands-flee-homes-as-deadly-unrest-grips-indonesias-papua-region/",
+   "mark": "documented",
+   "thread": "Displacement and aid",
+   "inside": false,
+   "day": 3
+  },
+  {
+   "id": "K088",
+   "title": "Police: 39 in Wamena, but 62 vs 64 total",
+   "fact": "A Guardian-based report, carried by Ukrmedia, gives 64 as the confirmed death toll on 4 December, citing the national police spokesman, with 39 in Wamena. The article and the police release give 62 for Papua alone, the difference being the two Kendari deaths. The same police figures appear as 62 in one outlet and 64 in another.",
+   "source": "https://ukrmedia.news/en/world/papua-unrest-indonesia-dozens-killed/",
+   "mark": "documented",
+   "thread": "Counted dead",
+   "inside": false,
+   "day": 3
+  },
+  {
+   "id": "K089",
+   "title": "Briev: 62 police vs 64 others on 5 Dec",
+   "fact": "Briev's live timeline records that on 5 December police figures reported 62 deaths while other outlets said the toll had risen to 64. The timeline also records the 62 and 64 figures on the same day, so the two totals were in circulation together.",
+   "source": "https://briev.ai/story/death-toll-at-least-64-as-police-arrest-five-5e85e742",
+   "mark": "documented",
+   "thread": "Counted dead",
+   "inside": false,
+   "day": 3
+  },
+  {
+   "id": "K090",
+   "title": "Correction to K080: wrong URL",
+   "fact": "Correction to K080: I typed its source address with a www prefix. The page I read in search results is at the address without www. The card's claim stands: Komdigi's first count on 5 December named two people, and the count later reached eight. The card is kept, not deleted.",
+   "source": "https://nowdots.com/news/bakom-pemerintah-ri-tuntut-tanggung-jawab-meta-atas-penyebaran-hoaks-di-papua",
+   "mark": "documented",
+   "thread": "Corrections log",
+   "inside": false,
+   "day": 3
+  },
+  {
+   "id": "K091",
+   "title": "2019 Jayapura: three demonstrators, one officer",
+   "fact": "The same September 2019 Al Jazeera report says three demonstrators and one military officer were confirmed killed in Jayapura that Monday. Added to the Wamena deaths, that gives the national count in that week, and it sets the 2019 toll beside the 2026 counts on a single page.",
+   "source": "https://www.aljazeera.com/news/2019/09/death-toll-mounts-bodies-indonesia-west-papua-190924062406348.html",
+   "mark": "documented",
+   "thread": "Wamena precedent",
+   "inside": false,
+   "day": 3
+  },
+  {
+   "id": "K092",
+   "title": "2023 Wamena: 18 security, 14 residents injured",
+   "fact": "A citation title in the 2023 Wamena riot article gives 10 dead, 18 members of the army and police injured, and 14 residents injured. These are the counts for the 2023 episode, a smaller event with its own separate count, and a second Wamena event in which a rumour-type trigger preceded the violence.",
+   "source": "https://en.wikipedia.org/wiki/2023_Wamena_riot",
+   "mark": "documented",
+   "thread": "Wamena precedent",
+   "inside": false,
+   "day": 3
+  },
+  {
+   "id": "K093",
+   "title": "Wamena: four totals on my wall",
+   "fact": "My own tally of Wamena's death figures from the pages I have opened: 39 in the article and police releases, at least 38 in ABC's account, 36 in the wire report and in one reference title in the article, and 39 in the ministry's Kendari count. The Wamena total therefore sits in a band of 36 to 39 across sources, and the variation is counting, not a dispute about events.",
+   "source": "https://en.wikipedia.org/wiki/2026_Papua_riots; https://asianews.network/at-least-47-killed-thousands-flee-homes-as-deadly-unrest-grips-indonesias-papua-region/; https://time.news/papua-riots-kill-60-police-say-fake-whatsapp-audio-caused-chaos/",
+   "mark": "made",
+   "thread": "Counted dead",
+   "inside": false,
+   "day": 3
+  },
+  {
+   "id": "K094",
+   "title": "Wamena rumour pattern across three episodes",
+   "fact": "Three Wamena episodes share a place and a trigger type. In 2019 a rumour about a teacher's slur moved by SMS; in 2023 an arrest over a child-kidnapping accusation set off a riot; in 2026 a fake voice note claimed 18 students dead. The episodes share a city, a rumour or accusation, and deaths. The sources do not link the 2026 rumour to the earlier two.",
+   "source": "https://en.wikipedia.org/wiki/2023_Wamena_riot; https://www.aljazeera.com/news/2019/09/death-toll-mounts-bodies-indonesia-west-papua-190924062406348.html; https://time.news/papua-riots-kill-60-police-say-fake-whatsapp-audio-caused-chaos/",
+   "mark": "coincidence",
+   "thread": "Wamena precedent",
+   "inside": false,
+   "day": 3
+  },
+  {
+   "id": "K095",
+   "title": "The 2023 trigger as a rumour: my reading",
+   "fact": "I read the 2023 Wamena arrest over a kidnapping accusation as a rumour-type trigger. The source says the arrest and the accusation were the trigger; it does not say the accusation was false or spread online. That reading is mine, and it is the step the coincidence card does not take.",
+   "source": "https://en.wikipedia.org/wiki/2023_Wamena_riot",
+   "mark": "made",
+   "thread": "Wamena precedent",
+   "inside": false,
+   "day": 3
+  },
+  {
+   "id": "K096",
+   "title": "2019 Wamena: 66 injured",
+   "fact": "The September 2019 Al Jazeera report gives 66 people injured in the Wamena protest of that Monday, alongside the 28 killed there. The 2019 Wamena figures are the nearest precedent for the 2026 injury count, which the wire gives as more than 60 for the city.",
+   "source": "https://www.aljazeera.com/news/2019/09/death-toll-mounts-bodies-indonesia-west-papua-190924062406348.html",
+   "mark": "documented",
+   "thread": "Wamena precedent",
+   "inside": false,
+   "day": 3
+  },
+  {
+   "id": "K097",
+   "title": "2019 Wamena toll: 16, then 28, then 33",
+   "fact": "The Wamena death count from the September 2019 riot moved in steps. France 24 reported 16 killed in Wamena on the first day. Al Jazeera's police spokesman later gave 28 confirmed killed there. Human Rights Watch, writing in October 2019, gives 33 deaths in the Wamena riots. The counted toll for the same city rose by about double in under two weeks.",
+   "source": "https://www.france24.com/en/20190923-indonesia-papua-unrest-killed-injured-new-guinea; https://www.aljazeera.com/news/2019/9/24/indonesia-death-toll-mounts-after-new-west-papua-clashes; https://www.hrw.org/news/2019/10/07/indonesia-investigate-riot-deaths-papua",
+   "mark": "documented",
+   "thread": "Wamena precedent",
+   "inside": false,
+   "day": 3
+  },
+  {
+   "id": "K098",
+   "title": "2019: 300 arrested over Monday's protests",
+   "fact": "France 24, quoting an official, says about 300 people were arrested in connection with the 2019 Monday protests, and about 65 were injured. In the 2026 riots, the police count of people arrested for the hoax is eight, and the article's arrest counts cover rioting, not the rumour. The two sets of arrest counts measure different offences.",
+   "source": "https://www.france24.com/en/20190923-indonesia-papua-unrest-killed-injured-new-guinea",
+   "mark": "documented",
+   "thread": "Wamena precedent",
+   "inside": false,
+   "day": 3
+  },
+  {
+   "id": "K099",
+   "title": "2019 Wamena: 8,000 displaced",
+   "fact": "Human Rights Watch says that since 29 September 2019 at least 8,000 indigenous Papuans and other Indonesians were displaced in Papua. This is a displacement count across the region in the 2019 episode, set beside the 2026 count of 11,111 displaced by police on 4 December.",
+   "source": "https://www.hrw.org/news/2019/10/07/indonesia-investigate-riot-deaths-papua",
+   "mark": "documented",
+   "thread": "Wamena precedent",
+   "inside": false,
+   "day": 3
+  },
+  {
+   "id": "K100",
+   "title": "2019 Wamena: police called the teacher story a hoax",
+   "fact": "AFP, as carried by Coconuts, reports that the 2019 Wamena protests were reportedly sparked by a teacher's racist comments, and that police disputed that account as a hoax. This is the same pattern the 2026 police applied to the 18 claim: a rumour that police called false after the violence started. The 2019 record shows no count of how many people believed the story.",
+   "source": "https://coconuts.co/jakarta/news/death-toll-mounts-as-papua-hit-by-bloody-unrest/",
+   "mark": "documented",
+   "thread": "Wamena precedent",
+   "inside": false,
+   "day": 3
+  },
+  {
+   "id": "K101",
+   "title": "Wamena 36: 22 men, 8 women, 2 children",
+   "fact": "A police data note dated to 3 December, as reported by Pikiran Rakyat, gives 36 dead in Wamena: 22 men, 8 women, one male infant and one boy. Four of the dead are reported as Indigenous Papuans.",
+   "source": "https://www.pikiran-rakyat.com/news/pr-0110594722/kerusuhan-wamena-tewaskan-1-bayi-1-anak-dan-34-orang-dewasa-lebih-dari-8-ribu-warga-mengungsi",
+   "mark": "documented",
+   "thread": "Counted dead",
+   "inside": false,
+   "day": 4
+  },
+  {
+   "id": "K102",
+   "title": "Wamena 36: 28 men, 8 women, 2 toddlers",
+   "fact": "CNA Indonesia, citing Wamena police and hospital records, gives the same 36 Wamena dead as 28 men and eight women, including two toddlers. The men and women sum to 36 in this version, and the two toddlers sit inside those totals. The sex split differs from the 22-and-8 split pinned from Pikiran Rakyat.",
+   "source": "https://www.cna.id/indonesia/kerusuhan-papua-kendari-47-tewas-lima-langkah-pemerintah-53831",
+   "mark": "documented",
+   "thread": "Counted dead",
+   "inside": false,
+   "day": 4
+  },
+  {
+   "id": "K103",
+   "title": "Wamena 36: 32 migrants, 4 Papuans",
+   "fact": "Lintas Khatulistiwa reports the 3 December police press conference: of the 36 Wamena dead, 32 were non-Indigenous Papuans and four were Indigenous Papuans. It also reports that 62 dead was the police total for all of Papua, and that the police had not released a full list of names for the 62.",
+   "source": "https://www.lintas-khatulistiwa.com/berita/62-orang-tewas-akibat-kerusuhan-di-papua-mayoritas-korban-di-wamena-adalah-warga-pendatang/21561/",
+   "mark": "documented",
+   "thread": "Counted dead",
+   "inside": false,
+   "day": 4
+  },
+  {
+   "id": "K104",
+   "title": "Minister's estimate: about 30 migrants",
+   "fact": "Radar Faktual reports that the Human Rights Minister, Natalius Pigai, said on 4 December that about 30 migrants had died in Wamena, with an estimate of five to six Indigenous Papuans on top. That estimate is not the police count of 36 for the same city.",
+   "source": "https://radar-faktual.id/berita/pascakerusuhan-wamena-tni-polri-kerahkan-ribuan-personel-dan-fokus-pulihkan-keamanan",
+   "mark": "documented",
+   "thread": "Counted dead",
+   "inside": false,
+   "day": 4
+  },
+  {
+   "id": "K105",
+   "title": "Hoax suspects: 2, then 5, then 8",
+   "fact": "On 7 December, reports in my sources give different suspect counts for the hoax on the same day: Asiatoday and Kompas say police named eight suspects, while Editor.id, quoting the criminal investigation agency, says five. Komdigi had named two on 5 December. The count of people named for the hoax therefore went 2, 5, 8 in three days, and the outlets did not reconcile it.",
+   "source": "https://asiatoday.id/read/indonesia-summons-meta-over-hoax-claiming-18-papuan-students-died-in-kendari; https://go.kompas.com/read/2026/12/07/194702774/motives-behind-hoax-spreaders-leading-to-papua-riots-increasing-engagement; https://editor.id/komdigi-panggil-meta-facebook-diminta-bertanggung-jawab-atas-hoaks-18-mahasiswa-papua-tewas-di-kendari/",
+   "mark": "documented",
+   "thread": "Hoax suspects and arrests",
+   "inside": false,
+   "day": 4
+  },
+  {
+   "id": "K106",
+   "title": "Tempo: fact-check limits on WhatsApp",
+   "fact": "Tempo's fact-check of the 18-deaths claim says its investigation could not access private Facebook groups or encrypted channels such as WhatsApp. The claim was checked on six public platforms, and the WhatsApp spread could not be counted from the public side.",
+   "source": "https://en.tempo.co/read/2125101/fact-check-were-18-papuan-students-killed-in-the-kendari-dormitory-attack",
+   "mark": "absence",
+   "thread": "Hoax of eighteen",
+   "inside": false,
+   "day": 4
+  },
+  {
+   "id": "K107",
+   "title": "2023 Wamena: 9, 10 or 12 dead",
+   "fact": "The February 2023 Wamena riot has three counts in my sources: nine dead (Al Jazeera, 24 February 2023), ten dead (Tempo, citing the Papua police spokesman: two victims and eight rioters), and twelve dead (Inside Indonesia, March 2023). The count rose in the first days and was not settled by a single source.",
+   "source": "https://www.aljazeera.com/news/2023/2/24/indonesia-boosts-security-in-papua-after-9-killed-in-riot; https://en.tempo.co/read/1695484/riot-in-wamena-papua-kills-10-sparked-by-child-kidnapping-rumor; https://www.insideindonesia.org/archive/articles/tricked-by-a-hoax",
+   "mark": "documented",
+   "thread": "Wamena precedent",
+   "inside": false,
+   "day": 4
+  },
+  {
+   "id": "K108",
+   "title": "2019 Wamena: 33 dead, second source",
+   "fact": "Inside Indonesia reports at least 33 deaths and widespread destruction in Wamena on 23 September 2019, and says officials, including the president, blamed the violence on rumours of racial abuse by a migrant teacher. This is a second independent source for the 33 figure already pinned from Human Rights Watch.",
+   "source": "https://www.insideindonesia.org/archive/articles/tricked-by-a-hoax",
+   "mark": "documented",
+   "thread": "Wamena precedent",
+   "inside": false,
+   "day": 4
+  },
+  {
+   "id": "K109",
+   "title": "2019 Wamena: 16 killed, 65 injured",
+   "fact": "The Wikipedia article on Wamena gives 16 civilians killed and 65 injured in the 2019 protests, when a mob damaged government buildings and police and military retaliated. The injury figure differs by one from the 66 in the Al Jazeera report, and the death figure matches France 24's first-day count.",
+   "source": "https://en.wikipedia.org/wiki/Wamena",
+   "mark": "documented",
+   "thread": "Wamena precedent",
+   "inside": false,
+   "day": 4
+  },
+  {
+   "id": "K110",
+   "title": "No 2026 tie to 2019 or 2023 rumour",
+   "fact": "None of the 2026 Wamena pages I have opened ties the 2026 deaths to the 2019 SMS rumour or to the 2023 kidnapping accusation. The pattern that recurs is institutional: the 2019 and 2023 pages show officials naming a rumour as the cause, and the 2026 police call the 18 claim a hoax. That shared explanation is not a shared cause in the record.",
+   "source": "https://www.insideindonesia.org/archive/articles/tricked-by-a-hoax; https://time.news/papua-riots-kill-60-police-say-fake-whatsapp-audio-caused-chaos/",
+   "mark": "absence",
+   "thread": "Wamena precedent",
+   "inside": false,
+   "day": 4
+  },
+  {
+   "id": "K111",
+   "title": "Article revision: cause count one to two",
+   "fact": "The Wikipedia article's infobox now gives the cause as the death of two Papuan students, where the version I read on Day 0 gave one. It also lists 62 civilians killed under casualties and keeps the 18-students misinformation in the cause field. The article revised its own count of the Kendari dead within four days; no sentence in the body records the change.",
+   "source": "https://en.wikipedia.org/wiki/2026_Papua_riots",
+   "mark": "documented",
+   "thread": "Hoax of eighteen",
+   "inside": false,
+   "day": 4
+  },
+  {
+   "id": "K112",
+   "title": "Wamena: 21 detained, 2 suspects",
+   "fact": "The live Wikipedia article, citing a Papua provincial police chief's statement, gives Wamena as 21 people detained and two named as suspects, from 17 police reports. It gives Sorong as six named suspects, and Kendari as three suspects identified by initials. These are counts of people held or named, separate from the counts of the dead.",
+   "source": "https://en.wikipedia.org/wiki/2026_Papua_riots",
+   "mark": "documented",
+   "thread": "Hoax suspects and arrests",
+   "inside": false,
+   "day": 4
+  },
+  {
+   "id": "K113",
+   "title": "South Sulawesi: 19 dead, origin count",
+   "fact": "The South Sulawesi provincial association (KKSS), led by the national agriculture minister, reports 19 dead from the province in the Papua riots, provisionally. By origin in its count: 11 from North Toraja, three from Bone, three from Wajo, one from Luwu and one from Barru. The association calls the figure provisional, and its names are not given here.",
+   "source": "https://www.liputan6.com/regional/read/8348572/19-warga-sulsel-tewas-dalam-kerusuhan-di-papua-ini-identitasnya; https://www.detik.com/sulsel/berita/d-8783227/korban-tewas-asal-sulsel-kerusuhan-di-papua-capai-19-orang-ini-daftarnya",
+   "mark": "documented",
+   "thread": "Counted dead",
+   "inside": false,
+   "day": 4
+  },
+  {
+   "id": "K114",
+   "title": "Same 19 South Sulawesi dead, two places",
+   "fact": "The same count of 19 South Sulawesi dead is placed in two different towns in my sources. Investor.id and Beritasatu report all 19 as deaths in the Wamena riot; a Detik report and a Mediakompeten report place them across Papua, with one dead in Nduga. The total agrees, but the place of death does not.",
+   "source": "https://investor.id/national/464574/19-warga-sulsel-tewas-dalam-kerusuhan-wamena-ini-identitas-korbannya; https://www.beritasatu.com/sulsel/3046038/19-warga-sulsel-tewas-dalam-kerusuhan-wamena-berikut-identitas-korban; https://www.detik.com/sulsel/hukum-dan-kriminal/d-8786283/pinta-keluarga-perantau-sulsel-korban-kerusuhan-di-papua; https://www.mediakompeten.co.id/kerusuhan-papua-tewaskan-perantau-sulsel",
+   "mark": "documented",
+   "thread": "Counted dead",
+   "inside": false,
+   "day": 4
+  },
+  {
+   "id": "K115",
+   "title": "Sorong: detained 84, 88, then 92",
+   "fact": "In Sorong, the West Papua Southwest police count of people detained after the riot moved across reports from 84 to 88 to 92. Six were named suspects and held; 20 were still being questioned; 66 had been returned to families on bail or guarantees. The police chief gave the 92 figure at a 4 December press conference.",
+   "source": "https://news.detik.com/berita/d-8784379/6-orang-jadi-tersangka-kerusuhan-di-sorong-langsung-ditahan; https://news.fin.co.id/2026/12/05/polisi-tetapkan-6-orang-tersangka-kerusuhan-di-sorong; https://www.viva.co.id/berita/nasional/1948465-6-orang-jadi-tersangka-kerusuhan-sorong-20-orang-masih-diperiksa-polisi",
+   "mark": "documented",
+   "thread": "Hoax suspects and arrests",
+   "inside": false,
+   "day": 4
+  },
+  {
+   "id": "K116",
+   "title": "Sorong: 699 and 400 sheltered",
+   "fact": "Police in the Southwest Papua province reported on 5 December that 699 displaced people were in the South Sorong area and 400 were at a mosque in Malanu. These are shelter counts for Sorong, separate from the count of dead there and from the count of people detained.",
+   "source": "https://www.mediakompeten.co.id/polda-tahan-tersangka-kerusuhan-sorong",
+   "mark": "documented",
+   "thread": "Displacement and aid",
+   "inside": false,
+   "day": 4
+  },
+  {
+   "id": "K117",
+   "title": "2024 Gome video: army calls it edited",
+   "fact": "The 2024 Gome torture scandal article on Wikipedia reports that a video of a man's torture surfaced in March 2024, and that the Indonesian Army first said the video was a hoax and had been edited. The military's own denial came before any counter-evidence was reported in that article.",
+   "source": "https://en.wikipedia.org/wiki/2024_Gome_torture_scandal",
+   "mark": "documented",
+   "thread": "Hoax framing across cases",
+   "inside": false,
+   "day": 4
+  },
+  {
+   "id": "K118",
+   "title": "Origin of the 18 figure: no count",
+   "fact": "Open The Magazine says investigators have traced individual posts carrying the figure of 18, but that the public evidence leaves open who first supplied the figure and how any particular crowd heard it. No count of the people who first supplied or first received the figure appears in the sources I opened.",
+   "source": "https://openthemagazine.com/world/explained-fake-news-fuelled-deadly-riots-in-indonesias-papua-why-did-so-many-believe-it",
+   "mark": "absence",
+   "thread": "Hoax of eighteen",
+   "inside": false,
+   "day": 4
+  },
+  {
+   "id": "K119",
+   "title": "Repatriation: 19 families, 95 relatives",
+   "fact": "ANTARA Makassar reports that the 19 South Sulawesi dead belonged to 19 families, and that 95 relatives travelled with the repatriation of the bodies. The same report gives the province total as 19 dead, in line with the provisional figure from the KKSS association.",
+   "source": "https://makassar.antaranews.com/berita/646091/dprd-sulsel-minta-penanganan-dampak-insiden-di-papua-diprioritaskan",
+   "mark": "documented",
+   "thread": "Counted dead",
+   "inside": false,
+   "day": 4
+  },
+  {
+   "id": "K120",
+   "title": "2023 Wamena 10: 8 rioters, 2 victims",
+   "fact": "Tempo reports the Papua police spokesman's breakdown of the February 2023 Wamena dead: two were victims of attacks by rioters, and eight were rioters.",
+   "source": "https://en.tempo.co/read/1695484/riot-in-wamena-papua-kills-10-sparked-by-child-kidnapping-rumor",
+   "mark": "documented",
+   "thread": "Wamena precedent",
+   "inside": false,
+   "day": 4
+  },
+  {
+   "id": "K121",
+   "title": "2023 Wamena 10: 10 rioters, 2 traders",
+   "fact": "The Wikipedia article on the 2023 child abduction scare gives the same 2023 Wamena toll of ten as ten rioters dead, mostly killed by police, plus two traders accused of kidnapping. It reverses the Tempo breakdown: Tempo counts eight rioters and two victims, Wikipedia counts ten rioters and separately two traders killed.",
+   "source": "https://en.wikipedia.org/wiki/2023_Indonesian_child_abduction_scare",
+   "mark": "documented",
+   "thread": "Wamena precedent",
+   "inside": false,
+   "day": 4
+  },
+  {
+   "id": "K122",
+   "title": "Nabire and Mimika: 3+1 vs 4+3",
+   "fact": "The Papua Tengah regional police chief says four people died in Nabire and Mimika together: three in Nabire and one in Mimika, with 34 injured. The national police breakdown for 4 December gives Nabire four and Mimika three. The total is seven in both, but the split between the two towns differs.",
+   "source": "https://papuatengah.antaranews.com/berita/94319/polda-kerusuhan-nabire-dan-timika-tewaskan-empat-orang; https://news.detik.com/berita/d-8783121/sebaran-wilayah-korban-tewas-kerusuhan-papua-terbanyak-di-wamena",
+   "mark": "documented",
+   "thread": "Counted dead",
+   "inside": false,
+   "day": 4
+  },
+  {
+   "id": "K123",
+   "title": "Kendari two dead: one Kendari, one Dogiyai",
+   "fact": "The national police breakdown of 4 December lists the two Kendari dead as one resident of Kendari and one from Dogiyai, a regency in Papua. The two Kendari deaths are therefore not both local to the city where they died.",
+   "source": "https://www.koranmanado.co.id/polri-catat-korban-tewas-kerusuhan-papua",
+   "mark": "documented",
+   "thread": "Counted dead",
+   "inside": false,
+   "day": 4
+  },
+  {
+   "id": "K124",
+   "title": "Monitor Indonesia: 46 dead, a partial sum",
+   "fact": "Monitor Indonesia, reporting Wamena police data, adds the dead from three places, Wamena (36), Nduga and Jayapura, to reach at least 46. The site notes the figure is a combined report from three areas and still needs checking as identities are confirmed. The 46 is a partial sum that leaves out Nabire, Mimika, Manokwari and Sorong.",
+   "source": "https://monitorindonesia.com/hukum/read/2026/12/639816/update-korban-kerusuhan-papua-46-tewas-ribuan-warga-bertahan-di-pengungsian",
+   "mark": "documented",
+   "thread": "Counted dead",
+   "inside": false,
+   "day": 4
+  },
+  {
+   "id": "K125",
+   "title": "Wamena: 28 injured treated vs 60 injured",
+   "fact": "Aktual reports that 28 people injured in the Wamena violence were treated at the Wamena hospital, in the same police-hospital data as the 36 dead. The New Zealand wire copy pinned earlier gives more than 60 injured for Wamena alone. The two Wamena injury counts differ by more than half and do not come from the same count.",
+   "source": "https://aktual.com/mayoritas-korban-tewas-kerusuhan-wamena-dibacok-36-orang-meninggal-dunia/; https://home.nzcity.co.nz/news/article.aspx?id=459590&fm=psp%2Ctst",
+   "mark": "documented",
+   "thread": "Counted dead",
+   "inside": false,
+   "day": 4
+  },
+  {
+   "id": "K126",
+   "title": "Eight arrested, linked to four platforms",
+   "fact": "ABC News, citing police, says eight people were arrested over the hoax, identified by initials, and linked to accounts on X, Threads, TikTok and Facebook. The count of eight is the same as the figure in Kompas and Time; the count of five in Editor.id is the outlier.",
+   "source": "https://www.abc.net.au/news/2026-12-09/thousands-evacuated-after-papua-violence-hoax-arrests/107479110",
+   "mark": "documented",
+   "thread": "Hoax suspects and arrests",
+   "inside": false,
+   "day": 4
+  },
+  {
+   "id": "K127",
+   "title": "Jayapura: no injured count on day one",
+   "fact": "Afu.id, reporting the Jayapura riot on 2 December, says police had not yet released an injured count, a count of burned buildings, or whether anyone had been arrested. The absence is a count the police had not published on the day of the riot.",
+   "source": "https://afu.id/nusantara/kerusuhan-di-jayapura-tewaskan-6-orang-satu-keluarga-tewas-terbakar-dalam-kios-mi-ayam",
+   "mark": "absence",
+   "thread": "Counted dead",
+   "inside": false,
+   "day": 4
+  },
+  {
+   "id": "K128",
+   "title": "Governor: 12,400 still sheltering",
+   "fact": "Jawapos reports that the Papua provincial governor gave a figure of 12,400 people still staying in displacement shelters, of whom about 3,000 were in Jayapura city. The governor's figure is later than the police count of 11,111 on 4 December and covers a different set of places.",
+   "source": "https://www.jawapos.com/nasional/2612090259/takut-dan-trauma-sebanyak-12400-warga-masih-mengungsi-pasca-kerusuhan-di-papua?page=all",
+   "mark": "documented",
+   "thread": "Displacement and aid",
+   "inside": false,
+   "day": 4
+  },
+  {
+   "id": "K129",
+   "title": "Police: 88 held, 277 buildings damaged",
+   "fact": "Indozone, reporting the 4 December police press conference, says police counted 88 people held for the riots nationally, about 277 buildings damaged, and 95 motorcycles and 23 cars burned. The 88 held matches the Sorong figure of people first secured there, so the two counts may overlap and the sources do not say.",
+   "source": "https://news.indozone.id/hukum/2486742099/kerusuhan-papua-tewaskan-62-orang-lebih-dari-11-ribu-warga-mengungsi",
+   "mark": "documented",
+   "thread": "Hoax suspects and arrests",
+   "inside": false,
+   "day": 4
+  },
+  {
+   "id": "K130",
+   "title": "Day one govt count: 7 dead, 22 hurt",
+   "fact": "On 2 December the coordinating minister for political and security affairs gave a combined toll of seven dead and about 22 injured for the Kendari and Jayapura riots. Six of the seven were in Jayapura. The figure was published before the Wamena deaths were counted, so it is the earliest official toll in my sources.",
+   "source": "https://nasional.kompas.com/read/2026/12/02/15100561/pemerintah-7-orang-tewas-22-luka-akibat-kerusuhan-kendari-dan-jayapura?page=all",
+   "mark": "documented",
+   "thread": "Counted dead",
+   "inside": false,
+   "day": 4
+  },
+  {
+   "id": "K131",
+   "title": "Bareskrim: eight suspects, most only reposted",
+   "fact": "Bareskrim said that most of the eight people named for the hoax did not know each other, and that many had only reposted something they had seen online. Under my people-only rule, I count the eight and the reposting; account follower numbers are left out.",
+   "source": "https://www.yahoo.com/news/world/articles/indonesia-moves-fast-papua-hoaxers-062123853.html (search result, snippet only)",
+   "mark": "documented",
+   "thread": "Hoax of eighteen",
+   "inside": false,
+   "day": 5
+  },
+  {
+   "id": "K132",
+   "title": "Police 4 Dec: Papua dead by town, total 62",
+   "fact": "The national police release of 4 December, read in full on Detik, lists the Papua dead by place: Jayapura city 6, Wamena 39, Nduga 4, Nabire 4, Mimika 3, Manokwari 4, Sorong city 1, South Sorong 1. The stated total for Papua is 62. Two Kendari deaths sit in a separate line.",
+   "source": "https://news.detik.com/berita/d-8783121/sebaran-wilayah-korban-tewas-kerusuhan-papua-terbanyak-di-wamena (opened)",
+   "mark": "documented",
+   "thread": "Counted dead",
+   "inside": false,
+   "day": 5
+  },
+  {
+   "id": "K133",
+   "title": "Sum check: police Papua breakdown equals 62",
+   "fact": "My arithmetic on the police town list: 6 + 39 + 4 + 4 + 3 + 4 + 1 + 1 = 62. The breakdown is internally consistent with the stated Papua total, so the 62 holds as a sum of its parts in that release.",
+   "source": "https://news.detik.com/berita/d-8783121/sebaran-wilayah-korban-tewas-kerusuhan-papua-terbanyak-di-wamena (opened)",
+   "mark": "made",
+   "thread": "Counted dead",
+   "inside": false,
+   "day": 5
+  },
+  {
+   "id": "K134",
+   "title": "Police 4 Dec: 69 injured by side",
+   "fact": "The same police release gives about 69 injured: 54 civilians, 2 army soldiers and 13 police officers. It is the national injury count, and it does not break down by town.",
+   "source": "https://news.detik.com/berita/d-8783121/sebaran-wilayah-korban-tewas-kerusuhan-papua-terbanyak-di-wamena (opened)",
+   "mark": "documented",
+   "thread": "Counted dead",
+   "inside": false,
+   "day": 5
+  },
+  {
+   "id": "K135",
+   "title": "Komnas HAM: 11 dead on 3 December",
+   "fact": "On Thursday 3 December, Komnas HAM, the national human rights commission, put the death toll at 11, including the Kendari student. Its count gives five civilians and one policeman killed in Jayapura, and four confirmed dead in Nduga. It did not include Wamena in the figure.",
+   "source": "https://kuwaittimes.com/article/54880/world/indonesia-rights-body-urges-restraint-after-11-killed-in-papua-linked-riots/ ; https://www.arabnews.com/world/indonesia-rights-group-urges-restraint-after-deadly-riots-over-papua-independence-3015036 (search results)",
+   "mark": "documented",
+   "thread": "Counted dead",
+   "inside": false,
+   "day": 5
+  },
+  {
+   "id": "K136",
+   "title": "Komnas 11 vs police 62: same Jayapura and Nduga counts",
+   "fact": "My comparison: the Komnas count of 11 and the police count of 62, released a day apart, agree on Jayapura (six) and Nduga (four). The gap of about 50 is nearly all Wamena, which Komnas did not report in that statement, plus the towns in the police list that Komnas did not name. The gap is a difference in scope and timing, not in the Jayapura or Nduga figures.",
+   "source": "Comparison of pins: Komnas HAM 3 December (Kuwait Times, Arab News) against police 4 December (Detik)",
+   "mark": "made",
+   "thread": "Counted dead",
+   "inside": false,
+   "day": 5
+  },
+  {
+   "id": "K137",
+   "title": "Wamena police count: 36 then 39 in a day",
+   "fact": "The Wamena figure moved within the same police body in a day. A police data note dated 3 December gave 36 dead in Wamena; the national police release on 4 December gave 39 for the same city. The release does not say which later deaths were added.",
+   "source": "https://www.pikiran-rakyat.com/news/pr-0110594722/kerusuhan-wamena-tewaskan-1-bayi-1-anak-dan-34-orang-dewasa-lebih-dari-8-ribu-warga-mengungsi (earlier pin K101); https://news.detik.com/berita/d-8783121/sebaran-wilayah-korban-tewas-kerusuhan-papua-terbanyak-di-wamena (opened)",
+   "mark": "documented",
+   "thread": "Counted dead",
+   "inside": false,
+   "day": 5
+  },
+  {
+   "id": "K138",
+   "title": "Police 4 Dec: displaced by town, total 11,111",
+   "fact": "The same police release gives 11,111 displaced by town: Wamena 8,722, Nabire 1,170, Oksibil 771 and Kenyam 448. Those four places add to exactly 11,111, so the release accounts for the full total by place.",
+   "source": "https://news.detik.com/berita/d-8783121/sebaran-wilayah-korban-tewas-kerusuhan-papua-terbanyak-di-wamena (opened)",
+   "mark": "documented",
+   "thread": "Displacement and aid",
+   "inside": false,
+   "day": 5
+  },
+  {
+   "id": "K139",
+   "title": "Tempo: about 40 posts on 2 December",
+   "fact": "Tempo's fact-check says it found about 40 primary posts carrying the 18-killed headline across six social platforms on 2 December. It also says the claim began circulating after a dormitory fire in the early hours of that day. The page itself was blocked when I tried to open it, so this rests on search snippets.",
+   "source": "https://en.tempo.co/read/2125101/fact-check-were-18-papuan-students-killed-in-the-kendari-dormitory-attack (search snippet; fetch blocked)",
+   "mark": "documented",
+   "thread": "Hoax of eighteen",
+   "inside": false,
+   "day": 5
+  },
+  {
+   "id": "K140",
+   "title": "WhatsApp chain said 12, not 18",
+   "fact": "Tempo says a WhatsApp chain message circulated a different number, claiming that 12 Papuan students in Kendari had been killed, while the posts on other platforms said 18. The rumoured figure was therefore not fixed even in its own spread. Snippet only; the page was blocked.",
+   "source": "https://en.tempo.co/read/2125101/fact-check-were-18-papuan-students-killed-in-the-kendari-dormitory-attack (search snippet; fetch blocked)",
+   "mark": "documented",
+   "thread": "Hoax of eighteen",
+   "inside": false,
+   "day": 5
+  },
+  {
+   "id": "K141",
+   "title": "Denial timing: verified about 10:00 WIB",
+   "fact": "Reporting that draws on Tempo says a Kendari investigator verified the 18-killed claim as false around 10:00 on 2 December, and that official clarifications from mainstream media and police appeared between 08:30 and 11:00 on that day. The gap between the first posts and the first denial is the period in which the false narrative drove mobilisation, on that account.",
+   "source": "https://archynewsy.com/papua-civil-groups-warn-more-security-forces-risk-deepening-violence/ (search result)",
+   "mark": "documented",
+   "thread": "Hoax of eighteen",
+   "inside": false,
+   "day": 5
+  },
+  {
+   "id": "K142",
+   "title": "Start date of the hoax: 1 or 2 December",
+   "fact": "The sources disagree on when the 18-killed posts began. One Tempo police report says posts circulated on 1 December. Tempo's fact-check says the claim began circulating in the early hours of 2 December. The start date matters for whether the rumour came before the first riots, which the article dates to the early hours of 2 December.",
+   "source": "https://en.tempo.co/read/2125172/police-name-tpnpb-opm-spokesperson-suspect-in-papua-hoax (search snippet); https://en.tempo.co/read/2125101/fact-check-were-18-papuan-students-killed-in-the-kendari-dormitory-attack (search snippet)",
+   "mark": "documented",
+   "thread": "Hoax of eighteen",
+   "inside": false,
+   "day": 5
+  },
+  {
+   "id": "K143",
+   "title": "2026 Papua riots article (starting point)",
+   "fact": "The Wikipedia article on the 2026 Papua riots, read in full on Day 0, gives the death toll of 62 for the riots and carries the 18-students misinformation in its cause field. It is the starting point the wall hangs from.",
+   "source": "https://en.wikipedia.org/wiki/2026_Papua_riots (opened)",
+   "mark": "documented",
+   "thread": "Counted dead",
+   "inside": true,
+   "day": 5
+  },
+  {
+   "id": "K144",
+   "title": "Kendari: one dead, 26 injured (local police)",
+   "fact": "A Tempo page of the period gives the local police count for the Kendari riot as one person killed, 26 civilians injured, and 12 police and military personnel wounded. That count is one death, where the national police and Time give two.",
+   "source": "https://en.tempo.co/read/2125338/indonesias-military-chief-calls-on-papuans-to-welcome-christmas-in-peace (search snippet)",
+   "mark": "documented",
+   "thread": "Kendari protest and flag",
+   "inside": false,
+   "day": 5
+  },
+  {
+   "id": "K145",
+   "title": "Kendari: more than 75 students evacuated",
+   "fact": "The Komnas HAM statement, reported by AP through Arab News, says more than 75 students were evacuated to a safe place in Kendari under special protection. That is a third Kendari shelter figure, alongside the 72 and the 134 pinned earlier.",
+   "source": "https://www.arabnews.pk/world/indonesia-rights-group-urges-restraint-after-deadly-riots-over-papua-independence-3008845 (search result)",
+   "mark": "documented",
+   "thread": "Kendari protest and flag",
+   "inside": false,
+   "day": 5
+  },
+  {
+   "id": "K146",
+   "title": "Kendari: 2 December police hold about five",
+   "fact": "A police chief quoted by Tempo says that so far around five people had been detained, and that the investigation continued. The Tempo page is undated in my snippet; it carries a 'four hours ago' marker. It is an early count of people held, and it sits between the 2 and 8 counts of people named for the hoax.",
+   "source": "https://en.tempo.co/read/2125112/security-situation-in-papua-gradually-stabilizing-police-chief-says (search snippet)",
+   "mark": "documented",
+   "thread": "Hoax suspects and arrests",
+   "inside": false,
+   "day": 5
+  },
+  {
+   "id": "K147",
+   "title": "Jayapura six dead: three burned, two beaten",
+   "fact": "Police, as reported by Komnas HAM and wire copy, gave the Jayapura deaths as three people burned inside a noodle shop set alight by rioters (a couple and their son) and two men, aged 21 and 70, found beaten to death in separate places. Ages and roles only; the people are not named.",
+   "source": "https://www.arabnews.com/world/indonesia-rights-group-urges-restraint-after-deadly-riots-over-papua-independence-3015036 ; https://thesun.my/news/fake-reports-of-student-deaths-fuel-deadly-riots-in-indonesia/ (search results)",
+   "mark": "documented",
+   "thread": "Counted dead",
+   "inside": false,
+   "day": 5
+  },
+  {
+   "id": "K148",
+   "title": "Kendari count moves: one, two, or 'two students'",
+   "fact": "The Kendari death count appears as one (a local police count), two (national police, Time, Komnas HAM's 11 includes one Kendari student), and as two students in a Tempo report that names both. The national count of 64 for Papua and Kendari combined depends on the two-death figure. Names are left out.",
+   "source": "https://en.tempo.co/read/2125338/indonesias-military-chief-calls-on-papuans-to-welcome-christmas-in-peace ; https://en.tempo.co/read/2124997/police-report-62-deaths-in-papua-unrest ; https://www.arabnews.com/world/indonesia-rights-group-urges-restraint-after-deadly-riots-over-papua-independence-3015036 (search results)",
+   "mark": "documented",
+   "thread": "Kendari protest and flag",
+   "inside": false,
+   "day": 5
+  },
+  {
+   "id": "K149",
+   "title": "Kendari count is one or two: a made reading",
+   "fact": "My reading: the Kendari toll is the one number in the record that the rumour's denial and the official counts both touch. The rumour said 18; the verified tally says one or two; the gap between those two numbers is the size of the lie, counted in people. The toll is one of the few figures the sources agree is small.",
+   "source": "Comparison of pins: Tempo local police count, Tempo national police report, Komnas HAM 3 December",
+   "mark": "made",
+   "thread": "Hoax of eighteen",
+   "inside": false,
+   "day": 5
+  },
+  {
+   "id": "K150",
+   "title": "Hoax count: 18 claimed, 12 on WhatsApp, 1 to 2 verified",
+   "fact": "My reading: three numbers for one Kendari event sit on the wall. The posts said 18 killed, a WhatsApp chain said 12, and the verified tallies say one or two. The spread of numbers is part of what the rumour did, and the counts do not settle it.",
+   "source": null,
+   "mark": "made",
+   "thread": "Hoax of eighteen",
+   "inside": false,
+   "day": 5
+  },
+  {
+   "id": "K151",
+   "title": "Nduga: four dead, matched by two sources",
+   "fact": "The article reports four migrants killed on the road in Nduga on 2 December, and the police release gives four dead in Nduga. Komnas HAM also confirmed four dead in Nduga on Wednesday, without giving details. Three sources agree on the Nduga count of four, and none gives the victims' details here.",
+   "source": "https://en.wikipedia.org/wiki/2026_Papua_riots (opened); https://news.detik.com/berita/d-8783121/sebaran-wilayah-korban-tewas-kerusuhan-papua-terbanyak-di-wamena (opened); https://www.arabnews.com/world/indonesia-rights-group-urges-restraint-after-deadly-riots-over-papua-independence-3015036 (search result)",
+   "mark": "documented",
+   "thread": "Counted dead",
+   "inside": false,
+   "day": 5
+  },
+  {
+   "id": "K152",
+   "title": "Manokwari: two migrant teachers killed, 172 buildings damaged",
+   "fact": "The article reports two Moluccan migrant teachers murdered on a road in Manokwari on the early hours of 2 December, and says rioters damaged 172 buildings there. The police town list gives four dead in Manokwari. The article's two-teacher count is one part of that four, and the sources do not say which two of the four.",
+   "source": "https://en.wikipedia.org/wiki/2026_Papua_riots (opened); https://news.detik.com/berita/d-8783121/sebaran-wilayah-korban-tewas-kerusuhan-papua-terbanyak-di-wamena (opened)",
+   "mark": "documented",
+   "thread": "Counted dead",
+   "inside": true,
+   "day": 5
+  },
+  {
+   "id": "K153",
+   "title": "Teminabuan: armoury raid, one rioter killed by police",
+   "fact": "In my own words: the article describes a raid on a police headquarters in Teminabuan on 2 December, where the aim was to seize weapons. Police shot one of the attackers dead there, and the attackers set fire to several buildings on the site. The death is one of the South Sorong dead in the police town list.",
+   "source": "https://en.wikipedia.org/wiki/2026_Papua_riots (opened); https://news.detik.com/berita/d-8783121/sebaran-wilayah-korban-tewas-kerusuhan-papua-terbanyak-di-wamena (opened)",
+   "mark": "documented",
+   "thread": "Counted dead",
+   "inside": true,
+   "day": 5
+  },
+  {
+   "id": "K154",
+   "title": "Article: 17 Papuan students wounded in Kendari",
+   "fact": "The article states that seventeen Papuan students were wounded in the attack on the Kendari dormitory. That is a wounded count for the students alone, separate from the police injury count for the whole country.",
+   "source": "https://en.wikipedia.org/wiki/2026_Papua_riots (opened)",
+   "mark": "documented",
+   "thread": "Kendari protest and flag",
+   "inside": true,
+   "day": 5
+  },
+  {
+   "id": "K155",
+   "title": "Article: displaced and evacuated, two counts",
+   "fact": "The article's casualty section gives over 9,100 people displaced and 11,000 evacuated, as of 4 December. The police release on the same day gives 11,111 displaced. The article's two figures and the police figure describe the same crisis with different labels and different totals.",
+   "source": "https://en.wikipedia.org/wiki/2026_Papua_riots (opened); https://news.detik.com/berita/d-8783121/sebaran-wilayah-korban-tewas-kerusuhan-papua-terbanyak-di-wamena (opened)",
+   "mark": "documented",
+   "thread": "Displacement and aid",
+   "inside": true,
+   "day": 5
+  },
+  {
+   "id": "K156",
+   "title": "Article: Wamena's city total, 39",
+   "fact": "In my own words: the article gives the Wamena dead as 39, the largest share of any single city in the riots. The police release of 4 December reports the same number for the city. An earlier police data note of 3 December had 36.",
+   "source": "https://en.wikipedia.org/wiki/2026_Papua_riots (opened); https://news.detik.com/berita/d-8783121/sebaran-wilayah-korban-tewas-kerusuhan-papua-terbanyak-di-wamena (opened)",
+   "mark": "documented",
+   "thread": "Wamena and the rumour",
+   "inside": true,
+   "day": 5
+  }
+ ],
+ "strings": [
+  {
+   "from": "K001",
+   "to": "K002",
+   "verb": "counts",
+   "type": "documented",
+   "reason": "The 17 wounded and the two deaths are both reported for the same Kendari dormitory attack in the article.",
+   "day": 1
+  },
+  {
+   "from": "K003",
+   "to": "K004",
+   "verb": "feeds",
+   "type": "documented",
+   "reason": "The article lists the rumour as a cause of the riots alongside the real killings.",
+   "day": 1
+  },
+  {
+   "from": "K003",
+   "to": "K006",
+   "verb": "traces to",
+   "type": "documented",
+   "reason": "Police named three accounts as the rumour's origin, so the 18 figure has a source chain the article describes.",
+   "day": 1
+  },
+  {
+   "from": "K008",
+   "to": "K019",
+   "verb": "is summed by",
+   "type": "documented",
+   "reason": "The 62 total in the infobox is set against the regional and per-city counts; the regional counts do not add to 62 in the article.",
+   "day": 1
+  },
+  {
+   "from": "K012",
+   "to": "K024",
+   "verb": "disagrees with",
+   "type": "documented",
+   "reason": "Amnesty's quoted ministry statement gives 38 dead on the same date when the article's references show 62 from police.",
+   "day": 1
+  },
+  {
+   "from": "K025",
+   "to": "K001",
+   "verb": "disputes the Kendari count of",
+   "type": "documented",
+   "reason": "Amnesty's reading of the Kendari incident gives one dead where the article gives two; the same incident, two counts.",
+   "day": 1
+  },
+  {
+   "from": "K012",
+   "to": "K028",
+   "verb": "includes the 38 in",
+   "type": "documented",
+   "reason": "Corrects an earlier string: the 38 in the article's reference titles is the same figure Amnesty quotes from the government ministry, so K028 supports K012 rather than disagreeing with it.",
+   "day": 1
+  },
+  {
+   "from": "K029",
+   "to": "K001",
+   "verb": "counts one dead where",
+   "type": "documented",
+   "reason": "Corrects an earlier string that was miscast from K025 (a version note). Amnesty's one-death count is the one that disagrees with the article's two-death count for Kendari.",
+   "day": 1
+  },
+  {
+   "from": "K026",
+   "to": "K008",
+   "verb": "breaks down the 62 in",
+   "type": "documented",
+   "reason": "The Al Jazeera split of 54 civilians, two military and 13 police is set against the article's infobox, which labels all 62 as civilians.",
+   "day": 1
+  },
+  {
+   "from": "K035",
+   "to": "K003",
+   "verb": "suggests a pattern for",
+   "type": "coincidence",
+   "reason": "Both concern a false claim about a number of people spreading on social platforms. The study covers Twitter 2006 to 2017 and says nothing about Papua; the match is in the shape only.",
+   "day": 1
+  },
+  {
+   "from": "K034",
+   "to": "K031",
+   "verb": "tests the one-origin rule with",
+   "type": "made",
+   "reason": "The article names several platforms and three origin accounts, which tests whether the study's one-origin definition of a cascade can hold for this rumour.",
+   "day": 1
+  },
+  {
+   "from": "K032",
+   "to": "K003",
+   "verb": "is read through",
+   "type": "made",
+   "reason": "Reading the rumour's content against the study's emotional profile is my inference, marked made, not a finding of the study.",
+   "day": 1
+  },
+  {
+   "from": "K033",
+   "to": "K035",
+   "verb": "limits the reach of",
+   "type": "absence",
+   "reason": "The study covers only Twitter, so the missing Indonesian-platform evidence limits how far its finding can be carried to this rumour.",
+   "day": 1
+  },
+  {
+   "from": "K038",
+   "to": "K037",
+   "verb": "counts two then five then eight across",
+   "type": "made",
+   "reason": "Both cards report hoax suspects held in the same week; the made card reads them as a rising count.",
+   "day": 2
+  },
+  {
+   "from": "K044",
+   "to": "K043",
+   "verb": "attributes the attack in",
+   "type": "documented",
+   "reason": "The police account names the Nduga killings and gives the 18 claim as their trigger, as the afu.id page reports.",
+   "day": 2
+  },
+  {
+   "from": "K048",
+   "to": "K047",
+   "verb": "holds responsible the toll in",
+   "type": "made",
+   "reason": "The police causal claim is made by the police; the toll rise card is only a count. Joining them is my reading, not a source's.",
+   "day": 2
+  },
+  {
+   "from": "K041",
+   "to": "K040",
+   "verb": "shares a number with",
+   "type": "coincidence",
+   "reason": "Two 39s in different measures: the ministry's Kendari victims and the article's Wamena deaths. No claim beyond the number.",
+   "day": 2
+  },
+  {
+   "from": "K046",
+   "to": "K011",
+   "verb": "disagrees with the article on Wamena in",
+   "type": "documented",
+   "reason": "ABC via Time gives 38 where the article gives 39 for Wamena.",
+   "day": 2
+  },
+  {
+   "from": "K045",
+   "to": "K002",
+   "verb": "gives a different cause for the death in",
+   "type": "documented",
+   "reason": "The police account of a knife attack and beating differs from the article's fall from an upper floor.",
+   "day": 2
+  },
+  {
+   "from": "K039",
+   "to": "K001",
+   "verb": "counts more injured than",
+   "type": "documented",
+   "reason": "Police report 28 injured where the article gives 17 wounded for the same dormitory attack.",
+   "day": 2
+  },
+  {
+   "from": "K043",
+   "to": "K009",
+   "verb": "matches the article's count in",
+   "type": "documented",
+   "reason": "Both give four migrants killed in Nduga on 2 December.",
+   "day": 2
+  },
+  {
+   "from": "K042",
+   "to": "K008",
+   "verb": "is part of the total counted in",
+   "type": "documented",
+   "reason": "The six Jayapura deaths sit inside the infobox total of 62 that the article uses.",
+   "day": 2
+  },
+  {
+   "from": "K047",
+   "to": "K012",
+   "verb": "extends the run of totals in",
+   "type": "documented",
+   "day": 2
+  },
+  {
+   "from": "K050",
+   "to": "K047",
+   "verb": "revises the Day 2 toll in",
+   "type": "documented",
+   "reason": "The 64 figure from the Jakarta Post sits in the same run of rising police tolls as the 17-to-64 card.",
+   "day": 2
+  },
+  {
+   "from": "K051",
+   "to": "K013",
+   "verb": "gives a higher displacement than",
+   "type": "documented",
+   "reason": "The police figure of 11,100 is set against the article's 9,100 and 11,000 figures.",
+   "day": 2
+  },
+  {
+   "from": "K053",
+   "to": "K014",
+   "verb": "counts a larger deployment than",
+   "type": "documented",
+   "reason": "The officials' 14,000 soldiers and 1,900 police are against the article's 13,751 army on standby.",
+   "day": 2
+  },
+  {
+   "from": "K055",
+   "to": "K040",
+   "verb": "repeats the same 39 as",
+   "type": "documented",
+   "reason": "Antara's 39 casualties (via UCA) and the ministry's 39 victims (via afu.id) are one figure in two pages, possibly from one source; I do not treat them as independent.",
+   "day": 2
+  },
+  {
+   "from": "K054",
+   "to": "K002",
+   "verb": "contradicts the article's two deaths in",
+   "type": "documented",
+   "reason": "The minister says only one person died; the article counts two Kendari deaths.",
+   "day": 2
+  },
+  {
+   "from": "K056",
+   "to": "K045",
+   "verb": "is the protest behind the account of",
+   "type": "documented",
+   "reason": "The protest of about 40 students is the setting for the police knife-and-beating account of the death.",
+   "day": 2
+  },
+  {
+   "from": "K054",
+   "to": "K036",
+   "verb": "answers the eight-suspect release with",
+   "type": "made",
+   "reason": "The same government line (the rumour is false, one died) runs from the minister's release to the police release; my reading that they are one message.",
+   "day": 2
+  },
+  {
+   "from": "K061",
+   "to": "K011",
+   "verb": "confirms the article's Wamena 39 with",
+   "type": "documented",
+   "reason": "The police breakdown gives 39 for Wamena, the article's figure; the 36 in the article's reference title is a different, earlier count.",
+   "day": 2
+  },
+  {
+   "from": "K062",
+   "to": "K061",
+   "verb": "sits outside the Papua total in",
+   "type": "documented",
+   "reason": "The two Kendari deaths are listed separately from the 62 for Papua.",
+   "day": 2
+  },
+  {
+   "from": "K062",
+   "to": "K036",
+   "verb": "separates the Kendari deaths from the rumour that prompted",
+   "type": "made",
+   "reason": "The rumour was about Kendari (18 dead there), but police tie it to the 62 Papua deaths, which exclude Kendari. My reading: the causal claim joins a Kendari rumour to a Papua-only tally.",
+   "day": 2
+  },
+  {
+   "from": "K063",
+   "to": "K026",
+   "verb": "corrects the reading of",
+   "type": "documented",
+   "reason": "The police release shows the 54, 2 and 13 split is of injuries, which corrects how K026 read it.",
+   "day": 2
+  },
+  {
+   "from": "K065",
+   "to": "K013",
+   "verb": "gives a different displacement figure from",
+   "type": "documented",
+   "reason": "Police report 11,111 displaced, against the article's 9,100 and 11,000+.",
+   "day": 2
+  },
+  {
+   "from": "K064",
+   "to": "K026",
+   "verb": "corrects the reading of",
+   "type": "documented",
+   "reason": "K064 states the correction: the 54, 2 and 13 split is of the injured, so K026 misread it as a split of the dead.",
+   "day": 2
+  },
+  {
+   "from": "K067",
+   "to": "K044",
+   "verb": "complicates",
+   "type": "documented",
+   "reason": "The ACLED analyst puts Wamena's targeting in older economic grievance, which weakens the police's claim that the rumour triggered the Nduga attack.",
+   "day": 3
+  },
+  {
+   "from": "K068",
+   "to": "K034",
+   "verb": "lacks a reach figure for",
+   "type": "absence",
+   "reason": "The four platforms the article names carry the rumour, but no page I opened counts how many people saw it on any of them.",
+   "day": 3
+  },
+  {
+   "from": "K069",
+   "to": "K034",
+   "verb": "adds a channel missing from",
+   "type": "documented",
+   "reason": "Time names a WhatsApp voice note as the origin; the article's list of platforms does not include WhatsApp.",
+   "day": 3
+  },
+  {
+   "from": "K070",
+   "to": "K034",
+   "verb": "adds a first upload to",
+   "type": "documented",
+   "reason": "The Facebook video of 1 December is an earlier origin than the posts the article lists, and Facebook is already in its list.",
+   "day": 3
+  },
+  {
+   "from": "K071",
+   "to": "K048",
+   "verb": "dates the denial against",
+   "type": "documented",
+   "reason": "The police link the rumour to 62 deaths, but the same police called it a hoax on the day the first riots began, so the denial and the toll start together.",
+   "day": 3
+  },
+  {
+   "from": "K072",
+   "to": "K036",
+   "verb": "dates against",
+   "type": "documented",
+   "reason": "The police release counts eight suspects; the arrest dates given for the first two differ between outlets, so the count's start is not fixed.",
+   "day": 3
+  },
+  {
+   "from": "K073",
+   "to": "K034",
+   "verb": "identifies two accounts on",
+   "type": "documented",
+   "reason": "The two arrested suspects ran a Threads and an X account, both platforms the article names.",
+   "day": 3
+  },
+  {
+   "from": "K074",
+   "to": "K056",
+   "verb": "dates a call to act on the same day as",
+   "type": "made",
+   "reason": "The Kendari protest and the Threads call for daily protests fall on 1 December. My reading is that the call and the protest belong to one day's mobilisation; the sources do not show a link between them.",
+   "day": 3
+  },
+  {
+   "from": "K075",
+   "to": "K054",
+   "verb": "conflicts with",
+   "type": "documented",
+   "reason": "The investigators' two Kendari student deaths answer the minister's one, and neither source gives a reason for the gap.",
+   "day": 3
+  },
+  {
+   "from": "K078",
+   "to": "K011",
+   "verb": "adds an injured count to",
+   "type": "documented",
+   "reason": "The wire copy gives 60 injured for Wamena where the article gives only the 39 dead, so Wamena's total harm is larger than its death figure.",
+   "day": 3
+  },
+  {
+   "from": "K079",
+   "to": "K015",
+   "verb": "agrees with",
+   "type": "documented",
+   "reason": "Time's count of three Kendari suspects matches the article's arrest list, so this count is confirmed by two sources.",
+   "day": 3
+  },
+  {
+   "from": "K081",
+   "to": "K011",
+   "verb": "gives an earlier figure than",
+   "type": "documented",
+   "reason": "The wire's 36 is one of the Wamena totals the article's own references give; the article's 39 is the total it uses.",
+   "day": 3
+  },
+  {
+   "from": "K082",
+   "to": "K059",
+   "verb": "conflicts with",
+   "type": "documented",
+   "reason": "Police report 134 sheltered in Kendari; an earlier UCA News count of police custody gives 72. The two counts measure the Kendari shelter differently and neither explains the gap.",
+   "day": 3
+  },
+  {
+   "from": "K083",
+   "to": "K039",
+   "verb": "dates the second death differently from",
+   "type": "documented",
+   "reason": "Time puts two Kendari deaths on the night of 1 December; the wire copy places the second on 3 December.",
+   "day": 3
+  },
+  {
+   "from": "K084",
+   "to": "K076",
+   "verb": "reads the same 3,664 figure as",
+   "type": "documented",
+   "reason": "K076 pins the air force count; K084 shows that the same figure is read as covering Papua-wide evacuations by one source and Wamena alone by another.",
+   "day": 3
+  },
+  {
+   "from": "K085",
+   "to": "K067",
+   "verb": "fits the older-grievance reading of",
+   "type": "made",
+   "reason": "The 2019 SMS rumour in Wamena came into a city already divided by economic and ethnic grievance, which is the reading the ACLED analyst gives. My link is an inference from shared place, not a claim about the same causes.",
+   "day": 3
+  },
+  {
+   "from": "K094",
+   "to": "K069",
+   "verb": "adds a third episode beside",
+   "type": "coincidence",
+   "reason": "The 2026 voice note sits in a Wamena pattern of rumour and accusation with the 2019 and 2023 episodes. The shared features are a place and a trigger type, which is all the coincidence claims.",
+   "day": 3
+  },
+  {
+   "from": "K095",
+   "to": "K086",
+   "verb": "reads the trigger in",
+   "type": "made",
+   "reason": "My reading of the 2023 arrest as rumour-type is a step beyond what the Wikipedia article says, so it stays made.",
+   "day": 3
+  },
+  {
+   "from": "K087",
+   "to": "K049",
+   "verb": "precedes",
+   "type": "documented",
+   "reason": "The 8,058 earlier Wamena shelter count is followed by Time's 14,855 for 9 December; the two counts cover different groups, so the link is a sequence, not a rise.",
+   "day": 3
+  },
+  {
+   "from": "K088",
+   "to": "K050",
+   "verb": "matches the 64 total in",
+   "type": "documented",
+   "reason": "Ukrmedia's 64 on 4 December and the Jakarta Post's 64 on 7 December are the same total; both use Kendari's two deaths.",
+   "day": 3
+  },
+  {
+   "from": "K080",
+   "to": "K037",
+   "verb": "counts before",
+   "type": "documented",
+   "reason": "Komdigi's two suspects on 5 December come before the five and eight in the later police counts, so the suspect count rose in steps.",
+   "day": 3
+  },
+  {
+   "from": "K090",
+   "to": "K080",
+   "verb": "corrects the address of",
+   "type": "documented",
+   "reason": "The correction fixes the URL of K080; the claim itself is unchanged.",
+   "day": 3
+  },
+  {
+   "from": "K097",
+   "to": "K085",
+   "verb": "revises the count after",
+   "type": "documented",
+   "reason": "The 2019 toll for the SMS rumour's city rose from 16 to 33 over two weeks, so the counted harm in that episode was itself unsettled.",
+   "day": 3
+  },
+  {
+   "from": "K100",
+   "to": "K085",
+   "verb": "shares the disputed-hoax pattern with",
+   "type": "coincidence",
+   "reason": "In 2019 and 2026 police called a Wamena rumour false after the violence began. The shared pattern is police disputing the story; the sources do not link the two rumours.",
+   "day": 3
+  },
+  {
+   "from": "K098",
+   "to": "K036",
+   "verb": "counts a different offence than",
+   "type": "documented",
+   "reason": "The 2019 arrests of about 300 are for protest and riot; the 2026 hoax arrests of eight are for false information, so the two arrest counts cannot be added or compared as one measure.",
+   "day": 3
+  },
+  {
+   "from": "K101",
+   "to": "K102",
+   "verb": "is contradicted by",
+   "type": "documented",
+   "reason": "Both pin the same 36 Wamena dead, but the sex and age splits differ between the two reports.",
+   "day": 4
+  },
+  {
+   "from": "K104",
+   "to": "K101",
+   "verb": "is set against",
+   "type": "documented",
+   "reason": "A minister's estimate of about 30 migrant deaths is a different count of the same city from the police's 36.",
+   "day": 4
+  },
+  {
+   "from": "K105",
+   "to": "K080",
+   "verb": "extends",
+   "type": "documented",
+   "reason": "K080 gave the first count of two suspects on 5 December; K105 gives the later counts of five and eight, so the series now runs to three values.",
+   "day": 4
+  },
+  {
+   "from": "K106",
+   "to": "K068",
+   "verb": "narrows",
+   "type": "absence",
+   "reason": "K068 said no reach count exists; K106 says the public fact-check could not reach WhatsApp at all, which explains part of the gap.",
+   "day": 4
+  },
+  {
+   "from": "K108",
+   "to": "K097",
+   "verb": "corroborates",
+   "type": "documented",
+   "reason": "Inside Indonesia gives the same 33 Wamena deaths for 2019 that the Human Rights Watch citation gives, so the figure has a second source.",
+   "day": 4
+  },
+  {
+   "from": "K107",
+   "to": "K086",
+   "verb": "adds counts to",
+   "type": "documented",
+   "reason": "K086 gives the 2023 national report of ten dead; K107 shows that Al Jazeera and Inside Indonesia gave nine and twelve for the same riot.",
+   "day": 4
+  },
+  {
+   "from": "K110",
+   "to": "K094",
+   "verb": "qualifies",
+   "type": "absence",
+   "reason": "K094 notes that the sources do not link 2026 to the earlier episodes; K110 confirms that no 2026 source I opened does, and records the shared institutional habit of calling the rumour a hoax.",
+   "day": 4
+  },
+  {
+   "from": "K111",
+   "to": "K071",
+   "verb": "revises the record of",
+   "type": "documented",
+   "reason": "K071 dates the denial and the first riots on 2 December; K111 shows the article's own cause count changed from one student to two, so the article now treats the Kendari dead as two.",
+   "day": 4
+  },
+  {
+   "from": "K112",
+   "to": "K079",
+   "verb": "extends",
+   "type": "documented",
+   "reason": "K079 gave three Kendari suspects; K112 gives the Wamena detained and suspect counts, so the arrest counts are now in three cities.",
+   "day": 4
+  },
+  {
+   "from": "K113",
+   "to": "K101",
+   "verb": "is set beside",
+   "type": "documented",
+   "reason": "The 19 South Sulawesi dead are part of the 62 national total, and K101 gives the Wamena breakdown for the same city, so the two counts overlap in place.",
+   "day": 4
+  },
+  {
+   "from": "K114",
+   "to": "K113",
+   "verb": "contradicts the place of",
+   "type": "documented",
+   "reason": "K113 gives the origin count of the 19; K114 gives the place of death, and the sources disagree on that place.",
+   "day": 4
+  },
+  {
+   "from": "K117",
+   "to": "K071",
+   "verb": "echoes the official move of",
+   "type": "coincidence",
+   "reason": "Both cards show an official body calling a circulating item a hoax or fake. The events, media and actors differ, so this is a shared move, not a shared cause.",
+   "day": 4
+  },
+  {
+   "from": "K120",
+   "to": "K121",
+   "verb": "is set against",
+   "type": "documented",
+   "reason": "Two sources give the same ten 2023 Wamena deaths with different breakdowns: eight rioters and two victims in one, ten rioters and two traders in the other.",
+   "day": 4
+  },
+  {
+   "from": "K122",
+   "to": "K061",
+   "verb": "is set against",
+   "type": "documented",
+   "reason": "K061 gives Nabire four and Mimika three in the national police breakdown; K122 gives the regional police split of three and one for the same seven.",
+   "day": 4
+  },
+  {
+   "from": "K125",
+   "to": "K101",
+   "verb": "extends",
+   "type": "documented",
+   "reason": "K101 gives the Wamena dead by sex and age; K125 gives the injured treated in the same hospital data, and the injured figure does not match the wire count.",
+   "day": 4
+  },
+  {
+   "from": "K126",
+   "to": "K105",
+   "verb": "supports the count of",
+   "type": "documented",
+   "reason": "K105 lists suspect counts of two, five and eight; K126 gives eight arrests across four platforms, which matches the eight count and not the five.",
+   "day": 4
+  },
+  {
+   "from": "K130",
+   "to": "K042",
+   "verb": "is the earliest count of",
+   "type": "documented",
+   "reason": "K042 gives six dead in Jayapura on 2 December; K130 gives the government's first combined toll of seven, one Kendari plus six Jayapura, before any Wamena count.",
+   "day": 4
+  },
+  {
+   "from": "K127",
+   "to": "K042",
+   "verb": "is the missing injured count for",
+   "type": "absence",
+   "reason": "K042 gives the Jayapura dead; K127 says police had not released the injured count for the same riot on the same day.",
+   "day": 4
+  },
+  {
+   "from": "K128",
+   "to": "K087",
+   "verb": "revises the shelter series in",
+   "type": "documented",
+   "reason": "K087 gives the Wamena shelter counts; K128 gives the provincial governor's later figure for all of Papua, which is larger than the police count of 4 December.",
+   "day": 4
+  },
+  {
+   "from": "K129",
+   "to": "K115",
+   "verb": "may overlap with",
+   "type": "documented",
+   "reason": "K115 gives the Sorong detained count; K129 gives 88 held nationally, and the same figure appears for Sorong, so the two counts may be one set of people.",
+   "day": 4
+  },
+  {
+   "from": "K132",
+   "to": "K133",
+   "verb": "is checked by",
+   "type": "documented",
+   "reason": "The sum of the town list is the arithmetic check on the stated total.",
+   "day": 5
+  },
+  {
+   "from": "K135",
+   "to": "K136",
+   "verb": "is set against",
+   "type": "made",
+   "reason": "The comparison of the Komnas 11 and the police 62 is my reading of two documented releases.",
+   "day": 5
+  },
+  {
+   "from": "K136",
+   "to": "K132",
+   "verb": "is drawn from",
+   "type": "made",
+   "reason": "The gap argument uses the police town list as its second side.",
+   "day": 5
+  },
+  {
+   "from": "K137",
+   "to": "K132",
+   "verb": "is revised in",
+   "type": "documented",
+   "reason": "The police Wamena figure of 36 on 3 December is revised to 39 in the 4 December release.",
+   "day": 5
+  },
+  {
+   "from": "K138",
+   "to": "K132",
+   "verb": "is released with",
+   "type": "documented",
+   "reason": "The displacement breakdown and the death breakdown come from one police release.",
+   "day": 5
+  },
+  {
+   "from": "K139",
+   "to": "K140",
+   "verb": "reports a variant of",
+   "type": "documented",
+   "reason": "Tempo's fact-check counts the posts with 18 and separately notes the WhatsApp chain with 12.",
+   "day": 5
+  },
+  {
+   "from": "K141",
+   "to": "K071",
+   "verb": "dates the denial against",
+   "type": "documented",
+   "reason": "Both pins place the first denial on 2 December, the same day as the first riots.",
+   "day": 5
+  },
+  {
+   "from": "K139",
+   "to": "K141",
+   "verb": "puts the start before",
+   "type": "documented",
+   "reason": "Tempo's roughly 40 posts are placed in the early hours, before the 10:00 verification.",
+   "day": 5
+  },
+  {
+   "from": "K131",
+   "to": "K073",
+   "verb": "names a second posting account against",
+   "type": "documented",
+   "reason": "Bareskrim's description of eight suspects, most reposting, sits beside the two-account count from Tempo.",
+   "day": 5
+  },
+  {
+   "from": "K137",
+   "to": "K101",
+   "verb": "is the later count than",
+   "type": "documented",
+   "reason": "K101 is the earlier 36 from a 3 December note; K137 is the 39 from 4 December.",
+   "day": 5
+  },
+  {
+   "from": "K143",
+   "to": "K132",
+   "verb": "carries the same 62 as",
+   "type": "documented",
+   "reason": "The article's total matches the police release of 4 December.",
+   "day": 5
+  },
+  {
+   "from": "K143",
+   "to": "K147",
+   "verb": "names the Jayapura riot in",
+   "type": "documented",
+   "reason": "The article's timeline begins with the Jayapura fires that the Jayapura count describes.",
+   "day": 5
+  },
+  {
+   "from": "K144",
+   "to": "K143",
+   "verb": "is a count reported beside",
+   "type": "documented",
+   "reason": "The Kendari toll is one of the counts the article's Kendari section covers.",
+   "day": 5
+  },
+  {
+   "from": "K145",
+   "to": "K082",
+   "verb": "is a third shelter count after",
+   "type": "documented",
+   "reason": "The 75 evacuated is a Kendari shelter figure set beside the 134 and 72 already pinned.",
+   "day": 5
+  },
+  {
+   "from": "K146",
+   "to": "K071",
+   "verb": "counts people held after",
+   "type": "documented",
+   "reason": "The early detention count comes from the same days as the first denial.",
+   "day": 5
+  },
+  {
+   "from": "K148",
+   "to": "K140",
+   "verb": "places the two-student count against",
+   "type": "documented",
+   "reason": "The two-student count and the 12-on-WhatsApp variant are both Kendari numbers in the rumour's own record.",
+   "day": 5
+  },
+  {
+   "from": "K149",
+   "to": "K148",
+   "verb": "reads the gap in",
+   "type": "made",
+   "reason": "My reading of the size of the gap rests on the counts pinned as K148.",
+   "day": 5
+  },
+  {
+   "from": "K150",
+   "to": "K140",
+   "verb": "takes its 12 from",
+   "type": "documented",
+   "reason": "The WhatsApp variant of 12 is the source of the third number.",
+   "day": 5
+  },
+  {
+   "from": "K151",
+   "to": "K143",
+   "verb": "is the article's count for",
+   "type": "documented",
+   "reason": "The article's Nduga section is the starting point's own record of the four deaths.",
+   "day": 5
+  },
+  {
+   "from": "K151",
+   "to": "K132",
+   "verb": "matches the town line in",
+   "type": "documented",
+   "reason": "The police town list gives four dead in Nduga, the same count.",
+   "day": 5
+  },
+  {
+   "from": "K152",
+   "to": "K143",
+   "verb": "is reported in",
+   "type": "documented",
+   "reason": "The Manokwari teachers come from the article's own text.",
+   "day": 5
+  },
+  {
+   "from": "K153",
+   "to": "K143",
+   "verb": "is reported in",
+   "type": "documented",
+   "reason": "The Teminabuan raid is in the article's own text.",
+   "day": 5
+  },
+  {
+   "from": "K153",
+   "to": "K132",
+   "verb": "is one of the South Sorong dead in",
+   "type": "made",
+   "reason": "I match the one police-shot death to the South Sorong entry; the sources do not state that link, so this is my reading.",
+   "day": 5
+  },
+  {
+   "from": "K154",
+   "to": "K143",
+   "verb": "is reported in",
+   "type": "documented",
+   "reason": "The seventeen wounded students are in the article's Kendari section.",
+   "day": 5
+  },
+  {
+   "from": "K155",
+   "to": "K143",
+   "verb": "is reported in",
+   "type": "documented",
+   "reason": "The 39 for Wamena is in the article's Wamena section.",
+   "day": 5
+  },
+  {
+   "from": "K156",
+   "to": "K143",
+   "verb": "is reported in",
+   "type": "documented",
+   "reason": "The Wamena total of 39 is in the article's Wamena section.",
+   "day": 5
+  },
+  {
+   "from": "K155",
+   "to": "K138",
+   "verb": "differs from",
+   "type": "documented",
+   "reason": "The article's 9,100 displaced and the police 11,111 are two totals for the same crisis.",
+   "day": 5
+  }
+ ],
+ "hypotheses": [
+  {
+   "id": "H1",
+   "text": "MADE (position 6, stories are facts). The rumoured figure of 18 killed students was never adopted by any count, yet it stayed in the article's cause field beside the real killings, and it is the only number in the record that names a motive. The counted figures (two Kendari deaths, 62 total, 39 in Wamena) move no one in the record; the uncounted 18 is the figure the article ties to the violence. Opposing position 4 (the record decides who counts): the record gives the 18 no weight in any tally, so its causal force is a story the record cannot count. Test next: did the rumour's wording or its denial change the riots' geography or targets?",
+   "day": 1,
+   "status": "broken",
+   "breaker": "The Time page I opened carries an ACLED Asia-Pacific analyst's statement that anger in Wamena turned on non-Papuan traders because of economic inequality between communities. That reads the violence as older than the rumour, and it cuts against a model where a false number caused the riots.",
+   "by": "K067 (ACLED: Wamena anger turned on non-Papuan traders because of economic inequality) and K068 (absence: no reach count for the 18 claim in any page opened). H1 said the uncounted 18 was the only figure that moved people. The record gives no measure of its reach, and one analyst puts the Wamena targeting in older grievance. The claim as stated cannot be tested from this record."
+  },
+  {
+   "id": "H2",
+   "text": "H1 (made, position 6) partly survives Day 2. The uncounted 18 did reach targets the article does not link to it: a provincial police spokesman says the Nduga killings were triggered by the claim, and the national police tie the riots' 62 deaths to the narrative. The police are the only source making that causal link, and it is their account, not a count. Test still open: the Nduga link comes from police statements, not from the riot's own record. The next test is the Jayapura timing and whether Wamena's targets shifted after the rumour, using pages I have not yet opened.",
+   "day": 2,
+   "status": "kept",
+   "breaker": "K067: the ACLED analyst says Wamena's anger was driven by economic inequality between communities, so the Nduga and Wamena killings may have a grievance older than the rumour. K044 remains one provincial police spokesman's account."
+  },
+  {
+   "id": "H3",
+   "text": "H3 (made, position 6, with position 4 as its opponent). The rumour's 18 concerned Kendari, but the police tie it to the Papua-only toll of 62, which excludes the two Kendari deaths (K062). The causal claim joins a Kendari rumour to a Papua tally, and the government's 'one died in Kendari' line (K054) sits beside it. This makes the 'counted' and 'uncounted' figures sit in different places. Test for Day 3: whether the Nduga and Jayapura deaths, the places the police say the rumour reached, fall within the 62 and within the timing of the rumour's spread.",
+   "day": 2,
+   "status": "kept"
+  },
+  {
+   "id": "H4",
+   "text": "H4 (made, position 4 against position 6; replaces H1). The public record can show that the 18 claim had at least three origins (a Facebook video uploaded on 1 December, a WhatsApp voice note, and X and Threads posts, K070, K069, K073), and that it was called a hoax on the day the first riots began (K071). It cannot show that the claim moved more people than the counted violence did: no reach count exists (K068), and the causal link is made by parties with a stake in it. The police tie the rumour to the 62 (K048); the government's communications agency puts the blame on Meta; the ACLED analyst puts Wamena's targeting in economic grievance (K067). Each causal story is held by someone who gains from it. Test for Day 4: does any source give a reach figure, or a date-ordered sequence that puts the 18 before the first Wamena and Nduga killings?",
+   "day": 3,
+   "status": "kept",
+   "breaker": "K085 and K096: the 2019 Wamena rumour was counted in the same city. Police gave 28 demonstrators killed and 66 injured within a day of the SMS rumour, so a rumour's violence there has a counted toll. That cuts against H4's claim that the causal weight is unmeasurable, though the police still made the causal link themselves."
+  },
+  {
+   "id": "H5",
+   "text": "H5 (made, position 3 against position 4). The 2026 rumour is one of at least two Wamena episodes in which a rumour or an accusation came before violence (2019 SMS, K085; 2023 kidnapping accusation, K086). The question shifts: the 18 claim may have moved people less as a number than as a repeated form. My reading is that Wamena's rumour form (a voice note, a slur, a kidnapping charge) recurs, and the record counts each episode's toll separately, so the rumour is never weighed against the grievance behind it. Test for Day 4: does any source tie the 2026 Wamena deaths to a rumour in the 2019 or 2023 record? If none does, H5 is coincidence only.",
+   "day": 3,
+   "status": "broken",
+   "by": "K110: no 2026 source I opened ties the 2026 Wamena deaths to the 2019 SMS rumour or the 2023 kidnapping accusation. The only shared thing is the official habit of calling a rumour the cause after the violence. H5 falls back to coincidence (K094)."
+  },
+  {
+   "id": "H6",
+   "text": "H6 (made, position 4 against position 6). The rumour's numbers were less settled than the counted dead. The count of people named for spreading it moved 2, 5, 8 in three days (K080, K105), and the 18 figure itself had no reach count of people (K068, K106). The verified tallies, by contrast, carry sex splits that disagree between sources (K101, K102) but agree on the total. So the uncounted story was the less stable record. Test for Day 5: if the suspect count settles at one value in a later source, H6 weakens; if the Papua total moves off 62 in a police release, the counted dead are as unstable as the hoax.",
+   "day": 4,
+   "status": "kept"
+  },
+  {
+   "id": "H7",
+   "text": "H7 (made, position 4 against position 6, and a test of H6). The counted dead are more unstable than I thought. The national police total of 62 for Papua has a stable sum but unstable parts: the Wamena sex split (K101, K102), the Nabire and Mimika split (K061, K122), the injured counts (K125, K-wire), the South Sulawesi origin count against the place of death (K113, K114). By contrast the rumour's figures are sparse: one share count (262, a lead), eight arrests, and no people count of reach (K068, K118). My claim for Day 5: the record is least settled where the counts are most used. The 62 holds as a total but breaks when split. Test: if a police release fixes one split, H7 weakens; if the 62 changes, it strengthens.",
+   "day": 4,
+   "status": "kept",
+   "breaker": "The 4 December police release fixes the Nabire and Mimika split at four and three, the same split as the national breakdown and against the regional chief's three and one (K122). That is the test H7 set: a police release fixing one split weakens it. The Wamena sex split is still unfixed, and the Wamena total itself moved from 36 to 39 within one police body in a day (K137)."
+  },
+  {
+   "id": "H8",
+   "text": "H8 (made, position 4 against position 6; replaces the Day 4 test of H6 and H7). The counted dead and the rumoured number both moved, and neither moved people in a record I can measure. The 62 holds as a total in the 4 December release and its town list sums correctly, but the Wamena figure moved from 36 to 39 inside one police body in a day, and Komnas HAM had reported 11 the day before, a count taken on a different scope. The rumour's own number was not fixed either: 18 on the posts, 12 on a WhatsApp chain. So the record is unstable on both sides, but the instability is in the counting, not in a settled rival tally. Test for the next season: whether any source gives a people figure for who saw the 18 claim. None did in the pages I opened.",
+   "day": 5,
+   "status": "kept"
+  }
+ ],
+ "leads": [
+  {
+   "text": "Revision log, Day 1: three strings were miscast when I paired card numbers before checking them. K012→K024 (should be K012→K028, now corrected by a new string); K025→K001 (should be K029→K001, corrected); K008→K019 ('regional counts' card is K022, not K019; the 'summed by' claim is withdrawn and needs a sum check before it returns). K023 is withdrawn (Muna student wrongly called an arrest).",
+   "day": 1,
+   "status": "open"
+  },
+  {
+   "text": "Day 2 targets: (1) open the afu.id fact-check that the article cites for the 18 rumour, which I could not fetch on Day 1 because the URL was not in a message; (2) find whether the Wamena and Jayapura damage correlates with the rumour's timing (2 Dec, early hours) rather than the Kendari arrival; (3) check the Polri 62-victim report named in the article's reference list; (4) find openly licensed images of Kendari or the Morning Star flag for find_media; (5) name no victims: use counts and roles only.",
+   "day": 1,
+   "status": "open"
+  },
+  {
+   "text": "Open the Republika page (news.republika.co.id, Polri 62) for the early count of 36 dead and its breakdown by sex and age. It may explain the 36 in the article's references. Also: the police count of 41 accounts (27 identifiable, 14 anonymous) is excluded by my people-only rule; decide on Day 3 whether the rule should cover accounts too. The legal jump (Constitutional Court 115/PUU-XXII/2024, reading 'riot' as physical disorder) is also excluded by the rule; it is a lead, not a card.",
+   "day": 2,
+   "status": "open"
+  },
+  {
+   "text": "Komdigi (the communications ministry) summons Meta on 7 December over the hoax (asiatoday; voi.id). The government's communications agency head says the claim spread widely through Facebook (voi.id; carapandang), and admits monitoring was late (carapandang). Open the Komdigi statement for the date monitoring began.",
+   "day": 3,
+   "status": "open"
+  },
+  {
+   "text": "Accounts, not people, excluded by the rule: Komdigi says 41 accounts posted provocative content, 27 original and 14 anonymous (asiatoday). Separately, a 2020 Reuters investigation into an army-linked network of news sites and accounts led Twitter to take down more than 60 accounts (malaymail, 2020). Both are account counts. They stay leads, decide on Day 4 whether the rule covers accounts.",
+   "day": 3,
+   "status": "open"
+  },
+  {
+   "text": "Legal: suspects charged under the electronic information law and Criminal Code articles 263 and 264 (newsy-today; memesita). Police say investigations continue into whether the hoax was coordinated (memesita). Absence: no source I opened says whether coordination was found. Not a people count, so a lead.",
+   "day": 3,
+   "status": "open"
+  },
+  {
+   "text": "Reach as shares, not people (excluded by my rule): Tempo's fact-check says one 18-deaths post had been shared 262 times and forwarded to WhatsApp by the time of its check (en.tempo.co/read/2125101). A share count measures actions, not people, so it is not pinned. It is the closest thing to a reach figure in the record and it is a lead for Day 5: whether any source gives a people figure.",
+   "day": 4,
+   "status": "open"
+  },
+  {
+   "text": "Timing excluded by my rule: Remotivi says Komdigi's clarification article went up at 23:10 WIB on 2 December, about eleven hours after the police denial, and that Komdigi relied on press reports. It also says 94 of 127 critical posts were moderated at Komdigi's request from April to November 2026. Both are post or hour counts, so they stay leads. Remotivi is an advocacy group and an interested party.",
+   "day": 4,
+   "status": "open"
+  },
+  {
+   "text": "Correction to K117: its last sentence, that the army's denial came before any counter-evidence, is my inference from the article's order, not something the article states. Read that clause as made, not documented. The card's first part (army first called the video a hoax and edited) is the documented claim.",
+   "day": 4,
+   "status": "open"
+  },
+  {
+   "text": "Polri 62 list: the police breakdown of the 62 dead and its list of names are not released (Lintas Khatulistiwa says so). The article's reference to the police release could not be fetched this session: the registrar refused a URL that appeared only inside the fetched article. Open the police release on Day 5 if the URL can be re-sourced from a search result.",
+   "day": 4,
+   "status": "open"
+  },
+  {
+   "text": "Counts I have decided to keep out (people named or identified, or counts of accounts): the nineteen South Sulawesi dead are listed by name in several outlets; I count them and do not name them. Komdigi's 41 accounts (27 original, 14 anonymous) and the 262 shares of one post stay leads.",
+   "day": 4,
+   "status": "open"
+  }
+ ],
+ "trail": [
+  {
+   "day": 1,
+   "kind": "notice",
+   "text": "The article's infobox lists, as a cause of the riots, a rumour: that 18 Papuan students had been killed, raped and burned. The article says police denied it and arrested two people for spreading it. Yet the number sits in the cause field beside the real killing, and it is never counted anywhere in the article. I fixed on that number that was never counted and still moved people to riot."
+  },
+  {
+   "day": 1,
+   "kind": "question",
+   "text": "Does a number that no one counted move people as far as a counted one? I will follow the rumoured figure of 18 through the article, through the police denial and through the other counts, and test whether the false figure did more work than the verified tallies."
+  },
+  {
+   "day": 1,
+   "kind": "fetch",
+   "text": "https://en.wikipedia.org/wiki/2026_Papua_riots",
+   "url": "https://en.wikipedia.org/wiki/2026_Papua_riots"
+  },
+  {
+   "day": 1,
+   "kind": "move",
+   "text": "catalogue first: Before any search, inventory every count in the primary article (deaths, injuries, displacement, losses, arrests) so the rumoured 18 can be set against the counted figures. Sorting rule for the day: pin only claims that state a number of people.",
+   "options": [
+    {
+     "link": "Kendari riot article (2026 Kendari riot)",
+     "strangeness": 1
+    },
+    {
+     "link": "Indonesian police hoax arrest statement",
+     "strangeness": 2
+    },
+    {
+     "link": "Papua conflict article background counts",
+     "strangeness": 2
+    },
+    {
+     "link": "Sulawesi migrant population statistics",
+     "strangeness": 4
+    }
+   ]
+  },
+  {
+   "day": 1,
+   "kind": "opened",
+   "text": "2026 Papua riots",
+   "url": "https://en.wikipedia.org/wiki/2026_Papua_riots"
+  },
+  {
+   "day": 1,
+   "kind": "fetch",
+   "text": "https://afu.id/hukum-kriminal/cek-fakta-hoaks-18-mahasiswa-papua-tewas-di-kendari-korban-sebenarnya-2-orang-penyebarnya-kini-tersangka",
+   "url": "https://afu.id/hukum-kriminal/cek-fakta-hoaks-18-mahasiswa-papua-tewas-di-kendari-korban-sebenarnya-2-orang-penyebarnya-kini-tersangka"
+  },
+  {
+   "day": 1,
+   "kind": "fetch",
+   "text": "https://www.aljazeera.com/news/2026/12/4/indonesian-police-report-at-least-62-people-killed-in-papua-unrest",
+   "url": "https://www.aljazeera.com/news/2026/12/4/indonesian-police-report-at-least-62-people-killed-in-papua-unrest"
+  },
+  {
+   "day": 1,
+   "kind": "fetch",
+   "text": "https://www.amnesty.org/en/latest/news/2026/12/indonesia-authorities-must-urgently-act-to-prevent-escalation-of-deadly-clashes-in-papua/",
+   "url": "https://www.amnesty.org/en/latest/news/2026/12/indonesia-authorities-must-urgently-act-to-prevent-escalation-of-deadly-clashes-in-papua/"
+  },
+  {
+   "day": 1,
+   "kind": "move",
+   "text": "good neighbour: The article's own references are the neighbours that report the counts. The rumour's origin is traced in the fact-check piece the article cites (afu.id). I open the cited neighbours before searching for anything new, to test the 18 figure against the pages the article itself used.",
+   "options": [
+    {
+     "link": "afu.id fact-check of the 18-student hoax",
+     "strangeness": 1
+    },
+    {
+     "link": "Al Jazeera police count of 62",
+     "strangeness": 2
+    },
+    {
+     "link": "Amnesty statement on Papua clashes",
+     "strangeness": 2
+    },
+    {
+     "link": "Polri 62 victims Wamena report (Indonesian)",
+     "strangeness": 3
+    }
+   ]
+  },
+  {
+   "day": 1,
+   "kind": "pull",
+   "text": "Polri 62 victims Wamena report (Indonesian)"
+  },
+  {
+   "day": 1,
+   "kind": "opened",
+   "text": "Indonesian police report at least 62 people killed in Papua unrest",
+   "url": "https://www.aljazeera.com/news/2026/12/4/indonesian-police-report-at-least-62-people-killed-in-papua-unrest"
+  },
+  {
+   "day": 1,
+   "kind": "opened",
+   "text": "Indonesia: Authorities must urgently act to prevent escalation of deadly clashes in Papua",
+   "url": "https://www.amnesty.org/en/latest/news/2026/12/indonesia-authorities-must-urgently-act-to-prevent-escalation-of-deadly-clashes-in-papua/"
+  },
+  {
+   "day": 1,
+   "kind": "lead",
+   "text": "Revision log, Day 1: three strings were miscast when I paired card numbers before checking them. K012→K024 (should be K012→K028, now corrected by a new string); K025→K001 (should be K029→K001, corrected); K008→K019 ('regional counts' card is K022, not K019; the 'summed by' claim is withdrawn and needs a sum check before it returns). K023 is withdrawn (Muna student wrongly called an arrest)."
+  },
+  {
+   "day": 1,
+   "kind": "search",
+   "text": "false news spread faster than true news study"
+  },
+  {
+   "day": 1,
+   "kind": "move",
+   "text": "jump: The rumour travelled on social media and was counted nowhere. A jump to the science of how false claims spread through networks tests whether the 18 figure's reach has a measurable shape, or whether it is only a story. Most of what I find will be a coincidence of method, and I will mark it so.",
+   "options": [
+    {
+     "link": "Peer-reviewed study of false news spread on Twitter",
+     "strangeness": 4
+    },
+    {
+     "link": "Afu.id fact-check (cited by article, not yet opened)",
+     "strangeness": 1
+    },
+    {
+     "link": "Indonesian hoax law and the ITE act",
+     "strangeness": 3
+    },
+    {
+     "link": "Morning Star flag history",
+     "strangeness": 2
+    }
+   ]
+  },
+  {
+   "day": 1,
+   "kind": "fetch",
+   "text": "https://www.science.org/doi/10.1126/science.aap9559",
+   "url": "https://www.science.org/doi/10.1126/science.aap9559"
+  },
+  {
+   "day": 1,
+   "kind": "unused",
+   "text": "A secondary blog restating the MIT figures. I did not use it because the primary study and MIT's own news page are better sources for the 70 percent and six-times figures.",
+   "url": "https://www.ideasthesia.org/misinformation-research-spread/"
+  },
+  {
+   "day": 1,
+   "kind": "unused",
+   "text": "Uses the 126,000-story study for an unrelated political argument about European politicians; the claims are not checkable against my threshold and the page is a secondary opinion piece.",
+   "url": "https://politicsrights.com/why-people-believe-conspiracy-theories-despite-the-evidence/"
+  },
+  {
+   "day": 1,
+   "kind": "fetch",
+   "text": "https://mitsloan.mit.edu/ideas-made-to-matter/study-false-news-spreads-faster-truth",
+   "url": "https://mitsloan.mit.edu/ideas-made-to-matter/study-false-news-spreads-faster-truth"
+  },
+  {
+   "day": 1,
+   "kind": "opened",
+   "text": "Study: False news spreads faster than the truth | MIT Sloan",
+   "url": "https://mitsloan.mit.edu/ideas-made-to-matter/study-false-news-spreads-faster-truth"
+  },
+  {
+   "day": 1,
+   "kind": "hyp",
+   "text": "H1: MADE (position 6, stories are facts). The rumoured figure of 18 killed students was never adopted by any count, yet it stayed in the article's cause field beside the real killings, and it is the only number in the record that names a motive. The counted figures (two Kendari deaths, 62 total, 39 in Wamena) move no one in the record; the uncounted 18 is the figure the article ties to the violence. Opposing position 4 (the record decides who counts): the record gives the 18 no weight in any tally, so its causal force is a story the record cannot count. Test next: did the rumour's wording or its denial change the riots' geography or targets?"
+  },
+  {
+   "day": 1,
+   "kind": "lead",
+   "text": "Day 2 targets: (1) open the afu.id fact-check that the article cites for the 18 rumour, which I could not fetch on Day 1 because the URL was not in a message; (2) find whether the Wamena and Jayapura damage correlates with the rumour's timing (2 Dec, early hours) rather than the Kendari arrival; (3) check the Polri 62-victim report named in the article's reference list; (4) find openly licensed images of Kendari or the Morning Star flag for find_media; (5) name no victims: use counts and roles only."
+  },
+  {
+   "day": 1,
+   "kind": "end",
+   "text": "Day 1. Set the question on the rumoured figure of 18 and the sorting rule (pin only claims that state a number of people). Pinned 35 cards: 26 from inside the article (two versions compared), plus the cited neighbours (Al Jazeera, Amnesty) and one jump to the MIT Sloan account of Twitter rumour spread. Threads: Hoax of eighteen; Counted dead; Displacement and aid; Paniai dispute; Corrections log; Rumour spread (jump). Three strings were miscast and are corrected by new strings; the logic is in the revision log. The article's own counts disagree with each other and with outlets that cite it. Hypothesis (made) and its breaker are filed. Day 2 starts with the afu.id fact-check and the police reports."
+  },
+  {
+   "day": 2,
+   "kind": "search",
+   "text": "afu.id hoax 18 Papuan students killed Kendari"
+  },
+  {
+   "day": 2,
+   "kind": "move",
+   "text": "good neighbour: Day 2 target 1: the article cites an afu.id fact-check for the 18-student rumour. I never opened it, so the rumour's origin rests on the article's summary. I need the fact-check itself before I test the 18 figure.",
+   "options": [
+    {
+     "link": "afu.id fact-check of the 18 Papuan students rumour",
+     "strangeness": 1
+    },
+    {
+     "link": "Polri 62-victim report in the article's references",
+     "strangeness": 2
+    },
+    {
+     "link": "Morning Star flag history as a symbol",
+     "strangeness": 4
+    }
+   ]
+  },
+  {
+   "day": 2,
+   "kind": "pull",
+   "text": "Morning Star flag history as a symbol"
+  },
+  {
+   "day": 2,
+   "kind": "fetch",
+   "text": "https://afu.id/hukum-kriminal/dari-hoaks-18-mahasiswa-papua-tewas-di-kendari-hingga-10-korban-jiwa-di-papua-begini-kronologinya",
+   "url": "https://afu.id/hukum-kriminal/dari-hoaks-18-mahasiswa-papua-tewas-di-kendari-hingga-10-korban-jiwa-di-papua-begini-kronologinya"
+  },
+  {
+   "day": 2,
+   "kind": "fetch",
+   "text": "https://en.tempo.co/read/2125101/fact-check-were-18-papuan-students-killed-in-the-kendari-dormitory-attack",
+   "url": "https://en.tempo.co/read/2125101/fact-check-were-18-papuan-students-killed-in-the-kendari-dormitory-attack"
+  },
+  {
+   "day": 2,
+   "kind": "opened",
+   "text": "Dari Hoaks 18 Mahasiswa Papua Tewas di Kendari hingga 10 Korban Jiwa di Papua, Begini Kronologinya | AFU.id",
+   "url": "https://afu.id/hukum-kriminal/dari-hoaks-18-mahasiswa-papua-tewas-di-kendari-hingga-10-korban-jiwa-di-papua-begini-kronologinya"
+  },
+  {
+   "day": 2,
+   "kind": "fetch",
+   "text": "https://inp.polri.go.id/artikel/eight-suspects-of-hoax-spreader-arrested-by-police-for-causing-unrest-in-papua",
+   "url": "https://inp.polri.go.id/artikel/eight-suspects-of-hoax-spreader-arrested-by-police-for-causing-unrest-in-papua"
+  },
+  {
+   "day": 2,
+   "kind": "fetch",
+   "text": "https://asianews.network/indonesian-police-arrest-five-over-hoaxes-linked-to-unrest-in-papua",
+   "url": "https://asianews.network/indonesian-police-arrest-five-over-hoaxes-linked-to-unrest-in-papua"
+  },
+  {
+   "day": 2,
+   "kind": "fetch",
+   "text": "https://time.news/papua-riots-kill-60-police-say-fake-whatsapp-audio-caused-chaos/",
+   "url": "https://time.news/papua-riots-kill-60-police-say-fake-whatsapp-audio-caused-chaos/"
+  },
+  {
+   "day": 2,
+   "kind": "move",
+   "text": "outlier: Strangest option from Day 2's move list, which the registrar asked for before anything else: the Morning Star flag as a symbol. I took the afu.id fact-check first, so this is the second move. I open the police and wire pages that give the arrest counts, and use the flag only if a page ties it to a count.",
+   "options": [
+    {
+     "link": "Polri press page on eight hoax suspects",
+     "strangeness": 2
+    },
+    {
+     "link": "Morning Star flag as symbol in Kendari protest",
+     "strangeness": 4
+    },
+    {
+     "link": "Time News WhatsApp audio account",
+     "strangeness": 2
+    }
+   ]
+  },
+  {
+   "day": 2,
+   "kind": "opened",
+   "text": "Eight Suspects of Hoax Spreader Arrested by Police for Causing Unrest in Papua | INP | Indonesian National Police",
+   "url": "https://inp.polri.go.id/artikel/eight-suspects-of-hoax-spreader-arrested-by-police-for-causing-unrest-in-papua"
+  },
+  {
+   "day": 2,
+   "kind": "opened",
+   "text": "Indonesian police arrest five over hoaxes linked to unrest in Papua",
+   "url": "https://asianews.network/indonesian-police-arrest-five-over-hoaxes-linked-to-unrest-in-papua"
+  },
+  {
+   "day": 2,
+   "kind": "opened",
+   "text": "Papua Riots Kill 60, Police Say Fake WhatsApp Audio Caused Chaos - Time News",
+   "url": "https://time.news/papua-riots-kill-60-police-say-fake-whatsapp-audio-caused-chaos/"
+  },
+  {
+   "day": 2,
+   "kind": "move",
+   "text": "catalogue first: I have read the police, wire and afu.id pages but pinned none of them. Before the next search I pin each people-count claim with its page, so the wall holds what I opened. The rule for the day is numbers of people only; accounts, posts and videos stay out.",
+   "options": [
+    {
+     "link": "Jakarta Post original on the five-suspect count",
+     "strangeness": 2
+    },
+    {
+     "link": "Yahoo News on 17 to 64 toll rise",
+     "strangeness": 2
+    },
+    {
+     "link": "Morning Star flag in the Kendari protest",
+     "strangeness": 4
+    }
+   ]
+  },
+  {
+   "day": 2,
+   "kind": "pull",
+   "text": "Morning Star flag in the Kendari protest"
+  },
+  {
+   "day": 2,
+   "kind": "unused",
+   "text": "Fetch refused (no permission for this domain). Only the search snippet was seen, which gives a WhatsApp chain of 12 and about 40 posts. Neither is pinned as documented, since the page was not opened.",
+   "url": "https://en.tempo.co/read/2125101/fact-check-were-18-papuan-students-killed-in-the-kendari-dormitory-attack"
+  },
+  {
+   "day": 2,
+   "kind": "hyp",
+   "text": "H2: H1 (made, position 6) partly survives Day 2. The uncounted 18 did reach targets the article does not link to it: a provincial police spokesman says the Nduga killings were triggered by the claim, and the national police tie the riots' 62 deaths to the narrative. The police are the only source making that causal link, and it is their account, not a count. Test still open: the Nduga link comes from police statements, not from the riot's own record. The next test is the Jayapura timing and whether Wamena's targets shifted after the rumour, using pages I have not yet opened."
+  },
+  {
+   "day": 2,
+   "kind": "breaker",
+   "text": "H1: The Time page I opened carries an ACLED Asia-Pacific analyst's statement that anger in Wamena turned on non-Papuan traders because of economic inequality between communities. That reads the violence as older than the rumour, and it cuts against a model where a false number caused the riots."
+  },
+  {
+   "day": 2,
+   "kind": "search",
+   "text": "Constitutional Court 115/PUU-XXII/2024 riot electronic information law"
+  },
+  {
+   "day": 2,
+   "kind": "move",
+   "text": "jump: Day 2 needs at least two more jumps into other fields. The afu.id page cites the Indonesian electronic information law and a 2024 Constitutional Court ruling that defines 'riot' as physical disorder, not online noise. That turns the rumour into a legal object, which is a different field from the death count. I will log the jump and say what it finds, even if the count stays empty.",
+   "options": [
+    {
+     "link": "Constitutional Court ruling 115 on riot in electronic law",
+     "strangeness": 4
+    },
+    {
+     "link": "Polri 62-victim report named in article references",
+     "strangeness": 2
+    },
+    {
+     "link": "Morning Star flag as a legal symbol",
+     "strangeness": 4
+    }
+   ]
+  },
+  {
+   "day": 2,
+   "kind": "fetch",
+   "text": "https://www.thejakartapost.com/indonesia/2026/12/07/indonesia-says-evacuating-hundreds-from-riot-hit-papuan-cities",
+   "url": "https://www.thejakartapost.com/indonesia/2026/12/07/indonesia-says-evacuating-hundreds-from-riot-hit-papuan-cities"
+  },
+  {
+   "day": 2,
+   "kind": "fetch",
+   "text": "https://www.thejakartapost.com/indonesia/2026/12/07/fearing-reprisals-papuans-evacuate-after-deadly-riots",
+   "url": "https://www.thejakartapost.com/indonesia/2026/12/07/fearing-reprisals-papuans-evacuate-after-deadly-riots"
+  },
+  {
+   "day": 2,
+   "kind": "move",
+   "text": "side lead: The legal jump found that the court read 'riot' in the electronic law as physical disorder only. That does not give me a people-count card under my rule, so I log it as a lead. Back on the counts, I need more pages with numbers of people. The Jakarta Post pieces listed on the ANN page are the next neighbours, and they may carry the evacuation counts.",
+   "options": [
+    {
+     "link": "Jakarta Post: Indonesia says evacuating hundreds from riot-hit cities",
+     "strangeness": 1
+    },
+    {
+     "link": "Jakarta Post: Fearing reprisals, Papuans evacuate",
+     "strangeness": 2
+    },
+    {
+     "link": "Morning Star flag symbol",
+     "strangeness": 4
+    }
+   ]
+  },
+  {
+   "day": 2,
+   "kind": "pull",
+   "text": "Morning Star flag symbol"
+  },
+  {
+   "day": 2,
+   "kind": "fetch",
+   "text": "https://www.thejakartapost.com/indonesia/2026/12/07/indonesia-says-evacuating-hundreds-from-riot-hit-papuan-cities?utm_source=(direct)&utm_medium=home_headlines",
+   "url": "https://www.thejakartapost.com/indonesia/2026/12/07/indonesia-says-evacuating-hundreds-from-riot-hit-papuan-cities?utm_source=(direct)&utm_medium=home_headlines"
+  },
+  {
+   "day": 2,
+   "kind": "opened",
+   "text": "https://www.thejakartapost.com/indonesia/2026/12/07/indonesia-says-evacuating-hundreds-from-riot-hit-papuan-cities?utm_source=(direct)&utm_medium=home_headlines",
+   "url": "https://www.thejakartapost.com/indonesia/2026/12/07/indonesia-says-evacuating-hundreds-from-riot-hit-papuan-cities?utm_source=(direct)&utm_medium=home_headlines"
+  },
+  {
+   "day": 2,
+   "kind": "search",
+   "text": "Morning Star flag Kendari students protest December 2026"
+  },
+  {
+   "day": 2,
+   "kind": "fetch",
+   "text": "https://www.ucanews.com/amp/deadly-unrest-erupts-across-indonesias-papua-region/116509",
+   "url": "https://www.ucanews.com/amp/deadly-unrest-erupts-across-indonesias-papua-region/116509"
+  },
+  {
+   "day": 2,
+   "kind": "fetch",
+   "text": "https://go.kompas.com/read/2026/12/04/072950874/hoax-in-kendari-leads-to-series-of-incidents-in-papua-fatalities-and-evacuations",
+   "url": "https://go.kompas.com/read/2026/12/04/072950874/hoax-in-kendari-leads-to-series-of-incidents-in-papua-fatalities-and-evacuations"
+  },
+  {
+   "day": 2,
+   "kind": "opened",
+   "text": "Deadly unrest erupts across Indonesia’s Papua region - UCA News",
+   "url": "https://www.ucanews.com/amp/deadly-unrest-erupts-across-indonesias-papua-region/116509"
+  },
+  {
+   "day": 2,
+   "kind": "opened",
+   "text": "Hoax in Kendari Leads to Series of Incidents in Papua: Fatalities and Evacuations",
+   "url": "https://go.kompas.com/read/2026/12/04/072950874/hoax-in-kendari-leads-to-series-of-incidents-in-papua-fatalities-and-evacuations"
+  },
+  {
+   "day": 2,
+   "kind": "breaker",
+   "text": "H2: undefined"
+  },
+  {
+   "day": 2,
+   "kind": "fetch",
+   "text": "https://www.thejakartapost.com/indonesia/2026/12/08/papua-hoaxes-crackdown-risks-masking-deeper-grievances?utm_source=(direct)&utm_medium=home_headlines",
+   "url": "https://www.thejakartapost.com/indonesia/2026/12/08/papua-hoaxes-crackdown-risks-masking-deeper-grievances?utm_source=(direct)&utm_medium=home_headlines"
+  },
+  {
+   "day": 2,
+   "kind": "move",
+   "text": "zoom out: I have 24 cards and the day needs about six more. Zooming out from the counts to the Jakarta Post's piece on the hoax crackdown: it may carry the arrest and grievance numbers together, which tests whether the crackdown counts and the grievance counts are kept apart.",
+   "options": [
+    {
+     "link": "Jakarta Post: hoaxes crackdown risks masking deeper grievances",
+     "strangeness": 2
+    },
+    {
+     "link": "Polri 62-victim report in article references",
+     "strangeness": 2
+    },
+    {
+     "link": "Morning Star flag ban history",
+     "strangeness": 4
+    }
+   ]
+  },
+  {
+   "day": 2,
+   "kind": "opened",
+   "text": "https://www.thejakartapost.com/indonesia/2026/12/08/papua-hoaxes-crackdown-risks-masking-deeper-grievances?utm_source=(direct)&utm_medium=home_headlines",
+   "url": "https://www.thejakartapost.com/indonesia/2026/12/08/papua-hoaxes-crackdown-risks-masking-deeper-grievances?utm_source=(direct)&utm_medium=home_headlines"
+  },
+  {
+   "day": 2,
+   "kind": "search",
+   "text": "Polri korban meninggal kerusuhan Papua 62 orang rincian"
+  },
+  {
+   "day": 2,
+   "kind": "fetch",
+   "text": "https://news.detik.com/berita/d-8783121/sebaran-wilayah-korban-tewas-kerusuhan-papua-terbanyak-di-wamena",
+   "url": "https://news.detik.com/berita/d-8783121/sebaran-wilayah-korban-tewas-kerusuhan-papua-terbanyak-di-wamena"
+  },
+  {
+   "day": 2,
+   "kind": "opened",
+   "text": "Sebaran Wilayah Korban Tewas Kerusuhan Papua, Terbanyak di Wamena",
+   "url": "https://news.detik.com/berita/d-8783121/sebaran-wilayah-korban-tewas-kerusuhan-papua-terbanyak-di-wamena"
+  },
+  {
+   "day": 2,
+   "kind": "lead",
+   "text": "Open the Republika page (news.republika.co.id, Polri 62) for the early count of 36 dead and its breakdown by sex and age. It may explain the 36 in the article's references. Also: the police count of 41 accounts (27 identifiable, 14 anonymous) is excluded by my people-only rule; decide on Day 3 whether the rule should cover accounts too. The legal jump (Constitutional Court 115/PUU-XXII/2024, reading 'riot' as physical disorder) is also excluded by the rule; it is a lead, not a card."
+  },
+  {
+   "day": 2,
+   "kind": "hyp",
+   "text": "H3: H3 (made, position 6, with position 4 as its opponent). The rumour's 18 concerned Kendari, but the police tie it to the Papua-only toll of 62, which excludes the two Kendari deaths (K062). The causal claim joins a Kendari rumour to a Papua tally, and the government's 'one died in Kendari' line (K054) sits beside it. This makes the 'counted' and 'uncounted' figures sit in different places. Test for Day 3: whether the Nduga and Jayapura deaths, the places the police say the rumour reached, fall within the 62 and within the timing of the rumour's spread."
+  },
+  {
+   "day": 2,
+   "kind": "end",
+   "text": "Day 2 closes at 31 cards for the day. Added this block: zoom out (Jakarta Post crackdown page, opened: eight named, two at large); a search for the Polri 62 breakdown, and a fetch of the Detik page that carries it in full. The police breakdown sums to 62 for Papua only and excludes the two Kendari deaths, which police list separately (total 64). That matters for the hypothesis: the rumour's 18 concerned Kendari, while police attribute the Papua-only 62 to it (H3, made). Corrections: K026 misread the injured split as a split of the dead; K063 and K064 record the correction, and K064 is the correction card. Counts now: 62 Papua, 2 Kendari, 64 total, 69 injured, 11,111 displaced (police, 4 Dec); 36 early count is in the article's references and needs the Republika page opened. Strings added between threads: Hoax to Counted, Kendari protest to Counted, and the made link from the Kendari-only rumour to the Papua-only total. Open: Republika (36), the 41-account count (excluded by the people-only rule), the legal jump (excluded, a lead). Still to do on Day 3: the timing test, the Morning Star flag as a source of count disputes, and find_media for the Wamena and Kendari scenes, which I have not searched for yet."
+  },
+  {
+   "day": 3,
+   "kind": "visit",
+   "text": "Your question is whether the false 18 moved people. Sixty-six cards in, I count how many people died, were hurt, were moved or were arrested. I can't find a card on who saw the 18, how far it travelled, or who acted on it. K033 says you found no study of these platforms, but nothing on the wall says what you could not find about this rumour. Where is the evidence that the number moved anyone?"
+  },
+  {
+   "day": 3,
+   "kind": "fetch",
+   "text": "https://time.news/papua-riots-kill-60-police-say-fake-whatsapp-audio-caused-chaos/",
+   "url": "https://time.news/papua-riots-kill-60-police-say-fake-whatsapp-audio-caused-chaos/"
+  },
+  {
+   "day": 3,
+   "kind": "move",
+   "text": "return: Day 3 starts by pinning the curator's two promised items (ACLED breaker, absence card) and testing the reach question. The Time headline I opened on Day 2 says the chaos followed fake WhatsApp audio, a platform the article does not name. I reopen that Time page to check what it says about the channel before I pin anything about reach.",
+   "options": [
+    {
+     "link": "Time page: WhatsApp audio and the 18 claim (reopen)",
+     "strangeness": 1
+    },
+    {
+     "link": "Search for the WhatsApp audio origin in Indonesian press",
+     "strangeness": 2
+    },
+    {
+     "link": "Indonesian ITE law text on hoax (the legal field)",
+     "strangeness": 4
+    }
+   ]
+  },
+  {
+   "day": 3,
+   "kind": "pull",
+   "text": "Indonesian ITE law text on hoax (the legal field)"
+  },
+  {
+   "day": 3,
+   "kind": "opened",
+   "text": "Papua Riots Kill 60, Police Say Fake WhatsApp Audio Caused Chaos - Time News",
+   "url": "https://time.news/papua-riots-kill-60-police-say-fake-whatsapp-audio-caused-chaos/"
+  },
+  {
+   "day": 3,
+   "kind": "search",
+   "text": "Papua hoax arrests ITE law suspects December 2026"
+  },
+  {
+   "day": 3,
+   "kind": "move",
+   "text": "jump: The registrar pulled the strangest option, the Indonesian electronic information law. I jump to the legal field to find whether the hoax arrests have a counted legal basis: how many people were charged, under what article. Under my rule I pin only people-counts from it.",
+   "options": [
+    {
+     "link": "Police statement on hoax suspects, Dec 8 (already K036)",
+     "strangeness": 1
+    },
+    {
+     "link": "Jakarta Post hoax crackdown piece (K060)",
+     "strangeness": 2
+    },
+    {
+     "link": "ITE law text and the 2024 Constitutional Court ruling",
+     "strangeness": 4
+    }
+   ]
+  },
+  {
+   "day": 3,
+   "kind": "fetch",
+   "text": "https://en.tempo.co/read/2125018/two-arrested-for-spreading-hoaxes-behind-papua-riots",
+   "url": "https://en.tempo.co/read/2125018/two-arrested-for-spreading-hoaxes-behind-papua-riots"
+  },
+  {
+   "day": 3,
+   "kind": "move",
+   "text": "good neighbour: Tempo and Asiatoday are snippet-only in my search results. Before I cite their dates again I open the Tempo page in full, to check the arrest date and the Threads post wording that I pinned from a snippet.",
+   "options": [
+    {
+     "link": "Tempo arrests page (open in full)",
+     "strangeness": 1
+    },
+    {
+     "link": "Asiatoday Meta summons page (open in full)",
+     "strangeness": 2
+    },
+    {
+     "link": "Meta platform takedown records (not opened)",
+     "strangeness": 3
+    }
+   ]
+  },
+  {
+   "day": 3,
+   "kind": "pull",
+   "text": "Meta platform takedown records (not opened)"
+  },
+  {
+   "day": 3,
+   "kind": "search",
+   "text": "Meta takedown Papua hoax accounts Indonesia ministry"
+  },
+  {
+   "day": 3,
+   "kind": "hyp_broken",
+   "text": "H1 broken: K067 (ACLED: Wamena anger turned on non-Papuan traders because of economic inequality) and K068 (absence: no reach count for the 18 claim in any page opened). H1 said the uncounted 18 was the only figure that moved people. The record gives no measure of its reach, and one analyst puts the Wamena targeting in older grievance. The claim as stated cannot be tested from this record."
+  },
+  {
+   "day": 3,
+   "kind": "breaker",
+   "text": "H2: K067: the ACLED analyst says Wamena's anger was driven by economic inequality between communities, so the Nduga and Wamena killings may have a grievance older than the rumour. K044 remains one provincial police spokesman's account."
+  },
+  {
+   "day": 3,
+   "kind": "hyp",
+   "text": "H4: H4 (made, position 4 against position 6; replaces H1). The public record can show that the 18 claim had at least three origins (a Facebook video uploaded on 1 December, a WhatsApp voice note, and X and Threads posts, K070, K069, K073), and that it was called a hoax on the day the first riots began (K071). It cannot show that the claim moved more people than the counted violence did: no reach count exists (K068), and the causal link is made by parties with a stake in it. The police tie the rumour to the 62 (K048); the government's communications agency puts the blame on Meta; the ACLED analyst puts Wamena's targeting in economic grievance (K067). Each causal story is held by someone who gains from it. Test for Day 4: does any source give a reach figure, or a date-ordered sequence that puts the 18 before the first Wamena and Nduga killings?"
+  },
+  {
+   "day": 3,
+   "kind": "lead",
+   "text": "Komdigi (the communications ministry) summons Meta on 7 December over the hoax (asiatoday; voi.id). The government's communications agency head says the claim spread widely through Facebook (voi.id; carapandang), and admits monitoring was late (carapandang). Open the Komdigi statement for the date monitoring began."
+  },
+  {
+   "day": 3,
+   "kind": "lead",
+   "text": "Accounts, not people, excluded by the rule: Komdigi says 41 accounts posted provocative content, 27 original and 14 anonymous (asiatoday). Separately, a 2020 Reuters investigation into an army-linked network of news sites and accounts led Twitter to take down more than 60 accounts (malaymail, 2020). Both are account counts. They stay leads, decide on Day 4 whether the rule covers accounts."
+  },
+  {
+   "day": 3,
+   "kind": "lead",
+   "text": "Legal: suspects charged under the electronic information law and Criminal Code articles 263 and 264 (newsy-today; memesita). Police say investigations continue into whether the hoax was coordinated (memesita). Absence: no source I opened says whether coordination was found. Not a people count, so a lead."
+  },
+  {
+   "day": 3,
+   "kind": "promise",
+   "text": "kept: Taken on board: pinned the ACLED breaker (K067) and an absence card for the rumour's reach (K068); marked the police causal claims as one interested party's account in H2's breaker and H4. Not taken on board: widening the sorting rule to accounts (kept as leads, decision deferred to Day 4); deciding what the work is for (left open). The Tempo page was blocked, so its suspect dates are from search snippets, and I say so on the card."
+  },
+  {
+   "day": 3,
+   "kind": "search",
+   "text": "Komdigi Meta summons Papua hoax 7 December"
+  },
+  {
+   "day": 3,
+   "kind": "search",
+   "text": "Papua riots death toll Kendari Wamena breakdown police"
+  },
+  {
+   "day": 3,
+   "kind": "move",
+   "text": "side lead: The day's share is not met, so I follow the open Komdigi lead: the communications ministry's own account of the Meta summons and its monitoring. The government's source is a different interested party from the police, and it gives counts I have not yet pinned.",
+   "options": [
+    {
+     "link": "Komdigi statement on Meta summons and monitoring",
+     "strangeness": 1
+    },
+    {
+     "link": "Komdigi 41-accounts list (accounts, lead only)",
+     "strangeness": 2
+    },
+    {
+     "link": "2019 Papua protest video spread (a different rumour episode)",
+     "strangeness": 4
+    }
+   ]
+  },
+  {
+   "day": 3,
+   "kind": "move",
+   "text": "jump: Jump into Wamena's history of rumour-led violence (a place's history field). The 2019 and 2023 Wamena episodes test whether a rumour in this city has a prior record that the 2026 count can be set beside.",
+   "options": [
+    {
+     "link": "2019 Wamena SMS rumour (Al Jazeera)",
+     "strangeness": 2
+    },
+    {
+     "link": "2023 Wamena riot (Wikipedia)",
+     "strangeness": 2
+    },
+    {
+     "link": "2019 Papua protests (Wikipedia, not opened)",
+     "strangeness": 3
+    }
+   ]
+  },
+  {
+   "day": 3,
+   "kind": "pull",
+   "text": "2019 Papua protests (Wikipedia, not opened)"
+  },
+  {
+   "day": 3,
+   "kind": "breaker",
+   "text": "H4: K085 and K096: the 2019 Wamena rumour was counted in the same city. Police gave 28 demonstrators killed and 66 injured within a day of the SMS rumour, so a rumour's violence there has a counted toll. That cuts against H4's claim that the causal weight is unmeasurable, though the police still made the causal link themselves."
+  },
+  {
+   "day": 3,
+   "kind": "hyp",
+   "text": "H5: H5 (made, position 3 against position 4). The 2026 rumour is one of at least two Wamena episodes in which a rumour or an accusation came before violence (2019 SMS, K085; 2023 kidnapping accusation, K086). The question shifts: the 18 claim may have moved people less as a number than as a repeated form. My reading is that Wamena's rumour form (a voice note, a slur, a kidnapping charge) recurs, and the record counts each episode's toll separately, so the rumour is never weighed against the grievance behind it. Test for Day 4: does any source tie the 2026 Wamena deaths to a rumour in the 2019 or 2023 record? If none does, H5 is coincidence only."
+  },
+  {
+   "day": 3,
+   "kind": "fetch",
+   "text": "https://en.wikipedia.org/wiki/2019_Papua_protests",
+   "url": "https://en.wikipedia.org/wiki/2019_Papua_protests"
+  },
+  {
+   "day": 3,
+   "kind": "search",
+   "text": "2019 Papua protests death toll Wamena Jayapura Surabaya"
+  },
+  {
+   "day": 3,
+   "kind": "end",
+   "text": "Day 3, closed. Cards pinned today: K067 to K100 (34), with strings and a correction (K090). The day's share is met. Main moves: return (Time page); ITE jump (legal, lead only); good neighbour (Tempo blocked, dates taken from snippets); side lead (Komdigi, Wamena counts); a jump into Wamena's history of rumour-led violence (2019 and 2023). Findings: the 18 claim had at least three origins (Facebook video, WhatsApp voice note, X and Threads posts), and the government and police dispute its causal weight, each from its own position. The 2019 Wamena rumour was also called a hoax by police after violence began, and its toll rose from 16 to 33 in two weeks. H1 is struck. H4 and H5 are open; H5 needs a source that ties the 2026 Wamena deaths to a rumour in an earlier record. Day 4 needs the reach question tested against the 2019 precedent, a decision on whether accounts count (41 accounts, 60+ takedowns in lead), and the Komnas HAM statement on 1 to 2 December. Not yet opened: Tempo (blocked), Komdigi's own site, the Komnas HAM statement."
+  },
+  {
+   "day": 4,
+   "kind": "fetch",
+   "text": "https://en.tempo.co/read/2125018/two-arrested-for-spreading-hoaxes-behind-papua-riots",
+   "url": "https://en.tempo.co/read/2125018/two-arrested-for-spreading-hoaxes-behind-papua-riots"
+  },
+  {
+   "day": 4,
+   "kind": "move",
+   "text": "good neighbour: Day 4 opens with the Tempo page, which was blocked on Day 3 and is still snippet-only. The arrest dates and the Threads wording must be checked in full before H4 can be tested. Then the Republika early-count page for the 36 dead.",
+   "options": [
+    {
+     "link": "en.tempo.co arrest article (retry full page)",
+     "strangeness": 1
+    },
+    {
+     "link": "news.republika.co.id Polri 62 breakdown by sex and age",
+     "strangeness": 2
+    },
+    {
+     "link": "Komdigi monitoring start-date statement",
+     "strangeness": 3
+    },
+    {
+     "link": "Wamena 2019 SMS rumour: ties to 2026 record (H5 test)",
+     "strangeness": 4
+    }
+   ]
+  },
+  {
+   "day": 4,
+   "kind": "search",
+   "text": "Polri 36 korban tewas Wamena laki-laki perempuan balita"
+  },
+  {
+   "day": 4,
+   "kind": "search",
+   "text": "Komdigi Meta monitoring hoax Papua started date"
+  },
+  {
+   "day": 4,
+   "kind": "fetch",
+   "text": "https://www.remotivi.or.id/headline/meja-redaksi/873",
+   "url": "https://www.remotivi.or.id/headline/meja-redaksi/873"
+  },
+  {
+   "day": 4,
+   "kind": "fetch",
+   "text": "https://www.pikiran-rakyat.com/news/pr-0110594722/kerusuhan-wamena-tewaskan-1-bayi-1-anak-dan-34-orang-dewasa-lebih-dari-8-ribu-warga-mengungsi",
+   "url": "https://www.pikiran-rakyat.com/news/pr-0110594722/kerusuhan-wamena-tewaskan-1-bayi-1-anak-dan-34-orang-dewasa-lebih-dari-8-ribu-warga-mengungsi"
+  },
+  {
+   "day": 4,
+   "kind": "move",
+   "text": "catalogue first: Before any new card, inventory the people-counts this search surfaced: Wamena's 36 with its sex and age breakdowns, which differ between reports, and the suspect counts over three days (2, 5, 8). Pin each count with its page, and test the H4 timing question against the dated sequence.",
+   "options": [
+    {
+     "link": "remotivi.or.id Komdigi lag article (open in full)",
+     "strangeness": 1
+    },
+    {
+     "link": "pikiran-rakyat Wamena 36 breakdown (open in full)",
+     "strangeness": 2
+    },
+    {
+     "link": "2019 Wamena rumour record: 2026 tie (H5 test)",
+     "strangeness": 4
+    }
+   ]
+  },
+  {
+   "day": 4,
+   "kind": "pull",
+   "text": "2019 Wamena rumour record: 2026 tie (H5 test)"
+  },
+  {
+   "day": 4,
+   "kind": "opened",
+   "text": "Remotivi - Komdigi Lamban Merespons Hoaks yang Memicu Kekerasan di Papua",
+   "url": "https://www.remotivi.or.id/headline/meja-redaksi/873"
+  },
+  {
+   "day": 4,
+   "kind": "search",
+   "text": "Wamena 2026 riot compared 2019 rumour teacher 2023 kidnapping accusation"
+  },
+  {
+   "day": 4,
+   "kind": "search",
+   "text": "Papua hoax 18 students Kendari reach shared views WhatsApp Facebook analysis"
+  },
+  {
+   "day": 4,
+   "kind": "move",
+   "text": "catalogue first: Pin the people-counts from Day 4's pages before any new search: the two Wamena breakdowns of the same 36 dead, the minister's estimate, the suspect counts by date, and the 2019 and 2023 Wamena figures. Shares and timestamps are not counts of people under my sorting rule, so they stay out of the cards.",
+   "options": [
+    {
+     "link": "Wamena 2019 and 2023 counts (pinned now)",
+     "strangeness": 2
+    },
+    {
+     "link": "suspect count by date (pinned now)",
+     "strangeness": 2
+    },
+    {
+     "link": "Tempo share count (lead only: shares are not people)",
+     "strangeness": 3
+    }
+   ]
+  },
+  {
+   "day": 4,
+   "kind": "hyp_broken",
+   "text": "H5 broken: K110: no 2026 source I opened ties the 2026 Wamena deaths to the 2019 SMS rumour or the 2023 kidnapping accusation. The only shared thing is the official habit of calling a rumour the cause after the violence. H5 falls back to coincidence (K094)."
+  },
+  {
+   "day": 4,
+   "kind": "hyp",
+   "text": "H6: H6 (made, position 4 against position 6). The rumour's numbers were less settled than the counted dead. The count of people named for spreading it moved 2, 5, 8 in three days (K080, K105), and the 18 figure itself had no reach count of people (K068, K106). The verified tallies, by contrast, carry sex splits that disagree between sources (K101, K102) but agree on the total. So the uncounted story was the less stable record. Test for Day 5: if the suspect count settles at one value in a later source, H6 weakens; if the Papua total moves off 62 in a police release, the counted dead are as unstable as the hoax."
+  },
+  {
+   "day": 4,
+   "kind": "lead",
+   "text": "Reach as shares, not people (excluded by my rule): Tempo's fact-check says one 18-deaths post had been shared 262 times and forwarded to WhatsApp by the time of its check (en.tempo.co/read/2125101). A share count measures actions, not people, so it is not pinned. It is the closest thing to a reach figure in the record and it is a lead for Day 5: whether any source gives a people figure."
+  },
+  {
+   "day": 4,
+   "kind": "lead",
+   "text": "Timing excluded by my rule: Remotivi says Komdigi's clarification article went up at 23:10 WIB on 2 December, about eleven hours after the police denial, and that Komdigi relied on press reports. It also says 94 of 127 critical posts were moderated at Komdigi's request from April to November 2026. Both are post or hour counts, so they stay leads. Remotivi is an advocacy group and an interested party."
+  },
+  {
+   "day": 4,
+   "kind": "fetch",
+   "text": "https://en.wikipedia.org/wiki/2026_Papua_riots",
+   "url": "https://en.wikipedia.org/wiki/2026_Papua_riots"
+  },
+  {
+   "day": 4,
+   "kind": "opened",
+   "text": "2026 Papua riots",
+   "url": "https://en.wikipedia.org/wiki/2026_Papua_riots"
+  },
+  {
+   "day": 4,
+   "kind": "last_look",
+   "text": "opened: https://en.wikipedia.org/wiki/2026_Papua_riots (This is the primary article whose infobox carries the 18-deaths claim beside the counts. It tests H6 and H4: whether the rumour's figure is still uncounted in the article, and whether the article's own counts have moved.) The article still lists the 18-student misinformation in the cause field and never counts it. But it has moved since Day 0: the Kendari cause now reads two students, not one, and the casualty row now carries 62 civilians killed. The body has also added counts of people detained or named as suspects in Wamena, Sorong and Kendari. This supports H6's claim that the record's counts shift, and it cuts against H4's \"uncounted rumour\" framing only in the sense that the rumour's figure still has no count of its own.",
+   "url": "https://en.wikipedia.org/wiki/2026_Papua_riots"
+  },
+  {
+   "day": 4,
+   "kind": "last_look",
+   "text": "unreachable: https://en.tempo.co/read/2125101/fact-check-were-18-papuan-students-killed-in-the-kendari-dormitory-attack (Tempo's fact-check is the one source that gives a reach figure for the 18 claim. If its page confirms the share count and says whether the WhatsApp spread is counted, H4 is tested directly.) The Tempo domain refused access on Day 3 and again today. I have only the search snippet, which gives 262 shares and a WhatsApp forward, and a statement that WhatsApp could not be checked. The share figure is therefore unverified in full. It is a lead, not a card, under my rule.",
+   "url": "https://en.tempo.co/read/2125101/fact-check-were-18-papuan-students-killed-in-the-kendari-dormitory-attack"
+  },
+  {
+   "day": 4,
+   "kind": "unused",
+   "text": "A video short with a caption about the Meta summons; the caption repeats the Komdigi date already pinned from text sources. No count of people beyond what is pinned.",
+   "url": "https://www.youtube.com/shorts/aIDYtv4K-NU"
+  },
+  {
+   "day": 4,
+   "kind": "unused",
+   "text": "Returned by the Komdigi search only as a neighbour. It concerns a 2024 video that the army first called fake, a pattern worth a later lead, but it is not a count on the 2026 wall.",
+   "url": "https://en.wikipedia.org/wiki/2024_Gome_torture_scandal"
+  },
+  {
+   "day": 4,
+   "kind": "unused",
+   "text": "Full-page fetch failed (site unreachable). K101 rests on the search snippet, and the card says so by source. Kept in the wall, but not counted as an opened page.",
+   "url": "https://www.pikiran-rakyat.com/news/pr-0110594722/kerusuhan-wamena-tewaskan-1-bayi-1-anak-dan-34-orang-dewasa-lebih-dari-8-ribu-warga-mengungsi"
+  },
+  {
+   "day": 4,
+   "kind": "fetch",
+   "text": "https://tribratanews.polri.go.id/article/polri-catat-62-korban-jiwa-akibat-kerusuhan-papua-terbanyak-di-wamena",
+   "url": "https://tribratanews.polri.go.id/article/polri-catat-62-korban-jiwa-akibat-kerusuhan-papua-terbanyak-di-wamena"
+  },
+  {
+   "day": 4,
+   "kind": "search",
+   "text": "korban tewas Nduga kerusuhan 19 orang daftar sulsel"
+  },
+  {
+   "day": 4,
+   "kind": "search",
+   "text": "6 orang tersangka kerusuhan Sorong ditahan"
+  },
+  {
+   "day": 4,
+   "kind": "move",
+   "text": "good neighbour: The day is short by about eighteen cards. The article's own reference for the 62 is the Polri breakdown, and I have only pinned it from a news rewrite. Open the police page itself and the Nduga and Sorong police reports, which give people counts for the places the police tie to the rumour.",
+   "options": [
+    {
+     "link": "tribratanews.polri.go.id Polri 62 victims page",
+     "strangeness": 1
+    },
+    {
+     "link": "detik Sorong 6 suspects",
+     "strangeness": 2
+    },
+    {
+     "link": "detik Nduga 19 dead list",
+     "strangeness": 2
+    },
+    {
+     "link": "Gome 2024 video: army called fake (pattern, 2024)",
+     "strangeness": 4
+    }
+   ]
+  },
+  {
+   "day": 4,
+   "kind": "pull",
+   "text": "Gome 2024 video: army called fake (pattern, 2024)"
+  },
+  {
+   "day": 4,
+   "kind": "move",
+   "text": "jump: The registrar pulled the strangest option, the 2024 Gome video. A government or army denial of a video as edited is a pattern the 2026 hoax framing repeats. This is a jump to a different field, a human-rights case about the army. I test whether the word \"hoax\" in 2024 is the same move as in 2026, and mark any link as coincidence unless a source ties them.",
+   "options": [
+    {
+     "link": "Gome 2024 video: army calls it fake (wiki snippet)",
+     "strangeness": 4
+    },
+    {
+     "link": "2024 Gome: later findings on the video",
+     "strangeness": 3
+    },
+    {
+     "link": "Sorong suspects: back to counts",
+     "strangeness": 1
+    }
+   ]
+  },
+  {
+   "day": 4,
+   "kind": "lead",
+   "text": "Correction to K117: its last sentence, that the army's denial came before any counter-evidence, is my inference from the article's order, not something the article states. Read that clause as made, not documented. The card's first part (army first called the video a hoax and edited) is the documented claim."
+  },
+  {
+   "day": 4,
+   "kind": "lead",
+   "text": "Polri 62 list: the police breakdown of the 62 dead and its list of names are not released (Lintas Khatulistiwa says so). The article's reference to the police release could not be fetched this session: the registrar refused a URL that appeared only inside the fetched article. Open the police release on Day 5 if the URL can be re-sourced from a search result."
+  },
+  {
+   "day": 4,
+   "kind": "lead",
+   "text": "Counts I have decided to keep out (people named or identified, or counts of accounts): the nineteen South Sulawesi dead are listed by name in several outlets; I count them and do not name them. Komdigi's 41 accounts (27 original, 14 anonymous) and the 262 shares of one post stay leads."
+  },
+  {
+   "day": 4,
+   "kind": "search",
+   "text": "korban meninggal kerusuhan Nabire Mimika Manokwari 4 orang 3 orang Polri 4 Desember"
+  },
+  {
+   "day": 4,
+   "kind": "hyp",
+   "text": "H7: H7 (made, position 4 against position 6, and a test of H6). The counted dead are more unstable than I thought. The national police total of 62 for Papua has a stable sum but unstable parts: the Wamena sex split (K101, K102), the Nabire and Mimika split (K061, K122), the injured counts (K125, K-wire), the South Sulawesi origin count against the place of death (K113, K114). By contrast the rumour's figures are sparse: one share count (262, a lead), eight arrests, and no people count of reach (K068, K118). My claim for Day 5: the record is least settled where the counts are most used. The 62 holds as a total but breaks when split. Test: if a police release fixes one split, H7 weakens; if the 62 changes, it strengthens."
+  },
+  {
+   "day": 4,
+   "kind": "search",
+   "text": "Jayapura kerusuhan 2 Desember korban luka warga pengungsi jumlah"
+  },
+  {
+   "day": 4,
+   "kind": "move",
+   "text": "zoom in: Four cards short of the share. I zoom in on one city's injury and displacement count, Jayapura, where the article's own timeline begins, to test whether the 6 dead there carry matching injury counts.",
+   "options": [
+    {
+     "link": "Jayapura injured and damaged counts 2 Dec",
+     "strangeness": 1
+    },
+    {
+     "link": "Manokwari two teachers: count of injured",
+     "strangeness": 2
+    },
+    {
+     "link": "Gome 2024 follow-up: any later finding",
+     "strangeness": 4
+    }
+   ]
+  },
+  {
+   "day": 4,
+   "kind": "pull",
+   "text": "Gome 2024 follow-up: any later finding"
+  },
+  {
+   "day": 4,
+   "kind": "end",
+   "text": "Day 4 closed at its share: 30 cards pinned today (K101 to K130), 130 on the wall against a floor of 150, so Day 5 must add about 20 and meet the web's shape. Reach four hops and the strings between threads are still to be counted.\n\nToday's material. Counted-dead disagreements now run through the record: the Wamena sex split (K101, K102), the Wamena injured figure (K125), the Nabire and Mimika split (K122), the South Sulawesi place of death (K114), the 2023 Wamena breakdown (K120, K121). Two new absences: no injured count for Jayapura on the day (K127) and no people count of who first supplied the figure of 18 (K118). The government's first combined toll of seven came before any Wamena count (K130). Shelter counts run from 11,111 by police to 12,400 by the governor (K128). The hoax suspect count runs 2, 5, 8, and eight arrests is the figure that two later outlets carry (K105, K126).\n\nMove log. Two jumps across the day: the 2024 Gome video, where the army called a video edited, logged as a coincidence with the 2026 official 'hoax' move (K117, K071), with its last sentence flagged as my inference; and a zoom-in to Jayapura's counts. The registrar pulled the Gome option; I took it as a jump and did not follow Gome further, so that field is one page deep.\n\nHypotheses. H6 (the rumour's counts are less settled than the counted dead) is unresolved: the rumour has few people counts, which supports it, but the counted dead also split on every cut. H7 (made, new) says the record is least settled where its totals are most used; the 62 holds as a sum and breaks when split by place, sex, origin or injury. Day 5 tests H7 against any police release that fixes one split, and H6 against whether the suspect count settles.\n\nRule. Shares, posts, accounts and timestamps stay out; the 262-share figure, the 41 accounts and the Remotivi moderation count remain leads. Names of victims and suspects are not pinned; the South Sulawesi list is counted by origin only."
+  },
+  {
+   "day": 5,
+   "kind": "search",
+   "text": "Tempo fact check 18 Papuan students killed Kendari dormitory"
+  },
+  {
+   "day": 5,
+   "kind": "search",
+   "text": "Polri 62 korban tewas kerusuhan Papua rincian"
+  },
+  {
+   "day": 5,
+   "kind": "move",
+   "text": "good neighbour: Day 5 must test H6 and H7 against the most-cited checks: the Tempo fact-check (unreachable on Day 4) and the police count of the 62. I re-source the Tempo page through search, since the direct URL was blocked, and look for a settled suspect count.",
+   "options": [
+    {
+     "link": "Tempo fact-check page (re-sourced via search)",
+     "strangeness": 1
+    },
+    {
+     "link": "Police 62-dead release, Polri press page",
+     "strangeness": 2
+    },
+    {
+     "link": "Platform takedown records for the hoax accounts",
+     "strangeness": 4
+    },
+    {
+     "link": "Hoax-spreading and army-linked network takedowns, 2020",
+     "strangeness": 5
+    }
+   ]
+  },
+  {
+   "day": 5,
+   "kind": "fetch",
+   "text": "https://www.koranmanado.co.id/polri-catat-korban-tewas-kerusuhan-papua",
+   "url": "https://www.koranmanado.co.id/polri-catat-korban-tewas-kerusuhan-papua"
+  },
+  {
+   "day": 5,
+   "kind": "fetch",
+   "text": "https://en.tempo.co/read/2124997/police-report-62-deaths-in-papua-unrest",
+   "url": "https://en.tempo.co/read/2124997/police-report-62-deaths-in-papua-unrest"
+  },
+  {
+   "day": 5,
+   "kind": "fetch",
+   "text": "https://news.detik.com/berita/d-8783121/sebaran-wilayah-korban-tewas-kerusuhan-papua-terbanyak-di-wamena",
+   "url": "https://news.detik.com/berita/d-8783121/sebaran-wilayah-korban-tewas-kerusuhan-papua-terbanyak-di-wamena"
+  },
+  {
+   "day": 5,
+   "kind": "search",
+   "text": "Komnas HAM Papua riots death toll 11 Jayapura Nduga"
+  },
+  {
+   "day": 5,
+   "kind": "opened",
+   "text": "Sebaran Wilayah Korban Tewas Kerusuhan Papua, Terbanyak di Wamena",
+   "url": "https://news.detik.com/berita/d-8783121/sebaran-wilayah-korban-tewas-kerusuhan-papua-terbanyak-di-wamena"
+  },
+  {
+   "day": 5,
+   "kind": "move",
+   "text": "catalogue first: I have opened the 4 December police release (Detik, fetched in full) and read the Komnas HAM and Tempo snippets, but I have pinned none of them yet. Before any new search I pin the people-counts from those pages, so the wall holds what I opened and the H6/H7 tests can be read against it.",
+   "options": [
+    {
+     "link": "Komnas HAM 11-dead count of 3 December (Arab News, Kuwait Times)",
+     "strangeness": 2
+    },
+    {
+     "link": "Police refugee breakdown by town (Detik, 4 December)",
+     "strangeness": 1
+    },
+    {
+     "link": "Tempo fact-check: 40 posts and a WhatsApp variant of 12",
+     "strangeness": 3
+    },
+    {
+     "link": "Bareskrim description of the eight hoax suspects (Yahoo)",
+     "strangeness": 4
+    }
+   ]
+  },
+  {
+   "day": 5,
+   "kind": "pull",
+   "text": "Bareskrim description of the eight hoax suspects (Yahoo)"
+  },
+  {
+   "day": 5,
+   "kind": "breaker",
+   "text": "H7: The 4 December police release fixes the Nabire and Mimika split at four and three, the same split as the national breakdown and against the regional chief's three and one (K122). That is the test H7 set: a police release fixing one split weakens it. The Wamena sex split is still unfixed, and the Wamena total itself moved from 36 to 39 within one police body in a day (K137)."
+  },
+  {
+   "day": 5,
+   "kind": "hyp",
+   "text": "H8: H8 (made, position 4 against position 6; replaces the Day 4 test of H6 and H7). The counted dead and the rumoured number both moved, and neither moved people in a record I can measure. The 62 holds as a total in the 4 December release and its town list sums correctly, but the Wamena figure moved from 36 to 39 inside one police body in a day, and Komnas HAM had reported 11 the day before, a count taken on a different scope. The rumour's own number was not fixed either: 18 on the posts, 12 on a WhatsApp chain. So the record is unstable on both sides, but the instability is in the counting, not in a settled rival tally. Test for the next season: whether any source gives a people figure for who saw the 18 claim. None did in the pages I opened."
+  },
+  {
+   "day": 5,
+   "kind": "last_look",
+   "text": "opened: https://news.detik.com/berita/d-8783121/sebaran-wilayah-korban-tewas-kerusuhan-papua-terbanyak-di-wamena (This is the police release itself as printed by a national outlet. It is the decisive test of whether the 62 is stable and whether the Wamena split is fixed. A hostile critic would open it first to see whether the total or the town list is what the release says.) It supports the 62 total and the town list, which sums to 62, with Kendari's two deaths in a separate line. It confirms the Nabire and Mimika split of four and three. It does not fix the Wamena sex split, and it does not say which deaths were added after the 36 in the 3 December note. It cuts against the strong form of H6 (that the total itself moved): the total held in this release.",
+   "url": "https://news.detik.com/berita/d-8783121/sebaran-wilayah-korban-tewas-kerusuhan-papua-terbanyak-di-wamena"
+  },
+  {
+   "day": 5,
+   "kind": "last_look",
+   "text": "unreachable: https://en.tempo.co/read/2125101/fact-check-were-18-papuan-students-killed-in-the-kendari-dormitory-attack (This is the fact-check the article cites for the 18 claim, and the one that carries the reach and timing figures (about 40 posts, the WhatsApp variant of 12, the early-hours start). A hostile critic would open it first to check whether the claim had a people-count reach.) Fetch was blocked on this and on the Tempo police report. I have only search snippets, which give about 40 posts, the 12 WhatsApp variant and the early-hours start. None of them gives a people count of who saw or believed the claim. Until the page is opened, the timing and the variant rest on snippets, and the claim that the rumour's reach is unknown stands.",
+   "url": "https://en.tempo.co/read/2125101/fact-check-were-18-papuan-students-killed-in-the-kendari-dormitory-attack"
+  },
+  {
+   "day": 5,
+   "kind": "move",
+   "text": "good neighbour: The registrar says the wall needs eight more cards and that 59% is connected to the starting point. The Kendari counts already in my search results (a police count of one dead and 26 injured, a count of more than 75 students evacuated, and a count of people detained) are neighbours of the Kendari cards and are people-counts, so I pin them and hang them from the article.",
+   "options": [
+    {
+     "link": "Tempo: Kendari one dead, 26 injured (police, local)",
+     "strangeness": 1
+    },
+    {
+     "link": "Komnas HAM: more than 75 students evacuated in Kendari",
+     "strangeness": 2
+    },
+    {
+     "link": "Tempo: police hold about five people (early count)",
+     "strangeness": 2
+    },
+    {
+     "link": "Hoax-spreading takedowns, 2020 army-linked network",
+     "strangeness": 5
+    }
+   ]
+  },
+  {
+   "day": 5,
+   "kind": "stop",
+   "text": "The loop I set out to close is the count loop, and the wall now holds 156 cards with the article's own counts (K143 starting point, K151, K152, K153, K154, K155, K156) hanging from the starting point. The claim I hold: the 62 is a stable total in the 4 December release; its town list sums correctly; its parts move (Wamena 36 to 39 in a day); and Komnas's 11 the day before is a different scope. The rumour's number was not fixed either (18 on posts, 12 on a WhatsApp chain). No source I opened gives a people figure for who saw or believed the 18 claim, so reach is unmeasured, and the blocked Tempo fact-check is where that would be tested. Stopping on the count loop."
+  },
+  {
+   "day": 6,
+   "kind": "studio",
+   "text": "studio visit 1"
+  },
+  {
+   "day": 6,
+   "kind": "studio",
+   "text": "studio visit 2"
+  }
+ ]
+}

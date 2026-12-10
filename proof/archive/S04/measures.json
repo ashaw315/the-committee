@@ -1,0 +1,177 @@
+{
+ "first_notice": "The article's infobox lists, as a cause of the riots, a rumour: that 18 Papuan students had been killed, raped and burned. The article says police denied it and arrested two people for spreading it. Yet the number sits in the cause field beside the real killing, and it is never counted anywhere in the article. I fixed on that number that was never counted and still moved people to riot.",
+ "richness": {
+  "score": 7.7,
+  "of": 10,
+  "kind": "rich",
+  "stub": false,
+  "first_move": "name everyone",
+  "counts": {
+   "names": 71,
+   "years": 16,
+   "numbers": 154,
+   "record_ids": 0,
+   "raw_fields": 1,
+   "words": 1974
+  },
+  "sample_names": [
+   "Western New Guinea",
+   "West Papua",
+   "December Date",
+   "Location Various",
+   "Western New Guinea Caused",
+   "Goals Retaliation",
+   "Withdrawal of Indonesian",
+   "Methods Riots",
+   "Status Ongoing Parties Free Papua Movement West Papua National Liberation Army National Committee",
+   "West Papua United Liberation Movement",
+   "West Papua Other",
+   "Government of Indonesia Indonesian National Police Indonesian Army Counter-protesters Casualties"
+  ]
+ },
+ "web": {
+  "cards": 156,
+  "connected": 109,
+  "connected_share": 0.7,
+  "reach": 8,
+  "branching": 20,
+  "cross_strings": 37,
+  "threads": 12,
+  "threads_touching": 11,
+  "loose_leads": 11,
+  "isolated": 33,
+  "far": [
+   "K149 Kendari count is one or two: a made reading (8 hops)",
+   "K148 Kendari count moves: one, two, or 'two students' (7 hops)",
+   "K150 Hoax count: 18 claimed, 12 on WhatsApp, 1 to 2 verified (7 hops)"
+  ]
+ },
+ "cards": 156,
+ "strings": 108,
+ "by_mark": {
+  "documented": 138,
+  "coincidence": 2,
+  "made": 10,
+  "absence": 6
+ },
+ "moves": 23,
+ "move_counts": {
+  "catalogue first": 5,
+  "good neighbour": 7,
+  "jump": 5,
+  "outlier": 1,
+  "side lead": 2,
+  "zoom out": 1,
+  "return": 1,
+  "zoom in": 1
+ },
+ "searches": 21,
+ "fetches": 29,
+ "sources_used": 79,
+ "pages_opened_not_used": 124,
+ "hypotheses": 8,
+ "broken": 2,
+ "stopped": {
+  "day": 5,
+  "why": "The loop I set out to close is the count loop, and the wall now holds 156 cards with the article's own counts (K143 starting point, K151, K152, K153, K154, K155, K156) hanging from the starting point. The claim I hold: the 62 is a stable total in the 4 December release; its town list sums correctly; its parts move (Wamena 36 to 39 in a day); and Komnas's 11 the day before is a different scope. The rumour's number was not fixed either (18 on posts, 12 on a WhatsApp chain). No source I opened gives a people figure for who saw or believed the 18 claim, so reach is unmeasured, and the blocked Tempo fact-check is where that would be tested. Stopping on the count loop."
+ },
+ "susceptibility": 0.48,
+ "tokens": {
+  "input": 242,
+  "output": 258923
+ },
+ "cost": {
+  "rows": [
+   {
+    "role": "artist: dig",
+    "model": "claude-haiku-5-5",
+    "input": 206,
+    "output": 178323,
+    "cache_read": 8429425,
+    "cache_write": 627678,
+    "calls": 80,
+    "usd": 0.252
+   },
+   {
+    "role": "curator",
+    "model": "claude-sonnet-5-5",
+    "input": 4,
+    "output": 1540,
+    "cache_read": 0,
+    "cache_write": 12540,
+    "calls": 1,
+    "usd": 0.047
+   },
+   {
+    "role": "artist: build",
+    "model": "claude-opus-5-5",
+    "input": 20,
+    "output": 57998,
+    "cache_read": 338800,
+    "cache_write": 78916,
+    "calls": 9,
+    "usd": 1.622
+   },
+   {
+    "role": "gallerist",
+    "model": "claude-sonnet-5-5",
+    "input": 4,
+    "output": 6682,
+    "cache_read": 0,
+    "cache_write": 19868,
+    "calls": 1,
+    "usd": 0.116
+   },
+   {
+    "role": "critic",
+    "model": "claude-opus-5-5",
+    "input": 4,
+    "output": 13592,
+    "cache_read": 0,
+    "cache_write": 58085,
+    "calls": 1,
+    "usd": 0.562
+   },
+   {
+    "role": "institution",
+    "model": "claude-sonnet-5-5",
+    "input": 4,
+    "output": 788,
+    "cache_read": 0,
+    "cache_write": 11992,
+    "calls": 1,
+    "usd": 0.038
+   }
+  ],
+  "total_usd": 2.64,
+  "note": "USD, from platform.claude.com/docs/en/about-claude/pricing, 4 Dec 2026. Cache writes billed at 1.25x input. Haiku uses its <=100k-token rates; prompts over 100k cost more, so Haiku figures are a floor."
+ },
+ "originality": {
+  "fingerprints": 27645,
+  "checks": [
+   {
+    "role": "curator",
+    "rewritten": 0,
+    "withdrawn": 0
+   },
+   {
+    "role": "gallerist",
+    "rewritten": 0,
+    "withdrawn": 0
+   },
+   {
+    "role": "critic",
+    "rewritten": 0,
+    "withdrawn": 0
+   },
+   {
+    "role": "institution",
+    "rewritten": 0,
+    "withdrawn": 0
+   }
+  ],
+  "rewritten": 0,
+  "withdrawn": 0
+ },
+ "next_susceptibility": 0.54
+}

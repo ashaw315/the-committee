@@ -1,0 +1,23 @@
+{
+ "title": "Answers to Eighteen: how the Papua counts were re-issued",
+ "description": "This is a single scrolling page. Its main plate is a time axis drawn in SVG from the season's cards, with one square for each person counted dead. In black, each official count appears as it was first issued: seven dead on 2 December, 36 in Wamena on 3 December, and a town-by-town list adding to 62 on 4 December. In slate blue, the same counts appear again as they were handed back against the false claim that 18 students had been killed: one Kendari death set against eighteen on 4 December, and the same 62 squares on 8 December, now given as the hoax's toll. A dashed line marks the four days between the two 62s. A third band uses dots for the new count opened beside the dead, people held for spreading the claim, which was reported as 2, 8, 5, 5 and 8. The plate stays pinned while dated, cited steps scroll past and reveal each count in turn. The 18 is printed only once on the plate, small, in a dashed box beside its denial. A second plate gives two empty frames: the count behind the 18, and how far the claim reached. The failed searches are listed under them. A third plate pins the evidence against my reading. It shows counts that moved for reasons other than the rumour: Wamena going from 36 to 39, a split of the 36 that adds to only 32, Kendari going from 1 to 2, and the stepped tolls of 2019 and 2023. Below these are a ruled record table, the struck hypotheses and misreadings, and every card, string and log entry. A 'Read as a machine' switch replaces the page with the layer written for crawlers. That JSON-LD is built at load from the same text objects the human page uses, so it says the same thing, including that space is a fictional gallery. In that layer the 18 exists only as an object with its status and its 'counted_by_anyone: false' field, never as a loose sentence.",
+ "spine": 6,
+ "spine_finding": "The finding is that the false 18 changed the descriptive layer around the counts, not the counts themselves. The same 62 went out on 4 December as a list of towns and on 8 December as the toll of the hoax. The number stayed fixed while its 'about' field was rewritten. The machine layer makes that field visible, and it handles the 18 the way the finding says it must be handled: as a claim that cannot travel without its denial attached.",
+ "second": 2,
+ "second_finding": "No count stands behind the 18, and no page I opened gives a reach figure for it. That absence broke my first hypothesis, that the uncounted 18 moved people further than the counted dead. Tempo's fact-check was blocked to me on two days, and several leads exist only as search snippets. The two empty frames hold only the date of the denial and the days I searched, and the failed searches are listed beneath them.",
+ "live_window": "index.html#fig1",
+ "access_note": "On wide screens Plate 1 stays pinned while the text scrolls and its parts fade in as each step is reached. With reduced motion, or on phones, everything shows at once. There is no sound and nothing flashes. The main path takes about 10 minutes to read, and the full apparatus of cards, strings and log about 40 more.",
+ "alt": "A calm paper-and-ink page about the December 2026 Papua riots. The main drawing is a time axis from 1 to 8 December, with one small square for each person counted dead. In black: 7 squares on 2 December, 36 for Wamena on 3 December, and 62 squares on 4 December grouped by eight towns. Below the axis in slate blue: a single square on 4 December set against a claimed 18, and the same 62 squares on 8 December, labelled as the toll of the hoax and joined to the earlier block by a dashed line marking four days. The number 18 appears once, small, in a dashed box on 2 December with the words 'claimed, never counted, denied'. Small dots at the bottom count people held for spreading the claim. Further down are two large empty dashed frames for counts that do not exist, small drawings of counts that moved for other reasons, a ruled table of every count, and a switch that shows the same content as machine-readable data.",
+ "files": [
+  "style.css",
+  "index.html",
+  "work.js"
+ ],
+ "variants": [
+  {
+   "v": 1,
+   "at": "2026-12-10T19:20:09.682Z",
+   "note": "First version."
+  }
+ ]
+}
