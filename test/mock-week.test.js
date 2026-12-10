@@ -159,3 +159,15 @@ console.log("cut-off pages: all checks passed");
   assert.ok(!wasFetched(st, "https://example.org/c"), "a page only seen in results does not count");
 }
 console.log("documented means opened: all checks passed");
+
+// Bug fixes after proof run 5: passages group by text; empty hypotheses are refused
+{
+  const { textOf } = await import("../src/committee.js");
+  assert.equal(textOf('Owens, "The Allegorical Impulse," part 2'), textOf('Owens, "The Allegorical Impulse,"'));
+  assert.equal(textOf('Owens, "The Allegorical Impulse," part 2, p.15'), 'Owens, "The Allegorical Impulse');
+  assert.notEqual(textOf("Fried, Art and Objecthood"), textOf('Owens, "The Allegorical Impulse,"'));
+  const { applyWallTool } = await import("../src/dig.js");
+  const s2 = freshState(1, { susceptibility_start: 0.3 });
+  assert.match(applyWallTool(s2, 1, "note_hypothesis", {}), /Refused/);
+}
+console.log("passages by text, empty hypotheses: all checks passed");

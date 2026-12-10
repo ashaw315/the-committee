@@ -96,7 +96,7 @@ export function applyWallTool(state, day, name, input) {
       state.strings.push({ ...input, day }); return "Strung.";
     }
     case "add_lead": state.leads.push({ text: input.text, day, status: "open" }); T.push({ day, kind: "lead", text: input.text }); return "Filed.";
-    case "note_hypothesis": { const id = "H" + (state.hypotheses.length + 1); state.hypotheses.push({ id, text: input.text, day, status: "kept" }); T.push({ day, kind: "hyp", text: `${id}: ${input.text}` }); return `Filed as ${id}.`; }
+    case "note_hypothesis": { if (!String(input.text || "").trim()) return "Refused: a hypothesis needs its text (the text field)."; const id = "H" + (state.hypotheses.length + 1); state.hypotheses.push({ id, text: input.text, day, status: "kept" }); T.push({ day, kind: "hyp", text: `${id}: ${input.text}` }); return `Filed as ${id}.`; }
     case "break_hypothesis": { const h = state.hypotheses.find(x => x.id === input.id); if (!h) return "No such hypothesis."; h.status = "broken"; h.by = input.by; T.push({ day, kind: "hyp_broken", text: `${h.id} broken: ${input.by}` }); return "Struck, and kept."; }
     case "pin_breaker": { const h = state.hypotheses.find(x => x.id === input.id); if (!h) return "No such hypothesis."; h.breaker = input.breaker; T.push({ day, kind: "breaker", text: `${h.id}: ${input.breaker}` }); return "Pinned."; }
     case "log_unused": T.push({ day, kind: "unused", text: input.why, url: input.url }); return "Logged.";

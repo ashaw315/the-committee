@@ -4,6 +4,7 @@ import fs from "node:fs";
 import path from "node:path";
 import { Archive } from "./lib/archive.js";
 import { wasFetched } from "./dig.js";
+import { textOf } from "./committee.js";
 
 export function scorecard(out, n, cfg) {
   const L = f => Archive.load(out, n, f) || {};
@@ -12,7 +13,7 @@ export function scorecard(out, n, cfg) {
   const inside = (st.cards || []).filter(x => x.inside).length;
   const roll = L("roll.json"), prevSt = n > 1 ? (Archive.load(out, n - 1, "statement.json") || {}) : {};
   // Count distinct texts, not passages: two pages of the same essay are one text.
-  const texts = new Set((c.critic?.leaned_on || []).map(x => String(x.title || "").split(/,\s*(?:part\s|p\.)/)[0].trim()).filter(Boolean));
+  const texts = new Set((c.critic?.leaned_on || []).map(x => textOf(x.title)).filter(Boolean));
   const rows = [
     ["Dig size", `${(st.cards || []).length} cards`, (st.cards || []).length >= (d.min_cards ?? 150)],
     ["Inside the material", `${inside} cards`, inside >= (d.min_inside ?? 20)],

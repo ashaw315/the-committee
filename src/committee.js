@@ -85,6 +85,9 @@ export async function statement({ client, root, cfg, state, roll, previous = [],
   return { ...final, draft_claim: draft.claim };
 }
 
+// The text a passage comes from, without its part or page: 'Owens, "The Allegorical Impulse," part 2' -> 'Owens, "The Allegorical Impulse'.
+export const textOf = t => String(t || "").replace(/[\s,"\u201d]*\b(?:part|p\.)\s*\d+.*$/i, "").replace(/[\s,"\u201d]+$/, "").trim();
+
 function retrieve(root, query, k = 8) {
   const p = path.join(root, "critic", "index.json");
   if (!fs.existsSync(p)) return [];
@@ -93,7 +96,7 @@ function retrieve(root, query, k = 8) {
     const ms = MiniSearch.loadJS(raw.index, { fields: ["text", "title"], storeFields: ["title", "text", "page"] });
     // Before the lock: the critic kept leaning on one essay because its passages always ranked first.
     // At most two passages from any one text, so a second and third voice reach the critic.
-    const base = t => String(t || "").split(/,\s*(?:part\s|p\.)/)[0].trim();
+    const base = t => textOf(t);
     const per = {}, out = [];
     for (const r of ms.search(query, { prefix: true, fuzzy: 0.1 }).slice(0, 200)) {
       const b = base(r.title); if ((per[b] = (per[b] || 0) + 1) > 2) continue;
