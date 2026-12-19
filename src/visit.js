@@ -19,7 +19,7 @@ const UA = cfg.user_agent || "TheCommittee/1.0 (art project)";
 const args = process.argv.slice(2);
 const START = args.find(a => /^https?:\/\//.test(a));
 const OUT = path.join(ROOT, args.includes("--out") ? args[args.indexOf("--out") + 1] : "visits");
-const MAX_IMAGES = 12, MAX_WORK_PAGES = 14;
+const MAX_IMAGES = 20, MAX_WORK_PAGES = 14;
 const log = (...a) => console.log(...a);
 if (!START) { console.error("Usage: node src/visit.js <exhibition URL>"); process.exit(1); }
 
@@ -53,13 +53,17 @@ function imagesOf(html, base) {
   const key = u => u.replace(/\/w_\d+[^/]*\//, "/").replace(/\?.*$/, "");
   const seen = new Map();
   for (const im of found) if (!seen.has(key(im.url)) || /w_2400|w_1200/.test(im.url)) seen.set(key(im.url), im);
-  return [...seen.values()].filter(im => !/logo|icon|favicon|sprite|placeholder/i.test(im.url));
+  // Installation views first (they show the hang, scale and rooms), then single works; a cap must never drop the views.
+  const isView = im => /install|view|dsc|_nl|room|gallery-shot/i.test(im.url.replace(/\/images\/view\//, "/")) || /install/i.test(im.alt);
+  const list = [...seen.values()].filter(im => !/logo|icon|favicon|sprite|placeholder/i.test(im.url));
+  return [...list.filter(isView), ...list.filter(im => !isView(im))];
 }
 
 async function imageBlock(url, i) {
   const dir = fs.mkdtempSync(path.join(os.tmpdir(), "visit-"));
   const src = path.join(dir, "in"), dst = path.join(dir, "out.jpg");
-  fs.writeFileSync(src, await get(url.replace(/\/w_\d+,h_\d+,/, "/w_1568,h_1568,"), "buffer"));
+  // Ask Artlogic-style image servers for a large copy (pages often embed 740 px thumbnails).
+  fs.writeFileSync(src, await get(url.replace(/\/w_\d+(,h_\d+)?,(c_\w+,)?/, "/w_1568,h_1568,c_limit,"), "buffer"));
   // Shrink to what the model reads (1568 px) and re-encode, so every picture is well under the size limit.
   try { execFileSync("convert", [src + "[0]", "-resize", "1568x1568>", "-quality", "82", dst]); } catch { fs.copyFileSync(src, dst); }
   const data = fs.readFileSync(dst);
@@ -96,7 +100,8 @@ async function gather(start) {
   const page = textOfHtml(html);
   if (!release.text) release = { url, text: page };
   const images = imagesOf(html, url);
-  return { url, title: titleOf(html), page: page.slice(0, 12000), release, works, images };
+  const t = titleOf(html), fromUrl = decodeURIComponent(new URL(url).pathname.split("/").filter(Boolean).pop() || "").replace(/^\d+-/, "").replace(/-/g, " ");
+  return { url, title: /\d{4}/.test(t) && fromUrl ? `${t.split("|")[0].trim()}: ${fromUrl.replace(t.split("|")[0].trim().toLowerCase(), "").trim().replace(/^./, c => c.toUpperCase())}` : t, page: page.slice(0, 12000), release, works, images };
 }
 
 async function askJSON(client, system, content, state, role, max = 6000) {
@@ -123,6 +128,7 @@ async function main() {
     catch (e) { log(`  picture skipped: ${im.url} (${e.message})`); }
   }
   const nPics = blocks.filter(b => b.type === "image").length;
+  log(`  showing ${nPics} pictures (installation views first)`);
 
   const query = `${show.title} ${show.release.text.slice(0, 1500)}`;
   const passages = await retrieve(ROOT, query);
