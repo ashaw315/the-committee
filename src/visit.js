@@ -112,6 +112,13 @@ async function askJSON(client, system, content, state, role, max = 6000) {
     try { return jsonOf(msg); } catch (e) { if (k) throw e; messages.push({ role: "assistant", content: msg.content }, { role: "user", content: "That was not valid JSON. Send the JSON again, complete, with nothing before or after it." }); }
   }
 }
+// The gut verdict and the score band each allows.
+export const VERDICTS = [
+  ["This show fucking blows.", 1, 3, "👎"], ["Skip it.", 3.5, 4.5, "👎"], ["It's okay.", 5, 6, "✊"],
+  ["Pretty good, actually.", 6.5, 7.5, "👍"], ["Go see it.", 8, 8.5, "👍"], ["Drop everything and go.", 9, 10, "👍👍"],
+];
+const verdictOf = r => VERDICTS.find(v => v[0].toLowerCase() === String(r.verdict || "").trim().toLowerCase());
+const agrees = r => { const v = verdictOf(r); return v && r.score >= v[1] && r.score <= v[2]; };
 const words = r => (r.review || []).join(" ").split(/\s+/).filter(Boolean).length;
 const slug = s => s.toLowerCase().normalize("NFKD").replace(/[^\w\s-]/g, "").trim().replace(/[\s_]+/g, "-").slice(0, 60) || "visit";
 
@@ -144,6 +151,11 @@ async function main() {
     log(`  review was ${n} words; sent back once`);
     review = await askJSON(client, system, [{ type: "text", text: `${brief}\n\nYOUR REVIEW (${n} words):\n${JSON.stringify(review)}\n\nThe review must be 300 to 500 words. ${n > 500 ? "Cut it" : "Develop it"}, keeping the argument, the score and the facts. Same JSON shape.` }], state, "critic: visit length");
   }
+  if (!agrees(review)) {
+    log(`  verdict "${review.verdict}" and score ${review.score} don't agree; sent back once`);
+    review = await askJSON(client, system, [{ type: "text", text: `${brief}\n\nYOUR REVIEW:\n${JSON.stringify(review)}\n\nYour verdict must be one of the six, word for word, and your score must sit inside its range: ${VERDICTS.map(v => `"${v[0]}" ${v[1]}–${v[2]}`).join("; ")}. Reread your own review and choose the verdict it actually argues, then the score. Revise the score line to match. Same JSON shape.` }], state, "critic: visit verdict");
+    if (!agrees(review)) throw new Error(`verdict and score still disagree (${review.verdict}, ${review.score}); not filed`);
+  }
   const has = fromTexts([show.release.text, show.page, ...show.works.map(w => w.text), ...passages.map(p => p.text)]);
   const scan = o => strings(o).map(x => ({ ...check(x.v, has), where: x.p.join(".") }));
   let bad = scan(review).filter(r => !r.ok);
@@ -160,7 +172,7 @@ async function main() {
   fs.mkdirSync(OUT, { recursive: true });
   const filed = { ...review, show: { title: show.title, url: show.url, release: show.release.url, works: show.works.map(w => ({ title: w.title, url: w.url })), pictures: show.images.slice(0, MAX_IMAGES).map(i => i.url) }, visited: date, words: words(review), reading: passages.map(p => p.title), model: cfg.models.critic, cost_usd: +cost.toFixed(2) };
   fs.writeFileSync(path.join(OUT, name + ".json"), JSON.stringify(filed, null, 2));
-  const md = `# ${review.headline}\n\n*${review.dek}*\n\n**${show.title}** · [the gallery's page](${show.url}) · visited through its documentation on ${date}\n\n**${review.score} / 10.** ${review.score_line}\n\n${review.review.join("\n\n")}\n\n---\n\n**Best:** ${review.best}\n\n**Weakest:** ${review.weakest}\n\n**Reading leaned on:** ${(review.leaned_on || []).map(l => `${l.title} (${l.use})`).join("; ") || "none"}\n\n*Written by an AI critic (Second Reading is a fictional magazine) from the gallery's press release, works pages and ${nPics} photographs. Pictures belong to the gallery and the artist and are not reproduced here. ${filed.words} words.*\n`;
+  const md = `# ${review.headline}\n\n*${review.dek}*\n\n**${show.title}** · [the gallery's page](${show.url}) · visited through its documentation on ${date}\n\n## ${verdictOf(review)[3]} ${review.verdict}\n\n**${review.score} / 10.** ${review.score_line}\n\n${review.review.join("\n\n")}\n\n---\n\n**Best:** ${review.best}\n\n**Weakest:** ${review.weakest}\n\n**Reading leaned on:** ${(review.leaned_on || []).map(l => `${l.title} (${l.use})`).join("; ") || "none"}\n\n*Written by an AI critic (Second Reading is a fictional magazine) from the gallery's press release, works pages and ${nPics} photographs. Pictures belong to the gallery and the artist and are not reproduced here. ${filed.words} words.*\n`;
   fs.writeFileSync(path.join(OUT, name + ".md"), md);
   writeIndex(OUT);
   log(`  filed ${name}: ${review.score}/10, ${filed.words} words, $${filed.cost_usd}`);
@@ -169,7 +181,7 @@ async function main() {
 function writeIndex(dir) {
   const esc = s => String(s ?? "").replace(/&/g, "&amp;").replace(/</g, "&lt;");
   const all = fs.readdirSync(dir).filter(f => f.endsWith(".json")).sort().reverse().map(f => ({ f, ...JSON.parse(fs.readFileSync(path.join(dir, f), "utf8")) }));
-  const html = `<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Second Reading · Visits</title><style>body{font:17px/1.6 Georgia,serif;max-width:40rem;margin:4rem auto;padding:0 1.25rem;color:#1a1a1a}h1{font:600 1rem/1 system-ui,sans-serif;letter-spacing:.08em;text-transform:uppercase}article{border-top:1px solid #ddd;padding:2rem 0}h2{font-size:1.5rem;line-height:1.25;margin:.2rem 0}.meta{font:13px system-ui,sans-serif;color:#666}.score{font:600 2.2rem system-ui,sans-serif;float:right;margin-left:1rem}.note{font:13px system-ui,sans-serif;color:#777}</style></head><body><h1>Second Reading · Visits</h1><p class="note">Reviews of real exhibitions, written by an AI critic from each gallery's press release, works pages and installation photographs. Second Reading is a fictional magazine.</p>${all.map(r => `<article><div class="score">${esc(r.score)}</div><div class="meta">${esc(r.show?.title)} · ${esc(r.visited)} · <a href="${esc(r.show?.url)}">gallery page</a></div><h2>${esc(r.headline)}</h2><p><em>${esc(r.dek)}</em></p><p class="meta">${esc(r.score_line)}</p>${(r.review || []).map(p => `<p>${esc(p)}</p>`).join("")}<p class="meta"><b>Best:</b> ${esc(r.best)}<br><b>Weakest:</b> ${esc(r.weakest)}</p></article>`).join("")}</body></html>`;
+  const html = `<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Second Reading · Visits</title><style>body{font:17px/1.6 Georgia,serif;max-width:40rem;margin:4rem auto;padding:0 1.25rem;color:#1a1a1a}h1{font:600 1rem/1 system-ui,sans-serif;letter-spacing:.08em;text-transform:uppercase}article{border-top:1px solid #ddd;padding:2rem 0}h2{font-size:1.5rem;line-height:1.25;margin:.2rem 0}.meta{font:13px system-ui,sans-serif;color:#666}.score{font:600 2.2rem system-ui,sans-serif;float:right;margin-left:1rem}.note{font:13px system-ui,sans-serif;color:#777}.verdict{font:700 1.4rem system-ui,sans-serif;margin:.2rem 0}</style></head><body><h1>Second Reading · Visits</h1><p class="note">Reviews of real exhibitions, written by an AI critic from each gallery's press release, works pages and installation photographs. Second Reading is a fictional magazine.</p>${all.map(r => `<article><div class="score">${esc(r.score)}</div><p class="verdict">${esc((VERDICTS.find(v => v[0] === r.verdict) || [, , , ""])[3])} ${esc(r.verdict || "")}</p><div class="meta">${esc(r.show?.title)} · ${esc(r.visited)} · <a href="${esc(r.show?.url)}">gallery page</a></div><h2>${esc(r.headline)}</h2><p><em>${esc(r.dek)}</em></p><p class="meta">${esc(r.score_line)}</p>${(r.review || []).map(p => `<p>${esc(p)}</p>`).join("")}<p class="meta"><b>Best:</b> ${esc(r.best)}<br><b>Weakest:</b> ${esc(r.weakest)}</p></article>`).join("")}</body></html>`;
   fs.writeFileSync(path.join(dir, "index.html"), html);
 }
 
