@@ -34,7 +34,8 @@ export function scorecard(out, n, cfg) {
     ["Spine", w.spine ? `strategy ${w.spine}` : "none", !!w.spine],
     ["Plagiarism", `${ori.rewritten ?? 0} passages rewritten, ${ori.withdrawn ?? 0} withdrawn; ${ori.fingerprints ?? 0} fingerprints`, (ori.withdrawn ?? 0) === 0 && (ori.fingerprints ?? 0) > 0],
     ["Critic leaned on its reading", `${texts.size} distinct texts`, texts.size > 0],
-    ["Critic's verdict", c.critic?.verdict || "?", null],
+    ["Critic's verdict", `${c.critic?.gut || "(no gut verdict)"} (${c.critic?.verdict || "?"})`, cfg.features?.critic_sees_work === false ? null : !!c.critic?.gut && !c.critic?.gut_unmatched],
+    ["Critic looked at the work", `${st.critic_saw ?? 0} screenshots`, cfg.features?.critic_sees_work === false ? null : (st.critic_saw || 0) > 0],
     ["Institution", c.institution?.decision || "?", null],
     ["Cost", m.cost ? `$${m.cost.total_usd}` : "?", m.cost ? m.cost.total_usd < 15 : null]
   ];

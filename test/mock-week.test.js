@@ -171,3 +171,12 @@ console.log("documented means opened: all checks passed");
   assert.match(applyWallTool(s2, 1, "note_hypothesis", {}), /Refused/);
 }
 console.log("passages by text, empty hypotheses: all checks passed");
+
+// Before the run: the critic's gut verdict maps to the coarse verdict
+{
+  const { gutOf } = await import("../src/committee.js");
+  assert.equal(gutOf("skip it.")[1], "negative");
+  assert.equal(gutOf("Pretty good, actually.")[1], "positive");
+  assert.equal(gutOf("meh"), undefined);
+}
+console.log("gut verdicts: all checks passed");

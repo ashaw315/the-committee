@@ -4,6 +4,11 @@ import path from "node:path";
 import { artistPosition, wasFetched } from "./dig.js";
 import { check, strings, setAt, withdraw, report, fromStore, fromTexts, either, QUOTE_MAX } from "./originality.js";
 import { prompt, jsonOf, track } from "./lib/claude.js";
+import { lookAt } from "./views.js";
+
+// The critic's gut verdict, decided before it writes, and the coarse verdict the rest of the run uses.
+export const GUTS = [["This fucking blows.", "negative"], ["Skip it.", "negative"], ["It's okay.", "mixed"], ["Pretty good, actually.", "positive"], ["Go see it.", "positive"], ["Drop everything and go.", "positive"]];
+export const gutOf = s => GUTS.find(g => g[0].toLowerCase() === String(s || "").trim().toLowerCase());
 
 export function position(root, agent) {
   const p = path.join(root, "archive", "formation", agent + ".md");
@@ -106,7 +111,7 @@ export function retrieve(root, query, k = 8) {
   });
 }
 
-export async function day7({ client, root, cfg, state, roll, statementDoc, work, previous }) {
+export async function day7({ client, root, cfg, state, roll, statementDoc, work, previous, workDir = null, look = true }) {
   const earlier = previous.map(p => `Season ${p.season}: ${p.work?.title || "?"}. ${p.gallerist?.story?.text || ""}${p.gallerist?.press_release?.lineage ? ` Lineage named that season (don't reuse these names): ${p.gallerist.press_release.lineage}` : ""}`).join("\n");
   const inside = state.cards.filter(c => c.inside).length;
   const facts = `Research: ${state.cards.length} cards (${inside} from inside the primary material), ${state.strings.length} strings, ${new Set(state.cards.map(c => c.thread)).size} threads, ${(state.jumps || []).length} jumps, ${state.usage.fetches} pages fetched, ${state.usage.searches} searches. Hypotheses: ${state.hypotheses.map(h => `${h.id} ${h.status}: ${h.text}`).join(" | ")}${state.visit?.taken_on_board ? `\nThe artist told the curator it would take on board: ${state.visit.taken_on_board}. Afterwards: ${state.promise ? `${state.promise.done ? "kept" : "not kept"}: ${state.promise.what}` : "nothing recorded"}` : ""}${(state.last_look || []).length ? `\nLast look (pages the artist went back for before writing): ${state.last_look.map(l => `${l.result} ${l.url}: ${l.finding}`).join(" | ")}` : ""}`;
@@ -120,8 +125,20 @@ export async function day7({ client, root, cfg, state, roll, statementDoc, work,
   const pr = g.press_release || {};
   const release = [pr.opening, pr.key_work, ...(pr.rest || []), pr.lineage, pr.quote ? `"${pr.quote.text}"` : "", pr.bio].filter(Boolean).join("\n");
   const priorReviews = previous.map(p => `Season ${p.season}: "${p.critic?.headline || p.critic?.title || ""}" (${p.critic?.verdict || "?"})`).join("\n") + (previous.length ? `\n\nTHE ARTIST'S EARLIER CLAIMS:\n${earlierClaims(previous)}` : "");
+  // Before the run (gallery-visit lesson): the critic looks at the work itself, not only the artist's description of it.
+  let shots = [], pageText = "";
+  if (cfg.features?.critic_sees_work !== false && workDir && look) {
+    try { shots = (await lookAt(workDir)) || []; } catch { shots = []; }
+    try { pageText = fs.readFileSync(path.join(workDir, "index.html"), "utf8").replace(/<(script|style)[\s\S]*?<\/\1>/gi, " ").replace(/<[^>]+>/g, " ").replace(/\s+/g, " ").trim().slice(0, 5000); } catch {}
+  }
+  state.critic_saw = shots.length;
+  const withWork = text => shots.length || pageText ? [
+    { type: "text", text: `${text}\n\nTHE WORK ITSELF. Below are ${shots.length} screenshots of the live page as a visitor meets it (wide screen, further down, phone), then the page's own visible text. Review the piece you see, not the artist's description of it: the description above is a claim to test against these.${pageText ? `\n\nTHE PAGE'S TEXT:\n${pageText}` : ""}` },
+    ...shots.flatMap(sh => [{ type: "text", text: `Screenshot: ${sh.label}${sh.errors?.length ? ` (the page reported: ${sh.errors.slice(0, 2).join("; ")})` : ""}` }, { type: "image", source: { type: "base64", media_type: "image/jpeg", data: sh.b64 } }]),
+  ] : text;
   const c = await ask(client, cfg, state, prompt(root, "shared", "critic") + "\n\nPOSITION PAPER:\n" + position(root, "critic"),
-    `Season ${state.season} of ${cfg.seasons}${every4 ? " (write the longer essay too)" : ""}${final ? " (final season: write the monograph essay)" : ""}.\nTHE WORK:\n${workText}\n\nTHE ARTIST'S STATEMENT:\n${stText}\n\nSPACE'S PRESS RELEASE:\n${release}\n\nSPACE'S EXHIBITION TEXT:\n${(g.exhibition_text || []).join("\n")}\n\n${facts}\n\nFrames:\n${wallText(state, 60)}\n\nThe dig:\n${trailText(state)}\n\nYOUR EARLIER REVIEWS:\n${priorReviews || "(none: this is the first)"}\n\nPASSAGES FROM YOUR READING:\n${passages.map(p => `[${p.id}] ${p.title}, p.${p.page}: ${p.text}`).join("\n\n") || "(no reading indexed yet; say so)"}\n\nEVERY CARD WITH ITS SOURCE (check here before you say something was or wasn't opened):\n${state.cards.map(c => `${c.id} [${c.mark}] ${c.title}${c.source ? " <" + c.source + ">" : " (no source)"}`).join("\n")}\n\nPAGES THE ARTIST ACTUALLY OPENED:\n${[...new Set(state.fetched || state.trail.filter(t => t.kind === "opened").map(t => t.url))].slice(0, 200).join("\n")}\n\nPAGES IT ONLY SAW IN SEARCH RESULTS (or failed to open):\n${[...new Set(state.opened)].filter(u => !wasFetched(state, u)).slice(0, 150).join("\n")}`, cfg.models.critic, "critic", either(fromStore(state), fromTexts(passages.map(p => p.text))));
+    withWork(`Season ${state.season} of ${cfg.seasons}${every4 ? " (write the longer essay too)" : ""}${final ? " (final season: write the monograph essay)" : ""}.\nTHE WORK:\n${workText}\n\nTHE ARTIST'S STATEMENT:\n${stText}\n\nSPACE'S PRESS RELEASE:\n${release}\n\nSPACE'S EXHIBITION TEXT:\n${(g.exhibition_text || []).join("\n")}\n\n${facts}\n\nFrames:\n${wallText(state, 60)}\n\nThe dig:\n${trailText(state)}\n\nYOUR EARLIER REVIEWS:\n${priorReviews || "(none: this is the first)"}\n\nPASSAGES FROM YOUR READING:\n${passages.map(p => `[${p.id}] ${p.title}, p.${p.page}: ${p.text}`).join("\n\n") || "(no reading indexed yet; say so)"}\n\nEVERY CARD WITH ITS SOURCE (check here before you say something was or wasn't opened):\n${state.cards.map(c => `${c.id} [${c.mark}] ${c.title}${c.source ? " <" + c.source + ">" : " (no source)"}`).join("\n")}\n\nPAGES THE ARTIST ACTUALLY OPENED:\n${[...new Set(state.fetched || state.trail.filter(t => t.kind === "opened").map(t => t.url))].slice(0, 200).join("\n")}\n\nPAGES IT ONLY SAW IN SEARCH RESULTS (or failed to open):\n${[...new Set(state.opened)].filter(u => !wasFetched(state, u)).slice(0, 150).join("\n")}`), cfg.models.critic, "critic", either(fromStore(state), fromTexts(passages.map(p => p.text))));
+  { const gg = gutOf(c.gut); if (gg) c.verdict = gg[1]; else if (c.gut) c.gut_unmatched = c.gut; }
   const visit = state.visit ? state.visit.exchanges.map(e => `${e.speaker}: ${e.text}`).join("\n") : "";
   const i = await ask(client, cfg, state, prompt(root, "shared", "institution") + "\n\nPOSITION PAPER:\n" + position(root, "institution"),
     `THE WORK:\n${workText}\nStatement: ${statementDoc.title}. Claim: ${statementDoc.claim || ""}\n${facts}\nAlready in the collection or passed over:\n${previous.map(p => `Season ${p.season}, ${p.work?.title || "?"}: ${p.institution?.decision || "?"}`).join("\n") || "(nothing yet)"}\nCurator's studio visit:\n${visit}\nThe critic's review, "${c.headline || ""}":\n${(c.review || []).join("\n")}`, cfg.models.institution, "institution", fromStore(state));

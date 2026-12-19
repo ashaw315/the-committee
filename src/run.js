@@ -111,7 +111,7 @@ async function step(client, season, n) {
     log(`  built: ${work.title} (${work.files.length} files)`);
   } else if (n === 6) {
     const st = A.read("statement.json"), work = A.read("work.json");
-    const committee = await day7({ client, root: ROOT, cfg, state, roll: state.roll, statementDoc: st, work, previous: prev });
+    const committee = await day7({ client, root: ROOT, cfg, state, roll: state.roll, statementDoc: st, work, previous: prev, workDir: siteDir, look: !mock });
     A.file_once("committee.json", { visit: state.visit, ...committee });
     const m = measures(state);
     m.next_susceptibility = nextSusceptibility(state.susceptibility, committee.institution, committee.critic);

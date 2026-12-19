@@ -126,7 +126,7 @@ function spaceSite(siteDir, seasons) {
 const SR_CSS = `:root{color-scheme:light dark;--bg:light-dark(#f6f3ec,#141311);--ink:light-dark(#1c1a17,#e9e4d8);--mute:light-dark(#77706a,#9b958c);--rule:light-dark(#d9d2c4,#34312c);--acc:light-dark(#8a1c1c,#e07a6a)}
 *{box-sizing:border-box;min-width:0}body{margin:0;background:var(--bg);color:var(--ink);font:400 20px/1.6 Newsreader,Georgia,serif}a{color:inherit;text-decoration-color:var(--acc);text-underline-offset:3px}:focus-visible{outline:2px solid var(--acc);outline-offset:3px}
 .mast{text-align:center;padding:28px 16px 18px;border-bottom:3px double var(--ink)}.mast a{text-decoration:none;font:500 clamp(34px,5vw,56px)/1 Newsreader,serif;font-style:italic;letter-spacing:-.01em}.mast p{margin:8px 0 0;font:400 13px 'Inter Tight',sans-serif;color:var(--mute)}
-main{max-width:700px;margin:0 auto;padding:44px 18px 80px}h1{font:400 clamp(34px,4.6vw,52px)/1.08 Newsreader,serif;margin:0 0 12px;text-wrap:balance}.dek{font-size:22px;font-style:italic;color:var(--mute);margin:0 0 20px}
+main{max-width:700px;margin:0 auto;padding:44px 18px 80px}h1{font:400 clamp(34px,4.6vw,52px)/1.08 Newsreader,serif;margin:0 0 12px;text-wrap:balance}.dek{font-size:22px;font-style:italic;color:var(--mute);margin:0 0 20px}.gut{font:600 15px/1.3 system-ui,sans-serif;letter-spacing:.02em;margin:0 0 24px}
 .by{font:400 13px 'Inter Tight',sans-serif;color:var(--mute);border-top:1px solid var(--rule);border-bottom:1px solid var(--rule);padding:10px 0;margin-bottom:28px}.body p{margin:0;text-indent:1.4em}.body p:first-child{text-indent:0}.body p:first-child::first-letter{font-size:3.1em;float:left;line-height:.9;padding:4px 8px 0 0;color:var(--acc)}
 .listing{font-style:italic;color:var(--mute);margin-top:30px;border-top:1px solid var(--rule);padding-top:12px;font-size:17px}.lean{font:400 13px 'Inter Tight',sans-serif;color:var(--mute);margin-top:16px}
 .idx{list-style:none;padding:0;margin:0}.idx li{padding:20px 0;border-bottom:1px solid var(--rule)}.idx b{display:block;font-weight:400;font-size:28px;line-height:1.15}.idx span{color:var(--mute);font-size:17px}
@@ -140,7 +140,7 @@ function secondReading(siteDir, seasons) {
   const dir = path.join(siteDir, "second-reading"), rev = seasons.filter(s => s.committee?.critic);
   for (const s of rev) {
     const c = s.committee.critic;
-    write(path.join(dir, s.id.toLowerCase() + ".html"), srPage(c.headline || c.title, `<h1>${esc(c.headline || c.title)}</h1>${c.dek ? `<p class="dek">${esc(c.dek)}</p>` : ""}
+    write(path.join(dir, s.id.toLowerCase() + ".html"), srPage(c.headline || c.title, `<h1>${esc(c.headline || c.title)}</h1>${c.dek ? `<p class="dek">${esc(c.dek)}</p>` : ""}${c.gut ? `<p class="gut">${esc(c.gut)}</p>` : ""}
 <p class="by">By the critic · ${esc(day(s.dates.opened))} · Review</p><div class="body">${(c.review || []).map(p => `<p>${esc(p)}</p>`).join("")}</div>
 ${c.essay?.length ? `<h2 style="font-weight:400;margin-top:40px">Essay</h2><div class="body">${c.essay.map(p => `<p>${esc(p)}</p>`).join("")}</div>` : ""}
 <p class="listing">The artist, “${esc(s.work?.title)},” <a href="../shows/${s.id}/index.html">space</a>, Season ${s.n} of ${s.cfg.seasons}, ${esc(range(s.dates.from, s.dates.opened))}.</p>

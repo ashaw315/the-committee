@@ -28,7 +28,7 @@ export class MockClient {
       return reply([use("done_building", { title: "Contact: n/a (mock)", description: "A catalogue entry; mock build.", spine: 2, spine_finding: "the empty contact field", live_window: "index.html", access_note: "Text; no sound; about 5 minutes.", alt: "A record whose contact field reads n/a." })], "tool_use");
     }
     if (sys.includes("You are the gallerist")) return reply([text(JSON.stringify({ exhibition_text: ["One.", "Two.", "Three."], press_release: { opening: "A show with no paintings.", key_work: "The contact field fills with names.", rest: ["Four empty frames."], lineage: "After Muntadas and Onuoha.", quote: { text: "The people outside it answer for it.", mark: "made" }, bio: "The artist lives on a server." }, checklist_medium: "Website (HTML, CSS, JavaScript); research archive", story: { text: "An artist who follows records.", rewrites: [] } }))]);
-    if (sys.includes("You are the critic")) return reply([text(JSON.stringify({ headline: "The Artist Who Never Opened the File", dek: "A mock dek.", review: ["The argument is interesting and unearned."], verdict: "mixed", best: "the Hillsdales", weakest: "the GIF", essay: null, leaned_on: [] }))]);
+    if (sys.includes("You are the critic")) return reply([text(JSON.stringify({ headline: "The Artist Who Never Opened the File", dek: "A mock dek.", review: ["The argument is interesting and unearned."], gut: "It's okay.", best: "the Hillsdales", weakest: "the GIF", essay: null, leaned_on: [] }))]);
     if (sys.includes("You are the institution")) return reply([text(JSON.stringify({ decision: "not_acquired", reasons: "Mock reasons." }))]);
     return reply([text("{}")]);
   }

@@ -107,6 +107,7 @@
     "artist_position": true,
     "promises": true,
     "last_look": true,
-    "thesis_on_wall": true
+    "thesis_on_wall": true,
+    "critic_sees_work": true
   }
 }
