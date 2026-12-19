@@ -88,7 +88,7 @@ export async function statement({ client, root, cfg, state, roll, previous = [],
 // The text a passage comes from, without its part or page: 'Owens, "The Allegorical Impulse," part 2' -> 'Owens, "The Allegorical Impulse'.
 export const textOf = t => String(t || "").replace(/[\s,"\u201d]*\b(?:part|p\.)\s*\d+.*$/i, "").replace(/[\s,"\u201d]+$/, "").trim();
 
-function retrieve(root, query, k = 8) {
+export function retrieve(root, query, k = 8) {
   const p = path.join(root, "critic", "index.json");
   if (!fs.existsSync(p)) return [];
   return import("minisearch").then(({ default: MiniSearch }) => {
