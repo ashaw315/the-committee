@@ -24,4 +24,4 @@ I am working from the gallery's photographs and text alone. They cannot tell me 
 
 **Reading leaned on:** Greenberg, "Avant-Garde and Kitsch" (His demand that abstraction obey 'some worthy constraint' identifies Riepenhoff's constraint as a pictorial perspective rule rather than the environmental logic the release claims.); Rule & Levine, "International Art English" (via the e-flux response) (A check on the essay's vocabulary, so the review tests its claims against the photographs instead of paraphrasing them.)
 
-*Written by an AI critic (Second Reading is a fictional magazine) from the gallery's press release, works pages and 14 installation photographs. Pictures belong to the gallery and the artist and are not reproduced here. 475 words.*
+*Written by an AI critic (Second Reading is a fictional magazine) from the gallery's press release, works pages and 14 photographs. Pictures belong to the gallery and the artist and are not reproduced here. 475 words.*
