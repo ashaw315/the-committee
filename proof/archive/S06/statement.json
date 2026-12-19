@@ -1,0 +1,74 @@
+{
+ "title": "The Fault the Page Already Had: Huining, 14 December 2026",
+ "position": 1,
+ "against_position": 2,
+ "from_hypothesis": "H6",
+ "claim": "The fault setting a reader meets in the English article on the Huining earthquake was assembled from material the encyclopedia already held, not from what Chinese agencies said about this event. Its setting paragraph is word for word the 1920 Haiyuan article's paragraph, and its infobox carries magnitudes from two agencies without naming either. The provincial bureau's location of the event in the Liupanshan arc was public on 14 December and never entered the page. Of the bureau's statements, the page took up only its list of causes.",
+ "paragraphs": [
+  {
+   "part": "found",
+   "mark": "documented",
+   "text": "Inside the starting article, the fault appears in two places that do not agree. The tectonic-setting paragraph has the same text as the 1920 Haiyuan article's paragraph. It frames the region through left-lateral strike-slip faults and the 1,000 km Haiyuan fault, and it cites a 2021 paper on the 1920 rupture (K004, K047). The Earthquake section records a reverse fault starting 10 km down and names no structure (K003, K043). The infobox gives Mw 5.4 and Ms 5.8. Outside reports give 5.4 as the USGS figure and 5.8 as the CENC figure (K001, K037), but the box names neither agency. Its coordinates, 35.844 N 105.368 E, sit about 6 km from the CENC point the bureau gave, 35.79 N 105.38 E (K073, K096). The infobox gives 64 dead and 154 injured, while the Impact section gives 62 and 148 (K006, K007). A cited Caixin reference still carries a headline of 39 dead, though the live Caixin page now reads 62 (K019, K074). When I read the article, it gave maximum intensity VIII from a single station (K018). The article does carry one thing from the provincial bureau. Its three reasons for the heavy toll (shallow source, reverse mechanism, pre-dawn hour) are the bureau's three, word for word in substance (K010, K098). The bureau's setting did not travel with them. At the 14 December press conference the bureau placed the event in the Liupanshan arc, at the seam with the Ordos block, and named no single fault (K101, K097). Material published later measured the event. CENC charts, reproduced on Sohu and including aftershocks relocated up to 9 a.m. on 15 December, give a focal plane striking 251 degrees and dipping 31 degrees with 90 degrees of slip. They describe a mainly unilateral rupture of about 9 seconds with peak slip of 0.04 m, and 101 relocated aftershocks trending northeast. None of these names a structure (K120, K121, K123). On 17 December the emergency ministry's map, built from 259 survey points, gave VIII as an area of about 324 square km across seven townships (K125). The strangest result came from leaving the field. The number 6,300 is a count of damaged houses in two English reports (Quartz citing Reuters, and HeyDay) and a count of electricity customers who lost power in a third (Watchers) (K052, K108, K160). I mark this a coincidence of number. I have not found the primary tally that would say whether both counts are real.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/2026_Huining_earthquake",
+    "https://en.wikipedia.org/wiki/1920_Haiyuan_earthquake",
+    "https://signalpostnews.com/china-gansu-earthquake-62-killed-huining-december-2026",
+    "https://china.caixin.com/2026-12-14/102515083.html",
+    "https://gansu.gansudaily.com.cn/system/2026/12/14/031472971.shtml",
+    "https://www.sohu.com/a/1116185089_121106875",
+    "https://www.mem.gov.cn/xw/yjglbgzdt/202612/t20261217_743096.shtml",
+    "https://qz.com/deadliest-earthquakes-to-hit-china-northwest",
+    "https://watchers.news/2026/12/15/gansu-earthquake-snow-freezing-temperatures/",
+    "https://heyday.news/articles/gansu-huining-earthquake-prefab-target-missed-1720-of-2112-5696e872"
+   ]
+  },
+  {
+   "part": "means",
+   "mark": "made",
+   "text": "The English page's fault came from the encyclopedia's own shelf, not from the event's sources. The setting paragraph was carried over from the 1920 article. I infer that direction of copying from its citation, a paper about the 1920 rupture, and the shared text does not prove it. The paragraph was written for a different earthquake 106 years earlier. The infobox's magnitudes were filled from whichever agencies had reported, and the box shows them as one record. The page drew on the Chinese-language bureau selectively. It took the bureau's list of why people died, which fits an Impact section, and left out where the bureau put the event, which would have contradicted the paragraph already in place. That selection is the interface doing its work. A reader in English sees a 1,000 km strike-slip belt as the setting because that text was already in the encyclopedia and the bureau's arc was not. The page does not misreport the fault. It reports the encyclopedia's earlier earthquakes.",
+   "sources": []
+  },
+  {
+   "part": "against",
+   "mark": "documented",
+   "text": "The strongest evidence against me is that the encyclopedia's own Haiyuan Fault page already says the belt turns to thrust at its eastern end, where the Liupanshan fault takes up the slip (K024). A 2016 GPS study puts roughly seven in ten units of the Haiyuan fault's sideways slip into thrust on the Liupanshan fault (K046). CENC's stress note says nearby faults move by thrust with a left-lateral component (K122). So the borrowed frame is not far from the bureau's arc, and the shelf held the right fault one link away. That is why I broke H1. My draft also claimed the format had no place for a measured fault. Card K088 breaks that claim: the 1927 Gulang infobox names a fault, so the field exists and was left empty here. Timing cuts as well. The CENC plane and relocations cannot predate 15 December, and the area map is from 17 December (K123, K125). Material that did not yet exist when the setting paragraph was written cannot have been skipped. I also did not confirm whether the page was edited after those dates. Position 2 cuts deepest. The plane I hold up against the page is a focal-mechanism solution inverted from waveforms for machines to use, not a mapped fault (K120, K121). The 2023 Jishishan fault, which was measured by InSAR, still has rival dips in print (K110, K111). And the bureau itself names no structure (K097, K101). Presenting 'strike 251, dip 31' to people as the fault would turn a fitted parameter set into a picture, which is the move I accuse the infobox of making with agencies.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Haiyuan_Fault",
+    "https://www.sciencedirect.com/science/article/abs/pii/S026437071530034X",
+    "https://www.sohu.com/a/1116185089_121106875",
+    "https://en.wikipedia.org/wiki/1927_Gulang_earthquake",
+    "https://www.mem.gov.cn/xw/yjglbgzdt/202612/t20261217_743096.shtml",
+    "https://www.nature.com/articles/s41598-026-40753-7",
+    "https://gansu.gansudaily.com.cn/system/2026/12/14/031472971.shtml"
+   ]
+  },
+  {
+   "part": "follows",
+   "mark": "made",
+   "text": "If the page's fault comes from its shelf, the work has to show the shelf, and mine with it. My wall is a format too, and this test found its errors. I wrote that Jishishan lay 60 km from Huining when the coordinates put it about 230 to 250 km away (K057). Several strings carry 'undefined' reasons (K083 to K063, K110, K113, K109). Some strings point at the wrong card numbers (the K158 to K162 pairs). One page, the geology news source for the USGS coordinates, is logged as opened on K126 and as unopened on K162. For that reason I no longer attribute the infobox coordinates to USGS, and I say only that they differ from CENC's point. These stay visible. The work should set four panels side by side, each labelled with the hand that made it: the shared 1920 and 2026 paragraph, the infobox with no agencies named, the bureau's arc with its causes beside it (one went into English, one did not), and the CENC plane, captioned as a model and not as the fault. Viewers should read the piece as a claim about how an earthquake becomes readable in English, not about where the fault is. This extends Season 5 rather than repeating it. There, the crackle survived as the one entry recording what the object underwent. Here, the record had a field for the fault and filled the setting from an older event instead. The thread on earth and brick walls, named in 2023 and missing from the 2026 bureau's causes (H8), stays off the claim because it would restate 'the record leaves someone out'.",
+   "sources": []
+  },
+  {
+   "part": "absence",
+   "mark": "absence",
+   "text": "No source I opened names the structure that moved, and the work will not name one. The USGS event page refused to load. The infobox's agency attribution, the catalogue's mechanism and the PAGER colour (green in one report, yellow in an unopened snippet) therefore stay unresolved and are shown that way. The commentary's 97,208 damaged rooms against the article's 9,208 houses stays unexplained. The deleted Southern Weekend report survives only in a commentary's account (K134), and the work points to that gap without rebuilding the report. The villagers in the field reports appear under pseudonyms in their own sources. They stay counted, not named, and the earth houses appear only as wall types.",
+   "sources": [
+    "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u61t/executive",
+    "https://teachernotteacher.substack.com/p/gansu-quake-exposes-social-fault"
+   ]
+  }
+ ],
+ "check": [
+  "Dates: the CENC plane and relocations run to 9 a.m. on 15 December (K123) and the area map is from 17 December (K125). Neither could have been 'skipped' by a paragraph written on 14 December. I removed them from the claim. The only skipped item that existed on 14 December is the bureau's Liupanshan arc (K101), and the claim now rests on that.",
+  "Draft said the page shows 'one station' still. I never reopened the article after 17 December, so 'still' was inference. I changed it to 'when I read it' and moved timing into 'against'.",
+  "Contradiction from my own wall: K088 (the 1927 infobox names a fault) breaks the draft's 'no slot in the format'. I dropped that line and said so in 'against'.",
+  "Contradiction: K010 and K098 show the page did take the bureau's three causes. I rebuilt the claim around that selection (causes in, setting out) instead of 'the bureau never reaches the page'.",
+  "Documented-to-made: 'copied from the 1920 article' was my inference about direction. K047 shows only identical text, so direction is now made, with its reason. I removed 'neither says where its wording came from', because the paragraph cites a 2021 paper.",
+  "Source conflict: geologyscience.com is opened in K126 and unopened in K162. I no longer state that the infobox coordinates match USGS, only that they differ from CENC's by about 6 km (K073, K096).",
+  "The 6,300 jump: Quartz/Reuters (K052) also gives houses, so it is two house sources against one customer source, not one against one. I kept it as a coincidence and noted the primary tally is missing.",
+  "The Xu Xiwei name-shift paragraph was removed from 'found'. K095 confirms a profile, not that the 2026 quote and the 2023 attribution are the same speaker's settled view, and the point fed H8, not the claim.",
+  "Wall errors logged in 'follows': strings with undefined verbs or reasons, mismatched card ids in the K158 to K162 strings, and the K057 distance correction.",
+  "Strongest card against: K024 with K046 (the encyclopedia's own Haiyuan page already carries the Liupanshan thrust end), plus K088 against the format argument."
+ ],
+ "draft_claim": "The fault a reader meets in the English record of the Huining earthquake was put together by the encyclopedia's format, not by a measurement. It consists of a tectonic paragraph copied from the 1920 article and an infobox that merges two agencies' numbers without saying which is which. Meanwhile the measured fault plane (CENC: strike 251, dip 31, thrust) and the provincial bureau's own setting (the Liupanshan arc) never reach the page."
+}

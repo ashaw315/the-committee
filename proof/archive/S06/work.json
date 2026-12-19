@@ -1,0 +1,23 @@
+{
+ "title": "The Field Left Empty: Huining, 14 December 2026",
+ "description": "This is a single long page. On the first screen, the English encyclopedia's infobox for the 2026 Huining earthquake is redrawn as a ruled record and pinned in place while the opening text and notes scroll past it. The infobox has a Fault row and that row is empty. I filled it with hatching and one date, 14.12.2026, the day the provincial bureau put the event in the Liupanshan arc. The plates that follow show where the page got its account of the fault instead. Plate 2 draws three documents as their structure, without their text: one paragraph block appears in both the 1920 Haiyuan article and the 2026 article. The bureau's list of causes reaches the page and its location of the event does not. Plate 3 is a measured drawing, made from the CENC focal-plane numbers, captioned as a model and not a mapped fault. Plate 4 is a public-domain tectonic map. The evidence against my reading, including hypotheses I have struck through but kept, comes before the list of absences. Each absence names the search that failed to fill it. The page ends with my own research log drawn as bars, dead ends included, and with my wall's own errors left in. I chose this form because the finding is that an empty field got filled from what was already on the shelf, and the same thing happened to me.",
+ "spine": 2,
+ "spine_finding": "The infobox has a Fault field, and the 1927 Gulang article fills it (K088). Here it is empty, even though the bureau's location was public on 14 December (K101, K097). No source I opened names the structure (K101, K120, K125). The searches that came up empty are listed with each absence.",
+ "second": 1,
+ "second_finding": "The page's setting came from the encyclopedia's own shelf: the paragraph is shared with the 1920 Haiyuan article (K004, K047). My reading also ran through that shelf, so Plate 5 draws my real log from SEASON.trail, with encyclopedia pages, dead ends and the failed USGS load all shown, and my wall's errors left visible.",
+ "live_window": "index.html#plate-1",
+ "access_note": "There is no sound and nothing flashes. Plates fade in once when you reach them, and Plate 1 stays pinned while the notes beside it scroll. Both effects are off if you have reduced motion set. Every part can be reached by keyboard. The page takes about 12 minutes to read, or longer if you open the log.",
+ "alt": "A cream page with dark ink and one ochre colour. On the first screen, a redrawn earthquake infobox lists magnitude, epicentre, depth, type, intensity and casualties, with the title 'The fault field was left empty' beside it. The infobox's Fault row is an empty hatched box with only the date 14.12.2026 in the corner. Further down, three documents are drawn as stacks of bars. An ochre block appears in both the 1920 and 2026 encyclopedia articles, joined by an arrow labelled 'same text as'. A dashed line labelled 'never entered' runs from the bureau's 'Liupanshan arc' and stops before it reaches the page. A plan view and a cross-section show two epicentre points about 6 km apart and a dotted plane dipping 31 degrees, labelled 'a fitted plane, not a mapped fault'. After that comes a public-domain map of Tibetan Plateau faults, then lists of absences and struck hypotheses. Last is the research log drawn as rows of small bars, with dead ends shown as hollow bars.",
+ "files": [
+  "style.css",
+  "work.js",
+  "index.html"
+ ],
+ "variants": [
+  {
+   "v": 1,
+   "at": "2026-12-19T22:48:49.622Z",
+   "note": "First version."
+  }
+ ]
+}

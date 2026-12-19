@@ -1,0 +1,204 @@
+{
+ "first_notice": "Of everything in the starting point I fix on the fault. The article's own tectonics paragraph describes the region's big faults as left-lateral strike-slip, yet the Huining quake was a reverse fault. The casualty count also sits at 64 in the infobox and 62 in the body. The constraint asks me to follow one physical object through every hand it passed, so the object is the fault: the thing that moved, the people who measured and named it, and the references the record uses to describe it.",
+ "richness": {
+  "score": 6.8,
+  "of": 10,
+  "kind": "rich",
+  "stub": false,
+  "first_move": "name everyone",
+  "counts": {
+   "names": 47,
+   "years": 7,
+   "numbers": 262,
+   "record_ids": 0,
+   "raw_fields": 1,
+   "words": 1175
+  },
+  "sample_names": [
+   "Northwestern China",
+   "Gansu Huining",
+   "Huining County",
+   "Gansu Province",
+   "China Show",
+   "Gansu Show",
+   "Magnitude Moment",
+   "Type Reverse Areas",
+   "Gansu and Ningxia",
+   "China Maximum",
+   "The China Earthquake Networks Center",
+   "Tibetan Plateau"
+  ]
+ },
+ "web": {
+  "cards": 167,
+  "connected": 133,
+  "connected_share": 0.8,
+  "reach": 3,
+  "branching": 26,
+  "cross_strings": 57,
+  "threads": 12,
+  "threads_touching": 12,
+  "loose_leads": 17,
+  "isolated": 31,
+  "far": [
+   "K163 PAGER alert: green in Signal Post (3 hops)",
+   "K089 1927: cave homes lost first (3 hops)",
+   "K061 Jintian mud flow 2023 (3 hops)"
+  ]
+ },
+ "cards": 167,
+ "strings": 122,
+ "by_mark": {
+  "documented": 148,
+  "coincidence": 8,
+  "made": 5,
+  "absence": 6
+ },
+ "moves": 21,
+ "move_counts": {
+  "name everyone": 1,
+  "hinge date": 2,
+  "jump": 4,
+  "catalogue first": 6,
+  "what vanished": 1,
+  "go deeper": 5,
+  "side lead": 1,
+  "bridge": 1
+ },
+ "searches": 23,
+ "fetches": 66,
+ "sources_used": 131,
+ "pages_opened_not_used": 185,
+ "hypotheses": 8,
+ "broken": 3,
+ "stopped": null,
+ "susceptibility": 0.44,
+ "tokens": {
+  "input": 300,
+  "output": 301318
+ },
+ "cost": {
+  "rows": [
+   {
+    "role": "artist: dig",
+    "model": "claude-haiku-5-5",
+    "input": 256,
+    "output": 212644,
+    "cache_read": 13693890,
+    "cache_write": 1019886,
+    "calls": 93,
+    "usd": 0.371
+   },
+   {
+    "role": "curator",
+    "model": "claude-sonnet-5-5",
+    "input": 4,
+    "output": 2030,
+    "cache_read": 0,
+    "cache_write": 15403,
+    "calls": 1,
+    "usd": 0.059
+   },
+   {
+    "role": "artist: statement",
+    "model": "claude-opus-5-5",
+    "input": 4,
+    "output": 5485,
+    "cache_read": 0,
+    "cache_write": 48969,
+    "calls": 1,
+    "usd": 0.355
+   },
+   {
+    "role": "artist: claim check",
+    "model": "claude-opus-5-5",
+    "input": 4,
+    "output": 7467,
+    "cache_read": 9152,
+    "cache_write": 39610,
+    "calls": 1,
+    "usd": 0.349
+   },
+   {
+    "role": "artist: build",
+    "model": "claude-opus-5-5",
+    "input": 20,
+    "output": 59085,
+    "cache_read": 316626,
+    "cache_write": 73197,
+    "calls": 9,
+    "usd": 1.611
+   },
+   {
+    "role": "gallerist",
+    "model": "claude-sonnet-5-5",
+    "input": 4,
+    "output": 7841,
+    "cache_read": 0,
+    "cache_write": 22284,
+    "calls": 1,
+    "usd": 0.134
+   },
+   {
+    "role": "critic",
+    "model": "claude-opus-5-5",
+    "input": 4,
+    "output": 5693,
+    "cache_read": 0,
+    "cache_write": 63730,
+    "calls": 1,
+    "usd": 0.433
+   },
+   {
+    "role": "institution",
+    "model": "claude-sonnet-5-5",
+    "input": 4,
+    "output": 1073,
+    "cache_read": 0,
+    "cache_write": 12508,
+    "calls": 1,
+    "usd": 0.042
+   }
+  ],
+  "total_usd": 3.35,
+  "note": "USD, from platform.claude.com/docs/en/about-claude/pricing, 4 Dec 2026. Cache writes billed at 1.25x input. Haiku uses its <=100k-token rates; prompts over 100k cost more, so Haiku figures are a floor."
+ },
+ "originality": {
+  "fingerprints": 109676,
+  "checks": [
+   {
+    "role": "curator",
+    "rewritten": 0,
+    "withdrawn": 0
+   },
+   {
+    "role": "artist: statement",
+    "rewritten": 0,
+    "withdrawn": 0
+   },
+   {
+    "role": "artist: claim check",
+    "rewritten": 0,
+    "withdrawn": 0
+   },
+   {
+    "role": "gallerist",
+    "rewritten": 0,
+    "withdrawn": 0
+   },
+   {
+    "role": "critic",
+    "rewritten": 0,
+    "withdrawn": 0
+   },
+   {
+    "role": "institution",
+    "rewritten": 0,
+    "withdrawn": 0
+   }
+  ],
+  "rewritten": 0,
+  "withdrawn": 0
+ },
+ "next_susceptibility": 0.34
+}

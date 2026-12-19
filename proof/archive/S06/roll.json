@@ -1,0 +1,61 @@
+{
+ "season": 6,
+ "seed": 1810107219,
+ "door": "todays_news",
+ "item": {
+  "title": "At least 64 people are killed in a 5.4 magnitude earthquake in Gansu province, China.",
+  "url": "https://en.wikipedia.org/wiki/2026_Huining_earthquake",
+  "summary": "At least 64 people are killed in a 5.4 magnitude earthquake in Gansu province, China.",
+  "raw": {
+   "linked_articles": [
+    "2026_Huining_earthquake",
+    "Gansu"
+   ]
+  }
+ },
+ "fault": "gov_dataset failed (503 from https://api.us.socrata.com/api/catalog/v1?only=dataset&limit=1); used todays_news",
+ "primary": {
+  "what": "full article text",
+  "url": "https://en.wikipedia.org/wiki/2026_Huining_earthquake",
+  "text": "2026 Huining earthquake Earthquake in Northwestern China {{M|s|link=y}} 5.8\"},\"depth\":{\"wt\":\"{{cvt|10|km}}\"},\"coordinates\":{\"wt\":\"{{coord|35.844|N|105.368|E|display=inline,title}}\"},\"fault\":{\"wt\":\"\"},\"type\":{\"wt\":\"[[Reverse fault|Reverse]]\"},\"areas_affected\":{\"wt\":\"[[Gansu]] and [[Ningxia]], China\"},\"damage\":{\"wt\":\"\"},\"max_intensity\":{\"wt\":\"{{CSIS|VIII|MMI|6}}\"},\"aftershocks\":{\"wt\":\"100+,&lt;ref>{{Cite news |date=2026-12-14 |title=甘肃会宁录百次余震 震央全面复电 |trans-title=Gansu Huining recorded over 100 aftershocks; power fully restored to the epicenter. |url=https://www.tdm.com.mo/zh-hans/news-detail/1272879?isvideo=false&lang=zh-hans&shortvideo=0&category=all |access-date=2026-12-14 |publisher=[[TDM (Macau)|TDM]] |language=zh}}&lt;/ref> largest {{M|w|3.0}}&lt;ref>{{Cite news |date=14 December 2026 |title=甘肃会宁发生5.8级地震 已致39人遇难 |trans-title=A 5.8-magnitude earthquake struck Huining County, Gansu Province, killing 39 people. |url=https://china.caixin.com/2026-12-14/102515083.html |access-date=14 December 2026 |publisher=[[Caixin]] |language=zh |archive-url=https://web.archive.org/web/20261214040143/https://china.caixin.com/2026-12-14/102515083.html |archive-date=14 December 2026 |url-status=live }}&lt;/ref>\"},\"casualties\":{\"wt\":\"64 fatalities, 154 injured\"},\"pga\":{\"wt\":\"0.43 [[Peak ground acceleration|g]]\"},\"pgv\":{\"wt\":\"16.6 cm/s\"}},\"i\":0}}]}' id=\"mwBg\"> 2026 Huining earthquake [[File:Codex icon map color-base.svg|class=notpageimage noviewer|alt=|link=]]&lt;/div>\",\"latitude\":\"35.844\"},\"body\":{\"extsrc\":\"{\\\"type\\\":\\\"Feature\\\",\\\"geometry\\\":{\\\"coordinates\\\":[105.368,35.844],\\\"type\\\":\\\"Point\\\"},\\\"properties\\\":{\\\"title\\\":\\\"2026 Huining earthquake\\\",\\\"marker-color\\\":\\\"5E74F3\\\"}}\"}}' id=\"mwCA\"> Map credit Location within China Show map of China [[File:Codex icon map color-base.svg|class=notpageimage noviewer|alt=|link=]]&lt;/div>\",\"latitude\":\"35.844\"},\"body\":{\"extsrc\":\"{\\\"type\\\":\\\"Feature\\\",\\\"geometry\\\":{\\\"coordinates\\\":[105.368,35.844],\\\"type\\\":\\\"Point\\\"},\\\"properties\\\":{\\\"title\\\":\\\"2026 Huining earthquake\\\",\\\"marker-color\\\":\\\"5E74F3\\\"}}\"}}' id=\"mwEA\"> Map credit Location within Gansu Show map of Gansu UTC time 2026-12-13 21:13:21 ISC event 647290823 USGS- ANSS ComCat Local date December 14, 2026 ( 2026-12-14 ) Local time 05:13:21 CST ( UTC+8 ) Magnitude Moment mag. scale&lt;/span>\"}]]}'>M w 5.4 Surface-wave mag.&lt;/span>\"}]]}'>M s 5.8 Depth 10 km (6.2 mi) Epicenter 35°50′38″N 105°22′05″E / 35.844°N 105.368°E / 35.844; 105.368 [[Geographic coordinate system|Coordinates]]: {{#parsoid\\u0000fragment:22}}&lt;span class=\\\"plainlinks nourlexpansion\\\">[https://geohack.toolforge.org/geohack.php?pagename=2026_Huining_earthquake&params=35.844_N_105.368_E_ &lt;span class=\\\"geo-nondefault\\\">&lt;span class=\\\"geo-dms\\\" title=\\\"Maps, aerial photos, and other data for this location\\\">&lt;span class=\\\"latitude\\\">35°50′38″N&lt;/span> &lt;span class=\\\"longitude\\\">105°22′05″E&lt;/span>&lt;/span>&lt;/span>&lt;span class=\\\"geo-multi-punct\\\">&#xfeff; / &#xfeff;&lt;/span>&lt;span class=\\\"geo-default\\\">&lt;span class=\\\"geo-dec\\\" title=\\\"Maps, aerial photos, and other data for this location\\\">35.844°N 105.368°E&lt;/span>&lt;span style=\\\"display:none\\\">&#xfeff; / &lt;span class=\\\"geo\\\">35.844; 105.368&lt;/span>&lt;/span>&lt;/span>]&lt;/span>[[Category:Pages using gadget WikiMiniAtlas]]&lt;/span>\"}}' id=\"mwGg\"/> Type Reverse Areas affected Gansu and Ningxia , China Maximum&lt;/span>\"}]]}'>Max. intensity CSIS VIII ( MMI VI ) Peak acceleration 0.43 g Peak velocity 16.6 cm/s Aftershocks 100+, [ 1 ] largest M w 3.0 [ 2 ] Casualties 64 fatalities, 154 injured On 14 December 2026 at 05:13 local time, [ 3 ] a M w 5.4 earthquake struck Huining County in Gansu , China. [ 4 ] At least 64 people died and 154 were injured, including 12 critically. The China Earthquake Networks Center reported that the quake struck a semi-arid region described as a rural and hilly area. [ 5 ] Tectonic setting Major left-lateral strike-slip structures occur in the Tibetan Plateau as a result of the India–Asia collision. These faults, including the Altyn Tagh , Haiyuan , Kunlun , Karakoram and Xianshuihe faults, accommodate crustal deformation within the Tibetan Plateau. One of these fault systems, the Haiyuan Fault, runs 1,000 km (620 mi) along the plateau's northeastern edge. [ 6 ] Earthquake The earthquake struck at 05:13 CST with an epicenter in Huining County, Gansu, near the border with Ningxia autonomous region. Measuring M ww 5.4 , the shock was caused by movement on a reverse fault which initiated 10 km (6.2 mi) beneath the surface. [ 4 ] [ 7 ] A maximum intensity of VIII on the China seismic intensity scale was recorded at one station near the epicenter. [ 8 ] [ 9 ] It was felt across several cities in Gansu, including Baiyin city, Lanzhou , and Dingxi . [ 10 ] Impact At least 62 people were killed, 148 were injured, [ 11 ] 9,208 houses were damaged or destroyed and 238,900 people were affected in Huining County , Gansu Province. [ 12 ] [ 13 ] Twelve people were critically injured, of which eight were hospitalized at the Gansu Provincial People's Hospital and the remaining four at the Gansu Provincial Hospital of Traditional Chinese Medicine. [ 14 ] Four power lines failed in Huining County, [ 15 ] while two base stations of China Telecom went out of service. [ 16 ] Two people were killed, six others were injured and some houses were damaged in Xiji County , Ningxia. [ 11 ] [ 17 ] Seismologists at the Gansu Provincial Earthquake Bureau said the earthquake's significant localized impact in spite of its moderate magnitude was attributed to a reverse fault, its occurrence during the early morning, and shallow depth. [ 7 ] Response Xinhua reported that a large rescue team was dispatched after the earthquake, including more than 1,000 rescue personnel along with 202 vehicles and 26 rescue dogs. Snowy weather and icy roads complicated initial search and rescue efforts. [ 3 ] [ 5 ] Xi Jinping , the General Secretary of the Chinese Communist Party , issued instructions to rescuers to conduct search and rescue operations and to limit injuries as much as possible. [ 18 ] The State Council of China and the Ministry of Emergency Management upgraded the national earthquake emergency response to Level II, the second highest in its four-tier emergency response system. The Ministry of Finance , the Ministry of Emergency Management, and the National Development and Reform Commission allocated a total of 240 million yuan to support rescue and assistance to affected residents. [ 16 ] More than 14,000 relief items were also sent. [ 19 ] Vice premier Liu Guozhong visited the affected areas. [ 20 ] The China Earthquake Administration activated a Level III emergency response, which dictated tighter seismic monitoring and analysis in addition to timely gathering and sharing of disaster information. Seismic teams from Gansu and Ningxia were also dispatched to the affected area. [ 10 ] Authorities in Gansu allocated 20 million yuan ($3 million) to rescue and relief efforts in Huining County. [ 21 ] See also China portal Earth sciences portal List of earthquakes in 2026 List of earthquakes in China 2013 Dingxi earthquakes 2023 Jishishan earthquake 2026 Tibet earthquake References ↑ \"甘肃会宁录百次余震 震央全面复电\" [ Gansu Huining recorded over 100 aftershocks; power fully restored to the epicenter. ] (in Chinese). TDM . 14 December 2026 . Retrieved 14 December 2026 . ↑ \"甘肃会宁发生5.8级地震 已致39人遇难\" [ A 5.8-magnitude earthquake struck Huining County, Gansu Province, killing 39 people. ] (in Chinese). Caixin . 14 December 2026. Archived from the original on 14 December 2026 . Retrieved 14 December 2026 . 1 2 Laura Bicker; Joel Guinto; Stephen McDonell (14 December 2026). \"China earthquake kills 39 as rescuers rush aid to survivors\" . BBC News . Retrieved 14 December 2026 . 1 2 ANSS . \"M 5.4 - 79 km ENE of Dingxi, China 2026\" . Comprehensive Catalog . U.S. Geological Survey. 1 2 \"Earthquake in northwest China kills 39, trapping dozens\" . Reuters . 14 December 2026 . Retrieved 14 December 2026 . ↑ Han, Longfei; Liu-Zeng, Jing; Yao, Wenqian; Shao, Yanxiu; Yuan, Zhaode; Wang, Yan (November 2021). \"Coseismic slip gradient at the western terminus of the 1920 Haiyuan Mw 7.9 earthquake\". Journal of Structural Geology . 152 104442. Bibcode : 2021JSG...15204442H . doi : 10.1016/j.jsg.2021.104442 . 1 2 Li Jiechan; Chen Haimin, eds. (14 December 2026). \"甘肃地震局：三方面原因加重会宁5.8级地震人员伤亡情况\" [ Gansu Earthquake Bureau: Three factors exacerbated the casualties in the 5.8-magnitude earthquake in Huining ] (in Chinese). Southern Network. China Central Television . Retrieved 14 December 2026 . ↑ \"CENC Intensity Report\" . CENC . Retrieved 14 December 2026 . ↑ \"2026年12月14日甘肃白银市会宁县5.8级地震应急产品发布\" . data.earthquake.cn . NEDC by CENC . Retrieved 17 December 2026 . 1 2 \"14 killed in 5.8-magnitude quake in China's Gansu, rescue underway\" . People's Daily Online . Retrieved 14 December 2026 . 1 2 \"甘肃会宁县地震已造成62人死亡，房屋倒塌受损严重，美国国务院向北京表示哀悼\" . Radio France Internationale . 14 December 2026 . Retrieved 15 December 2026 . <span title=\"ctx_ver=Z39.88-2004&rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Ajournal&rft.genre=article&rft.jtitle=Radio+France+Internationale&rft.atitle=%E7%94%98%E8%82%83%E4%BC%9A%E5%AE%81%E5%8E%BF%E5%9C%B0%E9%9C%87%E5%B7%B2%E9%80%A0%E6%88%9062%E4%BA%BA%E6%AD%BB%E4%BA%A1%EF%BC%8C%E6%88%BF%E5%B1%8B%E5%80%92%E5%A1%8C%E5%8F%97%E6%8D%9F%E4%B8%A5%E9%87%8D%EF%BC%8C%E7%BE%8E%E5%9B%BD%E5%9B%BD%E5%8A%A1%E9%99%A2%E5%90%91%E5%8C%97%E4%BA%AC%E8%A1%A8%E7%A4%BA%E5%93%80%E6%82%BC&rft.date=2026-12-14&rft_id=https%3A%2F%2Fwww.rfi.fr%2Fcn%2F%25E4%25B8%25AD%25E5%259B%25BD%2F20261214-%25E7%2594%2598%25E8%2582%2583%25E4%25BC%259A%25E5%25AE%2581%25E5%258E%25BF%25E5%259C%25B0%25E9%259C%2587%25E5%25B7%25B2%25E9%2580%25A0%25E6%2588%25906%25EF%25BC%25"
+ },
+ "constraint": {
+  "n": 9,
+  "name": "Follow the thing",
+  "rule": "Pick one physical object and follow it through every hand it passed.",
+  "after": "Sekula"
+ },
+ "presentation": {
+  "chaos_dial": 5
+ },
+ "rolled_at": "2026-12-19T22:21:39.808Z",
+ "richness": {
+  "score": 6.8,
+  "of": 10,
+  "kind": "rich",
+  "stub": false,
+  "first_move": "name everyone",
+  "counts": {
+   "names": 47,
+   "years": 7,
+   "numbers": 262,
+   "record_ids": 0,
+   "raw_fields": 1,
+   "words": 1175
+  },
+  "sample_names": [
+   "Northwestern China",
+   "Gansu Huining",
+   "Huining County",
+   "Gansu Province",
+   "China Show",
+   "Gansu Show",
+   "Magnitude Moment",
+   "Type Reverse Areas",
+   "Gansu and Ningxia",
+   "China Maximum",
+   "The China Earthquake Networks Center",
+   "Tibetan Plateau"
+  ]
+ }
+}
