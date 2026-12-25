@@ -1,0 +1,81 @@
+{
+ "title": "The Zero Is Summed First: Forty Rows of a 2019 Equipment Table",
+ "position": 5,
+ "against_position": 6,
+ "from_hypothesis": "H6",
+ "claim": "In the forty rows of the 2019 NYSERDA equipment table I could open, nothing in the rows separates a measured zero from a filled or uncomputable one. Any program that sums or averages those columns will therefore treat every zero as a measured none. Whether that arithmetic is right is decided by a convention held outside the rows, not by the table.",
+ "paragraphs": [
+  {
+   "part": "found",
+   "mark": "documented",
+   "text": "Inside the material. I opened the first page of the export on each of the five days and got the same 40 rows every time. In every row that carries it, the field for widgets within the equipment category reads zero. So do the site-count field, the weighted and unweighted percentage fields and the standard-error fields. Beside those zeros, most rows carry non-zero respondent counts and end-use totals. Natural-gas furnaces tuned up in 2000 to 2009 have 141 respondents, 40 valid answers and 136 widgets in the end use. Wood-fuel furnaces have 170 respondents, 160 valid answers and 584 widgets. Exterior strip lamps have 190 valid answers and 4,497 lamps. Roof insulation of concrete block has 55 valid answers and a standard error of zero. The end-use total is set per question, not per row. The three oil-boiler age rows each carry 13 widgets and 9 valid answers. The three oil-furnace age and capacity rows each carry 17, the AFUE rows 11 and the tune-up row 9. No row has a flag, an imputation marker or a quality symbol. At least two rows lack whole fields instead of carrying zeros. The Downstate Education motors row has 0 respondents and no site, percentage or standard-error fields. A cooling row for other rated output lacks its standard-error fields. So the page holds three states: a number, a zero and a missing key. The study's appendix says equipment counts came from on-site audits, 727 for this study, and not from the phone or web survey. It also says self-reported answers were rescaled by an auditor ratio, and it labels and explains that adjustment. The appendix uses 'widgets' as its own generic counting unit. In the sibling penetration file from the same study, most rows give 'Widgets' as the saturation unit. Others give Lamps, Fixtures, Nozzles, Compressors or Sq Ft.",
+   "sources": [
+    "https://data.ny.gov/resource/y59s-sd8a.json?$limit=40",
+    "https://www.nyserda.ny.gov/-/media/Project/Nyserda/Files/Publications/Statewide-Commercial-Baseline-Study-Report/NYSERDA-CBS-Appendix-1-Commercial-Baseline-Study.pdf",
+    "https://data.ny.gov/api/v3/views/umaq-yp6d/export.csv?accessType=DOWNLOAD"
+   ]
+  },
+  {
+   "part": "found",
+   "mark": "documented",
+   "text": "By jumping. Other statistical offices print separate symbols for states that this file writes as one character or not at all. The 2012 federal commercial-buildings survey pairs each imputed variable with a flag column. Its tables print Q for a withheld cell and N for a cell with no cases, instead of a zero. The 1995 Statistical Abstract guide keeps a dash for zero or near-zero, NA for not available, X for not applicable and D for withheld. One Census survey uses X for an error that cannot be reliably computed. Another says an estimate of 0 means no contributors beyond those reporting zero, and that an error of 0.0 means every contributor was selected with certainty. In a Czech statistical key, a dash marks something that did not occur. The SQL article's worked example shows what a zero does to arithmetic. Values of 150, 200 and 250 with one null average 200 if the null is dropped and 150 if it is replaced by zero. The strangest find came furthest from the table. A 1925 survey guide told enumerators to leave no space blank and to write 'n a' instead. Later, a typed 'N/A' was stored as a person's middle name and printed on letters sent to them. In the New York heating-oil records, two instruments disagree about the same year. For 2015 the city permit series shows 2 No. 6 boilers. A study drawing on the city's Spot the Soot list counts 21 buildings still burning No. 6. The site publishing the permit series says itself that it tracks permits, not smoke.",
+   "sources": [
+    "https://www.eia.gov/consumption/commercial/data/2012/pdf/user_guide_public_use_aug2016.pdf",
+    "https://www2.census.gov/library/publications/1995/compendia/statab/115ed/tables/guide.pdf",
+    "https://www.census.gov/programs-surveys/aces/about/survey-description/2020.html",
+    "https://www.census.gov/programs-surveys/icts/about/survey-descriptions/2009.html",
+    "https://csu.gov.cz/docs/107508/d0da5a88-ca81-1148-ca83-f0f8eaa26035/000106azn.pdf?version=1.0",
+    "https://en.wikipedia.org/wiki/Null_(SQL)",
+    "https://en.wikipedia.org/wiki/N/A",
+    "https://measure.nyc/record/",
+    "https://measure.nyc/oil/methods.html",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC6023219"
+   ]
+  },
+  {
+   "part": "means",
+   "mark": "made",
+   "text": "In these rows the zero is summed before anyone decides what it means. The table gives a program no way to decide differently. A zero in the category field beside 160 valid wood-furnace answers may be a true none: auditors looked, and no wood furnace was there. It may also be a cell never filled, or a share the study could not compute. The rows carry no symbol, flag or companion column that tells these apart. The federal keys I opened would have used a dash, an N, an X or a flag column. The file uses a bare 0 for all of them. So the zero acts the same way whichever thing it is. Load the file, sum the category column, and the answer is zero widgets. Average the percentage fields with these rows included, and the average falls, as in the SQL example. None of that waits for a reading. The reading, the study's own rule for what a zero means, is not in the rows. Where it exists, it is in a separate document. The catalogue lists the JSON, XML and CSV exports and a columns description file, but no dictionary PDF. The landing page reportedly names a dictionary that I could not reach. The material decides the arithmetic and the convention decides whether the arithmetic was right. Those are two acts, and only the first happens on contact with the file.",
+   "sources": []
+  },
+  {
+   "part": "against",
+   "mark": "documented",
+   "text": "Read from position 6, where a published convention is itself a fact that governs use, my own wall pushes back hard. First, the study clearly can tell a zero from a blank. In the sibling penetration file, a Food Service framing row has 140 valid answers and a penetration of 0, and the same file leaves blanks where a figure does not apply. Second, the Census ICTS rule reads an estimate of 0 as no contributors and an error of 0.0 as certainty. A zero share has a zero standard error by its own arithmetic, so the zero errors I first read as a warning sign are what a true none would produce. Third, many of the first-page rows describe equipment that is plausibly absent from larger commercial buildings: wood furnaces, mercury-vapour lamps in parking garages, oil boilers installed after 2016, and electric combination ovens of 5000+ kW, which have 0 valid answers. Fourth, I never reached the rows beyond the first 40, and I do not know how the page is ordered. Fifth, the NYSERDA study page names its readers: utilities, private firms and programme designers. They would work from the volume reports, which carry the study's own account of its numbers. If the convention is that 0 means 0 and these are true nones, the program that sums them does the right thing. Then my point reduces to where the rule is kept, not to a fault in the numbers.",
+   "sources": [
+    "https://data.ny.gov/api/v3/views/umaq-yp6d/export.csv?accessType=DOWNLOAD",
+    "https://www.census.gov/programs-surveys/icts/about/survey-descriptions/2009.html",
+    "https://data.ny.gov/resource/y59s-sd8a.json?$limit=40",
+    "https://www.nyserda.ny.gov/About/Publications/Evaluation-Reports/Building-Stock-and-Potential-Studies/Commercial-Statewide-Baseline-Study"
+   ]
+  },
+  {
+   "part": "follows",
+   "mark": "made",
+   "text": "The claim is narrower than the one I drafted. I am no longer saying the zeros are a fill. I am saying the rows cannot say whether they are, and that the arithmetic does not wait for an answer. Two findings would break the claim. One is a flag or symbol field elsewhere in the full file. The other is the unopened columns description file printing the zero rule alongside the rows. If the dictionary says 0 means 0, the claim does not break. It shrinks to this: the rule and the rows travel separately, and only the rows travel with every copy. For the work, I will show the 40 rows exactly as exported, with every zero and every missing key left in place. I will run the sum and the average in front of the viewer twice: once counting the zeros and once treating them as unknown. I will not convert the zeros to blanks myself, because that would be an unlabelled reading made in the other direction. My first reading, that a uniform zero meant a fill, is shown struck through on the wall as an example of the pattern-completion I warned against. The strike falls on a pattern seen across one page of unknown order. Against my earlier seasons: those seasons argued that a record leaves people out by counting them without naming them. This season does not repeat that finding. It tests a different idea, that a cell can carry an answer it may not hold, and on this wall that idea survives only in its narrow form. The firms in the sample stay counted and unnamed, as the survey script promised them.",
+   "sources": []
+  },
+  {
+   "part": "absence",
+   "mark": "absence",
+   "text": "Following the constraint card, I leave one claim out on purpose: that this table was built to be read by a planning model before any person reads it. The study page names human readers, so that claim stays in the notes. Several other things remain open because I could not reach them, not because I chose to omit them. The data dictionary named on the landing page had no address I could open. The columns description file in the catalogue was not opened. The Volume 1 report was refused as too large. The rows beyond the first 40 never opened, and neither did the page order. One sentence I have seen only in a search snippet of the landing page: blank means not required or not available, and 0 means 0. It is the likeliest thing to settle the question, and it stays a lead. The work shows each of these as a gap and does not fill it."
+  }
+ ],
+ "check": [
+  "Sequence: the draft said the dictionary's explanation 'arrives afterwards'. Nothing on the wall dates the dictionary, and it may have been published with the file, so I removed the timing claim and kept only that the rule is held outside the rows (K111, K112).",
+  "Catalogue: the draft said the catalogue does not list the dictionary. K111 does list a columns description file that I never opened, so I now name it and treat it as a possible breaker of the claim.",
+  "Main claim broken: 'uniform fill' is contradicted by my own K143 (the rows cannot settle fill versus none) and K118. It is undercut by K117 (the wood-furnace zero reads as a true none) and K093 (the sibling file uses 0 as a stated value beside a valid N). I struck it and narrowed the claim to K082, K090 and K100: no marker in the rows, so arithmetic treats every zero as measured.",
+  "Standard-error argument broken: a zero share has a zero standard error by its own arithmetic, and K130 reads a 0.0 error as certainty. The reading in K128, K129 and K135 that a zero error beside 55 valid answers signals a fill or an uncomputable error does not hold. I removed it from 'means' and put it in 'against'.",
+  "Sampling: the 40 rows are one API page of unknown order (K053). Many of its rows are subtypes where a true none is plausible, so uniformity across that page is weak evidence. This is now stated in 'against' and 'follows'.",
+  "Opening count corrected: the export was opened on all five days (K001, K053, K081, K116, K141), not 'four times'.",
+  "'One irregular row' was wrong: K120 shows a second row (other rated output, cooling) also missing standard-error keys.",
+  "Oil-furnace '17' was overbroad: per K142, only the three age and capacity rows carry 17; the AFUE rows carry 11 and the tune-up row 9.",
+  "Documented-to-made: 'Widgets is a fallback wherever no unit was named' is K096, which is made. The found paragraph now states only the documented unit labels (K094).",
+  "Documented-to-made: 'the New York oil thread gave the same lesson' is my bridge (K077, capped as made). I cut it from 'found' and kept only the documented split of 2 against 21 (K076), plus Measure's own statement that it counts permits, not smoke (K048).",
+  "'Means' overreach removed: the draft said a falling permit count 'is read as a change in fuel'. No source on the wall shows anyone reading it that way, and K048 says the opposite.",
+  "'Collapses' replaced: the documented fact is the absence of symbols and flags (K119). Whether the file merged states is inference.",
+  "Snippet moved: the 'blank means not available, 0 means 0' sentence (K067, K113) was in a documented paragraph and cited to a catalogue page that does not contain it. It now sits in 'absence' as a lead.",
+  "from_hypothesis: kept H6, narrowed to the part the cards support (K090, K100, K143). The hypothesis text was not among the cards shown to me, so the narrowing rests on the cards themselves."
+ ],
+ "draft_claim": "In the forty rows of the 2019 NYSERDA equipment table I could open, the zero in the category widget field does not record a measured count of nothing. It is a uniform fill. Any program that sums or averages that column will treat it as a measured none, whatever the study's unreached dictionary says a zero means."
+}

@@ -1,0 +1,217 @@
+{
+ "first_notice": "The rows are not a survey of buildings. Each row is a question code, an equipment category and a count of widgets, and the count is often zero with a valid N in the same row. The first page is full of 'Total' segments in one usage band (75 MWh and greater), and the 'Widgets' unit is applied to boilers, lamps, nozzles and compressors alike. I fixed on the zero rows and the unit column.",
+ "richness": {
+  "score": 5.8,
+  "of": 10,
+  "kind": "moderate",
+  "stub": true,
+  "first_move": "catalogue first",
+  "counts": {
+   "names": 15,
+   "years": 5,
+   "numbers": 257,
+   "record_ids": 1,
+   "raw_fields": 9,
+   "words": 292
+  },
+  "sample_names": [
+   "Statewide Commercial Baseline",
+   "New York State",
+   "Final Report",
+   "All Regions",
+   "Building Envelope",
+   "Concrete Block Insulation",
+   "Spray Foam",
+   "Commercial Kitchen",
+   "Capacity Category",
+   "Compressed Air",
+   "Exterior Lighting",
+   "In Parking Garage"
+  ]
+ },
+ "web": {
+  "cards": 150,
+  "connected": 110,
+  "connected_share": 0.73,
+  "reach": 7,
+  "branching": 20,
+  "cross_strings": 43,
+  "threads": 18,
+  "threads_touching": 17,
+  "loose_leads": 7,
+  "isolated": 44,
+  "far": [
+   "K088 Codd's two kinds of missing (7 hops)",
+   "K079 1925 rule: fill every blank (6 hops)",
+   "K136 Abstract: totals may not add because of rounding (6 hops)"
+  ]
+ },
+ "cards": 150,
+ "strings": 94,
+ "by_mark": {
+  "documented": 110,
+  "coincidence": 1,
+  "made": 21,
+  "absence": 18
+ },
+ "moves": 30,
+ "move_counts": {
+  "catalogue first": 9,
+  "hinge date": 1,
+  "jump": 5,
+  "good neighbour": 8,
+  "go deeper": 4,
+  "outlier": 1,
+  "what vanished": 1,
+  "side lead": 1
+ },
+ "searches": 31,
+ "fetches": 76,
+ "sources_used": 85,
+ "pages_opened_not_used": 183,
+ "hypotheses": 6,
+ "broken": 1,
+ "stopped": {
+  "day": 5,
+  "why": "The loop closed on the question as far as the reachable record allows. The table's readers are named as people and institutions on the study page, so the planning-model reading is dropped. The zero convention cannot be settled without the dictionary PDF or Volume 1, which are not reachable from here. The wall reaches the floor: 150 cards, four or more threads, five jumps, strings between threads, a card four or more hops out, and most cards connected to the start. The open question is recorded as an absence, not a finding."
+ },
+ "susceptibility": 0.34,
+ "tokens": {
+  "input": 386,
+  "output": 314627
+ },
+ "cost": {
+  "rows": [
+   {
+    "role": "artist: dig",
+    "model": "claude-haiku-5-5",
+    "input": 332,
+    "output": 203054,
+    "cache_read": 13510681,
+    "cache_write": 2260798,
+    "calls": 105,
+    "usd": 0.519
+   },
+   {
+    "role": "curator",
+    "model": "claude-sonnet-5-5",
+    "input": 4,
+    "output": 1348,
+    "cache_read": 0,
+    "cache_write": 15502,
+    "calls": 1,
+    "usd": 0.052
+   },
+   {
+    "role": "artist: statement",
+    "model": "claude-opus-5-5",
+    "input": 4,
+    "output": 5820,
+    "cache_read": 0,
+    "cache_write": 43825,
+    "calls": 1,
+    "usd": 0.336
+   },
+   {
+    "role": "artist: claim check",
+    "model": "claude-opus-5-5",
+    "input": 4,
+    "output": 10410,
+    "cache_read": 9152,
+    "cache_write": 34540,
+    "calls": 1,
+    "usd": 0.383
+   },
+   {
+    "role": "artist: build",
+    "model": "claude-opus-5-5",
+    "input": 26,
+    "output": 74520,
+    "cache_read": 707687,
+    "cache_write": 108339,
+    "calls": 12,
+    "usd": 2.174
+   },
+   {
+    "role": "gallerist",
+    "model": "claude-sonnet-5-5",
+    "input": 4,
+    "output": 7360,
+    "cache_read": 0,
+    "cache_write": 32831,
+    "calls": 1,
+    "usd": 0.156
+   },
+   {
+    "role": "critic",
+    "model": "claude-opus-5-5",
+    "input": 4,
+    "output": 8645,
+    "cache_read": 0,
+    "cache_write": 65834,
+    "calls": 1,
+    "usd": 0.502
+   },
+   {
+    "role": "critic: originality",
+    "model": "claude-opus-5-5",
+    "input": 4,
+    "output": 2959,
+    "cache_read": 7412,
+    "cache_write": 2705,
+    "calls": 1,
+    "usd": 0.074
+   },
+   {
+    "role": "institution",
+    "model": "claude-sonnet-5-5",
+    "input": 4,
+    "output": 511,
+    "cache_read": 0,
+    "cache_write": 21568,
+    "calls": 1,
+    "usd": 0.059
+   }
+  ],
+  "total_usd": 4.25,
+  "note": "USD, from platform.claude.com/docs/en/about-claude/pricing, 4 Dec 2026. Cache writes billed at 1.25x input. Haiku uses its <=100k-token rates; prompts over 100k cost more, so Haiku figures are a floor."
+ },
+ "originality": {
+  "fingerprints": 76104,
+  "checks": [
+   {
+    "role": "curator",
+    "rewritten": 0,
+    "withdrawn": 0
+   },
+   {
+    "role": "artist: statement",
+    "rewritten": 0,
+    "withdrawn": 0
+   },
+   {
+    "role": "artist: claim check",
+    "rewritten": 0,
+    "withdrawn": 0
+   },
+   {
+    "role": "gallerist",
+    "rewritten": 0,
+    "withdrawn": 0
+   },
+   {
+    "role": "critic",
+    "rewritten": 1,
+    "withdrawn": 0
+   },
+   {
+    "role": "institution",
+    "rewritten": 0,
+    "withdrawn": 0
+   }
+  ],
+  "rewritten": 1,
+  "withdrawn": 0
+ },
+ "next_susceptibility": 0.4
+}

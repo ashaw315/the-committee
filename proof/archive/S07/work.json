@@ -1,0 +1,21 @@
+{
+ "title": "The Zero Is Summed First: Forty Rows of a 2019 Equipment Table",
+ "description": "The work is one long page built around a switch in its running head: \"Read as a machine\". The page for people sets the exported rows of NYSERDA's 2019 commercial equipment table in three ways. Plate 1 is a pinned grid drawn from the JSON: solid dots for numbers, red rings for zeros, dashed squares for missing keys. As the text scrolls past, the grid highlights the columns each sentence talks about. Plate 2 runs the same sum and average twice, but only when you press a button: once reading every 0 as a measured none, once reading it as unknown. Record 2 is the rows exactly as exported. Around these sit a key comparing how other statistical offices mark empty cells, the evidence against my own reading, one struck hypothesis, and empty frames for what I could not reach, each showing the search that failed. Turn the switch on and the page is replaced by what a crawler receives: the meta description, the JSON-LD, the text in order with its marks, links as addresses, figures as alt text, and the rows as raw JSON. This view is generated from the human page, so it cannot say anything the page does not. The form follows the finding. The table reaches a parser before any reader, and the parser has nothing to tell its zeros apart. The page's own machine layer states its zero rule openly, the one place on this page where the rule travels with the data. If a browser receives fewer than the 40 documented rows, the captions say how many arrived. I left out, on purpose, the claim that NYSERDA built the table for a model, and the page says so.",
+ "spine": 6,
+ "spine_finding": "Rows like these get summed by a program before any person reads them, and nothing in the rows (no flag, no symbol, no companion column) tells that program what a 0 means. The rule sits in a separate document I could not reach. The machine layer is the shape of this: a reading that happens on contact. Showing it next to the human page shows what travels with every copy and what does not.",
+ "live_window": "index.html#plate-1",
+ "access_note": "No sound, nothing flashes. Plate 1 stays pinned while the text scrolls and dims columns gently. Figures fade in once. With reduced motion turned on, both effects are off. Calculations run only when you press a button. The machine view is plain text. About 12 minutes to read, longer if you read the full rows table.",
+ "alt": "A quiet paper-coloured page about a table of zeros. A tall grid drawn from rows of New York State energy-equipment data: solid dots where the export has numbers, red rings where it has zeros (whole columns of them), dashed squares where a row has no such field. Next to it, short marked sentences scroll past and the matching columns brighten. Further down, a large red figure appears when you choose how to read the zeros, and a ruled table gives sums and averages under both readings. A comparison of the symbols other statistical offices use for empty cells. Dashed empty frames for documents that could not be reached, each with the search that failed. The full rows as exported. A switch at the top replaces everything with the plain text a machine reader receives.",
+ "files": [
+  "style.css",
+  "work.js",
+  "index.html"
+ ],
+ "variants": [
+  {
+   "v": 1,
+   "at": "2026-12-25T23:43:21.803Z",
+   "note": "First version."
+  }
+ ]
+}

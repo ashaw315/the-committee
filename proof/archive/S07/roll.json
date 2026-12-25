@@ -1,0 +1,99 @@
+{
+ "season": 7,
+ "seed": 3485894903,
+ "door": "gov_dataset",
+ "item": {
+  "title": "Statewide Commercial Baseline Study of New York Characteristics of Energy Using Equipment: 2019",
+  "url": "https://data.ny.gov/d/y59s-sd8a",
+  "summary": "The overall objective of the Statewide Commercial Baseline research was to understand the existing commercial building stock in New York State and associated energy use, including the characteristics of energy using equipment. This dataset provides all equipment and business characteristics that can be presented as a distribution, such as the percent of split systems that are under 5 tons of cooling capacity and the percent of split systems that are 5 tons and over, or the percent of boilers that are condensing. All supporting summary statistics are also provided. For more information, see the Final Report at https://www.nyserda.ny.gov/About/Publications/Building-Stock-and-Potential-Studies/Commercial-Statewide-Baseline-Study\n\nNYSERDA offers objective information and analysis, innovative p",
+  "raw": {
+   "domain": "data.ny.gov",
+   "attribution": "New York State Energy Research and Development Authority (NYSERDA)",
+   "updatedAt": "2026-09-29T21:31:19.000Z",
+   "createdAt": "2020-10-28T18:46:10.000Z",
+   "columns": [
+    "Region",
+    "Survey Type",
+    "Equipment Category",
+    "Valid N for Total Widgets",
+    "Valid N (Respondents)",
+    "Segment",
+    "Question",
+    "Sites with Response",
+    "Weighted % with Response",
+    "Standard Error",
+    "Usage Category",
+    "End-Use Category",
+    "Sub-type Equipment Category",
+    "Total N (Respondents)",
+    "Unweighted % with Response",
+    "Unit",
+    "Total Widgets in Enduse",
+    "Widgets in Enduse-Category",
+    "% of Equipment (Unweighted)",
+    "% of Equipment (Weighted)",
+    "Standard Error of % of Equipment"
+   ],
+   "category": "Energy & Environment",
+   "resources": [
+    {
+     "name": "Statewide Commercial Baseline Study of New York Characteristics of Energy Using Equipment: 2019 (first rows)",
+     "url": "https://data.ny.gov/resource/y59s-sd8a.json?$limit=40",
+     "format": "JSON"
+    },
+    {
+     "name": "Statewide Commercial Baseline Study of New York Characteristics of Energy Using Equipment: 2019 (CSV)",
+     "url": "https://data.ny.gov/api/views/y59s-sd8a/rows.csv?accessType=DOWNLOAD",
+     "format": "CSV"
+    }
+   ],
+   "offset": 4106,
+   "of": 10000
+  }
+ },
+ "fault": null,
+ "primary": {
+  "what": "data file \"Statewide Commercial Baseline Study of New York Characteristics of Energy Using Equipment: 2019 (first rows)\" (JSON)",
+  "url": "https://data.ny.gov/resource/y59s-sd8a.json?$limit=40",
+  "text": "[{\"survey_type\":\"Site\",\"region\":\"All Regions\",\"segment\":\"Total\",\"usage_category\":\"75 MWh and Greater\",\"end_use_category\":\"Building Envelope\",\"question\":\"be6\",\"equipment_category\":\"Roof Insulation_Insulation Type\",\"sub_type_equipment_category\":\"Concrete Block Insulation\",\"total_n_respondents\":\"81\",\"valid_n_respondents\":\"55\",\"sites_with_response\":\"0\",\"unweighted_with_response\":\"0\",\"weighted_with_response\":\"0\",\"standard_error\":\"0\",\"valid_n_for_total_widgets\":\"0\",\"total_widgets_in_enduse\":\"0\"}\n,{\"survey_type\":\"Site\",\"region\":\"All Regions\",\"segment\":\"Total\",\"usage_category\":\"75 MWh and Greater\",\"end_use_category\":\"Building Envelope\",\"question\":\"be6\",\"equipment_category\":\"Walls Insulation_Insulation Type\",\"sub_type_equipment_category\":\"Loose-Fill\",\"total_n_respondents\":\"76\",\"valid_n_respondents\":\"44\",\"sites_with_response\":\"0\",\"unweighted_with_response\":\"0\",\"weighted_with_response\":\"0\",\"standard_error\":\"0\",\"valid_n_for_total_widgets\":\"0\",\"total_widgets_in_enduse\":\"0\"}\n,{\"survey_type\":\"Site\",\"region\":\"All Regions\",\"segment\":\"Total\",\"usage_category\":\"75 MWh and Greater\",\"end_use_category\":\"Building Envelope\",\"question\":\"be6\",\"equipment_category\":\"Floor Insulation_Insulation Type\",\"sub_type_equipment_category\":\"Spray Foam\",\"total_n_respondents\":\"12\",\"valid_n_respondents\":\"9\",\"sites_with_response\":\"0\",\"unweighted_with_response\":\"0\",\"weighted_with_response\":\"0\",\"standard_error\":\"0\",\"valid_n_for_total_widgets\":\"0\",\"total_widgets_in_enduse\":\"0\"}\n,{\"survey_type\":\"Site\",\"region\":\"All Regions\",\"segment\":\"Total\",\"usage_category\":\"75 MWh and Greater\",\"end_use_category\":\"Commercial Kitchen\",\"question\":\"ce12\",\"equipment_category\":\"Cooking Equipment_Combination Ovens\",\"sub_type_equipment_category\":\"Other\",\"total_n_respondents\":\"49\",\"valid_n_respondents\":\"25\",\"sites_with_response\":\"0\",\"unweighted_with_response\":\"0\",\"weighted_with_response\":\"0\",\"standard_error\":\"0\",\"unit\":\"Widgets\",\"valid_n_for_total_widgets\":\"25\",\"total_widgets_in_enduse\":\"37\",\"widgets_in_enduse_category\":\"0\",\"pct_of_equipment_unweighted\":\"0\",\"pct_of_equipment_weighted\":\"0\",\"standard_error_of_of_equipment\":\"0\"}\n,{\"survey_type\":\"Site\",\"region\":\"All Regions\",\"segment\":\"Total\",\"usage_category\":\"75 MWh and Greater\",\"end_use_category\":\"Commercial Kitchen\",\"question\":\"ce18\",\"equipment_category\":\"Cooking Equipment_Dishwasher_Temperature_Booster Fuel\",\"sub_type_equipment_category\":\"Other\",\"total_n_respondents\":\"31\",\"valid_n_respondents\":\"24\",\"sites_with_response\":\"0\",\"unweighted_with_response\":\"0\",\"weighted_with_response\":\"0\",\"standard_error\":\"0\",\"unit\":\"Widgets\",\"valid_n_for_total_widgets\":\"24\",\"total_widgets_in_enduse\":\"27\",\"widgets_in_enduse_category\":\"0\",\"pct_of_equipment_unweighted\":\"0\",\"pct_of_equipment_weighted\":\"0\",\"standard_error_of_of_equipment\":\"0\"}\n,{\"survey_type\":\"Site\",\"region\":\"All Regions\",\"segment\":\"Total\",\"usage_category\":\"75 MWh and Greater\",\"end_use_category\":\"Commercial Kitchen\",\"question\":\"ce6\",\"equipment_category\":\"Cooking Equipment_Commercial Fryers_Electric_Wattage Category\",\"sub_type_equipment_category\":\"1000-4999.9 kW\",\"total_n_respondents\":\"10\",\"valid_n_respondents\":\"2\",\"sites_with_response\":\"0\",\"unweighted_with_response\":\"0\",\"weighted_with_response\":\"0\",\"standard_error\":\"0\",\"unit\":\"Widgets\",\"valid_n_for_total_widgets\":\"2\",\"total_widgets_in_enduse\":\"3\",\"widgets_in_enduse_category\":\"0\",\"pct_of_equipment_unweighted\":\"0\",\"pct_of_equipment_weighted\":\"0\",\"standard_error_of_of_equipment\":\"0\"}\n,{\"survey_type\":\"Site\",\"region\":\"All Regions\",\"segment\":\"Total\",\"usage_category\":\"75 MWh and Greater\",\"end_use_category\":\"Commercial Kitchen\",\"question\":\"ce6\",\"equipment_category\":\"Cooking Equipment_Combination Ovens_Electric\",\"sub_type_equipment_category\":\"1000-4999.9 kW\",\"total_n_respondents\":\"3\",\"valid_n_respondents\":\"0\",\"sites_with_response\":\"0\",\"unweighted_with_response\":\"0\",\"weighted_with_response\":\"0\",\"unit\":\"Widgets\",\"valid_n_for_total_widgets\":\"0\",\"total_widgets_in_enduse\":\"0\",\"widgets_in_enduse_category\":\"0\",\"pct_of_equipment_unweighted\":\"0\",\"pct_of_equipment_weighted\":\"0\"}\n,{\"survey_type\":\"Site\",\"region\":\"All Regions\",\"segment\":\"Total\",\"usage_category\":\"75 MWh and Greater\",\"end_use_category\":\"Commercial Kitchen\",\"question\":\"ce6\",\"equipment_category\":\"Cooking Equipment_Combination Ovens_Electric_Wattage Category\",\"sub_type_equipment_category\":\"5000+ kW\",\"total_n_respondents\":\"3\",\"valid_n_respondents\":\"0\",\"sites_with_response\":\"0\",\"unweighted_with_response\":\"0\",\"weighted_with_response\":\"0\",\"unit\":\"Widgets\",\"valid_n_for_total_widgets\":\"0\",\"total_widgets_in_enduse\":\"0\",\"widgets_in_enduse_category\":\"0\",\"pct_of_equipment_unweighted\":\"0\",\"pct_of_equipment_weighted\":\"0\"}\n,{\"survey_type\":\"Site\",\"region\":\"All Regions\",\"segment\":\"Total\",\"usage_category\":\"75 MWh and Greater\",\"end_use_category\":\"Commercial Kitchen\",\"question\":\"ce7\",\"equipment_category\":\"Cooking Equipment_Commercial Fryers_Gas_Input Capacity Category\",\"sub_type_equipment_category\":\"0-49,999 BTU/hr\",\"total_n_respondents\":\"61\",\"valid_n_respondents\":\"16\",\"sites_with_response\":\"0\",\"unweighted_with_response\":\"0\",\"weighted_with_response\":\"0\",\"standard_error\":\"0\",\"unit\":\"Widgets\",\"valid_n_for_total_widgets\":\"16\",\"total_widgets_in_enduse\":\"30\",\"widgets_in_enduse_category\":\"0\",\"pct_of_equipment_unweighted\":\"0\",\"pct_of_equipment_weighted\":\"0\",\"standard_error_of_of_equipment\":\"0\"}\n,{\"survey_type\":\"Site\",\"region\":\"All Regions\",\"segment\":\"Total\",\"usage_category\":\"75 MWh and Greater\",\"end_use_category\":\"Commercial Kitchen\",\"question\":\"ce7\",\"equipment_category\":\"Cooking Equipment_Griddles_Gas\",\"sub_type_equipment_category\":\"100,000-149,999 BTU/hr\",\"total_n_respondents\":\"43\",\"valid_n_respondents\":\"4\",\"sites_with_response\":\"0\",\"unweighted_with_response\":\"0\",\"weighted_with_response\":\"0\",\"standard_error\":\"0\",\"unit\":\"Widgets\",\"valid_n_for_total_widgets\":\"4\",\"total_widgets_in_enduse\":\"7\",\"widgets_in_enduse_category\":\"0\",\"pct_of_equipment_unweighted\":\"0\",\"pct_of_equipment_weighted\":\"0\",\"standard_error_of_of_equipment\":\"0\"}\n,{\"survey_type\":\"Site\",\"region\":\"All Regions\",\"segment\":\"Total\",\"usage_category\":\"75 MWh and Greater\",\"end_use_category\":\"Commercial Kitchen\",\"question\":\"ce7\",\"equipment_category\":\"Cooking Equipment_Convection Ovens_Gas_Input Capacity Category\",\"sub_type_equipment_category\":\"100,000-149,999 BTU/hr\",\"total_n_respondents\":\"38\",\"valid_n_respondents\":\"5\",\"sites_with_response\":\"0\",\"unweighted_with_response\":\"0\",\"weighted_with_response\":\"0\",\"standard_error\":\"0\",\"unit\":\"Widgets\",\"valid_n_for_total_widgets\":\"5\",\"total_widgets_in_enduse\":\"9\",\"widgets_in_enduse_category\":\"0\",\"pct_of_equipment_unweighted\":\"0\",\"pct_of_equipment_weighted\":\"0\",\"standard_error_of_of_equipment\":\"0\"}\n,{\"survey_type\":\"Site\",\"region\":\"All Regions\",\"segment\":\"Total\",\"usage_category\":\"75 MWh and Greater\",\"end_use_category\":\"Compressed Air\",\"question\":\"ca18\",\"equipment_category\":\"Compressed Air_Motor Size (HP)\",\"sub_type_equipment_category\":\"Over 150 HP\",\"total_n_respondents\":\"52\",\"valid_n_respondents\":\"33\",\"sites_with_response\":\"0\",\"unweighted_with_response\":\"0\",\"weighted_with_response\":\"0\",\"standard_error\":\"0\",\"unit\":\"Compressors\",\"valid_n_for_total_widgets\":\"33\",\"total_widgets_in_enduse\":\"49\",\"widgets_in_enduse_category\":\"0\",\"pct_of_equipment_unweighted\":\"0\",\"pct_of_equipment_weighted\":\"0\",\"standard_error_of_of_equipment\":\"0\"}\n,{\"survey_type\":\"Site\",\"region\":\"All Regions\",\"segment\":\"Total\",\"usage_category\":\"75 MWh and Greater\",\"end_use_category\":\"Compressed Air\",\"question\":\"ca25\",\"equipment_category\":\"Compressed Air_Nozzle_Size (in)\",\"sub_type_equipment_category\":\"1/4 in.\",\"total_n_respondents\":\"26\",\"valid_n_respondents\":\"4\",\"sites_with_response\":\"0\",\"unweighted_with_response\":\"0\",\"weighted_with_response\":\"0\",\"standard_error\":\"0\",\"unit\":\"Nozzles\",\"valid_n_for_total_widgets\":\"4\",\"total_widgets_in_enduse\":\"8\",\"widgets_in_enduse_category\":\"0\",\"pct_of_equipment_unweighted\":\"0\",\"pct_of_equipment_weighted\":\"0\",\"standard_error_of_of_equipment\":\"0\"}\n,{\"survey_type\":\"Site\",\"region\":\"All Regions\",\"segment\":\"Total\",\"usage_category\":\"75 MWh and Greater\",\"end_use_category\":\"Exterior Lighting\",\"question\":\"el11\",\"equipment_category\":\"Exterior Lighting_Mercury Vapor_Parking Garage\",\"sub_type_equipment_category\":\"In Parking Garage\",\"total_n_respondents\":\"4\",\"valid_n_respondents\":\"4\",\"sites_with_response\":\"0\",\"unweighted_with_response\":\"0\",\"weighted_with_response\":\"0\",\"standard_error\":\"0\",\"unit\":\"Lamps\",\"valid_n_for_total_widgets\":\"4\",\"total_widgets_in_enduse\":\"29\",\"widgets_in_enduse_category\":\"0\",\"pct_of_equipment_unweighted\":\"0\",\"pct_of_equipment_weighted\":\"0\",\"standard_error_of_of_equipment\":\"0\"}\n,{\"survey_type\":\"Site\",\"region\":\"All Regions\",\"segment\":\"Total\",\"usage_category\":\"75 MWh and Greater\",\"end_use_category\":\"Exterior Lighting\",\"question\":\"el3\",\"equipment_category\":\"Exterior Lighting_Non-Linear_Base Type\",\"sub_type_equipment_category\":\"Strip\",\"total_n_respondents\":\"213\",\"valid_n_respondents\":\"190\",\"sites_with_response\":\"0\",\"unweighted_with_response\":\"0\",\"weighted_with_response\":\"0\",\"standard_error\":\"0\",\"unit\":\"Lamps\",\"valid_n_for_total_widgets\":\"190\",\"total_widgets_in_enduse\":\"4497\",\"widgets_in_enduse_category\":\"0\",\"pct_of_equipment_unweighted\":\"0\",\"pct_of_equipment_weighted\":\"0\",\"standard_error_of_of_equipment\":\"0\"}\n,{\"survey_type\":\"Site\",\"region\":\"All Regions\",\"segment\":\"Total\",\"usage_category\":\"75 MWh and Greater\",\"end_use_category\":\"HVAC_Cooling\",\"question\":\"hc27\",\"equipment_category\":\"Chillers_Installed HP of Condenser Water Pump Motors\",\"sub_type_equipment_category\":\"0.5-.99 HP\",\"total_n_respondents\":\"25\",\"valid_n_respondents\":\"9\",\"sites_with_response\":\"0\",\"unweighted_with_response\":\"0\",\"weighted_with_response\":\"0\",\"standard_error\":\"0\",\"unit\":\"Widgets\",\"valid_n_for_total_widgets\":\"9\",\"total_widgets_in_enduse\":\"14\",\"widgets_in_enduse_category\":\"0\",\"pct_of_equipment_unweighted\":\"0\",\"pct_of_equipment_weighted\":\"0\",\"standard_error_of_of_equipment\":\"0\"}\n,{\"survey_type\":\"Site\",\"region\":\"All Regions\",\"segment\":\"Total\",\"usage_category\":\"75 MWh and Greater\",\"end_use_category\":\"HVAC_Cooling\",\"question\":\"hu46\",\"equipment_category\":\"Portable AC_Hardwired or Plugged In\",\"sub_type_equipment_category\":\"Hard Wired\",\"total_n_respondents\":\"5\",\"valid_n_respondents\":\"5\",\"sites_with_response\":\"0\",\"unweighted_with_response\":\"0\",\"weighted_with_response\":\"0\",\"standard_error\":\"0\",\"unit\":\"Widgets\",\"valid_n_for_total_widgets\":\"5\",\"total_widgets_in_enduse\":\"6\",\"widgets_in_enduse_category\":\"0\",\"pct_of_equipment_unweighted\":\"0\",\"pct_of_equipment_weighted\":\"0\",\"standard_error_of_of_equipment\":\"0\"}\n,{\"survey_type\":\"Site\",\"region\":\"All Regions\",\"segment\":\"Total\",\"usage_category\":\"75 MWh and Greater\",\"end_use_category\":\"HVAC_Cooling\",\"question\":\"hu46\",\"equipment_category\":\"Other_Hardwired or Plugged In\",\"sub_type_equipment_category\":\"Hard Wired\",\"total_n_respondents\":\"1\",\"valid_n_respondents\":\"1\",\"sites_with_response\":\"0\",\"unweighted_with_response\":\"0\",\"weighted_with_response\":\"0\",\"standard_error\":\"0\",\"unit\":\"Widgets\",\"valid_n_for_total_widgets\":\"1\",\"total_widgets_in_enduse\":\"1\",\"widgets_in_enduse_category\":\"0\",\"pct_of_equipment_unweighted\":\"0\",\"pct_of_equipment_weighted\":\"0\",\"standard_error_of_of_equipment\":\"0\"}\n,{\"survey_type\":\"Site\",\"region\":\"All Regions\",\"segment\":\"Total\",\"usage_category\":\"75 MWh and Greater\",\"end_use_category\":\"HVAC_Cooling\",\"question\":\"hu50\",\"equipment_category\":\"Other_Year of Unit\",\"sub_type_equipment_category\":\"2010-2016\",\"total_n_respondents\":\"1\",\"valid_n_respondents\":\"1\",\"sites_with_response\":\"0\",\"unweighted_with_response\":\"0\",\"weighted_with_response\":\"0\",\"standard_error\":\"0\",\"unit\":\"Widgets\",\"valid_n_for_total_widgets\":\"1\",\"total_widgets_in_enduse\":\"1\",\"widgets_in_enduse_category\":\"0\",\"pct_of_equipment_unweighted\":\"0\",\"pct_of_equipment_weighted\":\"0\",\"standard_error_of_of_equipment\":\"0\"}\n,{\"survey_type\":\"Site\",\"region\":\"All Regions\",\"segment\":\"Total\",\"usage_category\":\"75 MWh and Greater\",\"end_use_category\":\"HVAC_Cooling\",\"question\":\"hu50\",\"equipment_category\":\"Other_Year of Unit\",\"sub_type_equipment_category\":\"1990-1999\",\"total_n_respondents\":\"1\",\"valid_n_respondents\":\"1\",\"sites_with_response\":\"0\",\"unweight"
+ },
+ "constraint": {
+  "n": 5,
+  "name": "Leave one thing out",
+  "rule": "Omit something on purpose and say what it was.",
+  "after": "Perec"
+ },
+ "presentation": {
+  "chaos_dial": 6
+ },
+ "rolled_at": "2026-12-25T23:12:18.424Z",
+ "richness": {
+  "score": 5.8,
+  "of": 10,
+  "kind": "moderate",
+  "stub": true,
+  "first_move": "catalogue first",
+  "counts": {
+   "names": 15,
+   "years": 5,
+   "numbers": 257,
+   "record_ids": 1,
+   "raw_fields": 9,
+   "words": 292
+  },
+  "sample_names": [
+   "Statewide Commercial Baseline",
+   "New York State",
+   "Final Report",
+   "All Regions",
+   "Building Envelope",
+   "Concrete Block Insulation",
+   "Spray Foam",
+   "Commercial Kitchen",
+   "Capacity Category",
+   "Compressed Air",
+   "Exterior Lighting",
+   "In Parking Garage"
+  ]
+ }
+}
