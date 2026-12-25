@@ -28,4 +28,13 @@ The gallery-visit tool showed that the critic never looked at the work: it revie
 - It decides a gut verdict first, from six fixed phrases ("This fucking blows." to "Drop everything and go."), and the review must argue it. The coarse verdict the run uses follows from it.
 - Switch: `features.critic_sees_work`. Scorecard rows: the gut verdict, and how many screenshots it saw.
 
-To be relocked after one clean proof season (Season 6).
+Proof Season 6 ran clean with this change (critic saw 4 screenshots; gut verdict "Pretty good, actually.").
+
+Also before the relock, from the same review of what each member is given:
+
+- The gallerist and the institution see the work too (the same screenshots and page text), so the press release and the acquisition aren't written sight unseen.
+- The next season's artist hears the whole reception: the full review, the gut verdict, best and weakest, the institution's reasons. (Bug: it had been sent the review's "title", which the critic never writes, and only its first paragraph.)
+- The critic remembers what it argued: each earlier review's verdict, best and weakest.
+- The screenshots include a short walk: up to three of the work's own controls, used one after another, plus a third screen further down.
+
+To be relocked after one clean proof season (Season 7).

@@ -31,7 +31,7 @@ export async function lookAt(workDir) {
   try { ({ chromium } = await import("playwright")); } catch { return null; }
   const browser = await chromium.launch(), shots = [];
   try {
-    for (const [label, w, h, scrolls] of [["wide, first screen", 1440, 900, [0]], ["wide, further down", 1440, 900, [1.2, 3]], ["phone, first screen", 390, 844, [0]]]) {
+    for (const [label, w, h, scrolls] of [["wide, first screen", 1440, 900, [0]], ["wide, further down", 1440, 900, [1.2, 3, 5]], ["phone, first screen", 390, 844, [0]]]) {
       const page = await browser.newPage({ viewport: { width: w, height: h } });
       const errors = []; page.on("pageerror", e => errors.push(e.message));
       await page.goto(pathToFileURL(path.join(workDir, "index.html")).href, { waitUntil: "load", timeout: 30000 }).catch(() => {});
@@ -39,6 +39,28 @@ export async function lookAt(workDir) {
       for (const sc of scrolls) {
         await page.evaluate(y => window.scrollTo(0, y * innerHeight), sc); await page.waitForTimeout(700);
         shots.push({ label: sc ? `${label} (${sc} screens down)` : label, b64: (await page.screenshot({ type: "jpeg", quality: 70 })).toString("base64"), errors: [...errors] });
+      }
+      // Before the run: works built on interaction were judged only by their first state. On the wide screen, try up to
+      // three of the page's own controls (buttons, toggles, sliders, same-page links) and look after each.
+      if (label === "wide, first screen") {
+        const controls = await page.$$('button, [role="button"], summary, a[href^="#"]:not([href="#"]), select, input[type="range"], [tabindex="0"]');
+        let tried = 0;
+        for (const el of controls) {
+          if (tried >= 3) break;
+          try {
+            if (!(await el.isVisible())) continue;
+            const name = ((await el.innerText().catch(() => "")) || (await el.getAttribute("aria-label")) || (await el.evaluate(e => e.tagName.toLowerCase()))).trim().slice(0, 40);
+            const tag = await el.evaluate(e => e.tagName.toLowerCase() + (e.type ? ":" + e.type : ""));
+            await el.scrollIntoViewIfNeeded({ timeout: 2000 });
+            if (tag === "select") { const opts = await el.evaluate(e => [...e.options].map(o => o.value)); if (opts.length > 1) await el.selectOption(opts.at(-1)); }
+            else if (tag === "input:range") { await el.evaluate(e => { e.value = e.max || 100; e.dispatchEvent(new Event("input", { bubbles: true })); e.dispatchEvent(new Event("change", { bubbles: true })); }); }
+            else await el.click({ timeout: 2000 });
+            await page.waitForTimeout(900);
+            shots.push({ label: `wide, after using "${name}" (${tag})`, b64: (await page.screenshot({ type: "jpeg", quality: 70 })).toString("base64"), errors: [...errors] });
+            tried++;
+          } catch { /* a control that can't be used; try the next */ }
+        }
+        await page.evaluate(() => window.scrollTo(0, 0)).catch(() => {});
       }
       const overflow = await page.evaluate(() => document.documentElement.scrollWidth > innerWidth + 2).catch(() => false);
       if (overflow) shots.at(-1).errors.push("the page is wider than the screen (sideways scrolling)");

@@ -57,7 +57,9 @@ function previousSeasons(season) {
 
 function extrasFor(prev) {
   const last = prev.at(-1);
-  const reception = last ? `Critic: ${last.critic?.title || ""}. ${(last.critic?.review || [])[0] || ""}\nInstitution: ${last.institution?.decision || ""}. ${last.institution?.reasons || ""}` : "";
+  // Before the run: the artist hears the whole reception, not one paragraph (and the critic writes a headline, not a title).
+  const c = last?.critic, i = last?.institution;
+  const reception = last ? `Second Reading: "${c?.headline || c?.title || ""}". Verdict: ${c?.gut || c?.verdict || "?"}\n${(c?.review || []).join("\n").slice(0, 5000)}\nBest: ${c?.best || ""}\nWeakest: ${c?.weakest || ""}\nInstitution: ${i?.decision || ""}. ${[].concat(i?.reasons || []).join(" ")}${i?.notes ? `\nCatalogue notes: ${[].concat(i.notes).join(" ")}` : ""}` : "";
   const earlier = prev.map(p => `Season ${p.season}: ${p.work?.title || "?"}: argued from position ${p.statement?.position ?? "?"}. Claim: ${p.statement?.claim || p.statement?.title || ""}`).join("\n");
   return { reception, earlier };
 }
