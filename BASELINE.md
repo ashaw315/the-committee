@@ -40,3 +40,9 @@ Also before the relock, from the same review of what each member is given:
 Proof Season 7 ran clean with all of this (a public dataset, the first through the dataset door; critic saw 6 screenshots, including one after it pressed the work's "Read as a machine" switch; gallerist's release describes the plate "in the rendering I viewed"; critic leaned on two texts and followed up Season 6). It also found one bug, fixed before the relock: screenshots opened works as local files, which can't fetch their own data, and data files had been moved to R2, which refuses such fetches. Works are now screenshotted through a local web server and data files stay beside the page; pictures and video still go to R2.
 
 Relocked at `8553302`, 25 December 2026. Bug fixes only from here.
+
+## Reopened, 25 December 2026: the institution is cut
+
+Its yes or no duplicated the critic's judgment, with nothing riding on it. The Committee is now an artist, a gallerist (with its curator, who makes the Day 3 studio visit) and a critic. The critic's gut verdict now sets how far the next season's artist bends (susceptibility). Old seasons keep their institution records in the archive; the site no longer shows them.
+
+To be relocked after one clean proof season (Season 8).

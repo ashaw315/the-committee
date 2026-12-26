@@ -170,7 +170,7 @@ export function briefing(state, roll, extras) {
     leads ? `OPEN LEADS:\n${leads}` : "",
     moves ? `RECENT MOVES:\n${moves}` : "",
     extras.visit ? `TODAY THE CURATOR VISITED:\n${extras.visit}` : "",
-    state.visit?.taken_on_board && extras.day > 3 && state.features?.promises !== false ? `YOU TOLD THE CURATOR YOU WOULD TAKE THIS ON BOARD:\n${state.visit.taken_on_board}\n${state.promise ? `Recorded (Day ${state.promise.day}, ${state.promise.done ? "kept" : "not kept"}): ${state.promise.what}` : "Not yet done. Do it before Day 5 ends and record it with keep_promise; the institution will check."}` : "",
+    state.visit?.taken_on_board && extras.day > 3 && state.features?.promises !== false ? `YOU TOLD THE CURATOR YOU WOULD TAKE THIS ON BOARD:\n${state.visit.taken_on_board}\n${state.promise ? `Recorded (Day ${state.promise.day}, ${state.promise.done ? "kept" : "not kept"}): ${state.promise.what}` : "Not yet done. Do it before Day 5 ends and record it with keep_promise; the critic will check."}` : "",
     extras.day === 5 && state.features?.last_look !== false ? `TODAY: THE LAST LOOK. Before you finish, name the two or three pages that would most test the claim you are forming, the ones a hostile critic would open first, and open them. Record each with last_look, whatever it shows.${(state.last_look || []).length ? " Recorded so far: " + state.last_look.map(l => `${l.result} ${l.url}`).join("; ") : ""}` : ""
   ].filter(Boolean).join("\n\n");
 }

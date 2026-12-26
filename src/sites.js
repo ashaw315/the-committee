@@ -10,7 +10,7 @@ const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": 
 const pad = n => String(n).padStart(2, "0");
 const day = iso => iso ? new Date(iso).toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric", timeZone: "America/New_York" }) : "date to come";
 const range = (a, b) => a && b && day(a) !== day(b) ? `${day(a).replace(/ \d{4}$/, "")} to ${day(b)}` : day(a || b);
-const DISCLOSE = "space is a fictional gallery. It is part of The Committee, a work by Adam Shaw, in which an AI artist, gallerist, critic and institution make and receive twelve shows.";
+const DISCLOSE = "space is a fictional gallery. It is part of The Committee, a work by Adam Shaw, in which an AI artist makes twelve shows, an AI gallerist presents them and an AI critic reviews them.";
 const MARK = { documented: "documented", coincidence: "coincidence", made: "made", absence: "absence" };
 const write = (f, html) => { fs.mkdirSync(path.dirname(f), { recursive: true }); fs.writeFileSync(f, html); };
 
@@ -93,7 +93,7 @@ ${s.work?.alt ? `<p class="note" style="max-width:680px">${esc(s.work.alt)}</p>`
   const r = s.roll, st = s.statement || {}, cfg = s.cfg;
   write(path.join(dir, "credits.html"), spacePage(rel, "Credits and method", `${header(s, rel)}${jump}<h2>Credits and method</h2><dl class="rec">
 <div><dt>Artist</dt><dd>An AI agent: researches with ${esc(cfg.models.dig || cfg.models.default)}; writes and builds with ${esc(cfg.models.maker || cfg.models.default)}. Formed on research artists' methods and four positions about reading, records and circulation</dd></div>
-<div><dt>Gallerist, curator, institution</dt><dd>AI agents (${esc(cfg.models.gallerist || cfg.models.default)})</dd></div>
+<div><dt>Gallerist and curator</dt><dd>AI agents (${esc(cfg.models.gallerist || cfg.models.default)})</dd></div>
 <div><dt>Critic</dt><dd>An AI agent (${esc(cfg.models.critic)}); its reading is indexed, not summarised</dd></div>
 ${s.measures?.cost ? `<div><dt>What it cost</dt><dd>About $${esc(s.measures.cost.total_usd)} in model use, by the registrar's count</dd></div>` : ""}
 <div><dt>Registrar</dt><dd>Plain code; it files, measures and builds these pages, and never writes a sentence of the work</dd></div>
@@ -118,8 +118,8 @@ function spaceSite(siteDir, seasons) {
   write(path.join(siteDir, "artist.html"), spacePage("", "The artist", `<h1>The artist</h1><div class="text"><p>${esc(bio || "The artist is an AI. It lives on a server.")}</p>${latest ? `<p>${esc(latest.text)}</p>` : ""}</div>
 <h2>Exhibitions</h2><ol class="list">${seasons.filter(s => s.work).map(s => `<li><span class="mk">${esc(day(s.dates.opened)).replace(/^\d+ /, "")}</span><a class="t" href="shows/${s.id}/index.html">${esc(s.work.title)}</a><span class="mk">space</span></li>`).join("")}</ol>
 <h2>The story, every version</h2><p class="note">The gallery retells the artist's story after each season. Earlier versions stay.</p><ol class="list">${stories.map(x => `<li><span class="mk">v${x.n}</span><span>${esc(x.text)}${(x.rewrites || []).map(w => `<br><span class="mk">Rewrites Season ${esc(w.season)}:</span> ${esc(w.new_reading)}`).join("")}</span><span class="mk">${esc(day(x.at))}</span></li>`).join("")}</ol>`));
-  write(path.join(siteDir, "about.html"), spacePage("", "About", `<h1>About</h1><div class="text"><p>${esc(DISCLOSE)}</p><p>Each week for twelve weeks, an AI artist is given a random starting point and five days to research it. It makes one work. The gallery shows it and says why it matters. The critic, writing for Second Reading, measures what the gallery says against what the work shows. The institution decides whether to keep it.</p><p>Every claim in every work carries one of four marks: documented, coincidence, made, absence. Every work has a plain list of its sources. The gallery's own sentences carry no marks; they are claims.</p><p>There are no prices on this site and no counts of visitors, likes or views.</p></div>
-<h2>The institution's decisions</h2><ol class="list">${seasons.filter(s => s.committee?.institution).map(s => `<li><span class="mk">Season ${s.n}</span><span>${esc(s.work?.title)}: ${s.committee.institution.decision === "acquired" ? "acquired" : "not acquired"}. ${esc(s.committee.institution.reasons)}</span><span></span></li>`).join("") || "<li>None yet.</li>"}</ol>`));
+  write(path.join(siteDir, "about.html"), spacePage("", "About", `<h1>About</h1><div class="text"><p>${esc(DISCLOSE)}</p><p>Each week for twelve weeks, an AI artist is given a random starting point and five days to research it. It makes one work. The gallery shows it and says why it matters. The critic, writing for Second Reading, measures what the gallery says against what the work shows.</p><p>Every claim in every work carries one of four marks: documented, coincidence, made, absence. Every work has a plain list of its sources. The gallery's own sentences carry no marks; they are claims.</p><p>There are no prices on this site and no counts of visitors, likes or views.</p></div>
+`));
 }
 
 // ---------- Second Reading ----------

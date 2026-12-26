@@ -58,8 +58,8 @@ function previousSeasons(season) {
 function extrasFor(prev) {
   const last = prev.at(-1);
   // Before the run: the artist hears the whole reception, not one paragraph (and the critic writes a headline, not a title).
-  const c = last?.critic, i = last?.institution;
-  const reception = last ? `Second Reading: "${c?.headline || c?.title || ""}". Verdict: ${c?.gut || c?.verdict || "?"}\n${(c?.review || []).join("\n").slice(0, 5000)}\nBest: ${c?.best || ""}\nWeakest: ${c?.weakest || ""}\nInstitution: ${i?.decision || ""}. ${[].concat(i?.reasons || []).join(" ")}${i?.notes ? `\nCatalogue notes: ${[].concat(i.notes).join(" ")}` : ""}` : "";
+  const c = last?.critic;
+  const reception = last ? `Second Reading: "${c?.headline || c?.title || ""}". Verdict: ${c?.gut || c?.verdict || "?"}\n${(c?.review || []).join("\n").slice(0, 5000)}\nBest: ${c?.best || ""}\nWeakest: ${c?.weakest || ""}` : "";
   const earlier = prev.map(p => `Season ${p.season}: ${p.work?.title || "?"}: argued from position ${p.statement?.position ?? "?"}. Claim: ${p.statement?.claim || p.statement?.title || ""}`).join("\n");
   return { reception, earlier };
 }
@@ -116,7 +116,7 @@ async function step(client, season, n) {
     const committee = await day7({ client, root: ROOT, cfg, state, roll: state.roll, statementDoc: st, work, previous: prev, workDir: siteDir, look: !mock });
     A.file_once("committee.json", { visit: state.visit, ...committee });
     const m = measures(state);
-    m.next_susceptibility = nextSusceptibility(state.susceptibility, committee.institution, committee.critic);
+    m.next_susceptibility = nextSusceptibility(state.susceptibility, committee.critic);
     A.file_once("measures.json", m);
     A.file_once("wall.json", { cards: state.cards, strings: state.strings, hypotheses: state.hypotheses, leads: state.leads, trail: state.trail });
     const payload = { season, dates, roll: state.roll, first_notice: state.first_notice, question: state.question, cards: state.cards, strings: state.strings, trail: state.trail, hypotheses: state.hypotheses, jumps: state.jumps || [], media: state.media || [], statement: st, visit: state.visit, committee: { visit: state.visit, ...committee }, work };
@@ -124,7 +124,7 @@ async function step(client, season, n) {
     writePlainList(siteDir, payload);
     A.saveState(state);
     buildSites(OUT, path.join(OUT, "site"), cfg);
-    log(`  committee: ${committee.institution.decision}; susceptibility ${state.susceptibility} -> ${m.next_susceptibility}`);
+    log(`  committee: ${committee.critic.gut || committee.critic.verdict}; susceptibility ${state.susceptibility} -> ${m.next_susceptibility}`);
     const sc = scorecard(OUT, season, cfg); log(sc.failing.length ? `  scorecard: failing ${sc.failing.join(", ")}` : "  scorecard: all checked layers pass");
   }
   A.saveState(state);

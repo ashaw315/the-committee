@@ -51,7 +51,7 @@ async function askJSON(client, cfg, state, system, user, model, role = "other") 
 }
 
 export async function curatorVisit({ client, root, cfg, state, roll }) {
-  const system = prompt(root, "shared", "curator") + "\n\nPOSITION PAPER:\n" + position(root, "institution");
+  const system = prompt(root, "shared", "curator") + "\n\nPOSITION PAPER:\n" + position(root, "gallerist");
   const user = `Starting point: ${roll.item.title}. Constraint: ${roll.constraint.name}.\nArtist's question: ${state.question}\nArtist's susceptibility: ${state.susceptibility.toFixed(2)}\n\nTRAIL SO FAR:\n${trailText(state)}\n\nWALL SO FAR:\n${wallText(state)}`;
   const v = await ask(client, cfg, state, system, user, cfg.models.curator, "curator", fromStore(state));
   state.trail.push({ day: 3, kind: "visit", text: v.exchanges?.[0]?.text || "" });
@@ -117,7 +117,7 @@ export async function day7({ client, root, cfg, state, roll, statementDoc, work,
   const facts = `Research: ${state.cards.length} cards (${inside} from inside the primary material), ${state.strings.length} strings, ${new Set(state.cards.map(c => c.thread)).size} threads, ${(state.jumps || []).length} jumps, ${state.usage.fetches} pages fetched, ${state.usage.searches} searches. Hypotheses: ${state.hypotheses.map(h => `${h.id} ${h.status}: ${h.text}`).join(" | ")}${state.visit?.taken_on_board ? `\nThe artist told the curator it would take on board: ${state.visit.taken_on_board}. Afterwards: ${state.promise ? `${state.promise.done ? "kept" : "not kept"}: ${state.promise.what}` : "nothing recorded"}` : ""}${(state.last_look || []).length ? `\nLast look (pages the artist went back for before writing): ${state.last_look.map(l => `${l.result} ${l.url}: ${l.finding}`).join(" | ")}` : ""}`;
   const workText = `Title: ${work.title}\nForm: ${work.description}\nSpine: strategy ${work.spine} (${work.spine_finding || ""})${work.second ? `; second: strategy ${work.second} (${work.second_finding || ""})` : ""}\nAccess: ${work.access_note || ""}`;
   const stText = `${statementDoc.title} (argues from position ${statementDoc.position ?? "?"}, against ${statementDoc.against_position ?? "?"})\n${statementDoc.paragraphs.map(p => `[${p.mark}] ${p.text}`).join("\n")}`;
-  // Before the run (gallery-visit lesson): the gallerist, critic and institution look at the work itself, not only the artist's description of it.
+  // Before the run (gallery-visit lesson): the gallerist and critic look at the work itself, not only the artist's description of it.
   let shots = [], pageText = "";
   if (cfg.features?.critic_sees_work !== false && workDir && look) {
     try { shots = (await lookAt(workDir)) || []; } catch { shots = []; }
@@ -140,16 +140,16 @@ export async function day7({ client, root, cfg, state, roll, statementDoc, work,
   const c = await ask(client, cfg, state, prompt(root, "shared", "critic") + "\n\nPOSITION PAPER:\n" + position(root, "critic"),
     withWork(`Season ${state.season} of ${cfg.seasons}${every4 ? " (write the longer essay too)" : ""}${final ? " (final season: write the monograph essay)" : ""}.\nTHE WORK:\n${workText}\n\nTHE ARTIST'S STATEMENT:\n${stText}\n\nSPACE'S PRESS RELEASE:\n${release}\n\nSPACE'S EXHIBITION TEXT:\n${(g.exhibition_text || []).join("\n")}\n\n${facts}\n\nFrames:\n${wallText(state, 60)}\n\nThe dig:\n${trailText(state)}\n\nYOUR EARLIER REVIEWS:\n${priorReviews || "(none: this is the first)"}\n\nPASSAGES FROM YOUR READING:\n${passages.map(p => `[${p.id}] ${p.title}, p.${p.page}: ${p.text}`).join("\n\n") || "(no reading indexed yet; say so)"}\n\nEVERY CARD WITH ITS SOURCE (check here before you say something was or wasn't opened):\n${state.cards.map(c => `${c.id} [${c.mark}] ${c.title}${c.source ? " <" + c.source + ">" : " (no source)"}`).join("\n")}\n\nPAGES THE ARTIST ACTUALLY OPENED:\n${[...new Set(state.fetched || state.trail.filter(t => t.kind === "opened").map(t => t.url))].slice(0, 200).join("\n")}\n\nPAGES IT ONLY SAW IN SEARCH RESULTS (or failed to open):\n${[...new Set(state.opened)].filter(u => !wasFetched(state, u)).slice(0, 150).join("\n")}`), cfg.models.critic, "critic", either(fromStore(state), fromTexts(passages.map(p => p.text))));
   { const gg = gutOf(c.gut); if (gg) c.verdict = gg[1]; else if (c.gut) c.gut_unmatched = c.gut; }
-  const visit = state.visit ? state.visit.exchanges.map(e => `${e.speaker}: ${e.text}`).join("\n") : "";
-  const i = await ask(client, cfg, state, prompt(root, "shared", "institution") + "\n\nPOSITION PAPER:\n" + position(root, "institution"),
-    withWork(`THE WORK:\n${workText}\nStatement: ${statementDoc.title}. Claim: ${statementDoc.claim || ""}\n${facts}\nAlready in the collection or passed over:\n${previous.map(p => `Season ${p.season}, ${p.work?.title || "?"}: ${p.institution?.decision || "?"}`).join("\n") || "(nothing yet)"}\nCurator's studio visit:\n${visit}\nThe critic's review, "${c.headline || ""}":\n${(c.review || []).join("\n")}`), cfg.models.institution, "institution", fromStore(state));
-  return { gallerist: g, critic: { ...c, passages }, institution: i };
+  // 25 December 2026: the institution was cut. Its judgment duplicated the critic's with nothing riding on it.
+  return { gallerist: g, critic: { ...c, passages } };
 }
 
-// Susceptibility rises after a pass or a bad review, falls after an acquisition.
-export function nextSusceptibility(s, institution, critic) {
-  let d = institution.decision === "acquired" ? -0.1 : 0.06;
-  const r = (critic.review || []).join(" ").toLowerCase();
-  if (/\b(fails|weak|unearned|thin|doesn't work)\b/.test(r)) d += 0.03;
+// Susceptibility: how much the next season's artist bends to what it heard. It rises after a hard verdict, falls after praise.
+const GUT_DELTA = { "This fucking blows.": 0.1, "Skip it.": 0.07, "It's okay.": 0.04, "Pretty good, actually.": -0.03, "Go see it.": -0.06, "Drop everything and go.": -0.1 };
+export function nextSusceptibility(s, critic) {
+  const g = gutOf(critic?.gut);
+  let d = g ? GUT_DELTA[g[0]] : ({ negative: 0.07, mixed: 0.04, positive: -0.04 }[critic?.verdict] ?? 0.04);
+  const r = (critic?.review || []).join(" ").toLowerCase();
+  if (/\b(fails|weak|unearned|thin|doesn't work)\b/.test(r)) d += 0.02;
   return Math.max(0, Math.min(1, +(s + d).toFixed(2)));
 }
