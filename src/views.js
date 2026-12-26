@@ -8,7 +8,9 @@ import http from "node:http";
 // (19 of 40 rows). Serve the work folder over a local web server for every screenshot instead.
 const TYPES = { ".html": "text/html", ".js": "text/javascript", ".css": "text/css", ".json": "application/json", ".csv": "text/csv", ".txt": "text/plain", ".svg": "image/svg+xml", ".png": "image/png", ".jpg": "image/jpeg", ".jpeg": "image/jpeg", ".gif": "image/gif", ".webp": "image/webp", ".geojson": "application/json", ".webm": "video/webm", ".mp4": "video/mp4" };
 export async function serve(dir) {
-  const root = path.resolve(dir);
+  // Serve from the site folder above the work (works load ../../kit/kit.js), and open pages inside the work.
+  const work = path.resolve(dir), up = path.resolve(work, "../..");
+  const root = fs.existsSync(path.join(up, "kit")) ? up : work, prefix = path.relative(root, work).split(path.sep).join("/");
   const server = http.createServer((req, res) => {
     const rel = decodeURIComponent(new URL(req.url, "http://x").pathname).replace(/^\/+/, "") || "index.html";
     const f = path.resolve(root, rel);
@@ -17,7 +19,7 @@ export async function serve(dir) {
     fs.createReadStream(f).pipe(res);
   });
   await new Promise(r => server.listen(0, "127.0.0.1", r));
-  return { url: p => `http://127.0.0.1:${server.address().port}/${p}`, close: () => new Promise(r => server.close(r)) };
+  return { url: p => `http://127.0.0.1:${server.address().port}/${prefix ? prefix + "/" : ""}${p}`, close: () => new Promise(r => server.close(r)) };
 }
 
 const SIZES = { wide: [1440, 900], laptop: [1280, 800], phone: [390, 844] };
@@ -97,8 +99,9 @@ export async function inspect(workDir, live = "index.html") {
       const page = await browser.newPage({ viewport: { width: w, height: h } });
       const seen = new Set(), add = p => { const k = `${label}: ${p}`; if (!seen.has(k)) { seen.add(k); problems.push(k); } };
       page.on("pageerror", e => add(`script error: ${e.message.slice(0, 160)}`));
-      page.on("requestfailed", r => add(`could not load ${r.url().replace(/^http:\/\/127\.0\.0\.1:\d+\//, "")} (${r.failure()?.errorText || "failed"})`));
-      page.on("response", r => { if (r.status() >= 400) add(`could not load ${r.url().replace(/^http:\/\/127\.0\.0\.1:\d+\//, "")} (HTTP ${r.status()})`); });
+      const bad = new Set(), short = u => u.replace(/^http:\/\/127\.0\.0\.1:\d+\//, "");
+      page.on("response", r => { if (r.status() >= 400 && !bad.has(r.url())) { bad.add(r.url()); add(`could not load ${short(r.url())} (HTTP ${r.status()})`); } });
+      page.on("requestfailed", r => { if (!bad.has(r.url()) && !/ERR_ABORTED/.test(r.failure()?.errorText || "")) { bad.add(r.url()); add(`could not load ${short(r.url())} (${r.failure()?.errorText || "failed"})`); } });
       await page.goto(site.url(live), { waitUntil: "networkidle", timeout: 30000 }).catch(() => add("the page did not finish loading in 30 seconds"));
       await page.waitForTimeout(1200);
       const r = await page.evaluate(() => {
