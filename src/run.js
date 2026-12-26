@@ -21,6 +21,7 @@ import { make } from "./make.js";
 import { measures, writeData, writePlainList } from "./registrar.js";
 import { buildSites } from "./sites.js";
 import { scorecard } from "./scorecard.js";
+import { fits, spentSoFar, writeStatus, alert, explain, stepDone } from "./status.js";
 import { captureViews } from "./views.js";
 import { r2Ready, publishMedia, get as r2get, BUCKETS } from "./lib/r2.js";
 
@@ -30,6 +31,7 @@ const flag = n => args.includes("--" + n);
 const opt = n => { const i = args.indexOf("--" + n); return i >= 0 ? args[i + 1] : undefined; };
 const cfg = JSON.parse(fs.readFileSync(path.join(ROOT, "config/run.json"), "utf8"));
 const OUT = opt("out") ? path.resolve(opt("out")) : ROOT;
+const proof = OUT !== ROOT;
 if (OUT !== ROOT && !fs.existsSync(path.join(OUT, "site", "kit"))) { fs.mkdirSync(path.join(OUT, "site"), { recursive: true }); fs.cpSync(path.join(ROOT, "site", "kit"), path.join(OUT, "site", "kit"), { recursive: true }); }
 const mock = flag("mock");
 const log = (...a) => console.log(...a);
@@ -41,6 +43,16 @@ function today() {
   const season = Math.floor(days / cfg.days_per_season) + 1;
   if (season > cfg.seasons) return null;
   return { season, step: days % cfg.days_per_season };
+}
+
+// Everything owed up to today: an unfinished previous season first, then this season's steps up to today's.
+function owedSteps(t) {
+  const out = [];
+  for (let s = Math.max(1, t.season - 1); s <= t.season; s++) {
+    const last = s < t.season ? 6 : t.step;
+    for (let n = 0; n <= last; n++) if (!stepDone(OUT, s, n)) out.push({ season: s, step: n });
+  }
+  return out;
 }
 
 function previousSeasons(season) {
@@ -144,7 +156,33 @@ async function main() {
   if (flag("auto")) {
     const t = today();
     if (!t) { log("Nothing scheduled today (before start_date or after the last season)."); return; }
-    await step(client, t.season, t.step);
+    // After the-product's loop: run every step that is owed, not only today's. A morning that failed (an outage, a
+    // spending limit) is made up the next morning, in order, before today's step, instead of being skipped.
+    const owed = owedSteps(t);
+    if (!owed.length) { writeStatus(OUT, `Season ${t.season}, step ${t.step}: already done.`); return; }
+    if (owed.length > 1) log(`Catching up: ${owed.map(o => `S${o.season} step ${o.step}`).join(", ")}`);
+    const max = cfg.catch_up_max ?? 5;
+    for (const o of owed.slice(0, max)) {
+      const room = fits(OUT, cfg, o.step);
+      if (!room.ok) {
+        const msg = `Paused at the spend ceiling: $${room.spent} spent of $${room.ceiling}; Season ${o.season} step ${o.step} would need about $${room.est}.`;
+        writeStatus(OUT, msg);
+        if (!proof) await alert("paused at the spend ceiling", `${msg}\n\nRaise budget.run_usd in config/run.json (and the Anthropic workspace limit if needed). The next morning's run catches up on its own.`);
+        return;
+      }
+      try { await step(client, o.season, o.step); }
+      catch (e) {
+        const x = explain(e);
+        writeStatus(OUT, `FAILED at Season ${o.season} step ${o.step}: ${x.why}`);
+        if (!proof) await alert(`Season ${o.season}, step ${o.step} failed`, `What happened: ${x.why}\n\nWhat to do: ${x.fix}\n\nSteps still owed: ${owed.map(q => `Season ${q.season} step ${q.step}`).join(", ")}.`);
+        throw e;
+      }
+    }
+    const left = owedSteps(t);
+    if (left.length) {
+      writeStatus(OUT, `Behind: ${left.length} steps still owed (${left.map(o => `S${o.season} step ${o.step}`).join(", ")}); the next run continues.`);
+      if (!proof) await alert("behind schedule", `The run caught up as far as it could this morning. Still owed: ${left.map(o => `Season ${o.season} step ${o.step}`).join(", ")}. The next morning's run continues.`);
+    } else writeStatus(OUT, `Season ${t.season}, step ${t.step}: done. Spent so far $${spentSoFar(OUT, cfg)}.`);
   } else {
     // --seasons 1-12 runs several whole seasons back to back: the full piece, compressed into hours.
     const range = opt("seasons");

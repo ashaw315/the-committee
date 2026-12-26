@@ -30,7 +30,17 @@
     "turns_per_session": 60,
     "max_tokens": 4096,
     "max_tokens_writing": 16000,
-    "context_trim_tokens": 300000
+    "context_trim_tokens": 300000,
+    "run_usd": 70,
+    "step_estimate_usd": [
+      0.6,
+      0.5,
+      0.6,
+      0.5,
+      0.6,
+      1.4,
+      0.8
+    ]
   },
   "chaos_dial": [
     3,
@@ -109,9 +119,11 @@
     "last_look": true,
     "thesis_on_wall": true,
     "critic_sees_work": true,
-    "wrenches": true
+    "wrenches": true,
+    "opening_check": true
   },
   "wrench": {
     "chance": 0.34
-  }
+  },
+  "catch_up_max": 5
 }

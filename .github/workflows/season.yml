@@ -47,6 +47,8 @@ jobs:
         env:
           WRENCH: ${{ inputs.proof == 'yes' && inputs.wrench || '' }}
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          RESEND_API_KEY: ${{ secrets.RESEND_API_KEY }}
+          ALERT_EMAIL: ${{ secrets.ALERT_EMAIL }}
           R2_ACCOUNT_ID: ${{ secrets.R2_ACCOUNT_ID }}
           R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
           R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
@@ -72,6 +74,7 @@ jobs:
           git config user.name "the registrar"
           git config user.email "registrar@users.noreply.github.com"
           git add archive site
+          [ -f STATUS.md ] && git add STATUS.md || true
           [ -d proof ] && git add proof || true
           git diff --cached --quiet || git commit -m "Registrar: $(date -u +%F) step"
           git pull --rebase -X theirs origin main || true

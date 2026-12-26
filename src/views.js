@@ -85,3 +85,52 @@ export async function lookAt(workDir) {
   } finally { await browser.close(); await site.close(); }
   return shots;
 }
+
+// The registrar's check before a show opens (after the-product's composition gate): mechanical, not a second critic.
+// Opens the work as a visitor would, wide and on a phone, and lists what is plainly broken.
+export async function inspect(workDir, live = "index.html") {
+  let chromium;
+  try { ({ chromium } = await import("playwright")); } catch { return null; }
+  const browser = await chromium.launch(), site = await serve(workDir), problems = [];
+  try {
+    for (const [label, w, h] of [["wide screen", 1440, 900], ["phone", 390, 844]]) {
+      const page = await browser.newPage({ viewport: { width: w, height: h } });
+      const seen = new Set(), add = p => { const k = `${label}: ${p}`; if (!seen.has(k)) { seen.add(k); problems.push(k); } };
+      page.on("pageerror", e => add(`script error: ${e.message.slice(0, 160)}`));
+      page.on("requestfailed", r => add(`could not load ${r.url().replace(/^http:\/\/127\.0\.0\.1:\d+\//, "")} (${r.failure()?.errorText || "failed"})`));
+      page.on("response", r => { if (r.status() >= 400) add(`could not load ${r.url().replace(/^http:\/\/127\.0\.0\.1:\d+\//, "")} (HTTP ${r.status()})`); });
+      await page.goto(site.url(live), { waitUntil: "networkidle", timeout: 30000 }).catch(() => add("the page did not finish loading in 30 seconds"));
+      await page.waitForTimeout(1200);
+      const r = await page.evaluate(() => {
+        const vh = innerHeight, out = {};
+        out.overflow = document.documentElement.scrollWidth > innerWidth + 2;
+        out.broken = [...document.images].filter(i => i.complete && i.naturalWidth === 0 && i.getBoundingClientRect().width > 0).map(i => i.getAttribute("src")).slice(0, 4);
+        const onFirst = el => { const b = el.getBoundingClientRect(); return b.bottom > 0 && b.top < vh && b.width > 0 && b.height > 0; };
+        const text = [...document.querySelectorAll("h1,h2,h3,p,li,figcaption,td,th,dd,dt,blockquote,label,span")].filter(e => onFirst(e) && e.innerText.trim().length > 1 && getComputedStyle(e).visibility !== "hidden");
+        out.firstText = text.reduce((n, e) => n + e.innerText.trim().length, 0);
+        out.firstPicture = [...document.querySelectorAll("img,svg,canvas,video,picture")].some(onFirst);
+        // Text hidden under something laid over it (a legend over a sentence): a fixed or absolute box covering readable text.
+        const overlays = [...document.querySelectorAll("body *")].filter(e => { const s = getComputedStyle(e); return (s.position === "fixed" || s.position === "absolute") && onFirst(e) && e.getBoundingClientRect().width * e.getBoundingClientRect().height > 2000; });
+        out.covered = [];
+        for (const t of text.filter(e => e.matches("p,li,figcaption,blockquote,dd"))) {
+          const a = t.getBoundingClientRect();
+          for (const o of overlays) {
+            if (o.contains(t) || t.contains(o)) continue;
+            const b = o.getBoundingClientRect(), ix = Math.max(0, Math.min(a.right, b.right) - Math.max(a.left, b.left)), iy = Math.max(0, Math.min(a.bottom, b.bottom) - Math.max(a.top, b.top));
+            if (ix * iy > 0.25 * a.width * a.height && Number(getComputedStyle(o).zIndex || 0) >= 0) { out.covered.push(t.innerText.trim().slice(0, 60)); break; }
+          }
+          if (out.covered.length >= 3) break;
+        }
+        return out;
+      }).catch(() => null);
+      if (r) {
+        if (r.overflow) add("the page is wider than the screen (sideways scrolling)");
+        for (const b of r.broken) add(`a picture does not load (${b})`);
+        if (r.firstText < 20 && !r.firstPicture) add("the first screen is empty");
+        for (const c of r.covered) add(`readable text is covered by something laid over it ("${c}…")`);
+      }
+      await page.close();
+    }
+  } finally { await browser.close(); await site.close(); }
+  return problems.slice(0, 20);
+}

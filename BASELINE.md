@@ -56,4 +56,12 @@ Fully automatic, no human hand. Decided at the roll (seeded, sealed), struck on 
 
 The day can't end until the artist has pinned three cards answering it and said what it changed and what it gave up. The statement says what the wrench did; the gallerist and critic are told; the critic judges the pivot. Switch: features.wrenches. Proof runs can force one (workflow input "wrench"); the real run never does.
 
+## From the-product's loop, 26 December 2026
+
+- Catch-up: each morning runs every step still owed (an unfinished previous season first, then this season up to today), in order, at most five; a failed morning is made up the next day instead of skipped.
+- Status: one line a day in STATUS.md and archive/status.log.
+- Alerts: an email (Resend: RESEND_API_KEY, ALERT_EMAIL) when a step fails, the run pauses at the spend ceiling, or it falls behind. Failures are explained in plain words (a spending limit says to raise it).
+- Spend ceiling: budget.run_usd ($70); a step that would pass it waits, and says so.
+- Opening check: before a show opens, the registrar opens the work wide and on a phone and lists what is plainly broken (script errors, files that don't load, broken pictures, sideways scrolling, an empty first screen, text covered by an overlay). It goes back to the maker once. Switch: features.opening_check.
+
 To be relocked after one clean proof season that finishes Season 8's Day 7 and then runs a season with a forced wrench.

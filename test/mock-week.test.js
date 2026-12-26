@@ -237,3 +237,18 @@ console.log("served screenshots, data beside the page: all checks passed");
   assert.equal(wrenchOwed(st), null, "answered");
 }
 console.log("wrenches: all checks passed");
+
+// After the-product: catch-up, the spend ceiling and plain-words failures
+{
+  const fs = await import("node:fs"), os = await import("node:os"), path = await import("node:path");
+  const { fits, explain, spentSoFar, stepDone } = await import("../src/status.js");
+  const out = fs.mkdtempSync(path.join(os.tmpdir(), "status-")); fs.mkdirSync(path.join(out, "archive", "S01"), { recursive: true });
+  fs.writeFileSync(path.join(out, "archive", "S01", "state.json"), JSON.stringify({ usage: { by: { "dig|claude-haiku-5-5": { input: 1e8, output: 0, cache_read: 0, cache_write: 0 } } }, days_done: [1, 2] }));
+  const cfg = { prices_per_million: { "claude-haiku-5-5": { input: 0.1, output: 0.5, cache_read: 0.01 } }, budget: { run_usd: 10.5, step_estimate_usd: [0.6, 0.6] } };
+  assert.equal(spentSoFar(out, cfg), 10, "spend adds up the filed seasons");
+  assert.equal(fits(out, cfg, 0).ok, false, "a step that would pass the ceiling waits");
+  assert.match(explain(new Error("You have reached your specified workspace API usage limits.")).fix, /Raise the limit/);
+  assert.equal(stepDone(out, 1, 1), true, "Day 2 is filed"); assert.equal(stepDone(out, 1, 2), false, "Day 3 is owed");
+  assert.equal(stepDone(out, 1, 0), false, "no roll filed, so the roll is owed");
+}
+console.log("catch-up and spend: all checks passed");

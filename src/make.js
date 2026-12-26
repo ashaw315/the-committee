@@ -3,7 +3,7 @@ import fs from "node:fs";
 import path from "node:path";
 import { prompt, track, textOf } from "./lib/claude.js";
 import { mediaList } from "./media.js";
-import { lookAt } from "./views.js";
+import { lookAt, inspect } from "./views.js";
 import { artistPosition } from "./dig.js";
 import { check, fromStore, QUOTE_MAX } from "./originality.js";
 
@@ -103,7 +103,20 @@ export async function make({ client, root, cfg, state, roll, statementDoc, outDi
           ] });
           log(`  studio visit ${looked}`);
           state.trail.push({ day: 6, kind: "studio", text: `studio visit ${looked}${errs.length ? ": " + errs.join("; ") : ""}` });
-        } else { done = u.input; results.push({ type: "tool_result", tool_use_id: u.id, content: "Done." }); }
+        } else {
+          // The registrar's check before the show opens: what is plainly broken goes back once, listed.
+          const gateOn = !mock && cfg.features?.opening_check !== false;
+          const probs = gateOn ? (await inspect(outDir, u.input.live_window || "index.html").catch(() => null)) || [] : [];
+          if (probs.length && !state.gate) {
+            state.gate = { found: probs };
+            log(`  opening check: ${probs.length} problems; sent back once`);
+            results.push({ type: "tool_result", tool_use_id: u.id, is_error: true, content: `Not open yet. The registrar's check before opening found:\n- ${probs.join("\n- ")}\nFix these with write_page (keep everything else as it is), then call done_building again.` });
+          } else {
+            if (state.gate) { state.gate.after = probs; log(`  opening check after repair: ${probs.length ? probs.length + " problems remain" : "clean"}`); }
+            else if (gateOn) state.gate = { found: [], after: [] };
+            done = u.input; results.push({ type: "tool_result", tool_use_id: u.id, content: "Done." });
+          }
+        }
       }
     }
     messages.push({ role: "user", content: results });
