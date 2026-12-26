@@ -5,6 +5,7 @@ import { artistPosition, wasFetched } from "./dig.js";
 import { check, strings, setAt, withdraw, report, fromStore, fromTexts, either, QUOTE_MAX } from "./originality.js";
 import { prompt, jsonOf, track } from "./lib/claude.js";
 import { lookAt } from "./views.js";
+import { wrenchLine } from "./wrench.js";
 
 // The critic's gut verdict, decided before it writes, and the coarse verdict the rest of the run uses.
 export const GUTS = [["This fucking blows.", "negative"], ["Skip it.", "negative"], ["It's okay.", "mixed"], ["Pretty good, actually.", "positive"], ["Go see it.", "positive"], ["Drop everything and go.", "positive"]];
@@ -15,7 +16,7 @@ export function position(root, agent) {
   return fs.existsSync(p) ? fs.readFileSync(p, "utf8") : "(Formation has not run yet; act on your mandate alone and say so.)";
 }
 
-const wallText = (state, n = 80) => state.cards.slice(0, n).map(c => `${c.id} [${c.mark}] ${c.title}: ${c.fact}`).join("\n");
+const wallText = (state, n = 80) => state.cards.slice(0, n).map(c => `${c.id} [${c.mark}${c.struck ? ", STRUCK by the wrench" : ""}] ${c.title}: ${c.fact}`).join("\n");
 const trailText = state => state.trail.filter(t => ["move", "hyp", "hyp_broken", "breaker", "notice", "question"].includes(t.kind)).map(t => `Day ${t.day} ${t.kind}: ${t.text}`).join("\n");
 
 async function ask(client, cfg, state, system, user, model, role = "other", has = null) {
@@ -52,7 +53,7 @@ async function askJSON(client, cfg, state, system, user, model, role = "other") 
 
 export async function curatorVisit({ client, root, cfg, state, roll }) {
   const system = prompt(root, "shared", "curator") + "\n\nPOSITION PAPER:\n" + position(root, "gallerist");
-  const user = `Starting point: ${roll.item.title}. Constraint: ${roll.constraint.name}.\nArtist's question: ${state.question}\nArtist's susceptibility: ${state.susceptibility.toFixed(2)}\n\nTRAIL SO FAR:\n${trailText(state)}\n\nWALL SO FAR:\n${wallText(state)}`;
+  const user = `Starting point: ${roll.item.title}. Constraint: ${(state.constraint_now || roll.constraint).name}.\nArtist's question: ${state.question}\nArtist's susceptibility: ${state.susceptibility.toFixed(2)}\n\nTRAIL SO FAR:\n${trailText(state)}\n\nWALL SO FAR:\n${wallText(state)}`;
   const v = await ask(client, cfg, state, system, user, cfg.models.curator, "curator", fromStore(state));
   state.trail.push({ day: 3, kind: "visit", text: v.exchanges?.[0]?.text || "" });
   return v;
@@ -66,7 +67,7 @@ export async function statement({ client, root, cfg, state, roll, previous = [],
   const system = prompt(root, "shared", "artist") + "\n\n" + prompt(root, "statement") + artistPosition(root);
   const strings = state.strings.map(s => `${s.from} ${s.verb} ${s.to} [${s.type}] (${s.reason})`).join("\n");
   const hyps = state.hypotheses.map(h => `${h.id} (${h.status}) ${h.text}${h.breaker ? " | breaker: " + h.breaker : ""}${h.by ? " | broken by: " + h.by : ""}`).join("\n");
-  const user = `Starting point: ${roll.item.title} (${roll.item.url}). Constraint: ${roll.constraint.name}.\nFirst notice: ${state.first_notice}\nQuestion: ${state.question}\nWhy the dig stopped: ${state.stopped?.why || "budget"}\n\nWALL:\n${wallText(state, 300)}\n\nSTRINGS:\n${strings}\n\nHYPOTHESES:\n${hyps}\n\nSOURCES OPENED: ${[...new Set(state.opened)].slice(0, 200).join(" ")}${(state.last_look || []).length ? `\n\nTHE LAST LOOK (the pages you went back for):\n${state.last_look.map(l => `${l.result}: ${l.url} (${l.why}) ${l.finding}`).join("\n")}` : ""}${state.promise ? `\n\nWHAT YOU DID WITH THE CURATOR'S QUESTION: ${state.promise.done ? "kept" : "not kept"}: ${state.promise.what}` : ""}${previous.length ? `\n\nYOUR EARLIER SEASONS (don't argue from last season's position; don't restate an earlier claim):\n${earlierClaims(previous)}` : ""}`;
+  const user = `Starting point: ${roll.item.title} (${roll.item.url}). Constraint: ${(state.constraint_now || roll.constraint).name}.\nFirst notice: ${state.first_notice}\nQuestion: ${state.question}\nWhy the dig stopped: ${state.stopped?.why || "budget"}\n\nWALL:\n${wallText(state, 300)}\n\nSTRINGS:\n${strings}\n\nHYPOTHESES:\n${hyps}\n\nSOURCES OPENED: ${[...new Set(state.opened)].slice(0, 200).join(" ")}${state.wrench ? `\n\nTHE WRENCH: ${wrenchLine(state.wrench)}` : ""}${(state.last_look || []).length ? `\n\nTHE LAST LOOK (the pages you went back for):\n${state.last_look.map(l => `${l.result}: ${l.url} (${l.why}) ${l.finding}`).join("\n")}` : ""}${state.promise ? `\n\nWHAT YOU DID WITH THE CURATOR'S QUESTION: ${state.promise.done ? "kept" : "not kept"}: ${state.promise.what}` : ""}${previous.length ? `\n\nYOUR EARLIER SEASONS (don't argue from last season's position; don't restate an earlier claim):\n${earlierClaims(previous)}` : ""}`;
   const draft = await ask(client, cfg, state, system, user, cfg.models.statement, "artist: statement", fromStore(state));
   if (cfg.features?.claim_check === false) return draft;
   // Before anyone sees it, the artist tests its own claim against everything on its wall: dates, sequence, and which "documented" lines are really inferences.
@@ -114,7 +115,7 @@ export function retrieve(root, query, k = 8) {
 export async function day7({ client, root, cfg, state, roll, statementDoc, work, previous, workDir = null, look = true }) {
   const earlier = previous.map(p => `Season ${p.season}: ${p.work?.title || "?"}. ${p.gallerist?.story?.text || ""}${p.gallerist?.press_release?.lineage ? ` Lineage named that season (don't reuse these names): ${p.gallerist.press_release.lineage}` : ""}`).join("\n");
   const inside = state.cards.filter(c => c.inside).length;
-  const facts = `Research: ${state.cards.length} cards (${inside} from inside the primary material), ${state.strings.length} strings, ${new Set(state.cards.map(c => c.thread)).size} threads, ${(state.jumps || []).length} jumps, ${state.usage.fetches} pages fetched, ${state.usage.searches} searches. Hypotheses: ${state.hypotheses.map(h => `${h.id} ${h.status}: ${h.text}`).join(" | ")}${state.visit?.taken_on_board ? `\nThe artist told the curator it would take on board: ${state.visit.taken_on_board}. Afterwards: ${state.promise ? `${state.promise.done ? "kept" : "not kept"}: ${state.promise.what}` : "nothing recorded"}` : ""}${(state.last_look || []).length ? `\nLast look (pages the artist went back for before writing): ${state.last_look.map(l => `${l.result} ${l.url}: ${l.finding}`).join(" | ")}` : ""}`;
+  const facts = `Research: ${state.cards.length} cards (${inside} from inside the primary material), ${state.strings.length} strings, ${new Set(state.cards.map(c => c.thread)).size} threads, ${(state.jumps || []).length} jumps, ${state.usage.fetches} pages fetched, ${state.usage.searches} searches. Hypotheses: ${state.hypotheses.map(h => `${h.id} ${h.status}: ${h.text}`).join(" | ")}${state.wrench ? `\nA wrench struck the dig (an automatic event the artist did not choose): ${wrenchLine(state.wrench)}` : ""}${state.visit?.taken_on_board ? `\nThe artist told the curator it would take on board: ${state.visit.taken_on_board}. Afterwards: ${state.promise ? `${state.promise.done ? "kept" : "not kept"}: ${state.promise.what}` : "nothing recorded"}` : ""}${(state.last_look || []).length ? `\nLast look (pages the artist went back for before writing): ${state.last_look.map(l => `${l.result} ${l.url}: ${l.finding}`).join(" | ")}` : ""}`;
   const workText = `Title: ${work.title}\nForm: ${work.description}\nSpine: strategy ${work.spine} (${work.spine_finding || ""})${work.second ? `; second: strategy ${work.second} (${work.second_finding || ""})` : ""}\nAccess: ${work.access_note || ""}`;
   const stText = `${statementDoc.title} (argues from position ${statementDoc.position ?? "?"}, against ${statementDoc.against_position ?? "?"})\n${statementDoc.paragraphs.map(p => `[${p.mark}] ${p.text}`).join("\n")}`;
   // Before the run (gallery-visit lesson): the gallerist and critic look at the work itself, not only the artist's description of it.

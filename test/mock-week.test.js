@@ -196,3 +196,44 @@ console.log("gut verdicts: all checks passed");
   assert.ok(t.includes('"media/DT01.json"') && t.includes("https://r2/S07/media/MD01.jpg"), "only pictures move to R2");
 }
 console.log("served screenshots, data beside the page: all checks passed");
+
+// Wrenches: automatic, about one season in three, never the same kind twice running, never three dry seasons
+{
+  const { pickWrench, applyWrench, wrenchOwed, WRENCHES } = await import("../src/wrench.js");
+  const { rng } = await import("../src/lib/rng.js");
+  const { applyWallTool } = await import("../src/dig.js");
+  let hits = 0, prev = [];
+  for (let s = 0; s < 120; s++) {
+    const w = pickWrench(prev, rng(((s + 1) * 2654435761) >>> 0), { wrench: { chance: 0.34 } });
+    if (w) { hits++; assert.ok(WRENCHES.includes(w.type) && [2, 3, 4].includes(w.day)); if (prev.map(p => p.wrench?.type).filter(Boolean).at(-1)) assert.notEqual(w.type, prev.map(p => p.wrench?.type).filter(Boolean).at(-1), "never the same kind twice running"); }
+    if (prev.length >= 3 && prev.slice(-3).every(p => !p.wrench)) assert.ok(w, "never three dry seasons in a row");
+    prev.push({ wrench: w });
+  }
+  assert.ok(hits > 30 && hits < 70, `about a third to a half of seasons (${hits}/120)`);
+  assert.equal(pickWrench([], rng(1), { features: { wrenches: false } }), null, "the switch turns them off");
+
+  const base = () => ({ cards: [
+    { id: "K001", source: "https://a.org/1", mark: "documented" }, { id: "K002", source: "https://a.org/2", mark: "documented" },
+    { id: "K003", source: "https://b.org/1", mark: "documented" }, { id: "K004", source: "https://seed.org/x", mark: "documented" }, { id: "K005", source: "https://seed.org/y", mark: "documented" }, { id: "K006", source: "https://seed.org/z", mark: "documented" }],
+    hypotheses: [{ id: "H1", status: "open", text: "first" }, { id: "H2", status: "open", text: "second" }], trail: [], opened: ["https://a.org/1"], fetched: ["https://a.org/1"], strings: [], jumps: [] });
+  const roll = { door: "wikipedia_random", item: { url: "https://seed.org/x" }, constraint: { n: 1, name: "Walk a real route", rule: "r" } };
+
+  let st = base();
+  await applyWrench({ state: st, roll: { ...roll, wrench: { type: "lost_source", day: 3 } }, root: ".", cfg: {}, R: rng(5), day: 3 });
+  assert.equal(st.wrench.host, "a.org", "the most-used site goes dark, never the starting point");
+  assert.ok(st.cards.filter(c => c.struck).length === 2 && !st.cards.find(c => c.id === "K004").struck);
+  assert.match(applyWallTool(st, 3, "pin_card", { title: "t", fact: "f", mark: "documented", source: "https://a.org/1" }), /gone dark/);
+
+  st = base();
+  await applyWrench({ state: st, roll: { ...roll, wrench: { type: "broken_hypothesis", day: 2 } }, root: ".", cfg: {}, R: rng(5), day: 2 });
+  assert.equal(st.hypotheses[1].status, "broken"); assert.ok(wrenchOwed(st).some(o => /new hypothesis/.test(o)));
+
+  st = base();
+  await applyWrench({ state: st, roll: { ...roll, wrench: { type: "swapped_constraint", day: 4 } }, root: ".", cfg: {}, R: rng(5), day: 4 });
+  assert.ok(st.constraint_now && st.constraint_now.n !== 1, "a different card");
+  assert.match(applyWallTool(st, 4, "end_session", {}), /wrench still needs/, "the day can't end until it's answered");
+  for (let k = 0; k < 3; k++) applyWallTool(st, 4, "pin_card", { title: "w" + k, fact: "f" + k, mark: "made", answers_wrench: true });
+  applyWallTool(st, 4, "answer_wrench", { what_changed: "x", gave_up: "y" });
+  assert.equal(wrenchOwed(st), null, "answered");
+}
+console.log("wrenches: all checks passed");

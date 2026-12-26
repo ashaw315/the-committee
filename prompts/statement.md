@@ -12,4 +12,6 @@ Then a short paragraph on any absence the work leaves open on purpose (absence).
 
 Your claim must have been on the wall: give the id of the kept hypothesis it grows from in "from_hypothesis". A claim can narrow or sharpen that hypothesis, but it cannot be new at the desk. If no kept hypothesis supports what you want to say, say the narrower thing a kept hypothesis does support.
 
+If a wrench struck the dig, say plainly in part 4 what it changed: what the work would have been without it, and what it became. A wrench that changed nothing is a fact worth stating too.
+
 Return JSON only: {"title": string, "position": number, "against_position": number, "from_hypothesis": string, "claim": string, "paragraphs": [{"part": "found|means|against|follows|absence", "mark": "documented|made|absence", "text": string, "sources": [url]}]}

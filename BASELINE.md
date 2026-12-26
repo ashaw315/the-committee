@@ -45,4 +45,15 @@ Relocked at `8553302`, 25 December 2026. Bug fixes only from here.
 
 Its yes or no duplicated the critic's judgment, with nothing riding on it. The Committee is now an artist, a gallerist (with its curator, who makes the Day 3 studio visit) and a critic. The critic's gut verdict now sets how far the next season's artist bends (susceptibility). Old seasons keep their institution records in the archive; the site no longer shows them.
 
-To be relocked after one clean proof season (Season 8).
+## Wrenches, 25 December 2026
+
+Fully automatic, no human hand. Decided at the roll (seeded, sealed), struck on the morning of Day 2, 3 or 4: about one season in three, never the same kind twice running, never three seasons in a row without one.
+
+- Intruder: a second starting point from another door lands on the wall.
+- Lost source: the site the wall leans on most goes dark; its cards are struck and it can't be used again.
+- Broken hypothesis: the leading hypothesis is declared broken; a new one must be logged that doesn't depend on it.
+- Swapped constraint: the constraint card changes for the rest of the dig.
+
+The day can't end until the artist has pinned three cards answering it and said what it changed and what it gave up. The statement says what the wrench did; the gallerist and critic are told; the critic judges the pivot. Switch: features.wrenches. Proof runs can force one (workflow input "wrench"); the real run never does.
+
+To be relocked after one clean proof season that finishes Season 8's Day 7 and then runs a season with a forced wrench.

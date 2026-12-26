@@ -3,6 +3,7 @@ import { prompt, track, textOf } from "./lib/claude.js";
 import { webShape, webAdvice } from "./web.js";
 import { MEDIA_TOOLS, mediaTool } from "./media.js";
 import { remember, check, fromStore, QUOTE_MAX } from "./originality.js";
+import { wrenchOwed } from "./wrench.js";
 import fs from "node:fs";
 import path from "node:path";
 // The artist's own position paper, written once from its reading (formation); empty until formation has run.
@@ -11,13 +12,14 @@ export const artistPosition = root => { const p = path.join(root, "archive", "fo
 const MARKS = ["documented", "coincidence", "made", "absence"];
 
 export const WALL_TOOLS = [
+  { name: "answer_wrench", description: "After a wrench strikes: say what it changed in your dig and what you gave up because of it. Call it once you have actually worked on it.", input_schema: { type: "object", properties: { what_changed: { type: "string" }, gave_up: { type: "string" } }, required: ["what_changed", "gave_up"] } },
   { name: "keep_promise", description: "After the curator's visit: record what you did about the part of the curator's question you said you would take on board, or why you didn't. Call it once you have acted; you can call it again to add to it.", input_schema: { type: "object", properties: { done: { type: "boolean" }, what: { type: "string", description: "What you did (cards, moves) or why not." } }, required: ["done", "what"] } },
   { name: "last_look", description: "Day 5: before you finish, go back for the pages that would most test your emerging claim (the original document, the primary record, the edit history, the object's own catalogue entry, the dataset's own rows). Record each one: the page, why it is decisive, whether you opened it, and what it showed. Two at least.", input_schema: { type: "object", properties: { url: { type: "string" }, why: { type: "string" }, result: { type: "string", enum: ["opened", "unreachable", "not found"] }, finding: { type: "string", description: "What it showed, and whether it supports or cuts against your claim." } }, required: ["url", "why", "result", "finding"] } },
   { name: "set_question", description: "Day 1 only: record your first notice (what you fixed on in the starting point) and your question.", input_schema: { type: "object", properties: { first_notice: { type: "string" }, question: { type: "string" } }, required: ["first_notice", "question"] } },
   { name: "reject_roll", description: "Day 1 only, once a season: reject the starting point, with a reason. The registrar re-rolls tomorrow.", input_schema: { type: "object", properties: { reason: { type: "string" } }, required: ["reason"] } },
   { name: "log_move", description: "Name the move you are about to make, with a reason. Call before each research step. List the 2 to 4 links you could follow next, each scored for strangeness from 1 (the obvious next step) to 5 (a different field entirely); the registrar sometimes makes you take the strangest. A jump (move \"jump\") leaves the current field for another: give from_field and to_field.", input_schema: { type: "object", properties: { move: { type: "string" }, reason: { type: "string" }, options: { type: "array", items: { type: "object", properties: { link: { type: "string" }, strangeness: { type: "integer", minimum: 1, maximum: 5 } }, required: ["link", "strangeness"] } }, from_field: { type: "string" }, to_field: { type: "string" } }, required: ["move", "reason"] } },
   { name: "no_pictures", description: "If the work should show no pictures or footage (for example, the subject is recent deaths and the only pictures are of victims), say why, once. Otherwise keep media as usual.", input_schema: { type: "object", properties: { why: { type: "string" } }, required: ["why"] } },
-  { name: "pin_card", description: "Pin one fact to the wall. A documented card needs a source page you actually opened (fetched), or the primary material; a search snippet is not enough: file it as a lead or fetch the page. A coincidence card needs a source you opened or saw in results.", input_schema: { type: "object", properties: { fact: { type: "string" }, source: { type: "string" }, mark: { type: "string", enum: MARKS }, title: { type: "string", description: "Short name for the card, e.g. a person, place, document or date." }, thread: { type: "string", description: "The thread this card belongs to, in two to five words. Keep names stable; a new name starts a new thread." }, inside: { type: "boolean", description: "True if the fact comes from inside the primary material itself (the data, the object, the full text), not from writing about it." } }, required: ["fact", "mark", "title", "thread"] } },
+  { name: "pin_card", description: "Pin one fact to the wall. A documented card needs a source page you actually opened (fetched), or the primary material; a search snippet is not enough: file it as a lead or fetch the page. A coincidence card needs a source you opened or saw in results.", input_schema: { type: "object", properties: { fact: { type: "string" }, source: { type: "string" }, mark: { type: "string", enum: MARKS }, title: { type: "string", description: "Short name for the card, e.g. a person, place, document or date." }, thread: { type: "string", description: "The thread this card belongs to, in two to five words. Keep names stable; a new name starts a new thread." }, inside: { type: "boolean", description: "True if the fact comes from inside the primary material itself (the data, the object, the full text), not from writing about it." }, answers_wrench: { type: "boolean", description: "True if this card is part of your answer to today's wrench (only after a wrench has struck)." } }, required: ["fact", "mark", "title", "thread"] } },
   { name: "add_string", description: "Connect two cards by id with a verb, a type and a one-line reason.", input_schema: { type: "object", properties: { from: { type: "string" }, to: { type: "string" }, verb: { type: "string" }, type: { type: "string", enum: MARKS }, reason: { type: "string" } }, required: ["from", "to", "verb", "type", "reason"] } },
   { name: "add_lead", description: "File a loose end to follow later.", input_schema: { type: "object", properties: { text: { type: "string" } }, required: ["text"] } },
   { name: "note_hypothesis", description: "Write down what you think the connections mean, so far.", input_schema: { type: "object", properties: { text: { type: "string" } }, required: ["text"] } },
@@ -34,7 +36,8 @@ export const floorOf = state => {
   const jumps = (state.jumps || []).length;
   const short = [];
   const w = webShape(state), wt = state.web_floor === false ? { min_reach: 0, min_connected_share: 0, min_cross_strings: 0 } : (f.web || {});
-  if (state.cards.length < f.min_cards) short.push(`${f.min_cards - state.cards.length} more cards`);
+  const live = state.cards.filter(c => !c.struck).length;
+  if (live < f.min_cards) short.push(`${f.min_cards - live} more cards${live < state.cards.length ? " (struck cards don't count)" : ""}`);
   const inside = state.cards.filter(c => c.inside).length;
   if (inside < (f.min_inside ?? 20)) short.push(`${(f.min_inside ?? 20) - inside} more cards from inside the primary material itself (inside: true)`);
   if (w.reach < (wt.min_reach ?? 4)) short.push(`a card at least ${wt.min_reach ?? 4} hops from the starting point (now ${w.reach})`);
@@ -85,8 +88,9 @@ export function applyWallTool(state, day, name, input) {
       // Before the lock (proof run 4): eleven cards built from search snippets were marked documented, two of them from a page
       // the artist had recorded as blocked. Documented now means a page you actually opened (or the primary material itself).
       if (input.mark === "documented" && !wasFetched(state, input.source)) return `Refused: you haven't opened ${input.source}; you've only seen it in search results, or the fetch failed. Documented means a page you opened. Fetch it and pin again, or file what the snippet says as a lead (add_lead).`;
+      if (state.wrench?.type === "lost_source" && input.source && host(input.source) === state.wrench.host) return `Refused: ${state.wrench.host} has gone dark (the wrench). Find this elsewhere.`;
       const id = "K" + String(state.cards.length + 1).padStart(3, "0");
-      state.cards.push({ id, title: input.title, fact: input.fact, source: input.source || null, mark: input.mark, thread: input.thread || "unthreaded", inside: !!input.inside, day });
+      state.cards.push({ id, title: input.title, fact: input.fact, source: input.source || null, mark: input.mark, thread: input.thread || "unthreaded", inside: !!input.inside, day, ...(state.wrench && input.answers_wrench ? { answers_wrench: true } : {}) });
       return `Pinned ${id}.`;
     }
     case "add_string": {
@@ -101,10 +105,12 @@ export function applyWallTool(state, day, name, input) {
     case "pin_breaker": { const h = state.hypotheses.find(x => x.id === input.id); if (!h) return "No such hypothesis."; h.breaker = input.breaker; T.push({ day, kind: "breaker", text: `${h.id}: ${input.breaker}` }); return "Pinned."; }
     case "log_unused": T.push({ day, kind: "unused", text: input.why, url: input.url }); return "Logged.";
     case "no_pictures": state.no_pictures = { why: input.why, day }; T.push({ day, kind: "no_pictures", text: input.why }); return "Filed.";
+    case "answer_wrench": { if (!state.wrench) return "No wrench has struck."; state.wrench.answer = { ...input, day }; T.push({ day, kind: "wrench_answer", text: `changed: ${input.what_changed}; gave up: ${input.gave_up}` }); return "Filed."; }
     case "keep_promise": { state.promise = { done: input.done, what: input.what, day }; T.push({ day, kind: "promise", text: `${input.done ? "kept" : "not kept"}: ${input.what}` }); return "Filed."; }
     case "last_look": { (state.last_look ||= []).push({ ...input, day }); T.push({ day, kind: "last_look", text: `${input.result}: ${input.url} (${input.why}) ${input.finding}`, url: input.url }); return `Filed (${state.last_look.length}).`; }
     case "end_session": {
       const f = floorOf(state), today = state.cards.filter(c => c.day === day).length, share = Math.ceil((state.floor?.min_cards || 150) / 5);
+      { const owed = state.out_of_turns ? null : wrenchOwed(state); if (owed) return `Not yet: the wrench still needs ${owed.join("; ")}.`; }
       if (day === 5 && state.features?.promises !== false && state.visit?.taken_on_board && !state.promise) return "Not yet: you told the curator you would take something on board. Do it, or say why not, with keep_promise.";
       if (day === 5 && state.features?.last_look !== false && (state.last_look || []).length < 2 && !state.out_of_turns) return "Not yet: take the last look. Name and open the two or three pages that would most test your claim, and record each with last_look.";
       if (day < 5 && today < share && !state.out_of_turns) return `Not yet: you have pinned ${today} cards today; a day's share of the floor is ${share}. Follow an open lead, open more of the material, or jump.`;
@@ -124,7 +130,7 @@ const norm = u => String(u || "").replace(/^https?:\/\/(www\.)?/i, "").replace(/
 export function wasFetched(state, url) {
   const urls = String(url || "").match(/https?:\/\/[^\s;,]+/g) || [];
   if (!urls.length) return false;
-  const pages = new Set([...(state.fetched || []), ...state.trail.filter(t => t.kind === "opened").map(t => t.url), state.roll?.item?.url, state.roll?.primary?.url].filter(Boolean).map(norm));
+  const pages = new Set([...(state.fetched || []), ...state.trail.filter(t => t.kind === "opened").map(t => t.url), state.roll?.item?.url, state.roll?.primary?.url, state.wrench?.item?.url, state.wrench?.primary?.url].filter(Boolean).map(norm));
   return urls.some(u => pages.has(norm(u)));
 }
 
@@ -160,7 +166,8 @@ export function briefing(state, roll, extras) {
     threads ? `THREADS: ${threads}` : "",
     `MEDIA KEPT: ${(state.media || []).filter(m => m.kind !== "data").length} pictures or videos, ${(state.media || []).filter(m => m.kind === "data").length} data files.${(state.media || []).length ? " " + state.media.map(m => `${m.id} ${m.title}`).join("; ") : " None yet: look for the picture, map, document scan or footage the work could show."}`,
     (state.jumps || []).length ? `JUMPS SO FAR: ${state.jumps.map(j => `${j.from} -> ${j.to}`).join("; ")}` : "",
-    `CONSTRAINT CARD: ${roll.constraint.name}. ${roll.constraint.rule}`,
+    `CONSTRAINT CARD: ${(state.constraint_now || roll.constraint).name}. ${(state.constraint_now || roll.constraint).rule}${state.constraint_now ? ` (swapped by a wrench; the original card was "${roll.constraint.name}")` : ""}`,
+    state.wrench ? `${state.wrench.struck_on === extras.day ? "THIS MORNING A WRENCH STRUCK" : `THE WRENCH (struck on Day ${state.wrench.struck_on})`}:\n${state.wrench.text}\n${(() => { const o = wrenchOwed(state); return o ? `Before this day can end you owe: ${o.join("; ")}.` : "You have answered it."; })()}` : "",
     `SUSCEPTIBILITY: ${state.susceptibility.toFixed(2)}`,
     extras.reception ? `LAST SEASON'S RECEPTION:\n${extras.reception}` : "",
     extras.earlier ? `EARLIER SEASONS (for bridges; never your subject). These are arguments you have already made: don't set out to make them again; test, extend or argue against them if this material leads there:\n${extras.earlier}` : "",

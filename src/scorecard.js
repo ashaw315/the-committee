@@ -26,6 +26,7 @@ export function scorecard(out, n, cfg) {
     ["Documented cards from opened pages", (() => { const bad = (st.cards || []).filter(c => c.mark === "documented" && !wasFetched(st, c.source)).length; return `${bad} not opened`; })(), (st.cards || []).every(c => c.mark !== "documented" || wasFetched(st, c.source))],
     ["Door", `${roll.door || "?"}${roll.fault ? " (after a fallback)" : ""}`, null],
     ["Position", `${s.position ?? "?"} against ${s.against_position ?? "?"}${prevSt.position != null ? `; last season ${prevSt.position}` : ""}`, prevSt.position != null && s.position != null ? s.position !== prevSt.position : null],
+    ["Wrench", st.wrench ? `${st.wrench.type.replace(/_/g, " ")}, Day ${st.wrench.struck_on}; ${st.cards.filter(x => x.answers_wrench).length} answering cards; ${st.wrench.answer ? "answered" : "not answered"}` : roll.wrench ? "rolled but missed" : "none this season", st.wrench ? !!st.wrench.answer && st.cards.filter(x => x.answers_wrench).length >= 3 : null],
     ["Curator's note acted on", st.visit?.taken_on_board ? (st.promise ? `${st.promise.done ? "kept" : "not kept, with a reason"}` : "nothing recorded") : "nothing taken on board", st.visit?.taken_on_board ? !!st.promise : null],
     ["Last look", `${(st.last_look || []).length} pages (${(st.last_look || []).filter(l => l.result === "opened").length} opened)`, cfg.features?.last_look === false ? null : (st.last_look || []).length >= 2],
     ["Claim check ran", s.check ? "yes" : "no", !!s.check],

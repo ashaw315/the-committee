@@ -13,6 +13,9 @@ import { Archive, freshState } from "./lib/archive.js";
 import { makeClient } from "./lib/claude.js";
 import { roll as doRoll } from "./roll.js";
 import { session } from "./dig.js";
+import { applyWrench } from "./wrench.js";
+import { doors, doorOrder, primarySample } from "./roll.js";
+import { rng } from "./lib/rng.js";
 import { curatorVisit, statement, day7, nextSusceptibility } from "./committee.js";
 import { make } from "./make.js";
 import { measures, writeData, writePlainList } from "./registrar.js";
@@ -44,6 +47,7 @@ function previousSeasons(season) {
   return Archive.seasons(OUT).filter(n => n < season).map(n => ({
     season: n,
     door: Archive.load(OUT, n, "roll.json")?.door,
+    wrench: Archive.load(OUT, n, "roll.json")?.wrench,
     constraint: Archive.load(OUT, n, "roll.json")?.constraint,
     presentation: Archive.load(OUT, n, "roll.json")?.presentation,
     work: Archive.load(OUT, n, "work.json"),
@@ -93,6 +97,10 @@ async function step(client, season, n) {
     }
   } else if (n >= 1 && n <= 4) {
     const day = n + 1;
+    if (state.roll.wrench && state.roll.wrench.day === day && !state.wrench && !mock) {
+      const w = await applyWrench({ state, roll: state.roll, root: ROOT, cfg, doors, doorOrder, primarySample, R: rng((state.roll.seed ^ 0x5eed) >>> 0), day });
+      log(w ? `  a wrench struck: ${w.type.replace(/_/g, " ")}` : "  the wrench missed (nothing to strike)");
+    }
     if (day === 3 && !state.visit) { state.visit = await curatorVisit({ client, root: ROOT, cfg, state, roll: state.roll }); log("  curator visited"); }
     if (!state.stopped) await session({ client, root: ROOT, cfg, state, roll: state.roll, day, extras: { ...extras, day, visit: day === 3 ? state.visit.exchanges.map(e => `${e.speaker}: ${e.text}`).join("\n") + (state.visit.taken_on_board ? `\nYou said you would take on board: ${state.visit.taken_on_board}` : "") : "" }, mediaDir: siteDir, log });
     else log(`  dig already stopped on Day ${state.stopped.day}: ${state.stopped.why}`);

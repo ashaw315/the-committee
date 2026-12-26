@@ -108,6 +108,10 @@
     "promises": true,
     "last_look": true,
     "thesis_on_wall": true,
-    "critic_sees_work": true
+    "critic_sees_work": true,
+    "wrenches": true
+  },
+  "wrench": {
+    "chance": 0.34
   }
 }
