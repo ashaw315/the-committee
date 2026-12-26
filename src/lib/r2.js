@@ -81,6 +81,13 @@ if (import.meta.url === `file://${process.argv[1]}`) {
     console.log("FOLDERS:"); for (const [d, v] of Object.entries(dirs)) console.log(`  ${d}  ${v.files} files, ${(v.bytes / 1e6).toFixed(1)} MB`);
     console.log("FILES:"); for (const [k, n] of rows) console.log(`  ${(n / 1e6).toFixed(2).padStart(8)} MB  ${k}`);
   }
+  else if (cmd === "cors") {
+    // Let pages on any site read the public media (works that fetch() a data file). Read-only: GET and HEAD.
+    const xml = `<?xml version="1.0" encoding="UTF-8"?><CORSConfiguration><CORSRule><AllowedOrigin>*</AllowedOrigin><AllowedMethod>GET</AllowedMethod><AllowedMethod>HEAD</AllowedMethod><AllowedHeader>*</AllowedHeader><MaxAgeSeconds>86400</MaxAgeSeconds></CORSRule></CORSConfiguration>`;
+    const r = await aws().fetch(`https://${process.env.R2_ACCOUNT_ID}.r2.cloudflarestorage.com/${BUCKETS.media}?cors`, { method: "PUT", body: xml, headers: { "Content-Type": "application/xml" } });
+    console.log(r.ok ? `CORS set on ${BUCKETS.media}: GET and HEAD from any origin` : `CORS not set (${r.status}): ${(await r.text()).slice(0, 300)}`);
+    if (!r.ok) process.exit(1);
+  }
   else if (cmd === "check") { const k = `check/${Date.now()}.txt`, f = "/tmp/r2check.txt"; fs.writeFileSync(f, "ok"); await put(BUCKETS.private, k, f); await put(BUCKETS.media, k, f); console.log("R2 read & write ok on both buckets"); }
   else console.log("usage: put-private <file> <key> | get-private <key> <file> | check");
 }
