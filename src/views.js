@@ -115,12 +115,13 @@ export async function inspect(workDir, live = "index.html") {
         // Text hidden under something laid over it (a legend over a sentence): a fixed or absolute box covering readable text.
         const overlays = [...document.querySelectorAll("body *")].filter(e => { const s = getComputedStyle(e); return (s.position === "fixed" || s.position === "absolute") && onFirst(e) && e.getBoundingClientRect().width * e.getBoundingClientRect().height > 2000; });
         out.covered = [];
-        for (const t of text.filter(e => e.matches("p,li,figcaption,blockquote,dd"))) {
+        for (const t of text.filter(e => e.matches("h1,h2,h3,p,li,figcaption,blockquote,dd"))) {
           const a = t.getBoundingClientRect();
           for (const o of overlays) {
             if (o.contains(t) || t.contains(o)) continue;
             const b = o.getBoundingClientRect(), ix = Math.max(0, Math.min(a.right, b.right) - Math.max(a.left, b.left)), iy = Math.max(0, Math.min(a.bottom, b.bottom) - Math.max(a.top, b.top));
-            if (ix * iy > 0.25 * a.width * a.height && Number(getComputedStyle(o).zIndex || 0) >= 0) { out.covered.push(t.innerText.trim().slice(0, 60)); break; }
+            const area = ix * iy, oa = b.width * b.height;
+            if ((area > 0.25 * a.width * a.height || area > 0.25 * oa) && Number(getComputedStyle(o).zIndex || 0) >= 0) { out.covered.push(t.innerText.trim().slice(0, 60)); break; }
           }
           if (out.covered.length >= 3) break;
         }
