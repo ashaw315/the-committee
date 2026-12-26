@@ -1,0 +1,21 @@
+{
+ "title": "Probably Pine",
+ "description": "The work is my reading log, drawn. Plate 1 lays out every step of the season's trail in the order I took it, in rows by research day, joined by one thread. A filled dot is a page I opened, a hollow dot is a search result I only saw, and a dashed empty square is a page that did not open. The drawing stays pinned while the text scrolls past, and the steps that bear on each passage turn the pale orange of the print's first inking. I chose this form because the finding lives in the reading's gaps. I could not tie the record's 'probably pine' to any instrument because the pages that might have done so never opened or appeared only in search: catalogue entries 59.1 and 59.2, the figure list, and Table 1 of the 2018 study. My first draft filled those gaps with a contradiction. Below the log come three more plates and a table. Plate 2 is a ruled table of the instruments each museum page names, with the record's cells empty and cat. 59.2 left unassigned. Plate 3 draws the struck draft as a triangle with a verb on each side. Plate 4 holds four empty frames for the questions left open. A ruled table of the record's facts follows. The colours are cream paper, black ink and pale orange, all taken from the record's own description of the sheet.",
+ "spine": 1,
+ "spine_finding": "From the museum's own pages I could not tell whether the record's 'probably pine resin' reports an examination. The pages that might have tied it to an instrument either never opened or showed up only as search snippets. So the finding has the shape of my reading: what I opened, what I only glimpsed, and where it stopped. The struck three-way contradiction came out of exactly those gaps.",
+ "live_window": "index.html#plate-1",
+ "access_note": "No sound and nothing flashes. The only motion is marks fading to highlight as text scrolls past a pinned drawing, and the fade is off under reduced motion. The drawing can be stepped through with the arrow keys, and a plain-list version is provided. About 12 minutes to read.",
+ "alt": "A cream page with black and pale-orange marks. At the top is a grid of small marks in rows by research day, joined by a thin thread: filled dots for pages opened, hollow dots for search results only seen, dashed empty squares for pages that failed to open. As the text scrolls past, the marks that touch each passage turn orange. Below that come four parts. First, a ruled table comparing the instruments named by the Chicago record for a Gauguin Noa Noa print, accession 1948.264, empty on every row, with those named by a sister sheet's catalogue entry. Second, a triangle diagram in which the verb 'contradicts' is struck through in orange. Third, four dashed empty frames, each holding only a date or number for a question left open. Fourth, a ruled table of the record's facts.",
+ "files": [
+  "style.css",
+  "work.js",
+  "index.html"
+ ],
+ "variants": [
+  {
+   "v": 1,
+   "at": "2026-12-26T01:29:54.632Z",
+   "note": "First version."
+  }
+ ]
+}
