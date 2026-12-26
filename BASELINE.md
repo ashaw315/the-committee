@@ -1,6 +1,6 @@
-# Baseline v1: locked 10 December 2026; reopened 19 December for one change
+# Baseline v1.1: relocked 25 December 2026
 
-The Committee's runner is locked at commit `5cd12a1` (tag `baseline-v1`). From here until the run ends, only bug fixes go in. A layer that misbehaves during the run is switched off in `config/run.json` (`features`), not patched live. The plagiarism checks have no switch.
+The Committee's runner is locked at commit `8553302` (tag `baseline-v1.1`; v1 was `5cd12a1`). From here until the run ends, only bug fixes go in. A layer that misbehaves during the run is switched off in `config/run.json` (`features`), not patched live. The plagiarism checks have no switch.
 
 ## The run
 
@@ -37,4 +37,6 @@ Also before the relock, from the same review of what each member is given:
 - The critic remembers what it argued: each earlier review's verdict, best and weakest.
 - The screenshots include a short walk: up to three of the work's own controls, used one after another, plus a third screen further down.
 
-To be relocked after one clean proof season (Season 7).
+Proof Season 7 ran clean with all of this (a public dataset, the first through the dataset door; critic saw 6 screenshots, including one after it pressed the work's "Read as a machine" switch; gallerist's release describes the plate "in the rendering I viewed"; critic leaned on two texts and followed up Season 6). It also found one bug, fixed before the relock: screenshots opened works as local files, which can't fetch their own data, and data files had been moved to R2, which refuses such fetches. Works are now screenshotted through a local web server and data files stay beside the page; pictures and video still go to R2.
+
+Relocked at `8553302`, 25 December 2026. Bug fixes only from here.
