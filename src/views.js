@@ -2,7 +2,23 @@
 // Uses Playwright if it is installed (the GitHub workflow installs it); otherwise it skips and says so.
 import fs from "node:fs";
 import path from "node:path";
-import { pathToFileURL } from "node:url";
+import http from "node:http";
+
+// Bug fix (proof run 7): pages opened as file:// can't fetch() their own data, so screenshots showed a work's fallback
+// (19 of 40 rows). Serve the work folder over a local web server for every screenshot instead.
+const TYPES = { ".html": "text/html", ".js": "text/javascript", ".css": "text/css", ".json": "application/json", ".csv": "text/csv", ".txt": "text/plain", ".svg": "image/svg+xml", ".png": "image/png", ".jpg": "image/jpeg", ".jpeg": "image/jpeg", ".gif": "image/gif", ".webp": "image/webp", ".geojson": "application/json", ".webm": "video/webm", ".mp4": "video/mp4" };
+export async function serve(dir) {
+  const root = path.resolve(dir);
+  const server = http.createServer((req, res) => {
+    const rel = decodeURIComponent(new URL(req.url, "http://x").pathname).replace(/^\/+/, "") || "index.html";
+    const f = path.resolve(root, rel);
+    if (!f.startsWith(root) || !fs.existsSync(f) || fs.statSync(f).isDirectory()) { res.writeHead(404); return res.end(); }
+    res.writeHead(200, { "Content-Type": TYPES[path.extname(f).toLowerCase()] || "application/octet-stream" });
+    fs.createReadStream(f).pipe(res);
+  });
+  await new Promise(r => server.listen(0, "127.0.0.1", r));
+  return { url: p => `http://127.0.0.1:${server.address().port}/${p}`, close: () => new Promise(r => server.close(r)) };
+}
 
 const SIZES = { wide: [1440, 900], laptop: [1280, 800], phone: [390, 844] };
 
@@ -10,17 +26,17 @@ export async function captureViews(workDir, live = "index.html", log = console.l
   let chromium;
   try { ({ chromium } = await import("playwright")); } catch { log("  views: Playwright not installed; skipped"); return []; }
   const out = path.join(workDir, "views"); fs.mkdirSync(out, { recursive: true });
-  const browser = await chromium.launch();
+  const browser = await chromium.launch(), site = await serve(workDir);
   const taken = [];
   try {
     for (const [name, [w, h]] of Object.entries(SIZES)) {
       const page = await browser.newPage({ viewport: { width: w, height: h }, deviceScaleFactor: name === "phone" ? 2 : 1 });
-      await page.goto(pathToFileURL(path.join(workDir, live.split("#")[0])).href + (live.includes("#") ? "#" + live.split("#")[1] : ""), { waitUntil: "load", timeout: 30000 }).catch(() => {});
+      await page.goto(site.url(live), { waitUntil: "load", timeout: 30000 }).catch(() => {});
       await page.waitForTimeout(2500);
       await page.screenshot({ path: path.join(out, name + ".png") });
       await page.close(); taken.push(name);
     }
-  } finally { await browser.close(); }
+  } finally { await browser.close(); await site.close(); }
   log(`  views: ${taken.join(", ")}`);
   return taken;
 }
@@ -29,12 +45,12 @@ export async function captureViews(workDir, live = "index.html", log = console.l
 export async function lookAt(workDir) {
   let chromium;
   try { ({ chromium } = await import("playwright")); } catch { return null; }
-  const browser = await chromium.launch(), shots = [];
+  const browser = await chromium.launch(), shots = [], site = await serve(workDir);
   try {
     for (const [label, w, h, scrolls] of [["wide, first screen", 1440, 900, [0]], ["wide, further down", 1440, 900, [1.2, 3, 5]], ["phone, first screen", 390, 844, [0]]]) {
       const page = await browser.newPage({ viewport: { width: w, height: h } });
       const errors = []; page.on("pageerror", e => errors.push(e.message));
-      await page.goto(pathToFileURL(path.join(workDir, "index.html")).href, { waitUntil: "load", timeout: 30000 }).catch(() => {});
+      await page.goto(site.url("index.html"), { waitUntil: "load", timeout: 30000 }).catch(() => {});
       await page.waitForTimeout(1500);
       for (const sc of scrolls) {
         await page.evaluate(y => window.scrollTo(0, y * innerHeight), sc); await page.waitForTimeout(700);
@@ -66,6 +82,6 @@ export async function lookAt(workDir) {
       if (overflow) shots.at(-1).errors.push("the page is wider than the screen (sideways scrolling)");
       await page.close();
     }
-  } finally { await browser.close(); }
+  } finally { await browser.close(); await site.close(); }
   return shots;
 }

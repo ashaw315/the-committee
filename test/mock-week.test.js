@@ -180,3 +180,19 @@ console.log("passages by text, empty hypotheses: all checks passed");
   assert.equal(gutOf("meh"), undefined);
 }
 console.log("gut verdicts: all checks passed");
+
+// Bug fixes after proof run 7: works are served over http for screenshots, and data files stay beside the page
+{
+  const fs = await import("node:fs"), os = await import("node:os"), path = await import("node:path");
+  const { serve } = await import("../src/views.js");
+  const d = fs.mkdtempSync(path.join(os.tmpdir(), "serve-")); fs.mkdirSync(path.join(d, "media"));
+  fs.writeFileSync(path.join(d, "index.html"), "<p>hi</p>"); fs.writeFileSync(path.join(d, "media", "DT01.json"), "[1,2,3]");
+  const site = await serve(d);
+  const r = await fetch(site.url("media/DT01.json")); assert.equal(r.status, 200); assert.deepEqual(await r.json(), [1, 2, 3]);
+  assert.equal((await fetch(site.url("../../etc/passwd"))).status, 404, "no escaping the folder");
+  await site.close();
+  const s = 'fetch("media/DT01.json"); img.src="media/MD01.jpg"';
+  const t = s.replace(/(["'(])(?:\.\/)?media\/([^"')\s]+\.(?:jpe?g|png|gif|webp|svg|webm|ogv|mp4))/gi, `$1https://r2/S07/media/$2`);
+  assert.ok(t.includes('"media/DT01.json"') && t.includes("https://r2/S07/media/MD01.jpg"), "only pictures move to R2");
+}
+console.log("served screenshots, data beside the page: all checks passed");

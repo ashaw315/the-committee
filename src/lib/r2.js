@@ -49,7 +49,9 @@ export async function publishMedia(workDir, seasonId, log = console.log) {
   const base = publicUrl(`${seasonId}/media/`);
   for (const f of fs.readdirSync(workDir).filter(f => /\.(html|js)$/.test(f))) {
     const p = path.join(workDir, f), s = fs.readFileSync(p, "utf8");
-    const t = s.replace(/(["'(])(?:\.\/)?media\//g, `$1${base}`);
+    // Bug fix (proof run 7): only pictures and video move to R2. Data files stay beside the page (same origin), because a
+    // work that fetch()es its data from R2 is refused by the browser without CORS, and the work silently fell back to partial rows.
+    const t = s.replace(/(["'(])(?:\.\/)?media\/([^"')\s]+\.(?:jpe?g|png|gif|webp|svg|webm|ogv|mp4))/gi, `$1${base}$2`);
     if (t !== s) fs.writeFileSync(p, t);
   }
   log(`  media: ${files.length} files on R2`);

@@ -1,0 +1,18 @@
+name: Check views
+on:
+  workflow_dispatch:
+    inputs:
+      dir: { description: "Work folder to screenshot", required: true, default: "proof/site/work/S07" }
+jobs:
+  views:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 20, cache: npm }
+      - run: npm ci && npx playwright install --with-deps chromium
+      - name: Rows seen by the page
+        run: |
+          node src/check-views.js "${{ inputs.dir }}"
+          node -e '
+          import("playwright").then(async ({ chromium }) => { const { serve } = await import("./src/views.js"); const s = await serve(process.argv[1]); const b = await chromium.launch(); const p = await b.newPage(); await p.goto(s.url("index.html")); await p.waitForTimeout(2500); const t = await p.evaluate(() => document.body.innerText); console.log("caption:", (t.match(/[^.\n]*of the 40 rows[^.\n]*/i) || t.match(/[^.\n]*rows reached[^.\n]*/i) || ["(no row caption)"])[0]); await b.close(); await s.close(); })' "${{ inputs.dir }}"

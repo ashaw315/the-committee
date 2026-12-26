@@ -9,7 +9,12 @@ critic/index.json
 artist/corpus/
 artist/index.json
 # media lives on R2 once configured; the folder below is only a local working copy
-site/work/*/media/
+site/work/*/media/*
+# data files stay with the page (fetched same-origin); pictures and video live on R2
+!site/work/*/media/*.json
+!site/work/*/media/*.csv
+!site/work/*/media/*.geojson
+!site/work/*/media/*.txt
 critic/private/
 artist/private/
 */pdfs/
