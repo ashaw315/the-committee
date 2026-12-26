@@ -15,6 +15,7 @@ function legend(where){ const el=document.createElement("div"); el.className="tc
  el.innerHTML='<b>Legend</b><span><i class="d"></i>documented</span><span><i class="c"></i>coincidence</span><span><i class="m"></i>made</span><span><i class="a"></i>absence</span>';
  (where||document.body).append(el); return el }
 const css = `.tc-legend{position:fixed;z-index:2147483000;right:10px;top:10px;display:grid;gap:2px;font:12px/1.35 system-ui,sans-serif;padding:8px 10px;background:#fff;color:#111;border:1px solid #111;transform:rotate(1.5deg);box-shadow:2px 2px 0 #111;pointer-events:none}
+@media (max-width:720px){.tc-legend{position:static;transform:none;box-shadow:none;margin:12px auto;width:max-content;max-width:calc(100% - 24px)}}
 .tc-legend b{font-weight:700}.tc-legend i{display:inline-block;width:22px;vertical-align:middle;margin-right:5px;border-top:2px solid #111}
 .tc-legend i.c{border-top:3px dotted #111}.tc-legend i.m{border-color:#c42d1c}.tc-legend i.a{border-top:2px dashed #888}
 .tc-narr{position:fixed;z-index:2147483001;left:12px;bottom:64px;max-width:min(330px,80vw);background:#fffbe0;color:#111;border:1px solid #111;padding:10px 32px 10px 12px;font:14px/1.4 system-ui,sans-serif;box-shadow:3px 3px 0 #111}
